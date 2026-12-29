@@ -1,0 +1,35 @@
+<legal-page title="Cookie Policy" description="What this site stores in your browser, how your consent is saved, and how optional analytics and marketing are handled." updated="2026-10-08">
+  <h2 id="what-this-site-stores">What this site stores</h2>
+  <p>This site stores two small preference records in your browser: your color theme and your cookie choices. They are saved in <code>localStorage</code>, are not sent with page requests, and only remember your choices in this browser.</p>
+  <table>
+  <thead>
+  <tr>
+  <th>Key</th>
+  <th>Type</th>
+  <th>Category</th>
+  <th>Purpose</th>
+</tr>
+  </thead>
+  <tbody>
+  <tr>
+  <td><code>maria-theme</code></td>
+  <td>Local storage</td>
+  <td>Essential</td>
+  <td>Remembers whether you picked light or dark mode</td>
+</tr>
+  <tr>
+  <td><code>maria-cookie-consent</code></td>
+  <td>Local storage</td>
+  <td>Essential</td>
+  <td>Remembers your consent choices, when you made them, and their version</td>
+</tr>
+  </tbody>
+  </table>
+  <h2 id="consent-categories">Consent categories</h2>
+  <p>Essential storage is always on, because it remembers the two choices above. Analytics and marketing are optional and stay off until you allow them.</p>
+  <p>No analytics or marketing tools are connected by default. The categories exist so tools added later only load with your consent.</p>
+  <h2 id="changing-your-preferences">Changing your preferences</h2>
+  <p><span>You can change your choices at any time with the <strong>Cookie preferences</strong> button in the footer, or</span> <button type="button" class="link" data-cookie-preferences="true">open your cookie preferences</button> <span>now.</span></p>
+  <h2 id="for-site-owners">For site owners</h2>
+  <p>The consent script exposes <code>window.mariaCookieConsent</code> so optional scripts can check whether analytics or marketing is allowed before they load, and dispatches a <code>maria:cookieConsentChanged</code> event whenever a visitor saves new choices.</p>
+</legal-page>

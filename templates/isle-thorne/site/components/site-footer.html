@@ -1,6 +1,7 @@
-<template>
-  <footer class="site-footer">
-    <div><p sb:text="{site.address}"></p><p><a sb:bind:href="mailto:{site.email}" sb:text="{site.email}"></a></p><p sb:for="item in site.social"><a sb:bind:href="{item.url}" sb:text="{item.label}"></a></p></div>
-    <p class="big-name" sb:text="{site.title}"></p>
+<template sb:props="tone:select(brand|black)=brand">
+  <footer sb:bind:class="card m-1 flex flex-wrap items-center gap-x-8 gap-y-2 text-white lg:grid-site bg-{tone}">
+    <p class="lg:col-span-2" sb:text="©{site.copyright}"></p>
+    <a sb:bind:href="{site.social_url}" class="tap lg:col-span-2 lg:col-start-3" sb:text="{site.social_label}"></a>
+    <button type="button" class="tap ml-auto aria-expanded:italic lg:col-span-3 lg:col-start-10 lg:justify-self-end" aria-haspopup="dialog" aria-controls="newsletter" aria-expanded="false" data-newsletter-open>Subscribe to Newsletter</button>
   </footer>
 </template>

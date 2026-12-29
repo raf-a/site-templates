@@ -1,0 +1,36 @@
+{
+  "kind": "collection",
+  "label": "Scent sets",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "codes": {
+      "type": "text",
+      "label": "Codes"
+    },
+    "contents": {
+      "type": "text",
+      "label": "Contents"
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture"
+    },
+    "alt": {
+      "type": "text",
+      "label": "Picture description"
+    },
+    "project": {
+      "type": "reference",
+      "label": "Project",
+      "to": "projects"
+    },
+    "position": {
+      "type": "number",
+      "label": "Position"
+    }
+  }
+}

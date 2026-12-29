@@ -1,0 +1,8 @@
+<base-layout sb:page-for="project in projects()" sb:bind:title="{project.title} — Projects" sb:bind:description="A {site.title} project: the brief, the scent approach, photos and the candles and diffusers used." section="/projects/">
+  <project-header sb:bind:project="{project}"></project-header>
+  <project-photos sb:for="photos in project.sections" sb:bind:title="{photos.title}" sb:bind:caption="{project.title}" sb:bind:pictures="{photos.pictures}"></project-photos>
+  <project-fixtures title="What's in it" sb:bind:project="{project}"></project-fixtures>
+  <call-to-action space="section" title="Want a scent like this for your space?"><action-link label="Send an enquiry" sb:bind:link="/quote/?set={project.code}" arrow="right"></action-link></call-to-action>
+  <project-nav sb:bind:project="{project}"></project-nav>
+  <picture-lightbox></picture-lightbox>
+</base-layout>

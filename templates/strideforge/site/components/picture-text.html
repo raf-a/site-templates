@@ -1,3 +1,0 @@
-<template sb:props="title:text, text:text?, picture:media, alt:text?, layout:select(picture-left|picture-right)?" sb:scoped>
-  <section class="picture-text" sb:bind:data-layout="{layout}"><img sb:bind:src="{picture}" sb:bind:alt="{alt}"><div><h2 sb:html="{title}"></h2><p sb:if="text" sb:text="{text}"></p></div></section>
-</template>

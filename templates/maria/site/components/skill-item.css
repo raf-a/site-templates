@@ -1,3 +1,0 @@
-:host { --line-size: 1px; /* @label Line @range 0 4 1 */ }
-:host { padding-top: 1.25rem; border-top: var(--line-size) solid var(--color-line); }
-h2 { margin-bottom: 0.6rem; font-size: 1.35rem; }

@@ -1,17 +1,48 @@
 <!doctype html>
-<html sb:bind:lang="{page.lang}" sb:props="title:text, description:text?, image:media?">
+<html sb:bind:lang="{page.lang}" sb:props="title:text?, description:text?, image:media?, image-alt:text?, noindex:boolean=false, ground:select(white|paper|brand-deep)=white, header:select(black|white)=black, footer:select(brand|black)=brand, section:url?, bar:boolean=false">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title sb:text="{title} · {site.title}"></title>
+    <title sb:if="title" sb:text="{title} · {site.title}"></title>
+    <title sb:else sb:text="{site.title} · {site.tagline}"></title>
     <meta name="description" sb:if="description" sb:bind:content="{description}">
-    <meta property="og:title" sb:bind:content="{title} · {site.title}">
+    <meta name="description" sb:else sb:bind:content="{site.description}">
+    <meta name="robots" content="noindex" sb:if="noindex">
+    <meta name="theme-color" content="#f8f7f3">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" sb:bind:content="{site.title}">
+    <meta property="og:title" sb:if="title" sb:bind:content="{title} · {site.title}">
+    <meta property="og:title" sb:else sb:bind:content="{site.title} · {site.tagline}">
+    <meta property="og:description" sb:if="description" sb:bind:content="{description}">
+    <meta property="og:description" sb:else sb:bind:content="{site.description}">
     <meta property="og:image" sb:if="image" sb:bind:content="{image}">
+    <meta property="og:image" sb:else sb:bind:content="{site.share_picture}">
+    <meta property="og:image:alt" sb:if="image-alt" sb:bind:content="{image-alt}">
+    <meta property="og:image:alt" sb:else content="Two sculptural lounge chairs in a dark studio">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preload" href="/assets/fonts/instrument-sans/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/assets/css/main.css">
+    <!-- For assets/js/page-transitions.js: this page can be brought in by it, and where the transitions drawn with WebGL are. -->
+    <meta name="astro-view-transitions-enabled" content="true">
+    <meta name="astro-view-transitions-fallback" content="animate">
+    <link rel="webgl-transitions" href="/assets/js/webgl-transitions.js">
+    <script type="module" src="/assets/js/page-transitions.js"></script>
+    <!-- Smooth scrolling: a design choice. Remove this line to scroll natively. -->
+    <script type="module" src="/assets/js/smooth-scroll.js"></script>
   </head>
-  <body>
-    <site-header></site-header>
-    <main><slot></slot></main>
-    <site-footer></site-footer>
+  <body sb:bind:class="flex min-h-svh flex-col bg-{ground}" sb:bind:data-bar="{bar}">
+    <a href="#main" class="sr-only z-30 rounded-sm bg-black p-2 text-white focus:not-sr-only focus:fixed focus:top-3 focus:left-3">Skip to content</a>
+    <transition-layer></transition-layer>
+    <site-header sb:bind:tone="{header}" sb:bind:section="{section}"></site-header>
+    <phone-menu></phone-menu>
+    <!-- Takes focus after each page transition (tabindex), for keyboards and screen readers. -->
+    <main id="main" tabindex="-1" class="relative flex-1 focus:outline-none"><slot></slot></main>
+    <!-- Fixed to the screen, so outside main: a transition moves main, and a fixed element inside it would move too. -->
+    <slot name="fixed"></slot>
+    <site-footer sb:bind:tone="{footer}"></site-footer>
+    <newsletter-dialog sb:bind:action="{site.newsletter_action}" sb:bind:field="{site.newsletter_field}" sb:bind:note="{site.newsletter_note}"></newsletter-dialog>
+    <shopping-cart sb:bind:currency="{site.currency}" sb:bind:checkout-note="{site.checkout_note}"></shopping-cart>
+    <!-- A loader at the pointer while a slow page loads, for some transitions. -->
+    <div class="loader" data-loader aria-hidden="true" data-astro-transition-persist="loader"></div>
   </body>
 </html>

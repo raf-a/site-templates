@@ -1,0 +1,11 @@
+<base-layout title="Advice and insights" sb:bind:description="Advice and insights at {site.title}, Harrogate. Practical reading for people interested in returning to sport and everyday activity..">
+  <page-intro section="Advice" title="Advice and insights" lead="Practical reading for people interested in returning to sport and everyday activity. General information, not individual clinical advice."></page-intro>
+  <page-columns>
+    <tile-grid>
+      <link-tile sb:for="article in articles(sort:position)" sb:bind:number="{article.position}" sb:bind:title="{article.title}" sb:bind:text="{article.summary}" sb:bind:link="{article.url}"></link-tile>
+    </tile-grid>
+    <content-section title="How to use this information">
+      <p>These sample articles are intended for general education. They cannot diagnose a problem or replace a consultation with an appropriately qualified healthcare professional.</p>
+    </content-section>
+  </page-columns>
+</base-layout>

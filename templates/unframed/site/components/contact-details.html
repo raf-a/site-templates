@@ -1,0 +1,16 @@
+<template>
+  <dl class="contact-details">
+    <div>
+      <dt class="page-label">Email</dt>
+      <dd><a class="link" sb:bind:href="mailto:{site.email}" sb:text="{site.email}"></a></dd>
+    </div>
+    <div>
+      <dt class="page-label">Based in</dt>
+      <dd sb:text="{site.location}"></dd>
+    </div>
+    <div>
+      <dt class="page-label">Elsewhere</dt>
+      <dd sb:for="link in site.social"><a class="link" sb:bind:href="{link.url}" rel="me noopener" sb:text="{link.label}"></a></dd>
+    </div>
+  </dl>
+</template>

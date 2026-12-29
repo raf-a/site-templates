@@ -1,0 +1,1 @@
+:host { --text-section-line: var(--wp--preset--color--theme-4); /* @label Line above */ border-top: 1px solid var(--text-section-line); padding: var(--wp--preset--spacing--40) var(--wp--preset--spacing--30); }

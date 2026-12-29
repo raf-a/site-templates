@@ -1,0 +1,21 @@
+{
+  "kind": "collection",
+  "label": "Exhibitions",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "place": {
+      "type": "text",
+      "label": "Place",
+      "required": true
+    },
+    "year": {
+      "type": "text",
+      "label": "Year",
+      "required": true
+    }
+  }
+}

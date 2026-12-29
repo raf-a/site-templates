@@ -1,0 +1,9 @@
+{
+  "title": "Red stack",
+  "picture": "/assets/img/photos/red-stack.webp",
+  "alt": "Red balconies stacked at angles in a jagged tower against a teal sky.",
+  "order": 30,
+  "color_top": "#1a96b5",
+  "color_middle": "#5e6269",
+  "color_bottom": "#645858"
+}

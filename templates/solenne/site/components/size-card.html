@@ -1,0 +1,4 @@
+<template sb:props="title:text, text:text, image:media, alt:text, link:url?">
+  <a class="card" sb:if="link" sb:bind:href="{link}"><div class="media"><img sb:bind:src="{image}" sb:bind:alt="{alt}" loading="lazy" sizes="(max-width: 760px) 100vw, 38vw"></div><div class="meta"><h3 sb:text="{title}"></h3><span sb:text="{text}"></span></div></a>
+  <div class="card" sb:else><div class="cut"><img sb:bind:src="{image}" sb:bind:alt="{alt}" loading="lazy" sizes="(max-width: 760px) 100vw, 38vw"></div><div class="meta"><h3 sb:text="{title}"></h3><span sb:text="{text}"></span></div></div>
+</template>

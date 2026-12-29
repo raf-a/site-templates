@@ -1,22 +1,132 @@
 {
-  "title": "StrideForge",
-  "menu": [
+  "title": "Strideforge Performance",
+  "wordmark": "STRIDEFORGE",
+  "tagline": "CLINIC CONCEPT",
+  "logo": "/assets/img/logo-mark.svg",
+  "city": "Harrogate",
+  "address": "Training studio concept, western Harrogate",
+  "phone": "01234 567890",
+  "phone-number": "+441234567890",
+  "email": "hello@example.co.uk",
+  "notice": "Private clinic concept",
+  "booking-times": [
     {
-      "label": "Clinic",
-      "url": "/"
+      "time": "09:00"
     },
     {
+      "time": "11:30"
+    },
+    {
+      "time": "14:00"
+    },
+    {
+      "time": "16:30"
+    }
+  ],
+  "menu": [
+    {
       "label": "Services",
-      "url": "/services/"
+      "url": "/services/",
+      "phone-only": false
+    },
+    {
+      "label": "Conditions",
+      "url": "/conditions-we-treat/",
+      "phone-only": false
+    },
+    {
+      "label": "Team",
+      "url": "/team/",
+      "phone-only": false
+    },
+    {
+      "label": "First visit",
+      "url": "/first-visit/",
+      "phone-only": false
+    },
+    {
+      "label": "Prices",
+      "url": "/prices/",
+      "phone-only": false
+    },
+    {
+      "label": "Advice",
+      "url": "/advice/",
+      "phone-only": false
     },
     {
       "label": "Contact",
-      "url": "/contact/"
+      "url": "/contact/",
+      "phone-only": true
     }
   ],
-  "social": [],
-  "email": "clinic@example.com",
-  "phone": "555 0100",
-  "address": "14 Station Road, first floor",
-  "hours": "Monday to Friday 7:30 to 19:00, Saturday 9:00 to 13:00"
+  "footer": [
+    {
+      "title": "Clinic",
+      "links": [
+        {
+          "label": "About us",
+          "url": "/about/"
+        },
+        {
+          "label": "Practitioners",
+          "url": "/team/"
+        },
+        {
+          "label": "Contact",
+          "url": "/contact/"
+        },
+        {
+          "label": "What to expect",
+          "url": "/first-visit/"
+        }
+      ]
+    },
+    {
+      "title": "Patient information",
+      "links": [
+        {
+          "label": "Conditions",
+          "url": "/conditions-we-treat/"
+        },
+        {
+          "label": "Sample prices",
+          "url": "/prices/"
+        },
+        {
+          "label": "Insurance & self-pay",
+          "url": "/insurance-and-self-pay/"
+        },
+        {
+          "label": "FAQs",
+          "url": "/faq/"
+        }
+      ]
+    },
+    {
+      "title": "Explore",
+      "links": [
+        {
+          "label": "Services",
+          "url": "/services/"
+        },
+        {
+          "label": "Advice",
+          "url": "/advice/"
+        },
+        {
+          "label": "Online booking",
+          "url": "/booking/"
+        },
+        {
+          "label": "Privacy",
+          "url": "/privacy-policy/"
+        },
+        {
+          "label": "Cookies",
+          "url": "/cookie-policy/"
+        }
+      ]
+    }
+  ]
 }

@@ -1,0 +1,24 @@
+{
+  "title": "Tranquil Coffee Table No. 4",
+  "collection": "tranquil-coffee-tables",
+  "order": 4,
+  "year": 2024,
+  "price": 15600,
+  "materials": "Glass, Brass",
+  "width": 110,
+  "depth": 110,
+  "height": 40,
+  "picture": "/assets/img/products/tranquil-coffee-table-no-4.webp",
+  "picture_alt": "Round glass coffee table on a base of looping smoked brass tubes",
+  "more_pictures": [
+    {
+      "picture": "/assets/img/products/tranquil-coffee-table-no-4-view.webp",
+      "alt": "The same coffee table from another angle"
+    },
+    {
+      "picture": "/assets/img/products/tranquil-coffee-table-no-4-detail.webp",
+      "alt": "Close-up of the looping smoked brass tubes under the glass"
+    }
+  ],
+  "summary": "Loose, flowing loops of smoked brass gather beneath the round glass top of the Tranquil Coffee Table No"
+}

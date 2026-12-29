@@ -1,12 +1,23 @@
 # Vows
 
-Design: [Vows](https://github.com/Automattic/themes/tree/trunk/vows) by Automattic, GPL-2.0-or-later. Rebuilt in 2026 as a site of plain HTML, CSS and JSON.
+Design: [Vows](https://github.com/Automattic/themes/tree/trunk/vows) by Automattic, GPL-2.0-or-later. Converted in 2026 to a site of plain HTML, CSS and JSON. The markup and styles of the blocks come from [WordPress](https://wordpress.org), GPL-2.0-or-later. Vows is based on [Dark Academia](https://themeshaper.com/dark-academia/) by Automattic, GPL-2.0-or-later.
 
 ## Pictures
 
-- `assets/img/peonies.webp`: public domain (CC0), via rawpixel, https://www.rawpixel.com/image/3284495/
+Both are the files of the theme, unchanged, and released with it under GPL-2.0-or-later.
+
+- `assets/img/veil.jpg`: a veil with beads. **Made with AI**: the theme's readme says "All images used in the templates were generated with AI using Midjourney."
+- `assets/img/paper.png`: the grain of the paper (`groovepaper.png`). The readme names no other source for it.
 
 ## Fonts
 
-- `assets/fonts/figtree/`: Figtree, from [Fontsource](https://fontsource.org/fonts/figtree), SIL Open Font License 1.1.
-- `assets/fonts/playfair-display/`: Playfair Display, from [Fontsource](https://fontsource.org/fonts/playfair-display), SIL Open Font License 1.1.
+All are the files of the theme, unchanged.
+
+- `assets/fonts/playfair-display/`: [Playfair Display](https://github.com/clauseggers/Playfair-Display), Copyright 2017 The Playfair Display Project Authors, SIL Open Font License 1.1.
+- `assets/fonts/figtree/`: [Figtree](https://github.com/erikdkennedy/figtree), Copyright 2022 The Figtree Project Authors, SIL Open Font License 1.1.
+- `assets/fonts/gabarito/`: [Gabarito](https://github.com/naipefoundry/gabarito), Copyright 2023 The Gabarito Project Authors, SIL Open Font License 1.1.
+- `assets/fonts/literata/`: [Literata 24pt](https://github.com/googlefonts/literata), Copyright 2017 The Literata Project Authors, SIL Open Font License 1.1.
+- `assets/fonts/albert-sans/`: [Albert Sans](https://github.com/usted/Albert-Sans), Copyright 2021 The Albert Sans Project Authors, SIL Open Font License 1.1.
+- `assets/fonts/aventine/`: [Aventine](https://www.behance.net/gallery/69526881/AVENTINE-Free-Oldstyle-Typeface), Copyright 2018 Stephen French, SIL Open Font License 1.1.
+
+The text of the SIL Open Font License is in `assets/fonts/OFL.txt`.

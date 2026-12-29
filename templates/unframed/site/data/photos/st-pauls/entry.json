@@ -1,0 +1,9 @@
+{
+  "title": "St Paul's, London",
+  "picture": "/assets/img/photos/st-pauls.webp",
+  "alt": "The dome of St Paul's Cathedral against a pink sky.",
+  "order": 22,
+  "color_top": "#fdddf0",
+  "color_middle": "#eccfd4",
+  "color_bottom": "#c5afa5"
+}

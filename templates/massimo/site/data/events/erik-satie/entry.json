@@ -1,8 +1,10 @@
 {
   "title": "Erik Satie",
-  "date": "2027-04-24",
-  "time": "6 pm",
-  "stage": "Little Stage",
-  "price": "€24",
-  "summary": "Vexations is one page of music, played 840 times. It takes about eighteen hours. Come and go as you please until noon on Sunday."
+  "date": "2024-04-09",
+  "day": "Apr 9",
+  "category": "concerts",
+  "tag": "piano",
+  "author": "Piccolo Teatro",
+  "excerpt": "Join us for an evening of quiet and wit at the piano. The Gymnopédies and the Gnossiennes, played slowly, in a hall with the lights turned low.",
+  "comment_count": 0
 }

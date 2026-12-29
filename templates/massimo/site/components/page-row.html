@@ -1,0 +1,5 @@
+<template sb:props="title:text, date:date, day:text?, start:text?, text:text?, url:url">
+  <event-row cut="shorter" sb:if="start == 'introduction'" sb:bind:title="{title}" sb:bind:date="{date}" sb:bind:day="{day}" sb:bind:text="{site.tagline} {site.intro} {site.intro_more} {text}" sb:bind:url="{url}"></event-row>
+  <event-row cut="shorter" sb:if="start == 'office'" sb:bind:title="{title}" sb:bind:date="{date}" sb:bind:day="{day}" sb:bind:text="{site.office} {text}" sb:bind:url="{url}"></event-row>
+  <event-row cut="shorter" sb:if="not start" sb:bind:title="{title}" sb:bind:date="{date}" sb:bind:day="{day}" sb:bind:text="{text}" sb:bind:url="{url}"></event-row>
+</template>

@@ -1,0 +1,56 @@
+{
+  "title": "Gallery opening",
+  "code": "P-09",
+  "tagline": "One evening, one scent",
+  "client": "Art gallery",
+  "type": "event",
+  "site": "Exhibition hall",
+  "space": "gallery",
+  "size": "medium",
+  "collection": "Candles",
+  "area": "240 m²",
+  "overview": "Candles in hurricane glasses along the route of an exhibition opening, in a scent made for the show.",
+  "strategy": "A limited run of candles doubled as the gift for guests, so the scent stayed with the show.",
+  "cover": "/assets/img/gallery-opening.jpg",
+  "hover": "/assets/img/still-life-dusk.jpg",
+  "sections": [
+    {
+      "title": "Section 01",
+      "pictures": [
+        {
+          "picture": "/assets/img/still-life-dusk.jpg"
+        },
+        {
+          "picture": "/assets/img/gift-box.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Section 02",
+      "pictures": [
+        {
+          "picture": "/assets/img/melt-pool.jpg"
+        },
+        {
+          "picture": "/assets/img/candle-sizes.jpg"
+        },
+        {
+          "picture": "/assets/img/gallery-opening.jpg"
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "suffix": "a",
+      "name": "Candle 220 g, limited edition",
+      "detail": "×80"
+    },
+    {
+      "suffix": "b",
+      "name": "Gift box",
+      "detail": "For guests"
+    }
+  ],
+  "position": 9
+}

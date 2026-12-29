@@ -1,0 +1,4 @@
+:host, .message { padding-bottom: var(--wp--preset--spacing--70); }
+.message > * + * { margin-block-start: var(--wp--preset--spacing--70); }
+.words { gap: var(--wp--preset--spacing--20); flex-direction: column; align-items: flex-start; }
+.words p { text-align: left; font-size: var(--wp--preset--font-size--xx-large); font-weight: 600; letter-spacing: -0.25rem; line-height: 0.9; }

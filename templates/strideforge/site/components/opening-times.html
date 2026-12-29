@@ -1,0 +1,3 @@
+<template>
+  <p><span sb:for="hours in opening-hours(sort:position)"><span sb:if="$first" sb:text="{hours.title} {hours.opens}–{hours.closes}"></span><span sb:else sb:text=" · {hours.title} {hours.opens}–{hours.closes}"></span></span></p>
+</template>

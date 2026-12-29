@@ -1,5 +1,9 @@
 {
   "title": "Nyhavn, Copenhagen",
-  "picture": "/assets/img/nyhavn.webp",
-  "alt": "Three narrow houses in pink, orange and brick red, side by side"
+  "picture": "/assets/img/photos/nyhavn.webp",
+  "alt": "Three narrow houses in pink, orange and brick red, side by side.",
+  "order": 8,
+  "color_top": "#ccedee",
+  "color_middle": "#b0aaaf",
+  "color_bottom": "#b08476"
 }

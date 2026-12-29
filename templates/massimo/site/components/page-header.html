@@ -1,0 +1,23 @@
+<template sb:scoped>
+  <div class="page-header wp-block-group has-global-padding is-layout-constrained">
+    <header class="alignwide">
+      <div class="bar wp-block-group alignwide has-global-padding is-layout-constrained">
+        <div class="wp-block-columns are-vertically-aligned-center is-not-stacked-on-mobile is-layout-flex">
+          <div class="wp-block-column is-third">
+            <div class="wp-block-group is-layout-flex is-stacked">
+              <h1 class="has-large-font-size" sb:html="{site.theater}"></h1>
+              <p class="title no-underline has-large-font-size"><a class="has-contrast-color" href="/" rel="home" sb:text="{site.title}"></a></p>
+            </div>
+          </div>
+          <div class="wp-block-column is-nothing"></div>
+          <div class="wp-block-column is-two-thirds">
+            <div class="tools wp-block-group is-layout-flex">
+              <site-menu></site-menu>
+              <site-logo size="64"></site-logo>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+  </div>
+</template>

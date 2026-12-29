@@ -1,0 +1,11 @@
+:host {
+  --closing-dots: rgb(255 255 255 / 0.09); /* @label Dots */
+}
+
+.closing-grid {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle at 1px 1px, var(--closing-dots) 1px, transparent 0);
+  background-size: 24px 24px;
+  mask-image: radial-gradient(ellipse 70% 90% at 100% 100%, #000 10%, transparent 70%);
+}

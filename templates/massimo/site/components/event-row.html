@@ -1,7 +1,17 @@
-<template sb:props="title:text, date:date, summary:text?, link:url?" sb:scoped>
-  <article class="event">
-    <div class="line"></div>
-    <h3><a sb:bind:href="{link}"><span sb:html="{title}"></span> <time sb:bind:datetime="{date | date:'iso'}" sb:text="{date | date:'short'}"></time></a></h3>
-    <p><span sb:html="{summary}"></span> <a class="more" sb:if="link" sb:bind:href="{link}">more ›</a></p>
-  </article>
+<template sb:props="title:text, date:date, day:text?, text:text, url:url, cut:select(long|short|shorter)=long" sb:scoped>
+  <li>
+    <div class="bar wp-block-group has-global-padding is-layout-constrained">
+      <div class="wp-block-columns is-layout-flex has-contrast-color">
+        <div class="wp-block-column">
+          <div class="wp-block-group is-layout-flex is-stacked">
+            <h2 class="wp-block-post-title"><a sb:bind:href="{url}" sb:text="{title}"></a></h2>
+            <div class="date"><time sb:if="day" sb:bind:datetime="{date | date:'iso'}" sb:text="{day}"></time><time sb:else sb:bind:datetime="{date | date:'iso'}" sb:text="{date | date:'short'}"></time></div>
+          </div>
+        </div>
+        <div class="wp-block-column">
+          <div class="excerpt"><p><span sb:if="cut == 'long'" sb:text="{text | truncate:265}"></span><span sb:if="cut == 'short'" sb:text="{text | truncate:215}"></span><span sb:if="cut == 'shorter'" sb:text="{text | truncate:191}"></span> <a sb:bind:href="{url}">more ›</a></p></div>
+        </div>
+      </div>
+    </div>
+  </li>
 </template>

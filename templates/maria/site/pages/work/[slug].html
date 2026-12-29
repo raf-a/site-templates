@@ -1,5 +1,19 @@
-<base-layout sb:page-for="c in cases()" sb:bind:title="{c.title}" sb:bind:description="{c.summary}" sb:bind:image="{c.picture}">
-  <article class="case"><h1 sb:text="{c.summary}"></h1><img sb:bind:src="{c.picture}" sb:bind:alt="Main screen of {c.title}">
-    <div class="case-text"><dl class="facts"><div><dt>Client</dt><dd sb:text="{c.title}"></dd></div><div><dt>Year</dt><dd sb:text="{c.year}"></dd></div><div><dt>Role</dt><dd sb:text="{c.role}"></dd></div></dl><div class="prose" sb:html="{c.body}"></div></div></article>
-  <last-word title="Something similar on your desk?" italic="Let’s talk."></last-word>
+<base-layout sb:page-for="project in work()" sb:bind:title="{project.client} case study" sb:bind:description="{project.summary}" sb:bind:image="{project.share_picture}" sb:bind:image-alt="{project.cover_alt}" kind="article" section="/work/">
+  <article sb:bind:style="--tint: {project.tint}">
+    <case-header sb:bind:title="{project.title}" sb:bind:client="{project.client}" sb:bind:summary="{project.summary}" sb:bind:year="{project.year}" sb:bind:role="{project.role}" sb:bind:duration="{project.duration}" sb:bind:team="{project.team}" sb:bind:link="{project.product_url}" sb:bind:services="{project.services}"></case-header>
+    <case-cover sb:bind:picture="{project.cover}" sb:bind:alt="{project.cover_alt}"></case-cover>
+    <div class="shell mt-16 sm:mt-24">
+      <div class="prose case-prose case-intro" sb:html="{project.body}"></div>
+      <div class="prose case-prose" sb:for="figure in project.figures">
+        <case-figure sb:bind:picture="{figure.picture}" sb:bind:alt="{figure.alt}" sb:bind:caption="{figure.caption}" sb:bind:plain="{figure.plain}"></case-figure>
+      </div>
+      <div class="prose case-prose" sb:html="{project.decisions}"></div>
+      <div class="prose case-prose" sb:if="project.stats"><result-stats sb:bind:items="{project.stats}"></result-stats></div>
+      <div class="prose case-prose" sb:html="{project.outcome}"></div>
+    </div>
+  </article>
+  <next-project sb:for="next in work(where: next.order > project.order, sort: order, limit: 1)" sb:bind:client="{next.client}" sb:bind:title="{next.title}" sb:bind:link="{next.url}" sb:bind:cover="{next.cover}" sb:bind:tint="{next.tint}"></next-project>
+  <div sb:empty>
+    <next-project sb:for="next in work(where: next.slug != project.slug, sort: order, limit: 1)" sb:bind:client="{next.client}" sb:bind:title="{next.title}" sb:bind:link="{next.url}" sb:bind:cover="{next.cover}" sb:bind:tint="{next.tint}"></next-project>
+  </div>
 </base-layout>

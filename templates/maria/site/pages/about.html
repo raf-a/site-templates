@@ -1,5 +1,25 @@
-<base-layout title="About" description="How I work.">
-  <section><div class="head"><h1>I like products that people forget they are using.</h1></div><div class="prose"><p>I began as a librarian, and I still think that most design is putting things where people will look for them.</p><p>I work on two projects at a time, never three. You talk to me, not to an account manager, and you see the work every Thursday, finished or not.</p></div></section>
-  <section class="tiles"><ul sb:list><li><skill-item title="Ask first" text="The first week is questions. It saves the last month."></skill-item></li><li><skill-item title="Remove" text="A screen less is worth more than a screen better."></skill-item></li><li><skill-item title="Write" text="If a button needs a long label, the flow is wrong."></skill-item></li></ul></section>
-  <last-word title="Got something worth building?" italic="Let’s talk."></last-word>
+<base-layout title="About" sb:bind:description="About {site.name}, a {site.role_in_text} in {site.location} working on dashboards, workflow tools, and AI-assisted products." kind="profile">
+  <about-hero eyebrow="About" title="I make complicated things feel" highlight="clear and easy to use." text="I'm Maria, a product designer focused on turning dense workflows, fuzzy requirements, and overloaded interfaces into experiences people can navigate with confidence."></about-hero>
+
+  <div class="shell mt-20 sm:mt-28">
+    <text-row title="Background">
+      <p>Over the last ten years I've worked across SaaS, operations platforms, and internal tools, where the design challenge is rarely about making something look good. More often it's about helping people understand what matters, what to do next, and why the product deserves their trust.</p>
+      <p>I sit somewhere between product thinking, systems design, and interface craft. I care about hierarchy, pacing, and the small decisions that make an experience feel intentional rather than merely complete.</p>
+    </text-row>
+    <text-row title="How I work">
+      <p>I work best in the messy middle: when requirements are incomplete, the product has started to sprawl, and the team needs someone to create clarity without oversimplifying the problem.</p>
+      <p>That usually means stepping back to understand the structure of the experience, deciding what deserves attention first, and building a visual system strong enough to carry that logic all the way to the final UI.</p>
+    </text-row>
+    <text-row title="Focus">
+      <p>I'm most at home in dashboards, workflow tools, AI-assisted interfaces, and products where removing friction has a measurable effect on how confident people feel.</p>
+      <p>If something is too dense, too noisy, or too hard to follow, that's usually where I do my best work.</p>
+    </text-row>
+  </div>
+
+  <section class="shell mt-16 sm:mt-24" aria-labelledby="principles-title">
+    <h2 id="principles-title" class="reveal text-section">Principles</h2>
+    <ol class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <principle-card sb:for="principle in principles(sort: number)" sb:bind:number="{principle.number}" sb:bind:title="{principle.title}" sb:bind:text="{principle.text}"></principle-card>
+    </ol>
+  </section>
 </base-layout>

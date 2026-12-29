@@ -1,8 +1,36 @@
 <template>
-  <footer class="site-footer">
-    <p sb:text="© {site.title}"></p>
-    <nav aria-label="Social">
-      <a sb:for="item in site.social" sb:bind:href="{item.url}" sb:text="{item.label}"></a>
-    </nav>
+  <footer class="mt-24 border-t border-line sm:mt-32">
+    <div class="shell grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr_1fr]">
+      <div>
+        <site-logo look="inline-flex"></site-logo>
+        <p class="mt-5 max-w-xs text-muted"><span sb:text="{site.role}"></span> <span>based in</span> <span sb:text="{site.location}"></span><span>. Working with teams worldwide.</span></p>
+      </div>
+      <nav aria-labelledby="footer-pages">
+        <h2 id="footer-pages" class="text-sm font-medium text-muted">Pages</h2>
+        <ul class="mt-4 grid gap-2.5">
+          <li><a class="footer-link" href="/">Home</a></li>
+          <li sb:for="item in site.menu"><a class="footer-link" sb:bind:href="{item.url}" sb:text="{item.label}"></a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footer-elsewhere">
+        <h2 id="footer-elsewhere" class="text-sm font-medium text-muted">Elsewhere</h2>
+        <ul class="mt-4 grid gap-2.5">
+          <li sb:for="item in site.social">
+            <a class="footer-link inline-flex items-center gap-2.5" sb:bind:href="{item.url}" rel="me noopener"><svg-icon sb:bind:name="{item.icon}" look="size-3.5 text-muted"></svg-icon><span sb:text="{item.label}"></span></a>
+          </li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footer-legal">
+        <h2 id="footer-legal" class="text-sm font-medium text-muted">Legal</h2>
+        <ul class="mt-4 grid gap-2.5">
+          <li sb:for="item in site.legal"><a class="footer-link" sb:bind:href="{item.url}" sb:text="{item.label}"></a></li>
+          <li sb:if="cookies.enabled"><button type="button" class="footer-link text-left" data-cookie-preferences data-needs-js>Cookie preferences</button></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="shell flex flex-wrap items-center justify-between gap-4 border-t border-line py-6 text-sm text-muted">
+      <p><span>©</span> <span sb:text="{site.copyright}"></span> <span sb:text="{site.name}"></span><span>. All rights reserved.</span></p>
+      <a href="#content" class="inline-flex items-center gap-1.5 hover:text-ink"><span>Back to top</span><svg-icon name="arrow-up" look="size-3.5"></svg-icon></a>
+    </div>
   </footer>
 </template>

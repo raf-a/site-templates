@@ -1,0 +1,11 @@
+:host { display: contents; }
+.rail { display: grid; grid-auto-flow: column; grid-auto-columns: clamp(270px, 30vw, 460px); gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 var(--pad) 8px; scroll-padding-inline: var(--pad); scrollbar-width: none; cursor: grab; }
+.rail::-webkit-scrollbar { display: none; }
+.rail.drag { cursor: grabbing; scroll-snap-type: none; }
+.rail > * { scroll-snap-align: start; }
+.scene .media { aspect-ratio: 4 / 5; }
+.scene h3 { font-size: 20px; margin-top: 16px; letter-spacing: -.02em; }
+.scene p { color: var(--ink2); font-size: 14.5px; margin-top: 4px; }
+.rail-nav { display: flex; gap: 8px; }
+.rail-nav button { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: none; font-size: 18px; transition: all .3s; }
+.rail-nav button:hover { background: var(--ink); color: var(--bg); }

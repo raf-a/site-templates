@@ -1,0 +1,6 @@
+<template sb:props="image:media, alt:text" sb:scoped>
+  <section><a class="proj" sb:for="project in projects(pick: 'hotel-lobby-signature-scent')" sb:bind:href="{project.url}">
+    <div class="media"><img sb:bind:src="{image}" sb:bind:alt="{alt}" sizes="(max-width: 760px) 188vw, 100vw"></div>
+    <div class="cap"><div><p class="small">Project</p><h2 class="d2" sb:text="{project.title}"></h2></div><span class="btn line-light">View project <span class="arr">→</span></span></div>
+  </a></section>
+</template>

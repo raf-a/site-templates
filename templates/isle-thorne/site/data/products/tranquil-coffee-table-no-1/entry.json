@@ -1,0 +1,24 @@
+{
+  "title": "Tranquil Coffee Table No. 1",
+  "collection": "tranquil-coffee-tables",
+  "order": 1,
+  "year": 2024,
+  "price": 16500,
+  "materials": "Glass, Lacquer",
+  "width": 90,
+  "depth": 90,
+  "height": 42,
+  "picture": "/assets/img/products/tranquil-coffee-table-no-1.webp",
+  "picture_alt": "Round glass coffee table on a glossy black twisted base, with a small glass sphere on top",
+  "more_pictures": [
+    {
+      "picture": "/assets/img/products/tranquil-coffee-table-no-1-view.webp",
+      "alt": "The same coffee table from another angle"
+    },
+    {
+      "picture": "/assets/img/products/tranquil-coffee-table-no-1-detail.webp",
+      "alt": "Close-up of the glass top above the glossy black twisted base"
+    }
+  ],
+  "summary": "A thin disc of clear glass seems to float above the twisting, glossy black base of the Tranquil Coffee Table No"
+}

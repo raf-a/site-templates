@@ -1,0 +1,53 @@
+/* The tag itself takes no room. */
+size-control {
+  display: contents;
+}
+
+/* The thumb is wider than its dot, to give fingers something to hold. The
+   negative margins bring the dot back to the ends of the line. */
+.size-range {
+  --dot: 0.5625rem;
+  --grab: 1.75rem;
+  --length: 7rem;
+
+  grid-column: 2;
+  width: calc(var(--length) + var(--grab) - var(--dot));
+  height: var(--grab);
+  margin: 0 calc((var(--dot) - var(--grab)) / 2);
+  appearance: none;
+  background: linear-gradient(var(--muted-foreground), var(--muted-foreground)) center / calc(100% - var(--grab) + var(--dot)) 1px
+    no-repeat;
+  cursor: pointer;
+  touch-action: pan-y;
+}
+
+.size-range::-webkit-slider-thumb {
+  width: var(--grab);
+  height: var(--grab);
+  appearance: none;
+  border: calc((var(--grab) - var(--dot)) / 2) solid transparent;
+  border-radius: 50%;
+  background: var(--foreground) padding-box;
+}
+
+.size-range::-moz-range-thumb {
+  box-sizing: border-box;
+  width: var(--grab);
+  height: var(--grab);
+  border: calc((var(--grab) - var(--dot)) / 2) solid transparent;
+  border-radius: 50%;
+  background: var(--foreground) padding-box;
+}
+
+.size-range:focus-visible {
+  outline: 1px solid var(--foreground);
+  outline-offset: -3px;
+}
+
+@media (max-width: 39.99rem) {
+  .size-range {
+    --dot: 0.6875rem;
+    --grab: 2.75rem;
+    --length: 6rem;
+  }
+}

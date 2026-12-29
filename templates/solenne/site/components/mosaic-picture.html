@@ -1,0 +1,3 @@
+<template sb:props="image:media, alt:text, link:url?">
+  <a sb:bind:href="{link}"><img sb:bind:src="{image}" sb:bind:alt="{alt}" loading="lazy" sizes="(max-width: 760px) 130vw, 62vw"></a>
+</template>

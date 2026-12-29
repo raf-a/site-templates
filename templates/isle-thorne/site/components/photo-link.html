@@ -1,0 +1,6 @@
+<template sb:props="label:text, link:url, wide:media, tall:media, alt:text?, transition:text?">
+  <a sb:bind:href="{link}" sb:bind:data-transition="{transition}" class="relative mx-1 mt-1 block h-[calc(100svh-8px)] min-h-[30rem] overflow-hidden rounded-sm text-white">
+    <art-photo sb:bind:wide="{wide}" sb:bind:tall="{tall}" sb:bind:alt="{alt}"></art-photo>
+    <span class="absolute inset-x-2 top-1/2 flex -translate-y-1/2 items-center justify-between text-title"><span sb:text="{label}"></span> <arrow-circle tone="light"></arrow-circle></span>
+  </a>
+</template>

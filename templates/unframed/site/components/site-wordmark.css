@@ -1,0 +1,19 @@
+.wordmark-link {
+  justify-self: start;
+  padding-block: 0.75rem;
+}
+
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4375rem;
+  font-size: calc(var(--text) + 0.0625rem);
+  font-weight: var(--weight-strong);
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+.wordmark-mark svg {
+  width: 0.75rem;
+  height: 0.75rem;
+}

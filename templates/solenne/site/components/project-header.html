@@ -1,0 +1,21 @@
+<template sb:props="project:object" sb:scoped>
+  <section class="pd-top wrap">
+    <div class="media pd-cover"><img sb:bind:src="{project.cover}" sb:bind:alt="{project.title}" sb:bind:data-lightbox="{project.title}" sizes="(max-width: 900px) 113vw, 63vw"></div>
+    <aside class="pd-info">
+      <p class="code" sb:text="{project.code}"></p>
+      <h1 class="d2" sb:text="{project.title}"></h1>
+      <p class="tag" sb:text="“{project.tagline}”"></p>
+      <dl class="facts">
+        <div><dt>Client</dt><dd sb:text="{project.client}"></dd></div>
+        <div><dt>Type</dt><dd sb:text="{project.type.title}"></dd></div>
+        <div><dt>Site</dt><dd sb:text="{project.site}"></dd></div>
+        <div><dt>Size</dt><dd sb:text="{project.size.title}"></dd></div>
+        <div><dt>Collection</dt><dd sb:text="{project.collection}"></dd></div>
+        <div sb:if="project.area"><dt>Area</dt><dd sb:text="{project.area}"></dd></div>
+        <div class="wide"><dt>Overview</dt><dd sb:text="{project.overview}"></dd></div>
+        <div class="wide"><dt>Strategy</dt><dd sb:text="{project.strategy}"></dd></div>
+      </dl>
+      <div class="buttons"><action-link look="ghost" arrow="down" label="What's in it" link="#fixtures"></action-link></div>
+    </aside>
+  </section>
+</template>

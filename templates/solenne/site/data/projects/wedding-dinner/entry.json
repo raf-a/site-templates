@@ -1,0 +1,56 @@
+{
+  "title": "Wedding dinner",
+  "code": "P-10",
+  "tagline": "Long tables, low light",
+  "client": "Private event",
+  "type": "event",
+  "site": "Barn venue",
+  "space": "venue",
+  "size": "large",
+  "collection": "Candles",
+  "area": "160 guests",
+  "overview": "Unscented pillar candles on the tables and a scented candle by each place card as a favour.",
+  "strategy": "Scent kept to the entrance and favours, so the dinner itself stays about the food and the flowers.",
+  "cover": "/assets/img/restaurant.jpg",
+  "hover": "/assets/img/still-life-dusk.jpg",
+  "sections": [
+    {
+      "title": "Section 01",
+      "pictures": [
+        {
+          "picture": "/assets/img/still-life-dusk.jpg"
+        },
+        {
+          "picture": "/assets/img/gift-box.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Section 02",
+      "pictures": [
+        {
+          "picture": "/assets/img/candle-sizes.jpg"
+        },
+        {
+          "picture": "/assets/img/melt-pool.jpg"
+        },
+        {
+          "picture": "/assets/img/restaurant.jpg"
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "suffix": "a",
+      "name": "Candle 120 g",
+      "detail": "Favours ×160"
+    },
+    {
+      "suffix": "b",
+      "name": "Candle 400 g",
+      "detail": "Entrance ×4"
+    }
+  ],
+  "position": 10
+}

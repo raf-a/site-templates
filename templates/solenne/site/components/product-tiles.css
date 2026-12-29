@@ -1,0 +1,12 @@
+:host { display: grid; grid-template-columns: 1fr 1fr; }
+.tile { position: relative; overflow: hidden; aspect-ratio: 1 / .92; display: grid; place-items: center; color: var(--on-photo); }
+.tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.4s var(--ease), filter .8s; }
+.tile::before { content: ""; position: absolute; inset: 0; background: rgb(0 0 0 / .18); z-index: 1; transition: background .6s; }
+.tile:hover img { transform: scale(1.06); }
+.tile:hover::before { background: rgb(0 0 0 / .32); }
+.tile .lbl { position: relative; z-index: 2; text-align: center; display: grid; gap: 8px; }
+.tile .lbl b { font: 500 clamp(24px, 2.8vw, 40px)/1 var(--fd); letter-spacing: -.03em; }
+@media (max-width: 760px) {
+  :host { grid-template-columns: 1fr; }
+  .tile { aspect-ratio: 4 / 3.4; }
+}

@@ -1,0 +1,6 @@
+<template sb:props="title:text">
+  <section class="reveal grid gap-6 border-t border-line py-12 lg:grid-cols-[16rem_minmax(0,1fr)] lg:gap-16">
+    <h2 class="eyebrow self-start" sb:html="{title}"></h2>
+    <div class="grid max-w-3xl gap-5 text-lead text-body"><slot></slot></div>
+  </section>
+</template>

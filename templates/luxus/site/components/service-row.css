@@ -1,0 +1,3 @@
+:host { --service-row-line: var(--wp--preset--color--theme-3); /* @label Line below */ border-bottom: 1px solid var(--service-row-line); flex-wrap: nowrap; justify-content: space-between; padding-bottom: 8px; }
+.what { align-items: flex-start; flex-direction: column; gap: 0; }
+.text { font-size: clamp(14px, 0.875rem + ((1vw - 3.2px) * 0.227), 16px); }

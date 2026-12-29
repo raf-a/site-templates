@@ -1,5 +1,9 @@
 {
   "title": "Townhouse, Copenhagen",
-  "picture": "/assets/img/green-townhouse.webp",
-  "alt": "A dark green townhouse with white window frames under a pink sky"
+  "picture": "/assets/img/photos/green-townhouse.webp",
+  "alt": "A dark green townhouse with white window frames under a pink sky.",
+  "order": 5,
+  "color_top": "#f9c9ca",
+  "color_middle": "#ccb6b0",
+  "color_bottom": "#a19b92"
 }

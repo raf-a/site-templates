@@ -1,5 +1,0 @@
-:host { --height: min(92vh, 55rem); /* @label Height @options Low=min(60vh, 36rem) | Medium=min(75vh, 45rem) | High=min(92vh, 55rem) */ --words: center; /* @label Words @options Top=start | Middle=center | Bottom=end */ --words-color: #ffffff; /* @label Words color */ --shade: 30%; /* @label Shade @range 0 80 5 */ --picture-place: 75%; /* @label Part of the picture @range 0 100 5 */ }
-main > :host { position: relative; display: grid; align-items: var(--words); min-height: var(--height); padding-block: 1.5rem; overflow: hidden; color: var(--words-color); }
-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--picture-place) 50%; filter: brightness(calc(100% - var(--shade))); }
-div { position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; font-weight: 600; }
-h1, h2 { font-size: 1.25rem; }

@@ -1,17 +1,19 @@
 <!doctype html>
-<html sb:bind:lang="{page.lang}" sb:props="title:text, description:text?, image:media?">
+<html sb:bind:lang="{page.lang}" sb:props="title:text, description:text?">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title sb:text="{title} · {site.title}"></title>
     <meta name="description" sb:if="description" sb:bind:content="{description}">
-    <meta property="og:title" sb:bind:content="{title} · {site.title}">
-    <meta property="og:image" sb:if="image" sb:bind:content="{image}">
+    <title sb:text="{title} | {site.title}"></title>
     <link rel="stylesheet" href="/assets/css/main.css">
   </head>
   <body>
+    <a class="skip" href="#main">Skip to content</a>
     <site-header></site-header>
-    <main><slot></slot></main>
+    <main id="main"><slot></slot>
+      <contact-strip></contact-strip>
+    </main>
     <site-footer></site-footer>
+    <quick-contact-bar></quick-contact-bar>
   </body>
 </html>

@@ -1,0 +1,14 @@
+<base-layout sb:page-for="p in pages()" sb:bind:title="{p.title}">
+  <div class="wp-block-group alignwide is-layout-flow">
+    <page-heading sb:bind:title="{p.title}"></page-heading>
+    <div class="wp-block-group has-global-padding is-layout-constrained">
+      <div class="wp-block-post-content is-layout-flow">
+        <p sb:if="p.start == 'introduction'" sb:html="{site.tagline}"></p>
+        <p sb:if="p.start == 'introduction'" sb:html="{site.intro}"></p>
+        <p sb:if="p.start == 'introduction'" sb:html="{site.intro_more}"></p>
+        <p sb:if="p.start == 'office'" sb:html="{site.office}"></p>
+        <div class="is-layout-flow" sb:if="p.body" sb:html="{p.body}"></div>
+      </div>
+    </div>
+  </div>
+</base-layout>

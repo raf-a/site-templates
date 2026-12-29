@@ -1,0 +1,56 @@
+@font-face {
+  font-family: "Inter Tight";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/assets/fonts/inter-tight/inter-tight-latin-ext-wght-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Inter Tight";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/assets/fonts/inter-tight/inter-tight-latin-wght-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 300 600;
+  font-display: swap;
+  src: url("/assets/fonts/inter/inter-latin-ext-wght-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 300 600;
+  font-display: swap;
+  src: url("/assets/fonts/inter/inter-latin-wght-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* The printed catalog: open the page and print it to a PDF. */
+@page { size: A4; margin: 14mm 14mm 16mm; }
+body { --print-ink: #111214; --print-quiet: #5d6164; --print-head: #8d979e; --print-line: #dfe4e8; --print-text: Inter, Arial, sans-serif; --print-headings: "Inter Tight", Inter, sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 400 10pt/1.45 var(--print-text); color: var(--print-ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+h1, h2 { font-family: var(--print-headings); letter-spacing: -.03em; font-weight: 600; margin: 0; }
+.cover { height: 265mm; display: grid; grid-template-rows: auto 1fr auto; gap: 10mm; page-break-after: always; }
+.cover .mark { font: 600 12pt "Inter Tight", sans-serif; letter-spacing: .04em; }
+.cover img { width: 100%; height: 100%; object-fit: cover; }
+.cover h1 { font-size: 40pt; line-height: 1; }
+.cover p { color: var(--print-quiet); margin: 4mm 0 0; }
+.cat { page-break-before: always; }
+.cat h2 { font-size: 22pt; }
+.cat .d { color: var(--print-quiet); margin: 2mm 0 6mm; max-width: 120mm; }
+table { width: 100%; border-collapse: collapse; }
+th { text-align: left; font-weight: 500; font-size: 8pt; color: var(--print-head); padding: 0 3mm 2mm 0; border-bottom: .6pt solid var(--print-ink); }
+td { padding: 2.2mm 3mm 2.2mm 0; border-bottom: .4pt solid var(--print-line); vertical-align: middle; }
+tr { page-break-inside: avoid; }
+td.pic { width: 26mm; }
+td.pic img { width: 24mm; height: 16mm; object-fit: cover; display: block; }
+code { font: 500 9pt Inter, sans-serif; }
+.muted { color: var(--print-quiet); }
+.back { page-break-before: always; display: grid; gap: 5mm; padding-top: 40mm; }
+.back h2 { font-size: 26pt; }

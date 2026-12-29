@@ -1,0 +1,6 @@
+<template sb:props="title:text, text:text?, anchor:text?" sb:scoped>
+  <section class="sec" sb:bind:id="{anchor}">
+    <section-head sb:bind:title="{title}" sb:bind:text="{text}"></section-head>
+    <div class="wrap"><div class="sizes"><slot></slot></div><slot name="table"></slot></div>
+  </section>
+</template>

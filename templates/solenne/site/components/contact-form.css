@@ -1,0 +1,7 @@
+:host { display: block; }
+.cform { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(30px, 5vw, 90px); }
+.sbtn { margin-top: 34px; }
+.sent .fgrid, .sent .sbtn { display: none; }
+.thanks { display: none; }
+.sent .thanks { display: block; }
+@media (max-width: 760px) { .cform { grid-template-columns: 1fr; } }

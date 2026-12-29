@@ -1,0 +1,26 @@
+{
+  "kind": "collection",
+  "label": "Collaborations",
+  "fields": {
+    "studio": {
+      "type": "text",
+      "label": "Studio",
+      "required": true
+    },
+    "work": {
+      "type": "text",
+      "label": "Collection made together",
+      "required": true
+    },
+    "year": {
+      "type": "number",
+      "label": "Year",
+      "required": true
+    },
+    "order": {
+      "type": "number",
+      "label": "Order, lowest first",
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,8 @@
+<template sb:props="wide:media, tall:media, alt:text?, first:boolean=false">
+  <!-- A full-bleed photo with another crop for phones: a landscape file from 1024px, a portrait one below. -->
+  <picture>
+    <source media="(width < 64rem)" sb:bind:srcset="{tall}">
+    <img sb:if="first" sb:bind:src="{wide}" sizes="100vw" sb:bind:alt="{alt | default: ''}" loading="eager" fetchpriority="high" decoding="async" class="size-full object-cover">
+    <img sb:else sb:bind:src="{wide}" sizes="100vw" sb:bind:alt="{alt | default: ''}" loading="lazy" decoding="async" class="size-full object-cover">
+  </picture>
+</template>

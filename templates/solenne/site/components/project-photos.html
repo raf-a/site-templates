@@ -1,0 +1,3 @@
+<template sb:props="title:text, caption:text, pictures:list" sb:scoped>
+  <section class="wrap"><h2 class="sec-t" sb:text="{title}"></h2><div class="pd-grid"><a class="media" sb:for="photo in pictures" sb:bind:data-lightbox="{caption}"><img sb:bind:src="{photo.picture}" sb:bind:alt="{caption}" loading="lazy" sizes="(max-width: 560px) 150vw, 100vw"></a></div></section>
+</template>

@@ -1,0 +1,3 @@
+<template sb:props="title:text, text:text, image:media, alt:text, look:select(tall|low)=tall" sb:scoped>
+  <section class="bleed" sb:bind:data-look="{look}"><img sb:bind:src="{image}" sb:bind:alt="{alt}" sizes="max(100vw, 1008px, 180svh)"><div class="wrap"><h2 class="d1" sb:if="look == 'tall'" sb:text="{title}"></h2><h2 class="d2" sb:else sb:text="{title}"></h2><p sb:text="{text}"></p></div></section>
+</template>

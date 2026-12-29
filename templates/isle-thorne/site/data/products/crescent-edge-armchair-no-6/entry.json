@@ -1,0 +1,24 @@
+{
+  "title": "Crescent Edge Armchair No. 6",
+  "collection": "crescent-edge-armchairs",
+  "order": 6,
+  "year": 2024,
+  "price": 15900,
+  "materials": "Steel, Leather",
+  "width": 70,
+  "depth": 76,
+  "height": 80,
+  "picture": "/assets/img/products/crescent-edge-armchair-no-6.webp",
+  "picture_alt": "Polished steel ribbon armchair with a beige leather sling seat",
+  "more_pictures": [
+    {
+      "picture": "/assets/img/products/crescent-edge-armchair-no-6-view.webp",
+      "alt": "The same armchair in profile, showing the flowing chrome ribbon"
+    },
+    {
+      "picture": "/assets/img/products/crescent-edge-armchair-no-6-detail.webp",
+      "alt": "Close-up of the chrome ribbon and the tan leather sling"
+    }
+  ],
+  "summary": "A gleaming ribbon of polished steel shapes the arms and legs of the Crescent Edge Armchair No"
+}

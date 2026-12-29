@@ -1,0 +1,10 @@
+<template sb:props="hint:text" sb:scoped>
+  <section class="sec" data-space="flush"><div class="wrap fq">
+    <nav class="side"><a sb:for="topic in question-topics(sort:position)" sb:bind:href="#{topic.slug}" sb:text="{topic.title}"></a></nav>
+    <div>
+      <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input sb:bind:placeholder="{hint}" sb:bind:aria-label="{hint}"></label>
+      <div class="groups"><div class="grp" sb:for="topic in question-topics(sort:position)" sb:bind:id="{topic.slug}"><h2 sb:text="{topic.title}"></h2><div class="acc"><question-item sb:for="q in questions(sort:position, where: q.page == 'FAQs' and q.topic.slug == topic.slug)" sb:bind:question="{q.title}" sb:bind:answer="{q.answer}"></question-item></div></div></div>
+      <p class="empty">No matching questions. <a class="underlined" href="/contact/">Ask us directly →</a></p>
+    </div>
+  </div></section>
+</template>

@@ -1,0 +1,56 @@
+{
+  "kind": "collection",
+  "label": "Scents",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "family": {
+      "type": "reference",
+      "label": "Family",
+      "to": "catalogue-groups"
+    },
+    "notes": {
+      "type": "text",
+      "label": "Notes"
+    },
+    "candle-code": {
+      "type": "text",
+      "label": "Candle code"
+    },
+    "candle-size": {
+      "type": "text",
+      "label": "Candle size"
+    },
+    "candle-picture": {
+      "type": "media",
+      "label": "Candle picture"
+    },
+    "diffuser-code": {
+      "type": "text",
+      "label": "Diffuser code"
+    },
+    "diffuser-size": {
+      "type": "text",
+      "label": "Diffuser size"
+    },
+    "diffuser-picture": {
+      "type": "media",
+      "label": "Diffuser picture"
+    },
+    "print-picture": {
+      "type": "media",
+      "label": "Picture in the printed catalog"
+    },
+    "price": {
+      "type": "text",
+      "label": "Price"
+    },
+    "position": {
+      "type": "number",
+      "label": "Position"
+    }
+  }
+}

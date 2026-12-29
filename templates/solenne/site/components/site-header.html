@@ -1,8 +1,23 @@
-<template>
-  <header class="site-header">
-    <a class="site-name" href="/" sb:text="{site.title}"></a>
-    <nav aria-label="Main">
-      <a sb:for="item in site.menu" sb:bind:href="{item.url}" sb:text="{item.label}"></a>
+<template sb:props="section:text?" sb:scoped>
+  <header class="hdr"><div class="wrap in">
+    <a class="logo" href="/" sb:bind:aria-label="{site.title} home" sb:text="{site.wordmark}"></a>
+    <nav class="nav" aria-label="Main" sb:bind:data-section="{section}">
+      <button type="button" aria-expanded="false" data-mega>Products</button>
+      <a sb:for="link in site.menu" sb:bind:href="{link.url}"><span class="on" sb:if="link.url == section" sb:text="{link.label}"></span><span sb:else sb:text="{link.label}"></span></a>
     </nav>
-  </header>
+    <div class="acts">
+      <button class="ic" data-theme-btn aria-label="Toggle dark mode"><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+      <a class="btn" href="/quote/">Trade enquiry</a>
+      <button class="ic burger" aria-label="Menu" aria-expanded="false" data-burger><svg class="open-icon" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></svg><svg class="close-icon" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+    </div>
+  </div></header>
+  <div class="mega"><div class="wrap grid">
+    <div class="grp"><a sb:for="line in product-lines(sort:position, limit:2)" sb:bind:href="{line.link}"><div class="pic"><img sb:bind:src="{line.menu-picture}" alt="" sizes="25vw"></div><span sb:text="{line.title}"></span></a></div>
+    <div class="grp"><a sb:for="line in product-lines(sort:position, offset:2, limit:2)" sb:bind:href="{line.link}"><div class="pic"><img sb:bind:src="{line.menu-picture}" alt="" sizes="25vw"></div><span sb:text="{line.title}"></span></a></div>
+  </div></div>
+  <div class="scrim"></div>
+  <div class="mnav">
+    <div class="cats"><a sb:for="line in product-lines(sort:position)" sb:bind:href="{line.link}"><div class="pic"><img sb:bind:src="{line.menu-picture}" alt="" sizes="54vw"></div><span sb:text="{line.title}"></span></a></div>
+    <div class="big"><a sb:for="link in site.menu" sb:bind:href="{link.url}" sb:text="{link.label}"></a><a href="/quote/">Trade enquiry</a></div>
+  </div>
 </template>

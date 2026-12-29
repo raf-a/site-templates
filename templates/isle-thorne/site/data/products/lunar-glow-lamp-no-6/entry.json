@@ -1,0 +1,24 @@
+{
+  "title": "Lunar Glow Lamp No. 6",
+  "collection": "lunar-glow-lamps",
+  "order": 6,
+  "year": 2024,
+  "price": 6900,
+  "materials": "Glass, Steel",
+  "width": 36,
+  "depth": 36,
+  "height": 62,
+  "picture": "/assets/img/products/lunar-glow-lamp-no-6.webp",
+  "picture_alt": "Amber glass globe lamp on a chrome tripod",
+  "more_pictures": [
+    {
+      "picture": "/assets/img/products/lunar-glow-lamp-no-6-view.webp",
+      "alt": "The same lamp from above, the three tripod legs spread on the floor"
+    },
+    {
+      "picture": "/assets/img/products/lunar-glow-lamp-no-6-detail.webp",
+      "alt": "Close-up of the glowing amber glass globe"
+    }
+  ],
+  "summary": "An amber glass globe rests on three slender chrome legs, filling the room with a warm, honeyed glow"
+}

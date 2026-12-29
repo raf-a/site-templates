@@ -1,0 +1,11 @@
+<template sb:props="note:text, consent:text, button:text, done:text" sb:scoped>
+  <form class="demo-form">
+    <div class="form-note" sb:text="{note}"></div>
+    <label for="name">Fictional name</label><input id="name" required autocomplete="off">
+    <label for="email">Sample email</label><input id="email" type="email" required autocomplete="off">
+    <label for="message">Sample enquiry</label><textarea id="message" rows="4" required></textarea>
+    <label class="check"><input type="checkbox" required> <span sb:text="{consent}"></span></label>
+    <button class="button" type="submit" sb:text="{button}"></button>
+    <p class="form-result" role="status" hidden></p>
+  </form>
+</template>

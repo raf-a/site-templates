@@ -1,0 +1,6 @@
+<template sb:props="title:text, label:text, link:url, anchor:text?" sb:scoped>
+  <section class="sec" sb:bind:id="{anchor}"><div class="wrap faqgrid">
+    <div class="stack-lg"><h2 class="d2" sb:text="{title}"></h2><text-link sb:bind:label="{label}" sb:bind:link="{link}"></text-link></div>
+    <div class="acc"><question-item sb:for="q in questions(sort:position, where: q.page == 'Candles')" sb:bind:question="{q.title}" sb:bind:answer="{q.answer}"></question-item></div>
+  </div></section>
+</template>

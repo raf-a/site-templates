@@ -1,0 +1,21 @@
+{
+  "kind": "collection",
+  "label": "Press",
+  "fields": {
+    "publication": {
+      "type": "text",
+      "label": "Publication",
+      "required": true
+    },
+    "issue": {
+      "type": "text",
+      "label": "Issue, such as “February 2024”",
+      "required": true
+    },
+    "order": {
+      "type": "number",
+      "label": "Order, lowest first",
+      "required": true
+    }
+  }
+}

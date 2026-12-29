@@ -1,22 +1,26 @@
 # Isle Thorne
 
 ## Overview
-A showroom at night. Photographs fill the screen, pieces stand on light panels, and the page ends in deep red.
+A shop and journal for furniture. Dark rooms, large pictures, small bold labels. Between two pages a black screen rises with the name on it, like a curtain. For makers with few, good pieces.
 
 ## Colors
-- `--color-background`: paper, the ground of every panel.
-- `--color-text`: black, also the ground between and behind the panels.
-- `--color-accent`: oxblood, for the foot of the page and the button.
+- `--color-black` and `--color-white`: the pages and nearly all text.
+- `--color-paper`: a warm off-white behind products and stories.
+- `--color-brand`: deep red. The footer, buttons and red cards. `--color-brand-deep` is the ground of the red page.
 
 ## Typography
-One sans, semi-bold and small, everywhere. Only the name at the foot is large.
+`--font-instrument-sans` for everything, semibold and tight. Labels are 14 px. Long texts have a normal weight. No second font.
 
 ## Layout
-Rounded panels, a few pixels apart (`--gap`). A photograph, two rows to push along, a photograph, two more rows.
+Products run in rows that can be dragged past the edge of the page. Each collection starts with a picture as high as the screen. Text stays in narrow columns, lists in thin lines.
 
 ## Do's and Don'ts
-- Pieces are photographed alone, on gray.
-- Titles stay small. The pictures are the titles.
+- One product per picture, on a plain, dim ground, all from the same angle.
+- Red marks an end or an action, never a title.
+- Titles are short. Numbers sit in small round badges.
+- Choose one page transition for the site, and another at most for one link of the menu.
+- Prices are whole numbers, with the currency after them.
 
 ## Directions
-- Built: the dark showroom, after Isle Thorne Collective by Codrops. Its photographs were made with AI: replace them with your own pieces. It has no cart: people ask by email.
+- Built: the design of Isle Thorne by Codrops and Elena Smirnova, converted as it was. The brand, the people and the products are made up. All pictures are made with AI: replace them with your own.
+- The other 21 page transitions are a choice in the site's settings, from a plain fade to pages that burn or tear.

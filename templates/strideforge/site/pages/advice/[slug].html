@@ -1,0 +1,13 @@
+<base-layout sb:page-for="article in articles()" sb:bind:title="{article.title}" sb:bind:description="{article.title} at {site.title}, {site.city}. General reading from the {site.title} fictional advice library.">
+  <page-intro section="Advice" sb:bind:title="{article.title}" sb:bind:lead="General reading from the {site.title} fictional advice library."></page-intro>
+  <page-columns>
+    <content-section sb:for="part in article.parts" sb:bind:title="{part.title}"><div sb:html="{part.text}"></div></content-section>
+    <content-section title="A useful next step">
+      <p>If you want to discuss your individual circumstances, a real clinician can help you decide what is appropriate. This sample article is not medical advice and is not a substitute for urgent care.</p>
+    </content-section>
+    <related-pages title="Explore related information">
+      <link-tile sb:for="other in articles(sort:position, where: other.slug != article.slug, limit:1)" number="1" sb:bind:title="{other.title}" sb:bind:text="{other.summary}" sb:bind:link="{other.url}"></link-tile>
+      <link-tile number="2" title="First visit" text="Find out what an assessment involves." link="/first-visit/"></link-tile>
+    </related-pages>
+  </page-columns>
+</base-layout>

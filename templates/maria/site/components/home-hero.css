@@ -1,0 +1,30 @@
+:host {
+  --hero-dot: #22a55b; /* @label Availability dot */
+}
+
+.availability-dot {
+  position: relative;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 999px;
+  background: var(--hero-dot);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .availability-dot::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: inherit;
+    animation: ping 2.4s cubic-bezier(0, 0, 0.2, 1) infinite;
+  }
+}
+
+@keyframes ping {
+  75%,
+  100% {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}

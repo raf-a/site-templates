@@ -1,0 +1,3 @@
+<template sb:scoped>
+  <div class="wrap"><article class="tenet" sb:for="tenet in tenets(sort:position)" sb:bind:id="{tenet.slug}"><div><span class="n" sb:text="{tenet.number}"></span><h2 class="d2" sb:text="{tenet.title}"></h2><p sb:text="{tenet.text}"></p></div><div class="media"><img sb:bind:src="{tenet.picture}" sb:bind:alt="{tenet.alt | default: ''}" loading="lazy" sizes="(max-width: 760px) 113vw, 57vw"></div></article></div>
+</template>

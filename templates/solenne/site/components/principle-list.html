@@ -1,0 +1,3 @@
+<template sb:scoped>
+  <div class="wrap"><article class="pr" sb:for="principle in principles(sort:position)"><span class="n" sb:text="{principle.number}"></span><div><h2 class="d3" sb:text="{principle.title}"></h2><p sb:text="{principle.text}"></p></div><div class="ex"><div class="media"><img sb:bind:src="{principle.picture}" sb:bind:alt="{principle.alt | default: ''}" loading="lazy" sizes="(max-width: 760px) 113vw, 38vw"></div><span sb:text="{principle.example}"></span></div></article></div>
+</template>

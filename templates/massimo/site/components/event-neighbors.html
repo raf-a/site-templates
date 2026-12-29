@@ -1,0 +1,20 @@
+<template sb:props="date:date, slug:text" sb:scoped>
+  <div class="event-neighbors wp-block-columns is-layout-flex">
+    <div class="wp-block-column is-third"></div>
+    <div class="wp-block-column is-nothing"></div>
+    <div class="wp-block-column is-two-thirds">
+      <div class="links wp-block-group is-layout-flex">
+        <h2 class="wp-block-heading">Previous/Next</h2>
+        <!-- Same order as the program: the newest day first, and events of one day by their address, from A to Z. -->
+        <div class="link">
+          <a rel="prev" sb:for="e in events(where: e.date == date and e.slug > slug, sort:slug, limit:1)" sb:bind:href="{e.url}" sb:text="{e.title}"></a>
+          <span sb:empty><a rel="prev" sb:for="e in events(where: e.date < date, sort:-date, limit:1)" sb:bind:href="{e.url}" sb:text="{e.title}"></a></span>
+        </div>
+        <div class="link">
+          <a rel="next" sb:for="e in events(where: e.date == date and e.slug < slug, sort:-slug, limit:1)" sb:bind:href="{e.url}" sb:text="{e.title}"></a>
+          <span sb:empty><span sb:for="day in events(where: day.date > date, sort:date, limit:1)"><a rel="next" sb:for="e in events(where: e.date == day.date, sort:-slug, limit:1)" sb:bind:href="{e.url}" sb:text="{e.title}"></a></span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>

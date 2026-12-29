@@ -1,5 +1,9 @@
 {
   "title": "Curves",
-  "picture": "/assets/img/curved-stairs.webp",
-  "alt": "Curved concrete balconies stacked in two columns against a dark blue sky"
+  "picture": "/assets/img/photos/curved-stairs.webp",
+  "alt": "Curved concrete balconies stacked in two columns against a dark blue sky.",
+  "order": 50,
+  "color_top": "#214972",
+  "color_middle": "#536a86",
+  "color_bottom": "#6b8298"
 }

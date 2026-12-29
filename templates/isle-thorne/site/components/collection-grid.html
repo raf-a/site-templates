@@ -1,0 +1,10 @@
+<template sb:props="collection:text, name:text, number:number, materials:text?">
+  <section sb:bind:id="{collection}" class="card mx-1 mt-3 scroll-mt-1 bg-paper" sb:bind:aria-labelledby="{collection}-title">
+    <collection-heading sb:bind:collection="{collection}" sb:bind:name="{name}" sb:bind:number="{number}" sb:bind:materials="{materials}"></collection-heading>
+    <ul class="grid-site mt-12 gap-y-3 lg:mt-16">
+      <li sb:for="product in products(where: product.collection.slug == collection, sort: order)" class="lg:col-span-3">
+        <product-tile sb:bind:link="{product.url}" sb:bind:picture="{product.picture}" sb:bind:name="{product.title}" sizes="(width >= 64rem) 25vw, 50vw"></product-tile>
+      </li>
+    </ul>
+  </section>
+</template>

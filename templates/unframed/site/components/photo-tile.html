@@ -1,0 +1,6 @@
+<template sb:props="name:text, position:number, picture:media, alt:text, title:text?, color-top:text?, color-middle:text?, color-bottom:text?">
+  <a class="tile" sb:bind:href="{picture}" sb:bind:style="background: linear-gradient({color-top}, {color-middle}, {color-bottom})" sb:bind:data-photo="{name}" sb:bind:data-index="{position}" sb:bind:data-caption="{title}">
+    <img sb:if="position < 8" sb:bind:src="{picture}" sb:bind:alt="{alt | default:''}" sizes="(min-width: 1600px) 25vw, (min-width: 1024px) 25vw, (min-width: 640px) 34vw, 50vw" loading="eager" decoding="async">
+    <img sb:else sb:bind:src="{picture}" sb:bind:alt="{alt | default:''}" sizes="(min-width: 1600px) 25vw, (min-width: 1024px) 25vw, (min-width: 640px) 34vw, 50vw" loading="lazy" decoding="async">
+  </a>
+</template>

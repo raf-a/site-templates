@@ -1,0 +1,24 @@
+{
+  "title": "Crescent Edge Armchair No. 5",
+  "collection": "crescent-edge-armchairs",
+  "order": 5,
+  "year": 2024,
+  "price": 21400,
+  "materials": "Leather, Oak Wood",
+  "width": 88,
+  "depth": 86,
+  "height": 90,
+  "picture": "/assets/img/products/crescent-edge-armchair-no-5.webp",
+  "picture_alt": "Dark green leather armchair with rolled arms on tapered oak legs",
+  "more_pictures": [
+    {
+      "picture": "/assets/img/products/crescent-edge-armchair-no-5-view.webp",
+      "alt": "The same armchair in profile, showing the rolled arm and the oak legs"
+    },
+    {
+      "picture": "/assets/img/products/crescent-edge-armchair-no-5-detail.webp",
+      "alt": "Close-up of the rolled dark green leather arm and an oak leg"
+    }
+  ],
+  "summary": "Deep forest-green leather, generously rolled arms and tapered oak legs give the Crescent Edge Armchair No"
+}

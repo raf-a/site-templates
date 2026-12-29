@@ -1,0 +1,2 @@
+:host { padding: 0 0 35px; margin: 0 0 35px; border-bottom: 1px solid var(--line); }
+h2 { font-size: clamp(1.65rem, 2.7vw, 2.5rem); margin-bottom: 18px; }

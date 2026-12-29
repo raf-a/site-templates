@@ -1,0 +1,61 @@
+{
+  "title": "Concept store",
+  "code": "P-04",
+  "tagline": "Candles on the counter, scent at the door",
+  "client": "Independent shop",
+  "type": "retail",
+  "site": "Neighbourhood shop",
+  "space": "store",
+  "size": "small",
+  "collection": "Candles + Diffusers",
+  "area": "45 m²",
+  "overview": "A small lifestyle shop that sells the range and uses one diffuser at the entrance as a sampler.",
+  "strategy": "A tester tray of six scents sits by the till; the door diffuser is changed to the best seller each month.",
+  "cover": "/assets/img/tester-table.jpg",
+  "hover": "/assets/img/candle-sizes.jpg",
+  "sections": [
+    {
+      "title": "Section 01",
+      "pictures": [
+        {
+          "picture": "/assets/img/candle-sizes.jpg"
+        },
+        {
+          "picture": "/assets/img/gift-box.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Section 02",
+      "pictures": [
+        {
+          "picture": "/assets/img/hallway.jpg"
+        },
+        {
+          "picture": "/assets/img/accessories.jpg"
+        },
+        {
+          "picture": "/assets/img/tester-table.jpg"
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "suffix": "a",
+      "name": "Retail display set",
+      "detail": "Candles in two sizes"
+    },
+    {
+      "suffix": "b",
+      "name": "Diffuser 200 ml",
+      "detail": "Entrance"
+    },
+    {
+      "suffix": "c",
+      "name": "Tester tray",
+      "detail": "Six scents"
+    }
+  ],
+  "position": 4
+}

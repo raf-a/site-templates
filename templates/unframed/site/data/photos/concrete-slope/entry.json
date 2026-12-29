@@ -1,0 +1,9 @@
+{
+  "title": "Slope",
+  "picture": "/assets/img/photos/concrete-slope.webp",
+  "alt": "A sloping concrete building with dark windows cut into it, seen from below.",
+  "order": 18,
+  "color_top": "#47a7e4",
+  "color_middle": "#7597b5",
+  "color_bottom": "#6d8398"
+}

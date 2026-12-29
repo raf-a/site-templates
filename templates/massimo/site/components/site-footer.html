@@ -1,8 +1,21 @@
-<template>
-  <footer class="site-footer">
-    <p sb:text="{site.address}"></p>
-    <nav aria-label="Social">
-      <a sb:for="item in site.social" sb:bind:href="{item.url}" sb:text="{item.label}"></a>
-    </nav>
-  </footer>
+<template sb:scoped>
+  <div class="wp-block-group has-global-padding is-layout-constrained">
+    <footer class="alignwide">
+      <div class="bar wp-block-group has-global-padding is-layout-constrained">
+        <div class="wp-block-columns is-layout-flex">
+          <div class="note wp-block-column"><p class="has-large-font-size" sb:if="site.footer_note" sb:html="{site.footer_note}"></p></div>
+          <div class="wp-block-column is-nothing"></div>
+          <div class="wp-block-column">
+            <div class="social wp-block-group is-layout-flex">
+              <div class="network" sb:for="item in site.social">
+                <p class="has-large-font-size" sb:if="item.url"><a sb:bind:href="{item.url}" sb:text="{item.label}"></a></p>
+                <p class="has-large-font-size" sb:else sb:text="{item.label}"></p>
+                <p class="has-large-font-size" sb:if="not $last">.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
 </template>

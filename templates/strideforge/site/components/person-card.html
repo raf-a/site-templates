@@ -1,0 +1,3 @@
+<template sb:props="name:text, initials:text, text:text, label:text, link:url" sb:scoped>
+  <div class="person"><span class="monogram" sb:text="{initials}"></span><h3 sb:text="{name}"></h3><p sb:text="{text}"></p><text-link sb:bind:label="{label}" sb:bind:link="{link}"></text-link></div>
+</template>

@@ -1,0 +1,10 @@
+{
+  "title": "Candle refill",
+  "code": "R-C220",
+  "group": "refills",
+  "format": "candle",
+  "size": "220 g",
+  "notes": "Fits every 220 g vessel",
+  "picture": "/assets/img/refill.jpg",
+  "position": 2
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Lunar Glow Lamp No. 2",
+  "collection": "lunar-glow-lamps",
+  "order": 2,
+  "year": 2024,
+  "price": 8900,
+  "materials": "Steel, Oak Wood",
+  "width": 34,
+  "depth": 26,
+  "height": 52,
+  "picture": "/assets/img/products/lunar-glow-lamp-no-2.webp",
+  "picture_alt": "Chrome desk lamp with a curved oak neck and a wide mushroom shade",
+  "more_pictures": [
+    {
+      "picture": "/assets/img/products/lunar-glow-lamp-no-2-view.webp",
+      "alt": "The same desk lamp in profile, showing the full curve of the oak neck"
+    },
+    {
+      "picture": "/assets/img/products/lunar-glow-lamp-no-2-detail.webp",
+      "alt": "Close-up of the chrome shade and the grain of the oak neck"
+    }
+  ],
+  "summary": "Balancing natural warmth with polished precision, the Lunar Glow Lamp No"
+}

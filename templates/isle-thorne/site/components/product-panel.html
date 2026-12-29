@@ -1,0 +1,10 @@
+<template sb:props="label:text">
+  <!-- Panels share a name: the browser opens one at a time, without a script. -->
+  <details name="product-info" class="group lg:flex-1">
+    <summary class="flex h-8 items-center justify-center rounded-sm bg-white group-open:bg-black group-open:text-white" sb:text="{label}"></summary>
+    <!-- A long text scrolls inside the panel, natively (data-lenis-prevent). -->
+    <div class="card absolute inset-x-0 bottom-full mb-1 max-h-[50svh] overflow-y-auto overscroll-contain bg-white text-copy font-normal" data-lenis-prevent>
+      <div class="max-w-[58rem]"><slot></slot></div>
+    </div>
+  </details>
+</template>

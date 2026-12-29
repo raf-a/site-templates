@@ -1,5 +1,9 @@
 {
   "title": "Four silos",
-  "picture": "/assets/img/four-silos.webp",
-  "alt": "Four round silos fading from coral to cream under a pastel sky"
+  "picture": "/assets/img/photos/four-silos.webp",
+  "alt": "Four round silos fading from coral to cream under a pastel sky.",
+  "order": 2,
+  "color_top": "#d8d8e8",
+  "color_middle": "#eacaca",
+  "color_bottom": "#ebc9bf"
 }

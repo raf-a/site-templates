@@ -1,0 +1,11 @@
+{
+  "title": "Gift box",
+  "picture": "/assets/img/gift-box.jpg",
+  "alt": "Photo: a 220 g candle, a matchbox and a wick trimmer in an open gift box with tissue paper, top-down daylight",
+  "space": "studio",
+  "products": "Candles",
+  "tall": false,
+  "link-text": "Objects",
+  "link": "/objects/",
+  "position": 15
+}

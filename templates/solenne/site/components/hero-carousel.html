@@ -1,0 +1,10 @@
+<template sb:props="interval:number=6000" sb:scoped>
+  <section class="hero">
+    <div class="track"><slot></slot></div>
+    <div class="ctrl">
+      <button data-prev aria-label="Previous"><svg viewBox="0 0 16 16"><path d="M10 3L5 8l5 5"/></svg></button>
+      <div class="dots"></div>
+      <button data-next aria-label="Next"><svg viewBox="0 0 16 16"><path d="M6 3l5 5-5 5"/></svg></button>
+    </div>
+  </section>
+</template>

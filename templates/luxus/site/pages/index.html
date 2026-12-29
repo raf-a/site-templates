@@ -1,20 +1,12 @@
-<base-layout title="Nail bar" description="Manicures, pedicures and spa treatments." image="/assets/img/salon.webp">
-  <section class="dome-top"><salon-dome sb:bind:title="{site.title}"></salon-dome></section>
-  <section class="wide-picture"><img src="/assets/img/salon.webp" alt="The salon, with pale green chairs under round arches"></section>
-  <price-list title="Nail services" button="Book now" link="/contact/">
-    <service-item name="Classic manicure" price="$30">Nail shaping, cuticle care, polish and hand massage.</service-item>
-    <service-item name="Deluxe spa manicure" price="$50">Exfoliation, mask and a longer massage.</service-item>
-    <service-item name="Classic pedicure" price="$40">Foot soak, nail shaping, cuticle care, polish and foot massage.</service-item>
-    <service-item name="Deluxe spa pedicure" price="$60">The classic, with exfoliation, a mask and a longer massage.</service-item>
-  </price-list>
-  <price-list title="Spa services" button="Book now" link="/contact/">
-    <service-item name="Relaxing foot massage" price="$25">Eases tension after a day on your feet.</service-item>
-    <service-item name="Aromatherapy hand massage" price="$20">With warm oil. Choose lavender, orange or cedar.</service-item>
-    <service-item name="Reflexology foot massage" price="$35">Slow pressure on the points of the sole.</service-item>
-    <service-item name="Hydrating hand treatment" price="$30">For dry hands, in winter above all.</service-item>
-  </price-list>
-  <section class="centered">
-    <h2>About us</h2>
-    <p>We are a small salon with six chairs. The same person looks after you from start to finish, and there is always time for tea.</p>
-  </section>
+<base-layout>
+  <page-column space="none">
+    <salon-dome></salon-dome>
+    <figure class="salon-picture"><img src="/assets/img/nail-salon.jpeg" alt=""></figure>
+    <service-list sb:for="group in service-groups(order:'nail-services spa-services')" sb:bind:title="{group.title}" sb:bind:button="{group.button}" sb:bind:first-price-on-top="{$first}">
+      <service-row sb:for="s in services(where: s.group.slug == group.slug, order:'classic-manicure deluxe-spa-manicure classic-pedicure deluxe-spa-pedicure relaxing-foot-massage aromatherapy-hand-massage reflexology-foot-massage hydrating-hand-treatment')" sb:bind:name="{s.name}" sb:bind:text="{s.text}" sb:bind:price="{s.price}"></service-row>
+    </service-list>
+    <text-section sb:bind:title="{site.about_title}">
+      <p sb:html="{site.about}"></p>
+    </text-section>
+  </page-column>
 </base-layout>

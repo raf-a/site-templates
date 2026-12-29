@@ -1,0 +1,49 @@
+{
+  "kind": "collection",
+  "label": "Objects",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "code": {
+      "type": "text",
+      "label": "Code"
+    },
+    "size": {
+      "type": "text",
+      "label": "Size and material"
+    },
+    "price": {
+      "type": "text",
+      "label": "Price"
+    },
+    "kind": {
+      "type": "reference",
+      "label": "Kind",
+      "to": "object-kinds"
+    },
+    "second-kind": {
+      "type": "reference",
+      "label": "Second kind",
+      "to": "object-kinds"
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture"
+    },
+    "alt": {
+      "type": "text",
+      "label": "Picture description"
+    },
+    "link": {
+      "type": "url",
+      "label": "Link, in place of the enquiry form"
+    },
+    "position": {
+      "type": "number",
+      "label": "Position"
+    }
+  }
+}

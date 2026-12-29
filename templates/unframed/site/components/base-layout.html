@@ -1,17 +1,44 @@
 <!doctype html>
-<html sb:bind:lang="{page.lang}" sb:props="title:text, description:text?, image:media?">
+<html sb:bind:lang="{page.lang}" sb:bind:data-theme="{site.color_mode}" sb:props="title:text?, description:text?, image:media?, noindex:boolean=false">
   <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title sb:text="{title} · {site.title}"></title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <link rel="preload" href="/assets/fonts/overused-grotesk/OverusedGrotesk-Variable.woff2" as="font" type="font/woff2" crossorigin>
+    <title sb:if="title" sb:text="{title} | {site.title}"></title>
+    <title sb:else sb:text="{site.seo_title}"></title>
     <meta name="description" sb:if="description" sb:bind:content="{description}">
-    <meta property="og:title" sb:bind:content="{title} · {site.title}">
+    <meta name="description" sb:else sb:bind:content="{site.description}">
+    <meta name="theme-color" content="#fafaf9">
+    <meta name="robots" content="noindex, nofollow" sb:if="noindex">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" sb:bind:content="{site.title}">
+    <meta property="og:title" sb:if="title" sb:bind:content="{title} | {site.title}">
+    <meta property="og:title" sb:else sb:bind:content="{site.seo_title}">
+    <meta property="og:description" sb:if="description" sb:bind:content="{description}">
+    <meta property="og:description" sb:else sb:bind:content="{site.description}">
     <meta property="og:image" sb:if="image" sb:bind:content="{image}">
+    <meta property="og:image" sb:else sb:bind:content="{site.share_picture}">
+    <meta property="og:image:alt" sb:bind:content="{site.title} — {site.tagline}">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="stylesheet" href="/assets/css/main.css">
+    <script src="/assets/js/theme.js"></script>
+    <script src="/assets/js/columns.js" sb:bind:data-remember="{wall.remember}" sb:bind:data-tiers="[[0,{wall.phone_min},{wall.phone_max},{wall.phone_start}],[640,{wall.tablet_min},{wall.tablet_max},{wall.tablet_start}],[1024,{wall.laptop_min},{wall.laptop_max},{wall.laptop_start}],[1600,{wall.wide_min},{wall.wide_max},{wall.wide_start}]]"></script>
+    <noscript>
+      <style>
+        .size-range {
+          display: none;
+        }
+      </style>
+    </noscript>
   </head>
   <body>
-    <site-header></site-header>
-    <main><slot></slot></main>
-    <site-footer></site-footer>
+    <a class="skip-link" href="#content">Skip to content</a>
+    <div class="viewport">
+      <site-header><slot name="header"></slot></site-header>
+      <main id="content" class="main"><slot></slot></main>
+      <site-footer></site-footer>
+    </div>
+    <slot name="after"></slot>
   </body>
 </html>

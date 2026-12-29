@@ -1,0 +1,2 @@
+.d2 { max-width: 17ch; }
+.row { display: flex; justify-content: space-between; align-items: end; gap: 40px; margin-top: 44px; flex-wrap: wrap; }

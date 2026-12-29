@@ -1,0 +1,61 @@
+{
+  "title": "Office reception",
+  "code": "P-08",
+  "tagline": "A clean, calm first impression",
+  "client": "Design studio",
+  "type": "office",
+  "site": "Reception and meeting rooms",
+  "space": "lobby",
+  "size": "medium",
+  "collection": "Diffusers",
+  "area": "150 m²",
+  "overview": "Diffusers in the reception and meeting rooms of a design studio, refilled on a quarterly plan.",
+  "strategy": "A fresh, low-intensity blend that works for long meetings and does not linger on clothes.",
+  "cover": "/assets/img/hotel-lounge.jpg",
+  "hover": "/assets/img/hallway.jpg",
+  "sections": [
+    {
+      "title": "Section 01",
+      "pictures": [
+        {
+          "picture": "/assets/img/hallway.jpg"
+        },
+        {
+          "picture": "/assets/img/diffuser-product.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Section 02",
+      "pictures": [
+        {
+          "picture": "/assets/img/refill.jpg"
+        },
+        {
+          "picture": "/assets/img/bathroom-sill.jpg"
+        },
+        {
+          "picture": "/assets/img/hotel-lounge.jpg"
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "suffix": "a",
+      "name": "Diffuser 500 ml",
+      "detail": "Reception"
+    },
+    {
+      "suffix": "b",
+      "name": "Diffuser 100 ml",
+      "detail": "Meeting rooms ×5"
+    },
+    {
+      "suffix": "c",
+      "name": "Refill plan",
+      "detail": "Quarterly"
+    }
+  ],
+  "position": 8
+}

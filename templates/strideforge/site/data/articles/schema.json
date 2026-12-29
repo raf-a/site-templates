@@ -1,0 +1,33 @@
+{
+  "kind": "collection",
+  "label": "Advice articles",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "summary": {
+      "type": "text",
+      "label": "Summary on cards"
+    },
+    "parts": {
+      "type": "list",
+      "label": "Sections",
+      "fields": {
+        "title": {
+          "type": "text",
+          "label": "Title"
+        },
+        "text": {
+          "type": "html",
+          "label": "Text"
+        }
+      }
+    },
+    "position": {
+      "type": "number",
+      "label": "Position, and number on the card"
+    }
+  }
+}

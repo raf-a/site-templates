@@ -1,0 +1,6 @@
+<template sb:props="title:text?, topic:text?" sb:scoped>
+  <div class="event-list alignwide has-global-padding is-layout-constrained">
+    <h1 class="wp-block-query-title" sb:if="topic"><span sb:text="{title}: "></span><span sb:text="{topic}"></span></h1>
+    <ul class="alignwide is-layout-flow"><slot></slot></ul>
+  </div>
+</template>

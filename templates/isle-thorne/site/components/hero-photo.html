@@ -1,0 +1,8 @@
+<template sb:props="wide:media, tall:media, alt:text?">
+  <section class="relative h-svh min-h-[30rem] overflow-hidden text-white">
+    <art-photo sb:bind:wide="{wide}" sb:bind:tall="{tall}" sb:bind:alt="{alt}" first></art-photo>
+    <!-- Darkens the left of the photo, behind the text. -->
+    <div class="absolute inset-0 bg-linear-to-l from-transparent from-[34.5%] to-black/30 to-[62.7%] lg:from-[70.5%] lg:to-[83%]"></div>
+    <slot></slot>
+  </section>
+</template>

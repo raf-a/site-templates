@@ -1,0 +1,10 @@
+{
+  "title": "Diffuser refill",
+  "code": "R-D1000",
+  "group": "refills",
+  "format": "diffuser",
+  "size": "1 L",
+  "notes": "Hospitality, on a refill plan",
+  "picture": "/assets/img/refill.jpg",
+  "position": 7
+}

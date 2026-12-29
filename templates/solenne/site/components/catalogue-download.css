@@ -1,0 +1,7 @@
+:host { margin-top: clamp(70px, 9vw, 130px); }
+.catalogue { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(30px, 5vw, 90px); align-items: center; }
+.cover { aspect-ratio: 3 / 4; max-width: 380px; background: var(--bg); box-shadow: 0 30px 60px rgb(0 0 0 / .12); display: grid; grid-template-rows: auto 1fr auto; padding: 28px; gap: 16px; transform: rotate(-3deg); transition: transform .8s var(--ease); }
+.cover:hover { transform: rotate(0) translateY(-6px); }
+.cover .cut { background: var(--bg2); }
+.cover b { font: 600 22px var(--fd); letter-spacing: -.02em; }
+@media (max-width: 760px) { .catalogue { grid-template-columns: 1fr; } }

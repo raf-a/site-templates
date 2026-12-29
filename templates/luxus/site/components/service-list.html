@@ -1,0 +1,14 @@
+<template sb:props="title:text, button:text?, first-price-on-top:boolean=false" sb:scoped>
+  <section class="service-list wp-block-group has-global-padding is-layout-constrained" sb:bind:data-first-price-on-top="{first-price-on-top}">
+    <div class="heading wp-block-group is-layout-flex">
+      <hr>
+      <h2 class="has-text-align-center has-large-font-size" sb:html="{title}"></h2>
+      <hr>
+    </div>
+    <div class="wp-block-spacer is-30" aria-hidden="true"></div>
+    <slot></slot>
+    <div class="wp-block-buttons is-layout-flex" sb:if="button">
+      <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" sb:bind:href="{site.booking_url}" sb:text="{button}"></a></div>
+    </div>
+  </section>
+</template>

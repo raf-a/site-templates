@@ -1,5 +1,9 @@
 {
   "title": "Round tower, Copenhagen",
-  "picture": "/assets/img/round-tower.webp",
-  "alt": "A round dark tower with turquoise blinds behind its windows"
+  "picture": "/assets/img/photos/round-tower.webp",
+  "alt": "A round dark tower with turquoise blinds behind its windows.",
+  "order": 40,
+  "color_top": "#b9d8ec",
+  "color_middle": "#919098",
+  "color_bottom": "#8b8587"
 }

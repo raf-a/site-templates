@@ -1,0 +1,20 @@
+{
+  "kind": "collection",
+  "label": "Principles",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "number": {
+      "type": "text",
+      "label": "Number, also the order",
+      "required": true
+    },
+    "text": {
+      "type": "text",
+      "label": "Text"
+    }
+  }
+}

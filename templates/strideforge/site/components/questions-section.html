@@ -1,0 +1,3 @@
+<template sb:props="eyebrow:text?, title:text, label:text?, link:url?" sb:scoped>
+  <section class="wrap home-section faq-home"><div><span class="eyebrow" sb:if="eyebrow" sb:text="{eyebrow}"></span><h2 sb:text="{title}"></h2><text-link sb:if="link" sb:bind:label="{label}" sb:bind:link="{link}"></text-link></div><slot></slot></section>
+</template>

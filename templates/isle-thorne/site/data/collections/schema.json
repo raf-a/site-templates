@@ -1,0 +1,26 @@
+{
+  "kind": "collection",
+  "label": "Collections",
+  "fields": {
+    "name": {
+      "type": "text",
+      "label": "Name",
+      "required": true
+    },
+    "order": {
+      "type": "number",
+      "label": "Order, and the number in its circle",
+      "required": true
+    },
+    "materials": {
+      "type": "text",
+      "label": "Materials",
+      "required": true
+    },
+    "process": {
+      "type": "text",
+      "label": "Text of the panel Process on its product pages",
+      "required": true
+    }
+  }
+}

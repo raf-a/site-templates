@@ -1,0 +1,6 @@
+.d1 { max-width: 13ch; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; margin-top: 70px; align-items: end; }
+.cols p { max-width: 52ch; color: color-mix(in srgb, var(--ink) 72%, transparent); font-size: 17px; }
+@media (max-width: 760px) {
+  .cols { grid-template-columns: 1fr; }
+}

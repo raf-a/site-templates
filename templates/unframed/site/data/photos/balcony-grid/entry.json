@@ -1,0 +1,9 @@
+{
+  "title": "Balconies",
+  "picture": "/assets/img/photos/balcony-grid.webp",
+  "alt": "A facade of red and white balconies repeating across the whole frame.",
+  "order": 27,
+  "color_top": "#7d7880",
+  "color_middle": "#7c797e",
+  "color_bottom": "#7d7275"
+}

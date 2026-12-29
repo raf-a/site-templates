@@ -1,0 +1,8 @@
+.contact2 { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); }
+.contact2 > div { padding: clamp(36px, 5vw, 70px) clamp(0px, 3vw, 50px) 0 0; display: grid; gap: 18px; align-content: start; }
+.contact2 > div + div { border-left: 1px solid var(--line); padding-left: clamp(20px, 3vw, 50px); }
+.contact2 .links { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
+@media (max-width: 760px) {
+  .contact2 { grid-template-columns: 1fr; }
+  .contact2 > div + div { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); }
+}

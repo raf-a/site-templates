@@ -1,0 +1,15 @@
+<template>
+  <dialog class="viewer" data-viewer aria-label="Photograph viewer">
+    <div class="viewer-ground" data-viewer-ground></div>
+    <div class="viewer-bar viewer-bar--top">
+      <p class="viewer-caption" aria-live="polite" data-viewer-caption></p>
+      <button type="button" class="viewer-button" data-viewer-close>Close</button>
+    </div>
+    <div class="viewer-track" tabindex="-1" autofocus data-viewer-track></div>
+    <div class="viewer-bar viewer-bar--bottom">
+      <button type="button" class="viewer-button" data-viewer-step="-1">Previous</button>
+      <span class="viewer-count" data-viewer-count></span>
+      <button type="button" class="viewer-button" data-viewer-step="1">Next</button>
+    </div>
+  </dialog>
+</template>

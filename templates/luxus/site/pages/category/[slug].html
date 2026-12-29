@@ -1,0 +1,16 @@
+<base-layout sb:page-for="c in categories()" sb:bind:title="{c.title}">
+  <page-column>
+    <div class="wp-block-spacer" aria-hidden="true"></div>
+    <h1 class="wp-block-query-title has-text-align-center has-large-font-size">Category: <span sb:text="{c.title}"></span></h1>
+    <p class="has-text-align-center" sb:if="c.description" sb:html="{c.description}"></p>
+    <hr>
+    <div class="wp-block-spacer" aria-hidden="true"></div>
+    <div>
+    <post-list>
+      <post-row sb:for="post in posts(where: post.category.slug == c.slug, sort:-date)" sb:bind:title="{post.title}" sb:bind:text="{post.excerpt}" sb:bind:body="{post.body}" sb:bind:url="{post.url}" sb:bind:date="{post.date}"></post-row>
+      <li sb:empty><p class="has-text-align-center">No search results.</p></li>
+    </post-list>
+    <div class="wp-block-spacer" aria-hidden="true"></div>
+    </div>
+  </page-column>
+</base-layout>

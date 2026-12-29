@@ -1,0 +1,9 @@
+{
+  "title": "Corner house, London",
+  "picture": "/assets/img/photos/corner-pub.webp",
+  "alt": "A Victorian corner building with a red awning, under a turquoise and yellow sky.",
+  "order": 21,
+  "color_top": "#caeff3",
+  "color_middle": "#d0d6cf",
+  "color_bottom": "#beae9a"
+}

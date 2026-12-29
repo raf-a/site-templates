@@ -1,0 +1,10 @@
+:host { display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
+.media { aspect-ratio: 1 / 1.02; }
+:host[data-picture="right"] .media { order: 2; }
+.mtxt { padding: 0 clamp(20px, 6vw, 90px); display: grid; gap: 18px; }
+.mtxt p { color: var(--ink2); max-width: 40ch; line-height: 1.75; }
+@media (max-width: 760px) {
+  :host { grid-template-columns: 1fr; }
+  :host[data-picture="right"] .media { order: 0; }
+  .mtxt { padding: 28px 0 48px; }
+}

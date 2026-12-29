@@ -1,8 +1,14 @@
-<base-layout title="Furniture and lamps" description="Seats, lamps and tables, made to order in small numbers." image="/assets/img/hero.webp">
-  <room-photo level="h1" title="Furniture made to be repaired" text="Since 1991" picture="/assets/img/hero.webp" alt="Green leather lounge chair in a dark room"></room-photo>
-  <piece-row title="Lounge seats" text="Shells of oak veneer, pressed in a warm mold. Leather cut from whole hides."><piece-tile sb:for="p in pieces(where: p.line == 'Lounge seats')" sb:bind:title="{p.title}" sb:bind:price="{p.price}" sb:bind:picture="{p.picture}" sb:bind:alt="{p.alt}" sb:bind:link="{p.url}"></piece-tile></piece-row>
-  <piece-row title="Lamps" text="Steel spun and brushed by hand. Every lamp can be dimmed."><piece-tile sb:for="p in pieces(where: p.line == 'Lamps')" sb:bind:title="{p.title}" sb:bind:price="{p.price}" sb:bind:picture="{p.picture}" sb:bind:alt="{p.alt}" sb:bind:link="{p.url}"></piece-tile></piece-row>
-  <room-photo title="Come and sit down" text="The showroom is open on Fridays" picture="/assets/img/room.webp" alt="Dark showroom with armchairs and lamps"></room-photo>
-  <piece-row title="Coffee tables" text="Glass tops, polished at the edge, on feet that are never the same."><piece-tile sb:for="p in pieces(where: p.line == 'Coffee tables')" sb:bind:title="{p.title}" sb:bind:price="{p.price}" sb:bind:picture="{p.picture}" sb:bind:alt="{p.alt}" sb:bind:link="{p.url}"></piece-tile></piece-row>
-  <piece-row title="Armchairs" text="Oak, steel and leather. Upholstered here, and again here in twenty years."><piece-tile sb:for="p in pieces(where: p.line == 'Armchairs')" sb:bind:title="{p.title}" sb:bind:price="{p.price}" sb:bind:picture="{p.picture}" sb:bind:alt="{p.alt}" sb:bind:link="{p.url}"></piece-tile></piece-row>
+<base-layout header="white">
+  <hero-photo wide="/assets/img/home/hero.webp" tall="/assets/img/home/hero-mobile.webp" alt="Two sculptural lounge chairs in a dark studio, one in sage green leather">
+    <h1 class="absolute inset-x-3 top-1/2 -translate-y-1/2 text-title">Sustainable Design, Uncompromised Quality</h1>
+  </hero-photo>
+  <collection-row sb:for="collection in collections(sort: order)" sb:bind:collection="{collection.slug}" sb:bind:name="{collection.name}" sb:bind:number="{collection.order}" sb:bind:materials="{collection.materials}"></collection-row>
+  <photo-link label="All Collections" link="/shop/" wide="/assets/img/home/collections.webp" tall="/assets/img/home/collections-mobile.webp" alt="A dim showroom with a leather lounge chair, a glass coffee table and a glowing lamp"></photo-link>
+  <section class="card mx-1 mt-1 flex flex-col gap-12 bg-paper min-h-[calc(100svh-8px)]" aria-labelledby="journal-title">
+    <h2 id="journal-title" class="text-title">Journal</h2>
+    <ul class="grid-site my-auto gap-y-3">
+      <story-card sb:for="story in journal(sort: -date, limit: 3)" sb:bind:link="{story.url}" sb:bind:title="{story.title}" sb:bind:cover="{story.cover}" sb:bind:cover-alt="{story.cover_alt}"></story-card>
+    </ul>
+    <a href="/journal/" class="flex items-center justify-between text-title hover:underline"><span>All Stories</span> <arrow-circle></arrow-circle></a>
+  </section>
 </base-layout>

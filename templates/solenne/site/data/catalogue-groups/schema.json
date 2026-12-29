@@ -1,0 +1,39 @@
+{
+  "kind": "collection",
+  "label": "Catalog groups",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "label": "Description"
+    },
+    "look": {
+      "type": "select",
+      "label": "Shown as",
+      "options": [
+        "cards",
+        "table"
+      ]
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture on the candles page"
+    },
+    "alt": {
+      "type": "text",
+      "label": "Picture description"
+    },
+    "note": {
+      "type": "text",
+      "label": "Line on the candles page, in place of the scents"
+    },
+    "position": {
+      "type": "number",
+      "label": "Position"
+    }
+  }
+}

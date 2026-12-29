@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title sb:text="Scent Catalogue | {site.title}"></title>
+<!-- Print this page to a PDF and put it in place of public/catalogue.pdf when the catalog changes. -->
+<link rel="stylesheet" href="/assets/css/catalogue.css">
+</head>
+<body>
+<section class="cover">
+  <div class="mark" sb:text="{site.wordmark}"></div>
+  <img src="/assets/img/still-life-day.jpg" alt="Photo: a candle and a reed diffuser on a stone table" sizes="max(100vw, 1500px)">
+  <div><h1>Scent<br>Catalogue</h1><p>Every item with its code, size and notes, as candle and diffuser.</p></div>
+</section>
+<main><section class="cat" sb:for="group in catalogue-groups(sort:position)"><h2 sb:text="{group.title}"></h2><p class="d" sb:text="{group.description}"></p>
+    <table><thead><tr><th></th><th>Code</th><th>Item</th><th>Size</th><th>Notes</th><th>Price</th></tr></thead><tbody><tr sb:for="scent in scents(sort:position, where: scent.family.slug == group.slug)"><td class="pic"><img sb:bind:src="{scent.print-picture}" sb:bind:alt="{scent.title}" loading="lazy"></td><td><code sb:text="{scent.candle-code}"></code><br><code sb:text="{scent.diffuser-code}"></code></td>
+        <td sb:text="{scent.title}"></td><td><span sb:text="{scent.candle-size}"></span><br><span sb:text="{scent.diffuser-size}"></span></td><td class="muted" sb:text="{scent.notes}"></td><td class="muted" sb:if="scent.price" sb:text="{scent.price}"></td><td class="muted" sb:else sb:text="{site.price-text}"></td></tr><tr sb:for="item in supplies(sort:position, where: item.group.slug == group.slug)"><td class="pic"><img sb:bind:src="{item.picture}" sb:bind:alt="{item.title}" loading="lazy"></td><td><code sb:text="{item.code}"></code></td>
+        <td sb:text="{item.title}"></td><td sb:text="{item.size}"></td><td class="muted" sb:text="{item.notes}"></td><td class="muted" sb:if="item.price" sb:text="{item.price}"></td><td class="muted" sb:else sb:text="{site.price-text}"></td></tr></tbody></table></section></main>
+<section class="back">
+  <h2>Talk to us</h2>
+  <p>Tell us about your shop, hotel or event. We reply within 2 working days with samples and trade prices.</p>
+  <p><span sb:text="{site.legal-name}"></span><br><span sb:text="{site.street}, {site.city}"></span><br><span sb:text="{site.email} · {site.phone}"></span></p>
+</section>
+</body>
+</html>

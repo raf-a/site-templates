@@ -1,0 +1,4 @@
+.solution { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 1px solid var(--line); }
+.solution > div { padding: 28px 28px 0 0; display: grid; gap: 10px; }
+.solution b { font: 500 13px var(--f); color: var(--ink3); }
+@media (max-width: 760px) { .solution { grid-template-columns: 1fr; } }

@@ -1,0 +1,8 @@
+:host { --post-comment-links: var(--wp--preset--color--theme-5); /* @label Links */ gap: 0 16px; margin-bottom: var(--wp--preset--spacing--30); }
+.wp-block-column.picture { flex: 0 1 34px; }
+.picture img { border-radius: 100px; box-sizing: border-box; display: block; margin-top: 4px; }
+.said { flex-basis: 0; }
+.date a, .reply a { color: var(--post-comment-links); }
+.reply a:hover { color: inherit; }
+.text { margin-top: 8px; }
+.reply { margin-top: var(--wp--preset--spacing--20); }

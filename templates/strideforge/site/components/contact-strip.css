@@ -1,0 +1,6 @@
+.contact-strip { margin: 65px 0; background: var(--band); color: var(--text); padding: clamp(25px, 5vw, 60px); display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.contact-strip p { margin-bottom: 0; }
+.text-link { display: block; margin: 12px 0 0; }
+@media (max-width: 560px) {
+  .contact-strip { align-items: start; flex-direction: column; margin: 36px 0; }
+}

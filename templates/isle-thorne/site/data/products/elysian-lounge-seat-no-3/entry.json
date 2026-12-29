@@ -1,0 +1,24 @@
+{
+  "title": "Elysian Lounge Seat No. 3",
+  "collection": "elysian-lounge-seats",
+  "order": 3,
+  "year": 2024,
+  "price": 19800,
+  "materials": "Steel, Suede, Walnut",
+  "width": 76,
+  "depth": 88,
+  "height": 82,
+  "picture": "/assets/img/products/elysian-lounge-seat-no-3.webp",
+  "picture_alt": "Taupe suede lounge chair on a curved steel frame with walnut armrests",
+  "more_pictures": [
+    {
+      "picture": "/assets/img/products/elysian-lounge-seat-no-3-view.webp",
+      "alt": "The same lounge chair in profile, showing the curved steel frame and the walnut armrest"
+    },
+    {
+      "picture": "/assets/img/products/elysian-lounge-seat-no-3-detail.webp",
+      "alt": "Close-up of the taupe suede cushion and the walnut armrest on the steel frame"
+    }
+  ],
+  "summary": "Softly upholstered in warm taupe suede, the Elysian Lounge Seat No"
+}

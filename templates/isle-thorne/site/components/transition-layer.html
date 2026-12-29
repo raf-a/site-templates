@@ -1,0 +1,13 @@
+<template>
+  <!-- The layer the page transitions draw in. It stays while the page under it is swapped. Keep it directly in the body. -->
+  <div class="interlude" data-interlude data-state="idle" aria-hidden="true" data-astro-transition-persist="interlude" sb:bind:data-usual="{site.transition}" sb:bind:data-hold="{site.cover_time}" sb:bind:data-intro="{site.intro}" sb:bind:data-intro-hold="{site.intro_time}" sb:bind:data-name="{site.title}" sb:bind:data-tagline="{site.tagline}" sb:bind:data-since="{site.since}" sb:bind:data-word="{site.particles_word}"></div>
+  <script>
+    // The first page is covered before it is painted. Without scripts, and in the editor, it simply shows.
+    (() => {
+      const layer = document.currentScript.previousElementSibling;
+      const { intro } = layer.dataset;
+      if (!intro || intro === 'none') return delete layer.dataset.intro;
+      Object.assign(layer.dataset, { state: 'covered', cover: 'solid', transition: intro });
+    })();
+  </script>
+</template>

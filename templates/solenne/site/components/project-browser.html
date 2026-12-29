@@ -1,0 +1,17 @@
+<template sb:props="heading:text, one:text=project, many:text=projects" sb:scoped>
+  <div class="wrap pl">
+    <aside class="side">
+      <h1 sb:text="{heading}"></h1>
+      <details open><summary>Type</summary><div class="opts" data-k="type"><button class="on" data-v="">All</button><button sb:for="type in project-types(sort:position)" sb:bind:data-v="{type.title}" sb:text="{type.title}"></button></div></details>
+      <details><summary>Space</summary><div class="opts" data-k="space"><button class="on" data-v="">All</button><button sb:for="space in project-spaces(sort:position)" sb:bind:data-v="{space.title}" sb:text="{space.title}"></button></div></details>
+      <details><summary>Size</summary><div class="opts" data-k="size"><button class="on" data-v="">All</button><button sb:for="size in project-sizes(sort:position)" sb:bind:data-v="{size.title}" sb:text="{size.title}"></button></div></details>
+      <details><summary>Collection</summary><div class="opts" data-k="collection"><button class="on" data-v="">All</button><button data-v="Candles">Candles</button><button data-v="Diffusers">Reed diffusers</button></div></details>
+      <button class="reset">Clear filters</button>
+    </aside>
+    <div>
+      <p class="count" sb:text="12 {many}"></p>
+      <div class="grid-p"><a class="pj" sb:for="project in projects(sort:position)" sb:bind:href="{project.url}" sb:bind:data-type="{project.type.title}" sb:bind:data-space="{project.space.title}" sb:bind:data-size="{project.size.title}" sb:bind:data-collection="{project.collection}"><div class="media"><img sb:bind:src="{project.cover}" sb:bind:alt="{project.title}" loading="lazy" sizes="(max-width: 480px) 158vw, (max-width: 1080px) 79vw, min(40vw, 580px)"><img class="alt" sb:if="project.hover" sb:bind:src="{project.hover}" alt="" loading="lazy" sizes="(max-width: 480px) 158vw, (max-width: 1080px) 79vw, min(40vw, 580px)"></div><h3 sb:text="{project.title}"></h3><p class="code" sb:if="project.client" sb:text="{project.code} · {project.client}"></p><p class="code" sb:else sb:text="{project.code}"></p><span class="more">View project →</span></a></div>
+      <p class="muted none">No projects match these filters.</p>
+    </div>
+  </div>
+</template>

@@ -1,0 +1,56 @@
+{
+  "title": "Fashion flagship",
+  "code": "P-03",
+  "tagline": "Scent that changes with the collection",
+  "client": "Fashion label",
+  "type": "retail",
+  "site": "High street",
+  "space": "store",
+  "size": "medium",
+  "collection": "Diffusers",
+  "area": "180 m²",
+  "overview": "Reed diffusers across two floors of a flagship store, with a scent change each season.",
+  "strategy": "Refills are swapped at each collection launch, so the store smells new without new hardware.",
+  "cover": "/assets/img/fashion-store.jpg",
+  "hover": "/assets/img/diffuser-product.jpg",
+  "sections": [
+    {
+      "title": "Section 01",
+      "pictures": [
+        {
+          "picture": "/assets/img/diffuser-product.jpg"
+        },
+        {
+          "picture": "/assets/img/refill.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Section 02",
+      "pictures": [
+        {
+          "picture": "/assets/img/tester-table.jpg"
+        },
+        {
+          "picture": "/assets/img/hallway.jpg"
+        },
+        {
+          "picture": "/assets/img/fashion-store.jpg"
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "suffix": "a",
+      "name": "Diffuser 500 ml",
+      "detail": "×8, Iris Hour"
+    },
+    {
+      "suffix": "b",
+      "name": "Seasonal refill plan",
+      "detail": "Four blends a year"
+    }
+  ],
+  "position": 3
+}

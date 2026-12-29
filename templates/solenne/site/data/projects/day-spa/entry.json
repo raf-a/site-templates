@@ -1,0 +1,61 @@
+{
+  "title": "Day spa",
+  "code": "P-05",
+  "tagline": "Three rooms, three moods",
+  "client": "Day spa",
+  "type": "wellness",
+  "site": "Treatment rooms",
+  "space": "spa",
+  "size": "medium",
+  "collection": "Diffusers",
+  "area": "90 m²",
+  "overview": "Different scents for the reception, the treatment rooms and the relaxation lounge.",
+  "strategy": "Fresh at reception, soft and woody in the treatment rooms, warm in the lounge, so clients feel the change between spaces.",
+  "cover": "/assets/img/spa-room.jpg",
+  "hover": "/assets/img/bathroom-sill.jpg",
+  "sections": [
+    {
+      "title": "Section 01",
+      "pictures": [
+        {
+          "picture": "/assets/img/bathroom-sill.jpg"
+        },
+        {
+          "picture": "/assets/img/bedroom.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Section 02",
+      "pictures": [
+        {
+          "picture": "/assets/img/diffuser-product.jpg"
+        },
+        {
+          "picture": "/assets/img/still-life-day.jpg"
+        },
+        {
+          "picture": "/assets/img/spa-room.jpg"
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "suffix": "a",
+      "name": "Diffuser 200 ml",
+      "detail": "Reception, Green Tea Garden"
+    },
+    {
+      "suffix": "b",
+      "name": "Diffuser 100 ml",
+      "detail": "Treatment rooms ×4, Hinoki Bath"
+    },
+    {
+      "suffix": "c",
+      "name": "Diffuser 200 ml",
+      "detail": "Lounge, Cedar Room"
+    }
+  ],
+  "position": 5
+}

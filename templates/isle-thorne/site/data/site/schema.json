@@ -4,7 +4,27 @@
   "fields": {
     "title": {
       "type": "text",
-      "label": "Site title"
+      "label": "Name of the shop"
+    },
+    "tagline": {
+      "type": "text",
+      "label": "What it sells. In the title of the home page and on the loading screen"
+    },
+    "since": {
+      "type": "number",
+      "label": "Founded in"
+    },
+    "description": {
+      "type": "text",
+      "label": "Description for search results"
+    },
+    "share_picture": {
+      "type": "media",
+      "label": "Photo for social networks, JPEG"
+    },
+    "address": {
+      "type": "url",
+      "label": "Address of the site, without a slash at the end. For the share buttons"
     },
     "menu": {
       "type": "list",
@@ -17,30 +37,132 @@
         "url": {
           "type": "url",
           "label": "Link"
-        }
-      }
-    },
-    "social": {
-      "type": "list",
-      "label": "Social links",
-      "fields": {
-        "label": {
-          "type": "text",
-          "label": "Label"
         },
-        "url": {
-          "type": "url",
-          "label": "Link"
+        "transition": {
+          "type": "select",
+          "label": "Page transition of this link (empty: the one of the site)",
+          "options": [
+            "loading-curtain",
+            "curtain",
+            "wipe",
+            "columns",
+            "circle",
+            "slide-over",
+            "stack",
+            "slices",
+            "peel",
+            "tear",
+            "frame",
+            "corner",
+            "carousel",
+            "cube",
+            "typewriter",
+            "channel",
+            "dissolve",
+            "dither",
+            "ink",
+            "particles",
+            "spiral",
+            "velvet",
+            "none"
+          ]
         }
       }
     },
-    "email": {
+    "social_label": {
       "type": "text",
-      "label": "Email"
+      "label": "Social link"
     },
-    "address": {
+    "social_url": {
+      "type": "url",
+      "label": "Address of the social link"
+    },
+    "copyright": {
       "type": "text",
-      "label": "Address"
+      "label": "Year in the footer"
+    },
+    "currency": {
+      "type": "text",
+      "label": "Currency, after the price"
+    },
+    "shipping": {
+      "type": "text",
+      "label": "Text of the panel Shipping on product pages"
+    },
+    "checkout_note": {
+      "type": "text",
+      "label": "What the button Checkout says. This template takes no payments"
+    },
+    "newsletter_action": {
+      "type": "url",
+      "label": "Newsletter: form address of your email service"
+    },
+    "newsletter_field": {
+      "type": "text",
+      "label": "Newsletter: name of the email field there"
+    },
+    "newsletter_note": {
+      "type": "text",
+      "label": "Newsletter: what the form says without an address of a service"
+    },
+    "transition": {
+      "type": "select",
+      "label": "Page transition, for every link",
+      "options": [
+        "loading-curtain",
+        "curtain",
+        "wipe",
+        "columns",
+        "circle",
+        "slide-over",
+        "stack",
+        "slices",
+        "peel",
+        "tear",
+        "frame",
+        "corner",
+        "carousel",
+        "cube",
+        "typewriter",
+        "channel",
+        "dissolve",
+        "dither",
+        "ink",
+        "particles",
+        "spiral",
+        "velvet",
+        "none"
+      ]
+    },
+    "cover_time": {
+      "type": "number",
+      "label": "Page transition: keep the cover at least this long, in thousandths of a second"
+    },
+    "intro": {
+      "type": "select",
+      "label": "Loading screen of the first page",
+      "options": [
+        "loading-curtain",
+        "curtain",
+        "wipe",
+        "columns",
+        "circle",
+        "channel",
+        "dissolve",
+        "dither",
+        "ink",
+        "spiral",
+        "velvet",
+        "none"
+      ]
+    },
+    "intro_time": {
+      "type": "number",
+      "label": "Loading screen: show it at least this long, in thousandths of a second"
+    },
+    "particles_word": {
+      "type": "text",
+      "label": "The word that the transition “particles” writes"
     }
   }
 }

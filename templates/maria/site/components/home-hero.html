@@ -1,0 +1,20 @@
+<template sb:props="text:text, primary-label:text, primary-link:url, secondary-label:text, secondary-link:url" sb:scoped>
+  <section class="shell pt-14 pb-20 sm:pt-20 sm:pb-28 lg:pt-24" aria-labelledby="hero-title">
+    <p sb:if="site.availability" class="rise inline-flex items-center gap-3 rounded-full border border-line bg-surface py-1.5 pr-4 pl-1.5 text-sm text-body shadow-[0_1px_2px_rgb(18_18_17/0.04)]">
+      <img sb:bind:src="{site.portrait}" alt="" width="56" height="56" sizes="56px" class="size-7 shrink-0 rounded-full object-cover">
+      <span class="availability-dot" aria-hidden="true"></span>
+      <span sb:html="{site.availability}"></span>
+    </p>
+    <h1 id="hero-title" class="rise mt-8 max-w-[17ch] text-display" style="--rise-step: 1"><span sb:html="{site.headline}"></span> <span class="serif" sb:html="{site.headline_accent}"></span></h1>
+    <div class="mt-10 grid gap-12 lg:mt-14 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
+      <div class="rise" style="--rise-step: 2">
+        <p class="max-w-xl text-lead text-body" sb:html="{text}"></p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a class="btn btn-primary" sb:bind:href="{primary-link}"><span sb:text="{primary-label}"></span><svg-icon name="arrow-right" look="icon-nudge size-4"></svg-icon></a>
+          <a class="btn btn-ghost" sb:bind:href="{secondary-link}" sb:text="{secondary-label}"></a>
+        </div>
+      </div>
+      <dl class="rise grid grid-cols-3 gap-6 border-t border-line pt-6 sm:gap-10 lg:border-t-0 lg:pt-0" style="--rise-step: 3"><slot></slot></dl>
+    </div>
+  </section>
+</template>

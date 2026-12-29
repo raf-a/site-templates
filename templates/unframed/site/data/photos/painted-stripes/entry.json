@@ -1,0 +1,9 @@
+{
+  "title": "Stripes",
+  "picture": "/assets/img/photos/painted-stripes.webp",
+  "alt": "Two drainpipes on a concrete wall painted with pink and turquoise stripes.",
+  "order": 20,
+  "color_top": "#bdefd8",
+  "color_middle": "#bec7bc",
+  "color_bottom": "#b4acb4"
+}

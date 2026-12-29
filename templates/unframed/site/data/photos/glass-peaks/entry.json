@@ -1,5 +1,9 @@
 {
   "title": "Glass peaks",
-  "picture": "/assets/img/glass-peaks.webp",
-  "alt": "Three sharp glass peaks folded like paper against a turquoise sky"
+  "picture": "/assets/img/photos/glass-peaks.webp",
+  "alt": "Three sharp glass peaks folded like paper against a turquoise sky.",
+  "order": 43,
+  "color_top": "#9bd1de",
+  "color_middle": "#a8c4d4",
+  "color_bottom": "#a3b6c2"
 }

@@ -1,5 +1,9 @@
 {
   "title": "Yellow balconies",
-  "picture": "/assets/img/yellow-balconies.webp",
-  "alt": "Yellow balconies climbing the corner of a dark brick building"
+  "picture": "/assets/img/photos/yellow-balconies.webp",
+  "alt": "Yellow balconies climbing the corner of a dark brick building.",
+  "order": 35,
+  "color_top": "#bbe6f0",
+  "color_middle": "#99ada5",
+  "color_bottom": "#536264"
 }

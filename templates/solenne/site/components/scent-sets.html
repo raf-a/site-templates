@@ -1,0 +1,6 @@
+<template sb:props="title:text, text:text?" sb:scoped>
+  <section class="sec">
+    <section-head sb:bind:title="{title}" sb:bind:text="{text}"></section-head>
+    <div class="wrap sets"><a class="card set" sb:for="set in scent-sets(sort:position)" sb:bind:href="{set.project.url}"><div class="media"><img sb:bind:src="{set.picture}" sb:bind:alt="{set.alt | default: ''}" loading="lazy" sizes="(max-width: 600px) 79vw, (max-width: 1080px) 53vw, 32vw"></div><div class="meta"><h3 sb:text="{set.title}"></h3><span class="id" sb:text="{set.codes}"></span></div><p class="muted small" sb:text="{set.contents}"></p></a></div>
+  </section>
+</template>

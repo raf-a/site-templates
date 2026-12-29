@@ -1,0 +1,24 @@
+{
+  "title": "Crescent Edge Armchair No. 7",
+  "collection": "crescent-edge-armchairs",
+  "order": 7,
+  "year": 2024,
+  "price": 18700,
+  "materials": "Suede, Walnut, Brass",
+  "width": 80,
+  "depth": 84,
+  "height": 78,
+  "picture": "/assets/img/products/crescent-edge-armchair-no-7.webp",
+  "picture_alt": "Camel suede armchair on a curved walnut frame with brass feet",
+  "more_pictures": [
+    {
+      "picture": "/assets/img/products/crescent-edge-armchair-no-7-view.webp",
+      "alt": "The same armchair in profile, showing the curved walnut frame"
+    },
+    {
+      "picture": "/assets/img/products/crescent-edge-armchair-no-7-detail.webp",
+      "alt": "Close-up of the camel suede seat and the curved walnut frame"
+    }
+  ],
+  "summary": "Soft camel suede meets the warm grain of a curved walnut frame in the Crescent Edge Armchair No"
+}

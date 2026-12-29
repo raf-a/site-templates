@@ -1,0 +1,28 @@
+<template>
+  <button type="button" class="menu-button" aria-haspopup="dialog" data-menu-open>
+    <span class="sr-only">Open menu</span>
+    <span class="menu-lines" aria-hidden="true"></span>
+  </button>
+  <dialog class="menu" aria-label="Menu" data-menu>
+    <div class="wrap menu-bar">
+      <site-wordmark></site-wordmark>
+      <button type="button" class="menu-button" data-menu-close>
+        <span class="sr-only">Close menu</span>
+        <span class="menu-lines menu-lines--cross" aria-hidden="true"></span>
+      </button>
+    </div>
+    <nav class="wrap menu-nav" aria-label="Main">
+      <ul class="menu-links">
+        <li><a href="/">Photographs</a></li>
+        <li sb:for="item in site.menu"><a sb:bind:href="{item.url}" sb:text="{item.label}"></a></li>
+      </ul>
+    </nav>
+    <div class="wrap menu-foot">
+      <ul class="menu-more">
+        <li><a sb:bind:href="mailto:{site.email}" sb:text="{site.email}"></a></li>
+        <li sb:for="link in site.social"><a sb:bind:href="{link.url}" rel="me noopener" sb:text="{link.label}"></a></li>
+      </ul>
+      <button type="button" class="menu-theme" data-theme-toggle>Dark</button>
+    </div>
+  </dialog>
+</template>

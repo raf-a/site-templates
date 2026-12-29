@@ -1,0 +1,54 @@
+{
+  "kind": "collection",
+  "label": "Journal",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "date": {
+      "type": "date",
+      "label": "Date, newest first",
+      "required": true
+    },
+    "date_label": {
+      "type": "text",
+      "label": "Date as it is shown, such as “2024, November”",
+      "required": true
+    },
+    "words": {
+      "type": "text",
+      "label": "Written by",
+      "required": true
+    },
+    "photo": {
+      "type": "text",
+      "label": "Photo by",
+      "required": true
+    },
+    "cover": {
+      "type": "media",
+      "label": "Photo",
+      "required": true
+    },
+    "cover_alt": {
+      "type": "text",
+      "label": "Description of the photo",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "label": "Description for search results and sharing",
+      "required": true
+    },
+    "share_picture": {
+      "type": "media",
+      "label": "Photo for social networks, JPEG"
+    },
+    "body": {
+      "type": "html",
+      "label": "Text"
+    }
+  }
+}

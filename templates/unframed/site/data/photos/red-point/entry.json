@@ -1,5 +1,9 @@
 {
   "title": "Red point",
-  "picture": "/assets/img/red-point.webp",
-  "alt": "A sharp red corner of a building rising to a point against a teal sky"
+  "picture": "/assets/img/photos/red-point.webp",
+  "alt": "A sharp red corner of a building rising to a point against a teal sky.",
+  "order": 1,
+  "color_top": "#007793",
+  "color_middle": "#00859f",
+  "color_bottom": "#765570"
 }

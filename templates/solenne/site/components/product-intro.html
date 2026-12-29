@@ -1,0 +1,9 @@
+<template sb:props="title:text, text:text, image:media, alt:text" sb:scoped>
+  <section class="shero">
+    <div class="txt">
+      <div class="stack"><h1 class="d1" sb:text="{title}"></h1><p class="lead" sb:text="{text}"></p><div class="actions"><slot></slot></div></div>
+      <dl><slot name="facts"></slot></dl>
+    </div>
+    <div class="media"><img sb:bind:src="{image}" sb:bind:alt="{alt}" sizes="(max-width: 760px) 165vw, max(54vw, 740px, 150svh)"></div>
+  </section>
+</template>

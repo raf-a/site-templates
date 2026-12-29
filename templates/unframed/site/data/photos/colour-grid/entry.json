@@ -1,0 +1,9 @@
+{
+  "title": "Yellow to red",
+  "picture": "/assets/img/photos/colour-grid.webp",
+  "alt": "A tower with columns shading from yellow down to red.",
+  "order": 44,
+  "color_top": "#7d9191",
+  "color_middle": "#899393",
+  "color_bottom": "#929297"
+}

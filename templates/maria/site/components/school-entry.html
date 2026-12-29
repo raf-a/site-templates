@@ -1,0 +1,6 @@
+<template sb:props="title:text, place:text, period:text?">
+  <li class="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-1">
+    <span><span class="font-semibold" sb:html="{title}"></span><span class="text-muted">, <span sb:html="{place}"></span></span></span>
+    <span class="text-sm text-muted" sb:html="{period}"></span>
+  </li>
+</template>

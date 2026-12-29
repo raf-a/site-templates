@@ -1,13 +1,20 @@
-<template>
-  <footer class="site-footer">
-    <div class="places">
-      <section><h2>Location</h2><p sb:html="{site.address}"></p></section>
-      <section><h2>Open hours</h2><p sb:html="{site.hours}"></p></section>
+<template sb:scoped>
+  <footer class="site-footer has-global-padding is-layout-constrained has-no-gap">
+    <div class="facts wp-block-columns">
+      <div class="wp-block-column is-vertically-aligned-center is-layout-flow">
+        <h3 class="has-text-align-center" sb:text="{site.address_title}"></h3>
+        <p class="has-text-align-center" sb:html="{site.address}"></p>
+      </div>
+      <div class="wp-block-column is-vertically-aligned-center is-layout-flow">
+        <h3 class="has-text-align-center" sb:text="{site.hours_title}"></h3>
+        <p class="has-text-align-center" sb:html="{site.hours}"></p>
+      </div>
     </div>
-    <div>
-      <p><a sb:bind:href="tel:{site.phone}" sb:text="{site.phone}"></a></p>
-      <p><a sb:bind:href="mailto:{site.email}" sb:text="{site.email}"></a></p>
-      <p class="social"><a sb:for="item in site.social" sb:bind:href="{item.url}" sb:text="{item.label}"></a></p>
+    <div class="ways wp-block-columns">
+      <div class="wp-block-column is-vertically-aligned-center"><p class="has-text-align-center"><strong sb:text="{site.phone}"></strong></p></div>
+      <div class="wp-block-column is-vertically-aligned-center"><p class="has-text-align-center"><a sb:bind:href="mailto:{site.email}"><strong sb:text="{site.email}"></strong></a></p></div>
+      <div class="wp-block-column is-vertically-aligned-center"><social-links></social-links></div>
     </div>
+    <div class="note wp-block-group" sb:if="site.footer_note"><p class="has-text-align-center" sb:html="{site.footer_note}"></p></div>
   </footer>
 </template>

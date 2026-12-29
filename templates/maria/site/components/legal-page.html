@@ -1,0 +1,13 @@
+<template sb:props="title:text, description:text, updated:date">
+  <base-layout sb:bind:title="{title}" sb:bind:description="{description}" noindex closing="false">
+    <header class="shell pt-16 sm:pt-24">
+      <p class="rise eyebrow">Legal</p>
+      <h1 class="rise mt-6 text-headline" style="--rise-step: 1" sb:html="{title}"></h1>
+      <p class="rise mt-6 max-w-2xl text-lead text-body" style="--rise-step: 2" sb:html="{description}"></p>
+      <p class="rise mt-4 text-sm text-muted" style="--rise-step: 2"><span>Last updated</span> <time sb:bind:datetime="{updated}" sb:text="{updated | date:'long'}"></time></p>
+    </header>
+    <div class="shell mt-14 sm:mt-20">
+      <div class="prose border-t border-line pt-10"><slot></slot></div>
+    </div>
+  </base-layout>
+</template>

@@ -1,0 +1,31 @@
+{
+  "kind": "collection",
+  "label": "Product lines",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "link": {
+      "type": "url",
+      "label": "Link"
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture on the home page"
+    },
+    "alt": {
+      "type": "text",
+      "label": "Picture description"
+    },
+    "menu-picture": {
+      "type": "media",
+      "label": "Picture in the menu"
+    },
+    "position": {
+      "type": "number",
+      "label": "Position"
+    }
+  }
+}

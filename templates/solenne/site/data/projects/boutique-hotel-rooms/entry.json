@@ -1,0 +1,56 @@
+{
+  "title": "Boutique hotel rooms",
+  "code": "P-02",
+  "tagline": "A small candle on every nightstand",
+  "client": "Boutique hotel",
+  "type": "hotel",
+  "site": "32 guest rooms",
+  "space": "guest-rooms",
+  "size": "large",
+  "collection": "Candles",
+  "area": "32 rooms",
+  "overview": "A travel candle and matches in each room, in a scent that matches the hotel’s linen and soap.",
+  "strategy": "Low-soot wax and a lid that doubles as a coaster, so housekeeping can leave the candle out safely.",
+  "cover": "/assets/img/hotel-nightstand.jpg",
+  "hover": "/assets/img/bedroom.jpg",
+  "sections": [
+    {
+      "title": "Section 01",
+      "pictures": [
+        {
+          "picture": "/assets/img/bedroom.jpg"
+        },
+        {
+          "picture": "/assets/img/accessories.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Section 02",
+      "pictures": [
+        {
+          "picture": "/assets/img/candle-sizes.jpg"
+        },
+        {
+          "picture": "/assets/img/melt-pool.jpg"
+        },
+        {
+          "picture": "/assets/img/hotel-nightstand.jpg"
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "suffix": "a",
+      "name": "Candle 120 g",
+      "detail": "Linen Line"
+    },
+    {
+      "suffix": "b",
+      "name": "Matchbox",
+      "detail": "Room amenity"
+    }
+  ],
+  "position": 2
+}

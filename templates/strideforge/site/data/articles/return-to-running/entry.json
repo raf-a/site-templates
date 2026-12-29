@@ -1,0 +1,25 @@
+{
+  "title": "Returning to running after a setback",
+  "summary": "Use a short, comfortable run or walk-run session if appropriate. Record how you feel during the session and later that day.",
+  "parts": [
+    {
+      "title": "Start with a manageable training session",
+      "text": {
+        "html": "<p>Use a short, comfortable run or walk-run session if appropriate. Record how you feel during the session and later that day.</p>"
+      }
+    },
+    {
+      "title": "Change one variable at a time",
+      "text": {
+        "html": "<p>Build duration, frequency or pace separately rather than increasing everything together. Allow recovery between sessions.</p>"
+      }
+    },
+    {
+      "title": "Know when to ask for help",
+      "text": {
+        "html": "<p>Persistent pain, swelling or repeated loss of function deserves assessment before increasing training.</p>"
+      }
+    }
+  ],
+  "position": 1
+}

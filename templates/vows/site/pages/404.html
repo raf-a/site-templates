@@ -1,6 +1,8 @@
-<base-layout title="Page not found">
-  <section class="not-found">
-    <h1>Page not found</h1>
-    <p>This page has moved or no longer exists. <a href="/">Go to the home page</a></p>
-  </section>
+<base-layout layout="message" title="Page not found">
+  <page-section look="message" title="Oops… That page can’t be found.">
+    <div class="is-layout-flow">
+      <p>It looks like nothing was found at this location. Maybe try a search?</p>
+      <search-form></search-form>
+    </div>
+  </page-section>
 </base-layout>

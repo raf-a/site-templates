@@ -1,3 +1,10 @@
-<base-layout title="Contact" description="Commissions and prints.">
-  <section class="words"><img src="/assets/img/lighthouse.webp" alt="White lighthouse on a yellow sky"><div class="text"><h1>For commissions, prints and everything else, write to me.</h1><p><a class="button" sb:bind:href="mailto:{site.email}" sb:text="{site.email}"></a></p></div></section>
+<base-layout title="Contact" description="For commissions, prints and everything else, write to me. Replies within three days.">
+  <div class="wrap page contact">
+    <div class="contact-text">
+      <h1 class="page-title">Contact</h1>
+      <p class="page-copy">For commissions, prints and everything else, write to me. Replies within three days.</p>
+      <contact-details></contact-details>
+    </div>
+    <contact-form endpoint="" note="Set a form endpoint in the settings of this form to receive messages. Until then, use the email above."></contact-form>
+  </div>
 </base-layout>

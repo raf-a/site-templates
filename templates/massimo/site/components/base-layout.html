@@ -1,19 +1,21 @@
 <!doctype html>
-<html sb:bind:lang="{page.lang}" sb:props="title:text, description:text?, image:media?">
+<html sb:bind:lang="{page.lang}" sb:props="title:text?, description:text?, layout:select(home|list|article|plain)=article">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title sb:text="{title} · {site.title}"></title>
+    <title sb:if="title" sb:text="{title} – {site.title}"></title>
+    <title sb:else sb:text="{site.title} – {site.tagline}"></title>
     <meta name="description" sb:if="description" sb:bind:content="{description}">
-    <meta property="og:title" sb:bind:content="{title} · {site.title}">
-    <meta property="og:image" sb:if="image" sb:bind:content="{image}">
     <link rel="stylesheet" href="/assets/css/main.css">
   </head>
-  <body>
-    <div class="bar"></div>
-    <site-header></site-header>
-    <main><slot></slot></main>
-    <div class="bar"></div>
-    <site-footer></site-footer>
+  <body sb:bind:data-style="{site.style}">
+    <a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+    <div class="wp-site-blocks">
+      <home-header sb:if="layout == 'home'"></home-header>
+      <page-header sb:else></page-header>
+      <main id="content" class="wp-block-group has-global-padding is-layout-constrained" sb:bind:data-layout="{layout}"><slot></slot></main>
+      <site-footer></site-footer>
+    </div>
+    <picture-tints></picture-tints>
   </body>
 </html>

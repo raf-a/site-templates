@@ -1,0 +1,10 @@
+:host {
+  --picture-text-gap: clamp(24px, 4vw, 72px);  /* @label Space between picture and text */
+}
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: var(--picture-text-gap); align-items: center; }
+.media[data-shape="landscape"] { aspect-ratio: 4/3; }
+.media[data-shape="square"] { aspect-ratio: 1; }
+.media[data-shape="almost-square"] { aspect-ratio: 1.05; }
+@media (max-width: 760px) {
+  .row { grid-template-columns: 1fr; }
+}

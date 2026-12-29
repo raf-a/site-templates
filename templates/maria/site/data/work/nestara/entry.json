@@ -1,0 +1,43 @@
+{
+  "title": "Helping first-time buyers feel guided through a high-stress decision",
+  "client": "Nestara",
+  "summary": "A web and mobile experience for first-time home buyers, built around reassurance, a clear next step, and costs people can actually understand.",
+  "year": 2025,
+  "role": "Lead product designer",
+  "services": [
+    "Product strategy",
+    "Mobile design",
+    "Design system",
+    "Usability testing"
+  ],
+  "duration": "6 months",
+  "team": "1 PM, 5 engineers, 1 content designer",
+  "cover": "/assets/img/work/nestara.webp",
+  "cover_alt": "Nestara buyer dashboard with a five-step path to home, a comfortable budget of 520,000 dollars, recommended homes, upcoming tours, and guides",
+  "tint": "#dcd3fb",
+  "order": 3,
+  "featured": true,
+  "share_picture": "/assets/img/work/nestara-share.png",
+  "figures": [
+    {
+      "picture": "/assets/img/work/nestara-mobile-screens.webp",
+      "alt": "Three Nestara mobile screens: a home with a monthly cost breakdown, an offer checklist three of five steps complete, and a chat with the buyer's agent",
+      "caption": "On mobile the same ideas carry through: monthly cost first, a checklist for the offer, and the agent always a message away.",
+      "plain": false
+    }
+  ],
+  "stats": [
+    {
+      "value": "27%",
+      "label": "more buyers reached a booked tour"
+    },
+    {
+      "value": "4.8",
+      "label": "App Store rating after launch"
+    },
+    {
+      "value": "-52%",
+      "label": "support tickets about costs and fees"
+    }
+  ]
+}

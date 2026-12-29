@@ -1,0 +1,24 @@
+{
+  "title": "Elysian Lounge Seat No. 5",
+  "collection": "elysian-lounge-seats",
+  "order": 5,
+  "year": 2024,
+  "price": 24600,
+  "materials": "Steel, Leather, Plastic",
+  "width": 84,
+  "depth": 85,
+  "height": 84,
+  "picture": "/assets/img/products/elysian-lounge-seat-no-5.webp",
+  "picture_alt": "Lounge chair and ottoman in cognac leather with white lacquered shells on swivel bases",
+  "more_pictures": [
+    {
+      "picture": "/assets/img/products/elysian-lounge-seat-no-5-view.webp",
+      "alt": "The lounge chair and ottoman seen from the front"
+    },
+    {
+      "picture": "/assets/img/products/elysian-lounge-seat-no-5-detail.webp",
+      "alt": "Close-up of the cognac leather cushion against the white lacquered shell"
+    }
+  ],
+  "summary": "A celebration of mid-century ease, the Elysian Lounge Seat No"
+}

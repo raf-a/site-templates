@@ -1,0 +1,10 @@
+:host {
+  --site-header-line: var(--wp--preset--color--theme-4); /* @label Double line */
+  background-color: var(--wp--preset--color--theme-1);
+  border-bottom: 3px double var(--site-header-line);
+  padding-bottom: var(--wp--preset--spacing--20);
+  padding-top: var(--wp--preset--spacing--20);
+}
+.bar { display: grid; gap: var(--wp--preset--spacing--20); grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.name { flex-wrap: nowrap; }
+.booking { justify-content: flex-end; margin: 0; }

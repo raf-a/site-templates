@@ -1,0 +1,7 @@
+<template sb:props="product:text">
+  <!-- The bar at the bottom of the screen: each panel opens above it, "Add to cart" last. -->
+  <div class="fixed inset-x-1 bottom-1 z-10 grid grid-cols-2 gap-1 lg:flex">
+    <slot></slot>
+    <button type="button" class="col-span-2 h-8 rounded-sm bg-brand text-white lg:w-1/3" sb:bind:data-add-to-cart="{product}">Add to cart</button>
+  </div>
+</template>

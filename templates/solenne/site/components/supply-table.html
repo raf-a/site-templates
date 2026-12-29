@@ -1,0 +1,6 @@
+<template sb:props="group:text, format:select(candle|diffuser)" sb:scoped>
+  <div class="spec">
+    <div class="cut"><img sb:for="item in supplies(sort:position, where: item.group.slug == group and item.format == format, limit:1)" sb:bind:src="{item.picture}" sb:bind:alt="{item.title}" loading="lazy" sizes="(max-width: 760px) 100vw, 420px"></div>
+    <table><thead><tr><th>Code</th><th>Item</th><th>Size</th><th>Notes</th><th>Price</th></tr></thead><tbody><tr sb:for="item in supplies(sort:position, where: item.group.slug == group and item.format == format)"><td><code sb:text="{item.code}"></code></td><td sb:text="{item.title}"></td><td sb:text="{item.size}"></td><td sb:text="{item.notes}"></td><td sb:if="item.price" sb:text="{item.price}"></td><td sb:else sb:text="{site.price-text}"></td></tr></tbody></table>
+  </div>
+</template>

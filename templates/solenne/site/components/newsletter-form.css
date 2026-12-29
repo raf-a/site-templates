@@ -1,0 +1,5 @@
+:host { display: contents; }
+form { display: flex; border-bottom: 1px solid var(--ink); margin-top: 18px; max-width: 320px; }
+input { flex: 1; border: 0; background: none; padding: 10px 0; outline: none; font-size: 14px; }
+button { border: 0; background: none; font-size: 14px; }
+form > span { padding: 10px 0; font-size: 14px; }

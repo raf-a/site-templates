@@ -1,5 +1,10 @@
 {
   "title": "Unframed",
+  "tagline": "Buildings, one at a time",
+  "seo_title": "Unframed - A minimal photography portfolio",
+  "description": "A minimal photography portfolio: one masonry wall of photographs that zooms from a few large pictures to many small ones, and a quiet full-screen viewer.",
+  "email": "hello@example.com",
+  "location": "Lisbon, Portugal",
   "menu": [
     {
       "label": "About",
@@ -13,12 +18,14 @@
   "social": [
     {
       "label": "Instagram",
-      "url": "https://www.instagram.com/"
+      "url": "#"
     },
     {
       "label": "Are.na",
-      "url": "https://www.are.na/"
+      "url": "#"
     }
   ],
-  "email": "hello@example.com"
+  "color_mode": "light",
+  "copyright": "2026",
+  "share_picture": "/assets/img/og-image.png"
 }

@@ -1,5 +1,9 @@
 {
   "title": "Stacked",
-  "picture": "/assets/img/stacked-timber.webp",
-  "alt": "A yellow timber tower made of three offset blocks against a violet sky"
+  "picture": "/assets/img/photos/stacked-timber.webp",
+  "alt": "A yellow timber tower made of three offset blocks against a violet sky.",
+  "order": 10,
+  "color_top": "#a69adb",
+  "color_middle": "#d0abab",
+  "color_bottom": "#e4b3a2"
 }

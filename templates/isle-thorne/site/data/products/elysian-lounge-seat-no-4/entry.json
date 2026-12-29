@@ -1,0 +1,24 @@
+{
+  "title": "Elysian Lounge Seat No. 4",
+  "collection": "elysian-lounge-seats",
+  "order": 4,
+  "year": 2024,
+  "price": 20400,
+  "materials": "Steel, Leather, Oak Wood",
+  "width": 72,
+  "depth": 80,
+  "height": 78,
+  "picture": "/assets/img/products/elysian-lounge-seat-no-4.webp",
+  "picture_alt": "Low burgundy leather lounge chair with a curved oak back on a steel swivel base",
+  "more_pictures": [
+    {
+      "picture": "/assets/img/products/elysian-lounge-seat-no-4-view.webp",
+      "alt": "The same lounge chair seen from behind, showing the oak shell and the steel swivel base"
+    },
+    {
+      "picture": "/assets/img/products/elysian-lounge-seat-no-4-detail.webp",
+      "alt": "Close-up of the burgundy leather seat meeting the curved oak back"
+    }
+  ],
+  "summary": "Wrapped in rich burgundy leather and embraced by a curved back of moulded oak, the Elysian Lounge Seat No"
+}

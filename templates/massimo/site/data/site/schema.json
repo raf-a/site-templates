@@ -6,9 +6,44 @@
       "type": "text",
       "label": "Site title"
     },
+    "theater": {
+      "type": "text",
+      "label": "Line above the site title"
+    },
+    "tagline": {
+      "type": "text",
+      "label": "Tagline"
+    },
+    "intro": {
+      "type": "text",
+      "label": "Introduction, left"
+    },
+    "intro_more": {
+      "type": "text",
+      "label": "Introduction, right"
+    },
+    "office": {
+      "type": "text",
+      "label": "Office and address"
+    },
+    "logo": {
+      "type": "media",
+      "label": "Logo"
+    },
+    "style": {
+      "type": "select",
+      "label": "Style: colors and fonts",
+      "options": [
+        "default",
+        "bodoni",
+        "century",
+        "futura",
+        "times"
+      ]
+    },
     "menu": {
       "type": "list",
-      "label": "Menu",
+      "label": "Menu, more links after the pages",
       "fields": {
         "label": {
           "type": "text",
@@ -19,10 +54,14 @@
           "label": "Link"
         }
       }
+    },
+    "footer_note": {
+      "type": "text",
+      "label": "Footer, left"
     },
     "social": {
       "type": "list",
-      "label": "Social links",
+      "label": "Footer, right",
       "fields": {
         "label": {
           "type": "text",
@@ -34,9 +73,9 @@
         }
       }
     },
-    "address": {
-      "type": "text",
-      "label": "Address"
+    "comments_address": {
+      "type": "url",
+      "label": "Address that receives the comments"
     }
   }
 }

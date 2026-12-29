@@ -1,22 +1,22 @@
-# Massimo
-
 ## Overview
-A theater program set like a printed poster of the 1960s. For theaters, concert halls, festivals and anyone with dates to announce.
+The season of a small theater, set like the playbills Massimo Vignelli drew for the Piccolo Teatro in Milan. A port of the WordPress theme Massimo by Automattic.
 
 ## Colors
-- `--color-background`: the white of the paper.
-- `--color-text`: the near-black of the bars and the plain text.
-- `--color-accent`: the red of titles and dates.
+- `--wp--preset--color--background`: the paper.
+- `--wp--preset--color--secondary`: the text and the bars, a warm black.
+- `--wp--preset--color--contrast`: the red of the names, the events and the buttons.
+- The theme's four other styles (Bodoni, Century, Futura, Times) are in Content > Site for the whole site, and as section colors for one part.
 
 ## Typography
-`--font-headings` and `--font-text` are one grotesque, large, tight and semibold. Size makes the hierarchy, never a second family.
+Overused Grotesk for everything: very large and tight for names, medium at 20 px for texts.
 
 ## Layout
-Thick bars (`--bar`) divide the page from edge to edge. Under each bar, two columns: the name on the left, the text on the right.
+Heavy bars across the page, wider than the text. Below each bar, two columns: the name and the date on the left, the text on the right.
 
 ## Do's and Don'ts
-- One red part and one black part in a big title.
-- No pictures, shadows or rounded boxes: the bars and the type do the work.
+- Do let the size of the type and the bars do the work.
+- Don't add pictures to the program, shadows, rounded cards or thin lines.
 
 ## Directions
-- Built: the Vignelli-style theater poster, after the WordPress theme Massimo.
+- Built: the playbill, as the theme has it.
+

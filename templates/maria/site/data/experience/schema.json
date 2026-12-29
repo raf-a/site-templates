@@ -1,0 +1,30 @@
+{
+  "kind": "collection",
+  "label": "Experience",
+  "fields": {
+    "role": {
+      "type": "text",
+      "label": "Role",
+      "required": true
+    },
+    "company": {
+      "type": "text",
+      "label": "Company",
+      "required": true
+    },
+    "period": {
+      "type": "text",
+      "label": "Period",
+      "required": true
+    },
+    "text": {
+      "type": "text",
+      "label": "Text"
+    },
+    "order": {
+      "type": "number",
+      "label": "Order, lowest first",
+      "required": true
+    }
+  }
+}

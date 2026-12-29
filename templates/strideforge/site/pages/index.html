@@ -1,17 +1,36 @@
-<base-layout title="Sports physical therapy" description="Physical therapy for runners, lifters and people who would like to climb the stairs again." image="/assets/img/knee.webp">
-  <clinic-hero title="Built for the next move" text="Physical therapy for runners, lifters and people who would like to take the stairs again." button="Book a first visit" sb:bind:link="mailto:{site.email}" picture="/assets/img/knee.webp" alt="Hands held around a knee"></clinic-hero>
-  <proof-strip><proof-fact value="50 min" label="for a first visit"></proof-fact><proof-fact value="€75" label="all included"></proof-fact><proof-fact value="7:30" label="first appointment of the day"></proof-fact></proof-strip>
-  <section class="tiles"><div class="head"><h2>Care with a purpose</h2><a href="/services/">All services</a></div><ul sb:list>
-    <li><service-tile title="Physical therapy" text="We look at how you train and how you move, and make a plan that fits your week."></service-tile></li>
-    <li><service-tile title="Running check" text="Ten minutes on the treadmill, forty on what we saw there."></service-tile></li>
-    <li><service-tile title="Strength" text="Small groups, heavy things, and somebody who watches your back."></service-tile></li>
-  </ul></section>
-  <picture-text title="Time to understand what matters to you" text="We begin with your story and the thing you want to do again. Then we test, explain what we find, and agree on the next step together." picture="/assets/img/runner.webp" alt="Legs of a runner on a street"></picture-text>
-  <section class="reasons"><div class="head"><h2>What brings you here?</h2></div><ul sb:list><li>Back pain</li><li>Sports injuries</li><li>Knee pain</li><li>Achilles tendon</li><li>Neck pain</li><li>After an operation</li></ul></section>
-  <section class="questions"><h2>Before you book</h2><div sb:list>
-    <open-question question="Do I need a referral?" answer="Write here what your country and your insurers ask for."></open-question>
-    <open-question question="What should I bring?" answer="Shorts, the shoes you train in, and any letters or scans you have."></open-question>
-    <open-question question="How many visits will it take?" answer="We agree on a date to look again, usually after three. Many people need no more than that."></open-question>
-  </div></section>
-  <call-box title="Start with a conversation" text="Not sure which appointment to choose? Call, and we will tell you." button="Write to us" sb:bind:link="mailto:{site.email}"></call-box>
+<base-layout title="Private physiotherapist care in Harrogate" description="A practical route from injury assessment to training again. Sports physiotherapy for runners, lifters and active people in Harrogate.">
+  <home-hero eyebrow="SPORTS PHYSIOTHERAPY / PERFORMANCE · Harrogate" heading="Built for the next move." text="A practical route from injury assessment to training again. Sports physiotherapy for runners, lifters and active people in Harrogate." note="Fictional clinic concept / Sample appointments" image="/assets/img/hero.webp" image-text="A young woman in a black dress holds her knee" caption-left="01 — HARROGATE" caption-right="CARE / MOVEMENT">
+    <action-button label="Book an appointment" link="/booking/"></action-button>
+    <text-link label="Explore services" link="/services/"></text-link>
+  </home-hero>
+
+  <proof-strip>
+    <proof-fact sb:for="price in prices(pick:'sports-physiotherapy')" sb:bind:value="{price.minutes} min" text="Sample initial appointment"></proof-fact>
+    <proof-fact sb:for="price in prices(pick:'sports-physiotherapy')" sb:bind:value="£{price.fee}" text="Illustrative first-visit fee"></proof-fact>
+    <proof-fact value="HCPC" text="Sample registration only"></proof-fact>
+  </proof-strip>
+
+  <titled-section eyebrow="01 / OUR SERVICES" title="Care with a clear purpose." label="All services ↗" link="/services/">
+    <tile-grid>
+      <link-tile sb:for="service in services(sort:position, limit:3)" sb:bind:number="{service.position}" sb:bind:title="{service.title}" sb:bind:text="{service.summary}" sb:bind:link="{service.url}"></link-tile>
+    </tile-grid>
+  </titled-section>
+
+  <picture-feature image="/assets/img/detail.webp" alt="Pair of blue-and-white Adidas running shoes" eyebrow="02 / YOUR FIRST VISIT" title="Time to understand what matters to you." text="We start with your history and the activities you want to get back to. We explain any suitable examination and agree on the next step together. You can ask questions or decline any part of the consultation." label="See what to expect ↗" link="/first-visit/"></picture-feature>
+
+  <titled-section eyebrow="03 / CONDITIONS" title="What brings you here?" label="All conditions ↗" link="/conditions-we-treat/">
+    <condition-links note="Assessment does not guarantee that treatment is suitable; onward referral may be advised."></condition-links>
+  </titled-section>
+
+  <titled-section eyebrow="04 / OUR PEOPLE" title="Meet the sample team." label="Meet all practitioners ↗" link="/team/">
+    <people-row>
+      <person-card sb:for="person in practitioners(sort:position)" sb:bind:name="{person.title}" sb:bind:initials="{person.initials}" sb:bind:text="{person.interests}" sb:bind:link="{person.url}" label="Profile ↗"></person-card>
+    </people-row>
+  </titled-section>
+
+  <questions-section eyebrow="05 / GOOD TO KNOW" title="Before you book." label="More questions ↗" link="/faq/">
+    <question-list>
+      <question-item sb:for="q in questions(sort:position, limit:4)" sb:bind:question="{q.title}" sb:bind:answer="{q.answer}"></question-item>
+    </question-list>
+  </questions-section>
 </base-layout>

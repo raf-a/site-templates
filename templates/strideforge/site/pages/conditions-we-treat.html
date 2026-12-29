@@ -1,0 +1,11 @@
+<base-layout title="Conditions we assess" sb:bind:description="Conditions we assess at {site.title}, Harrogate. Common reasons people may seek musculoskeletal assessment at a clinic like Strideforge.">
+  <page-intro section="Conditions" title="Conditions we assess" sb:bind:lead="Common reasons people may seek musculoskeletal assessment at a clinic like {site.title}."></page-intro>
+  <page-columns>
+    <tile-grid>
+      <link-tile sb:for="condition in conditions(sort:position)" sb:bind:number="{condition.position}" sb:bind:title="{condition.title}" sb:bind:text="{condition.summary}" sb:bind:link="{condition.url}"></link-tile>
+    </tile-grid>
+    <content-section title="A note about suitability">
+      <p>These pages explain assessment pathways rather than promising outcomes. Not all symptoms are appropriate for private musculoskeletal care. New, severe or rapidly changing symptoms may require urgent medical assessment.</p>
+    </content-section>
+  </page-columns>
+</base-layout>

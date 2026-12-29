@@ -1,5 +1,9 @@
 {
   "title": "Cocoon Tower, Tokyo",
-  "picture": "/assets/img/cocoon.webp",
-  "alt": "A curved glass tower wrapped in a white lattice, fading into a pale sky"
+  "picture": "/assets/img/photos/cocoon.webp",
+  "alt": "A curved glass tower wrapped in a white lattice, fading into a pale sky.",
+  "order": 9,
+  "color_top": "#c4dde6",
+  "color_middle": "#c2d3da",
+  "color_bottom": "#c6d1d8"
 }

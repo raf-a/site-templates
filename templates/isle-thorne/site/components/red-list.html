@@ -1,0 +1,7 @@
+<template sb:props="anchor:text, title:text, size:select(short|tall)=short">
+  <!-- A heading and a list on a red card, in the text column of the page. -->
+  <section class="red-list card grid-site content-start bg-brand pb-8" sb:bind:data-size="{size}" sb:bind:aria-labelledby="{anchor}">
+    <h2 sb:bind:id="{anchor}" class="col-span-2 lg:col-span-4 lg:col-start-4" sb:text="{title}"></h2>
+    <ul class="col-span-2 mt-8 text-copy font-normal lg:col-span-4 lg:col-start-4"><slot></slot></ul>
+  </section>
+</template>

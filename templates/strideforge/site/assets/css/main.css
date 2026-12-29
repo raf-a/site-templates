@@ -1,119 +1,62 @@
-@font-face {
-  font-family: "Archivo";
-  font-style: normal;
-  font-weight: 100 900;
-  font-display: swap;
-  src: url("/assets/fonts/archivo/archivo-latin-ext-wght-normal.woff2") format("woff2");
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
-  font-family: "Archivo";
-  font-style: normal;
-  font-weight: 100 900;
-  font-display: swap;
-  src: url("/assets/fonts/archivo/archivo-latin-wght-normal.woff2") format("woff2");
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
 :root {
   /* @group Colors */
-  --color-background: #101512;
-  --color-text: #edf2e7;
-  --color-accent: #d9ff43; /* @text --color-accent-text */
-  --color-accent-text: #000000;
-  --color-surface: #202b23; /* @text --color-text */
-  --color-line: #40503d;
+  --ink: #101512;  /* @label Background @text --text */
+  --text: #edf2e7;  /* @label Text */
+  --accent: #d9ff43;  /* @label Accent @text --ink */
+  --accent-hover: #ecff9b;  /* @label Buttons under the pointer @text --ink */
+  --panel: #202b23;  /* @label Cards and title bands @text --text */
+  --band: #222c23;  /* @label Contact strip and footer @text --text */
+  --paper: #fbfcf7;  /* @label Text of table headings */
+  --quiet: #cbd4c4;  /* @label Small line under the name */
+  --muted: #222b23;  /* @label Edges of fields */
+  --line: #40503d;  /* @label Lines */
+  --line-section: #3f4d40;  /* @label Lines between sections */
+  --line-header: #39443b;  /* @label Line under the menu */
+  --focus: #1679ae;  /* @label Keyboard outline */
   /* @group Fonts */
-  --font-headings: Archivo, system-ui, sans-serif;
-  --font-text: Archivo, system-ui, sans-serif;
-  /* @group Shape */
-  --corners: 0px; /* @options Square=0px | Soft=8px | Round=20px */
-  --space: 5.5rem; /* @label Spacing @range 2 10 0.5 */
-  --width: 77rem; /* @label Page width @range 50 100 5 */
-  --cut: 13%; /* @label Slant of the picture @range 0 30 1 */
-  --gutter: clamp(1.25rem, 4vw, 3rem); /* @hidden */
-  font-family: var(--font-text);
-  color: var(--color-text);
-  background: var(--color-background);
+  --head: Arial Black, Impact, sans-serif;  /* @label Headings */
+  --body: Arial, sans-serif;  /* @label Text */
+  /* @group Layout */
+  --page-width: 1240px;  /* @label Page width @range 960 1600 20 */
+  --space-section: 85px;  /* @label Section spacing @range 40 140 5 */
+  --space-section-small: 52px;  /* @label Spacing on phones @range 24 100 4 */
 }
-*, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; line-height: 1.5; overflow-wrap: break-word; }
-h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
-h1, h2, h3 { font-family: var(--font-headings); font-weight: 600; line-height: 1.1; text-wrap: balance; }
-ul, ol { padding: 0; list-style: none; }
-/* Pictures get their width and height from the file. Without height: auto, one made narrower by CSS would look squashed. */
-img { display: block; max-width: 100%; height: auto; }
-a { color: inherit; text-underline-offset: 0.2em; }
-:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 150px; }
+body { margin: 0; background: var(--ink); color: var(--text); font-family: var(--body); font-size: 16px; line-height: 1.65; }
+a { color: inherit; text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 5px; }
+button, input, textarea, select { font: inherit; }
+button { cursor: pointer; }
+img { display: block; width: 100%; height: auto; }
+h1, h2, h3, p { margin: 0 0 1rem; }
+h1, h2, h3 { font-family: var(--head); line-height: 1.06; font-weight: 500; letter-spacing: -.035em; }
+h1 { font-size: clamp(3rem, 6vw, 6.3rem); }
+h2 { font-size: clamp(1.9rem, 3.4vw, 3.5rem); }
+h3 { font-size: 1.35rem; line-height: 1.22; }
+p { max-width: 68ch; }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible, summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
 
-/* Every section runs over the full width, and its content keeps to the page width. */
-.site-header, .site-footer, main > section, main > article { padding-inline: max(var(--gutter), (100% - var(--width)) / 2); }
-main > section, main > article { padding-block: var(--space); }
+/* Shared by the parts of the site */
+.skip { position: fixed; top: -100px; left: 10px; background: white; color: #111; padding: 12px; z-index: 100; }
+.skip:focus { top: 10px; }
+.wrap { width: min(var(--page-width), 92%); margin-inline: auto; }
+.home-section { padding: var(--space-section) 0; border-bottom: 1px solid var(--line-section); }
+.eyebrow { display: block; font-size: 11px; font-weight: 700; letter-spacing: .15em; line-height: 1.5; margin-bottom: 18px; text-transform: uppercase; }
+.small { font-size: 12px; opacity: .85; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; border: 1px solid transparent; background: var(--accent); color: var(--ink); font-weight: 700; padding: 13px 21px; min-height: 48px; line-height: 1.25; transition: transform .2s, background .2s; text-decoration: none !important; clip-path: polygon(0 0, 100% 0, 100% 75%, 92% 100%, 0 100%); }
+.button:hover { transform: translateY(-2px); background: var(--accent-hover); }
+.button::after { content: '↗'; font-size: 1.1em; }
+.text-link { display: inline-block; font-size: 14px; font-weight: bold; text-decoration: underline; text-underline-offset: 5px; color: var(--accent); }
+.article-image { max-width: 600px; margin-bottom: 20px; }
 
-.button { display: inline-block; padding: 0.85rem 1.75rem; border-radius: var(--corners); background: var(--color-accent); color: var(--color-accent-text); font-weight: 700; text-decoration: none; clip-path: polygon(0 0, 100% 0, 100% 72%, calc(100% - 0.9rem) 100%, 0 100%); }
-.button:hover { background: var(--color-text); color: var(--color-background); }
-.topline { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 2rem; padding: 0.35rem var(--gutter); background: var(--color-accent); color: var(--color-accent-text); font-size: 0.8rem; font-weight: 600; }
-.site-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 2rem; padding-block: 1.1rem; border-bottom: 1px solid var(--color-line); }
-.site-name { font-size: 1.5rem; font-weight: 800; letter-spacing: -0.04em; text-transform: uppercase; text-decoration: none; }
-.site-header nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 1.5rem; font-size: 0.875rem; font-weight: 700; text-transform: uppercase; }
-.site-header nav a { text-decoration: none; }
-.site-header nav a:hover, .site-header nav a[aria-current="page"] { text-decoration: underline; }
-@media (max-width: 40rem) { .site-header nav { order: 1; width: 100%; } }
-.site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2rem 4rem; padding-block: 3.5rem; background: var(--color-surface); }
-
-/* Formatted text: the body of an entry. */
-.prose { max-width: 42rem; }
-.prose > * + * { margin-top: 1.25em; }
-.prose h2, .prose h3 { margin-top: 2em; }
-.prose ul { padding-left: 1.2em; list-style: disc; }
-.prose ol { padding-left: 1.4em; list-style: decimal; }
-
-/* The parts of this site. */
-h1, h2, h3 { font-weight: 800; font-stretch: 100%; letter-spacing: -0.045em; line-height: 1; text-transform: uppercase; }
-h2 { font-size: clamp(2.1rem, 4.4vw, 3.75rem); }
-main > section + section { border-top: 1px solid var(--color-line); }
-.head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1rem 2rem; margin-bottom: 2.25rem; }
-.head a { color: var(--color-accent); font-weight: 700; }
-.tiles ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr)); gap: 1rem; }
-.reasons ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr)); gap: 0 1rem; }
-.reasons li { padding-block: 1.1rem; border-bottom: 1px solid var(--color-line); font-size: 1.15rem; font-weight: 700; }
-.questions { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: 2rem 3rem; }
-@media (max-width: 45rem) { .questions { grid-template-columns: minmax(0, 1fr); } }
-.page-title h1 { font-size: clamp(2.75rem, 7vw, 6rem); }
-.page-title p { max-width: 38rem; margin-top: 1.5rem; font-size: 1.2rem; }
-
-/* What the sections with other colors read to follow the site. */
-:root {
-  --site-background: var(--color-background);
-  --site-text: var(--color-text);
-  --site-accent: var(--color-accent);
-  --site-accent-text: var(--color-accent-text);
-  --site-surface: var(--color-surface);
-  --site-line: var(--color-line);
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
 }
-
-[data-colors=soft] {
-  --color-background: color-mix(in oklab, var(--site-background) 94%, var(--site-text));
-  --color-text: var(--site-text);
-  --color-accent: var(--site-accent);
-  --color-accent-text: var(--site-accent-text);
-  --color-surface: var(--site-background);
-  --color-line: color-mix(in oklab, var(--site-background) 80%, var(--site-text));
+@media (max-width: 900px) {
+  body { padding-bottom: 65px; }
+  .home-section { padding: var(--space-section-small) 0; }
 }
-[data-colors=contrast] {
-  --color-background: var(--site-text);
-  --color-text: var(--site-background);
-  --color-accent: var(--site-background);
-  --color-accent-text: var(--site-text);
-  --color-surface: color-mix(in oklab, var(--site-text) 90%, var(--site-background));
-  --color-line: color-mix(in oklab, var(--site-text) 70%, var(--site-background));
+@media (max-width: 560px) {
+  h1 { font-size: clamp(2.6rem, 11vw, 4rem); }
 }
-[data-colors=accent] {
-  --color-background: var(--site-accent);
-  --color-text: var(--site-accent-text);
-  --color-accent: var(--site-accent-text);
-  --color-accent-text: var(--site-accent);
-  --color-surface: color-mix(in oklab, var(--site-accent) 90%, var(--site-accent-text));
-  --color-line: color-mix(in oklab, var(--site-accent) 65%, var(--site-accent-text));
-}
-[data-colors] { background-color: var(--color-background); color: var(--color-text); }

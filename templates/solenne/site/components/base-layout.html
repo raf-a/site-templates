@@ -1,17 +1,21 @@
 <!doctype html>
-<html sb:bind:lang="{page.lang}" sb:props="title:text, description:text?, image:media?">
+<html sb:bind:lang="{page.lang}" sb:props="title:text, description:text?, title-form:select(page-first|site-first|page-only)=page-first, section:text?, header:select(full|minimal)=full, structured-data:select(organization|about|contact|gallery|candle|scents)?, hidden-from-search:boolean=false">
   <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title sb:text="{title} · {site.title}"></title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title sb:if="title-form == 'page-first'" sb:text="{title} | {site.title}"></title>
+    <title sb:if="title-form == 'site-first'" sb:text="{site.title} | {title}"></title>
+    <title sb:if="title-form == 'page-only'" sb:text="{title}"></title>
     <meta name="description" sb:if="description" sb:bind:content="{description}">
-    <meta property="og:title" sb:bind:content="{title} · {site.title}">
-    <meta property="og:image" sb:if="image" sb:bind:content="{image}">
+    <meta name="robots" content="noindex" sb:if="hidden-from-search">
     <link rel="stylesheet" href="/assets/css/main.css">
+    <script src="/assets/js/site.js"></script>
   </head>
   <body>
-    <site-header></site-header>
+    <site-header sb:if="header == 'full'" sb:bind:section="{section}"></site-header>
+    <minimal-header sb:else></minimal-header>
     <main><slot></slot></main>
-    <site-footer></site-footer>
+    <site-footer sb:if="header == 'full'"></site-footer>
+    <structured-data sb:if="structured-data" sb:bind:kind="{structured-data}" sb:bind:name="{site.title}" sb:bind:legal-name="{site.legal-name}" sb:bind:email="{site.email}" sb:bind:phone="{site.phone}" sb:bind:street="{site.street}" sb:bind:city="{site.city}"></structured-data>
   </body>
 </html>

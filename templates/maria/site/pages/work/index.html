@@ -1,3 +1,8 @@
-<base-layout title="Work" description="Case studies.">
-  <section><div class="head"><h1>Work</h1><p class="quiet">Three projects where being clear was the whole job.</p></div><ul class="cases"><li sb:for="c in cases(order: 'town-hall next-page family-desk')"><case-card sb:bind:title="{c.title}" sb:bind:text="{c.summary}" sb:bind:picture="{c.picture}" sb:bind:tint="{c.tint}" sb:bind:link="{c.url}"></case-card></li></ul></section>
+<base-layout title="Work" description="Selected product design case studies: dashboards, workflow tools, and mobile products, with the problem, the decisions, and the outcome.">
+  <page-hero eyebrow="Selected work" title="Projects that make complex things feel" highlight="clear and trustworthy."></page-hero>
+  <section class="shell mt-16 sm:mt-20" aria-label="Case studies">
+    <div class="grid gap-x-8 gap-y-16 md:grid-cols-2">
+      <project-card sb:for="project in work(sort: order)" sb:bind:index="{$index}" heading="h2" sb:bind:title="{project.title}" sb:bind:client="{project.client}" sb:bind:year="{project.year}" sb:bind:link="{project.url}" sb:bind:cover="{project.cover}" sb:bind:cover-alt="{project.cover_alt}" sb:bind:tint="{project.tint}" sb:bind:services="{project.services}"></project-card>
+    </div>
+  </section>
 </base-layout>

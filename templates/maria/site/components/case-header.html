@@ -1,0 +1,26 @@
+<template sb:props="title:text, client:text, summary:text, year:number, role:text, duration:text?, team:text?, link:url?, services:list?">
+  <header class="shell pt-12 sm:pt-16">
+    <nav aria-label="Breadcrumb" class="rise">
+      <ol class="flex items-center gap-2 text-sm text-muted">
+        <li><a class="hover:text-ink" href="/work/">Work</a></li>
+        <li aria-hidden="true">/</li>
+        <li><span aria-current="page" class="text-ink" sb:html="{client}"></span></li>
+      </ol>
+    </nav>
+    <h1 class="rise mt-8 max-w-[22ch] text-headline" style="--rise-step: 1" sb:html="{title}"></h1>
+    <p class="rise mt-6 max-w-2xl text-lead text-body" style="--rise-step: 2" sb:html="{summary}"></p>
+    <div class="rise mt-12 grid gap-8 border-t border-line pt-8 lg:grid-cols-[1fr_auto]" style="--rise-step: 3">
+      <dl class="grid grid-cols-2 gap-x-8 gap-y-6 sm:grid-cols-3 lg:flex lg:gap-14">
+        <div><dt class="text-sm text-muted">Client</dt><dd class="mt-1 font-medium" sb:html="{client}"></dd></div>
+        <div><dt class="text-sm text-muted">Year</dt><dd class="mt-1 font-medium" sb:text="{year}"></dd></div>
+        <div><dt class="text-sm text-muted">Role</dt><dd class="mt-1 font-medium" sb:html="{role}"></dd></div>
+        <div sb:if="duration"><dt class="text-sm text-muted">Duration</dt><dd class="mt-1 font-medium" sb:html="{duration}"></dd></div>
+        <div sb:if="team"><dt class="text-sm text-muted">Team</dt><dd class="mt-1 font-medium" sb:html="{team}"></dd></div>
+      </dl>
+      <a sb:if="link" class="btn btn-ghost btn-sm self-start" sb:bind:href="{link}" rel="noopener"><span><span>Visit</span> <span sb:html="{client}"></span></span><svg-icon name="arrow-up-right" look="icon-nudge-diagonal size-4"></svg-icon></a>
+    </div>
+    <ul sb:if="services" class="mt-6 flex flex-wrap gap-1.5" aria-label="Services">
+      <li sb:for="service in services" class="chip" sb:text="{service}"></li>
+    </ul>
+  </header>
+</template>

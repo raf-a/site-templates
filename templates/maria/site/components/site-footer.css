@@ -1,0 +1,8 @@
+.footer-link {
+  color: var(--ink);
+  transition: color 160ms ease;
+}
+
+.footer-link:hover {
+  color: var(--muted);
+}

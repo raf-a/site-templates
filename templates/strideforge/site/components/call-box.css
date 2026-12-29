@@ -1,3 +1,0 @@
-:host { --box: var(--color-surface); /* @label Ground */ }
-.box { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2rem; padding: clamp(1.75rem, 5vw, 3.75rem); background: var(--box); }
-p { margin-top: 1rem; font-size: 1.15rem; }

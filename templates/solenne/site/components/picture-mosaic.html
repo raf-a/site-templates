@@ -1,0 +1,6 @@
+<template sb:props="title:text?, label:text?, link:url?, look:select(six|studio)=six, anchor:text?" sb:scoped>
+  <section class="sec" sb:bind:id="{anchor}" sb:bind:data-look="{look}">
+    <section-head sb:if="title" sb:bind:title="{title}"><text-link sb:if="label" sb:bind:label="{label}" sb:bind:link="{link | default: '/gallery/'}"></text-link></section-head>
+    <div class="wrap mosaic"><slot></slot></div>
+  </section>
+</template>

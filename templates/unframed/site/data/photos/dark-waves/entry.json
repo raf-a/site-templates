@@ -1,5 +1,9 @@
 {
   "title": "Waves",
-  "picture": "/assets/img/dark-waves.webp",
-  "alt": "Dark, striped, wave-like roofs overlapping beneath a pink sky"
+  "picture": "/assets/img/photos/dark-waves.webp",
+  "alt": "Dark, striped, wave-like roofs overlapping beneath a pink sky.",
+  "order": 11,
+  "color_top": "#ffc6f4",
+  "color_middle": "#a0aabe",
+  "color_bottom": "#466671"
 }

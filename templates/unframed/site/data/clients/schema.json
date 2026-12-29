@@ -1,0 +1,16 @@
+{
+  "kind": "collection",
+  "label": "Clients",
+  "fields": {
+    "name": {
+      "type": "text",
+      "label": "Name",
+      "required": true
+    },
+    "order": {
+      "type": "number",
+      "label": "Order, lowest first",
+      "required": true
+    }
+  }
+}

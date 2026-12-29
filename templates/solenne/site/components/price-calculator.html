@@ -1,0 +1,10 @@
+<template sb:props="heading:text, text:text, label:text, link:url, price:number=48, hours:number=45, currency:text='$', anchor:text?" sb:scoped>
+  <section class="sec" sb:bind:id="{anchor}"><div class="wrap calc">
+    <div class="stack-lg"><h2 class="d2" sb:text="{heading}"></h2><p class="lead" sb:text="{text}"></p><text-link sb:bind:label="{label}" sb:bind:link="{link}"></text-link></div>
+    <div class="box">
+      <div><div class="row"><span>Candle price</span><b data-price sb:text="{currency}{price}"></b></div><input type="range" min="10" max="200" step="1" sb:bind:value="{price}" aria-label="Candle price"></div>
+      <div><div class="row"><span>Hours of burn</span><b data-hours sb:text="{hours}"></b></div><input type="range" min="20" max="100" step="5" sb:bind:value="{hours}" aria-label="Hours of burn"></div>
+      <div><div class="out" data-result sb:text="{currency}1.07"></div><p class="muted small unit">per hour</p></div>
+    </div>
+  </div></section>
+</template>

@@ -1,0 +1,19 @@
+<base-layout sb:page-for="condition in conditions()" sb:bind:title="{condition.title}" sb:bind:description="{condition.title} at {site.title}, {site.city}. {condition.search-text}">
+  <page-intro section="Conditions" sb:bind:title="{condition.title}" sb:bind:lead="{condition.summary}"></page-intro>
+  <page-columns>
+    <content-section title="What we would discuss">
+      <p sb:html="{condition.discussion}"></p>
+      <p sb:text="At {site.title}, the sample consultation focuses on returning to sport and everyday activity. We explain the examination and options, and agree on a review or referral if appropriate."></p>
+    </content-section>
+    <content-section title="Practical next steps">
+      <p sb:html="{condition.next-steps}"></p>
+    </content-section>
+    <content-section title="Your choices">
+      <p>A clinician may discuss activity modifications, exercise, hands-on care when appropriate, or onward referral. You can ask about evidence, alternatives and likely risks before making a decision.</p>
+    </content-section>
+    <related-pages title="Explore related information">
+      <link-tile sb:for="service in services(sort:position, limit:1)" number="1" sb:bind:title="{service.title}" sb:bind:text="{service.summary}" sb:bind:link="{service.url}"></link-tile>
+      <link-tile number="2" title="First visit" text="Learn how assessment works." link="/first-visit/"></link-tile>
+    </related-pages>
+  </page-columns>
+</base-layout>

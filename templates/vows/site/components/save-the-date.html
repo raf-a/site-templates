@@ -1,0 +1,10 @@
+<template sb:scoped>
+  <header class="save-the-date">
+    <img class="picture" sb:if="site.photo" sb:bind:src="{site.photo}" sb:bind:alt="{site.photo_alt | default: ''}" sizes="(min-width: 782px) max(40vw, 67vh), max(100vw, 67vh)">
+    <span class="shade" aria-hidden="true"></span>
+    <div class="band">
+      <div class="label"><h1 class="has-small-font-size" sb:html="{site.save_the_date}"></h1></div>
+      <div class="details"><p class="has-small-font-size" sb:html="{site.details}"></p></div>
+    </div>
+  </header>
+</template>

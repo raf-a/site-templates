@@ -1,5 +1,9 @@
 {
   "title": "Spiral",
-  "picture": "/assets/img/spiral.webp",
-  "alt": "A white spiral building narrowing as it rises into a dark teal sky"
+  "picture": "/assets/img/photos/spiral.webp",
+  "alt": "A white spiral building narrowing as it rises into a dark teal sky.",
+  "order": 29,
+  "color_top": "#6b8792",
+  "color_middle": "#92aeb3",
+  "color_bottom": "#98abab"
 }

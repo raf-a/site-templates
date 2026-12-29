@@ -1,0 +1,51 @@
+{
+  "title": "Café and bookshop",
+  "code": "P-07",
+  "tagline": "Coffee first, then a hint of paper and wood",
+  "client": "Café",
+  "type": "hospitality",
+  "site": "Café and shop",
+  "space": "cafe",
+  "size": "small",
+  "collection": "Diffusers",
+  "area": "70 m²",
+  "overview": "A single quiet diffuser in the book corner of a café, chosen to sit behind the smell of coffee.",
+  "strategy": "A low-throw blend placed away from the bar, so it is noticed only while browsing.",
+  "cover": "/assets/img/cafe-books.jpg",
+  "hover": "/assets/img/diffuser-product.jpg",
+  "sections": [
+    {
+      "title": "Section 01",
+      "pictures": [
+        {
+          "picture": "/assets/img/diffuser-product.jpg"
+        },
+        {
+          "picture": "/assets/img/hallway.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Section 02",
+      "pictures": [
+        {
+          "picture": "/assets/img/living-room.jpg"
+        },
+        {
+          "picture": "/assets/img/refill.jpg"
+        },
+        {
+          "picture": "/assets/img/cafe-books.jpg"
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "suffix": "a",
+      "name": "Diffuser 200 ml",
+      "detail": "Ember Library"
+    }
+  ],
+  "position": 7
+}

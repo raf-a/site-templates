@@ -6,6 +6,66 @@
       "type": "text",
       "label": "Site title"
     },
+    "seo_title": {
+      "type": "text",
+      "label": "Title of the home page in search results"
+    },
+    "description": {
+      "type": "text",
+      "label": "Description in search results"
+    },
+    "name": {
+      "type": "text",
+      "label": "Full name"
+    },
+    "role": {
+      "type": "text",
+      "label": "Role"
+    },
+    "role_in_text": {
+      "type": "text",
+      "label": "Role inside a sentence, for search engines"
+    },
+    "location": {
+      "type": "text",
+      "label": "Location"
+    },
+    "email": {
+      "type": "text",
+      "label": "Email"
+    },
+    "portrait": {
+      "type": "media",
+      "label": "Portrait"
+    },
+    "portrait_alt": {
+      "type": "text",
+      "label": "Portrait description"
+    },
+    "headline": {
+      "type": "text",
+      "label": "Headline of the home page"
+    },
+    "headline_accent": {
+      "type": "text",
+      "label": "End of the headline, in italics"
+    },
+    "availability": {
+      "type": "text",
+      "label": "Availability, above the headline"
+    },
+    "action_label": {
+      "type": "text",
+      "label": "Header button"
+    },
+    "action_url": {
+      "type": "url",
+      "label": "Link of the header button"
+    },
+    "resume_pdf": {
+      "type": "url",
+      "label": "Résumé as a PDF"
+    },
     "menu": {
       "type": "list",
       "label": "Menu",
@@ -31,12 +91,43 @@
         "url": {
           "type": "url",
           "label": "Link"
+        },
+        "icon": {
+          "type": "select",
+          "label": "Icon",
+          "options": [
+            "social-behance",
+            "social-dribbble",
+            "social-github",
+            "social-instagram",
+            "social-linkedin",
+            "social-twitter-x",
+            "arrow-up-right"
+          ]
         }
       }
     },
-    "email": {
+    "legal": {
+      "type": "list",
+      "label": "Legal links",
+      "fields": {
+        "label": {
+          "type": "text",
+          "label": "Label"
+        },
+        "url": {
+          "type": "url",
+          "label": "Link"
+        }
+      }
+    },
+    "copyright": {
       "type": "text",
-      "label": "Email"
+      "label": "Year of the copyright"
+    },
+    "share_picture": {
+      "type": "media",
+      "label": "Picture for social networks, 1200 × 630"
     }
   }
 }

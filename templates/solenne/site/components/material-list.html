@@ -1,0 +1,6 @@
+<template sb:props="title:text, text:text?" sb:scoped>
+  <section class="sec">
+    <section-head style="--section-head-width: 1180px" sb:bind:title="{title}" sb:bind:text="{text}"></section-head>
+    <div class="mat-in"><slot></slot></div>
+  </section>
+</template>

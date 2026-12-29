@@ -1,0 +1,8 @@
+:host { display: contents; }
+.pills { position: sticky; top: var(--hdr); z-index: 50; background: color-mix(in srgb, var(--bg) 94%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+.pills .in { display: flex; gap: 8px; align-items: center; height: 58px; overflow-x: auto; scrollbar-width: none; }
+.pills .in::-webkit-scrollbar { display: none; }
+.pills a { flex: none; height: 34px; padding: 0 16px; display: inline-flex; align-items: center; border-radius: 999px; border: 1px solid var(--line); font-size: 13px; transition: all .3s; }
+.pills a.on, .pills a:hover { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.pills .sp { flex: 1; }
+.pills .btn { height: 36px; font-size: 13px; padding: 0 16px; }

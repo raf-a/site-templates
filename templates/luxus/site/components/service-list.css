@@ -1,0 +1,6 @@
+:host { padding: var(--wp--preset--spacing--40) var(--wp--preset--spacing--30); }
+.heading { flex-wrap: nowrap; justify-content: center; }
+.heading hr { flex-basis: 80px; }
+.wp-block-buttons { justify-content: center; }
+/* The theme sets the first price of the first list at the top of its row, the others in the middle. */
+:host[data-first-price-on-top] .wp-block-spacer + .service-row { align-items: flex-start; }

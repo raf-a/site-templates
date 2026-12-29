@@ -1,0 +1,54 @@
+{
+  "kind": "collection",
+  "label": "Gallery pictures",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture"
+    },
+    "alt": {
+      "type": "text",
+      "label": "Picture description"
+    },
+    "space": {
+      "type": "reference",
+      "label": "Space",
+      "to": "gallery-spaces"
+    },
+    "products": {
+      "type": "select",
+      "label": "Collection",
+      "options": [
+        "Candles",
+        "Diffusers",
+        "Candles and diffusers"
+      ]
+    },
+    "tall": {
+      "type": "boolean",
+      "label": "Tall crop"
+    },
+    "project": {
+      "type": "reference",
+      "label": "Project",
+      "to": "projects"
+    },
+    "link-text": {
+      "type": "text",
+      "label": "Link text, without a project"
+    },
+    "link": {
+      "type": "url",
+      "label": "Link, without a project"
+    },
+    "position": {
+      "type": "number",
+      "label": "Position"
+    }
+  }
+}

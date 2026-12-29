@@ -4,17 +4,35 @@
   "fields": {
     "title": {
       "type": "text",
-      "label": "Title",
+      "label": "Title, shown in the viewer",
       "required": true
     },
     "picture": {
       "type": "media",
-      "label": "Photograph",
+      "label": "Picture, best 2400 pixels on its long side",
       "required": true
     },
     "alt": {
       "type": "text",
-      "label": "Description"
+      "label": "What the photograph shows, for screen readers",
+      "required": true
+    },
+    "order": {
+      "type": "number",
+      "label": "Order on the wall, lowest first",
+      "required": true
+    },
+    "color_top": {
+      "type": "text",
+      "label": "Color while it loads, top (#007793)"
+    },
+    "color_middle": {
+      "type": "text",
+      "label": "Color while it loads, middle"
+    },
+    "color_bottom": {
+      "type": "text",
+      "label": "Color while it loads, bottom"
     }
   }
 }

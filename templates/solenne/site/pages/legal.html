@@ -1,0 +1,28 @@
+<base-layout title="Legal" sb:bind:description="Privacy policy, terms of use and cookie policy for the {site.title} website." hidden-from-search>
+  <page-intro title="Legal"><p>Sample text for a demo brand. Have it reviewed by a lawyer before use.</p></page-intro>
+
+  <section-pills label="Sections"><a href="#privacy">Privacy</a><a href="#terms">Terms of use</a><a href="#cookies">Cookies</a></section-pills>
+
+  <legal-text>
+    <legal-part anchor="privacy" title="Privacy policy">
+      <h3>Who we are</h3><p>This site is run by <span sb:text="{site.legal-name}"></span>, <span sb:text="{site.street}, {site.city}"></span> ("we", "us"). We are responsible for the personal data described here.</p>
+      <h3>What we collect</h3><p>The details you send us through forms or email (name, email address, country and the details of your enquiry) and basic, anonymous statistics about how the site is used.</p>
+      <h3>How we use it</h3><p>Only to answer your enquiry, prepare trade and custom-scent proposals, and deliver orders. We do not sell your data or share it for advertising.</p>
+      <h3>Who we share it with</h3><p>Only with the service providers we need to run the site and deliver orders, such as hosting, email and shipping, under agreements that protect your data.</p>
+      <h3>How long we keep it</h3><p>Enquiry data is kept for as long as needed to serve you, then deleted. Order records are kept for as long as the law requires.</p>
+      <h3>Your rights</h3><p>You can ask to see, correct or delete your data at any time by emailing <a sb:bind:href="mailto:{site.email}" sb:text="{site.email}"></a>.</p>
+    </legal-part>
+    <legal-part anchor="terms" title="Terms of use">
+      <h3>Content</h3><p>All text, images and scent names on this site belong to <span sb:text="{site.legal-name}"></span> unless stated otherwise. You may share links to them, but not copy or reuse them commercially without permission.</p>
+      <h3>Prices and quotes</h3><p>Prices shown are for guidance. A quote is binding only once confirmed in writing.</p>
+      <h3>Accuracy</h3><p>We keep product information up to date, but sizes, burn times and availability may change. Burn and diffuser times are approximate. Your order confirmation is the final reference.</p>
+      <h3>Candle safety</h3><p>Never leave a burning candle unattended. Burn it on a heat-resistant surface, away from draughts, children, pets and anything that can catch fire, and follow the safety label on each product.</p>
+      <h3>Links</h3><p>Links to other websites are provided for convenience. We are not responsible for their content.</p>
+    </legal-part>
+    <legal-part anchor="cookies" title="Cookie policy">
+      <h3>Essential storage</h3><p>The site stores a few settings in your browser, such as light or dark mode. These contain no personal data and are needed for the site to work as you expect.</p>
+      <h3>Analytics</h3><p>Used only with your consent, to understand which pages are useful. You can withdraw consent at any time.</p>
+      <h3>Contact</h3><p>Questions about this policy: <a sb:bind:href="mailto:{site.email}" sb:text="{site.email}"></a>.</p>
+    </legal-part>
+  </legal-text>
+</base-layout>

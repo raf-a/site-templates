@@ -6,6 +6,50 @@
       "type": "text",
       "label": "Site title"
     },
+    "wordmark": {
+      "type": "text",
+      "label": "Wordmark"
+    },
+    "legal-name": {
+      "type": "text",
+      "label": "Legal name"
+    },
+    "email": {
+      "type": "text",
+      "label": "Email"
+    },
+    "phone": {
+      "type": "text",
+      "label": "Phone"
+    },
+    "phone-number": {
+      "type": "text",
+      "label": "Phone, digits to dial"
+    },
+    "whatsapp": {
+      "type": "text",
+      "label": "WhatsApp number, digits only"
+    },
+    "street": {
+      "type": "text",
+      "label": "Street"
+    },
+    "city": {
+      "type": "text",
+      "label": "City"
+    },
+    "instagram": {
+      "type": "url",
+      "label": "Instagram"
+    },
+    "catalogue-pdf": {
+      "type": "url",
+      "label": "Catalog PDF"
+    },
+    "price-text": {
+      "type": "text",
+      "label": "Text when an item has no price"
+    },
     "menu": {
       "type": "list",
       "label": "Menu",
@@ -20,27 +64,29 @@
         }
       }
     },
-    "social": {
+    "footer": {
       "type": "list",
-      "label": "Social links",
+      "label": "Footer columns",
       "fields": {
-        "label": {
+        "title": {
           "type": "text",
-          "label": "Label"
+          "label": "Title"
         },
-        "url": {
-          "type": "url",
-          "label": "Link"
+        "links": {
+          "type": "list",
+          "label": "Links",
+          "fields": {
+            "label": {
+              "type": "text",
+              "label": "Label"
+            },
+            "url": {
+              "type": "url",
+              "label": "Link"
+            }
+          }
         }
       }
-    },
-    "email": {
-      "type": "text",
-      "label": "Email"
-    },
-    "address": {
-      "type": "text",
-      "label": "Address"
     }
   }
 }

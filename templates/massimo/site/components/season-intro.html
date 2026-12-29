@@ -1,0 +1,11 @@
+<template sb:props="first-line:text, second-line:text, address:text?" sb:scoped>
+  <div class="season-intro wp-block-columns is-layout-flex">
+    <div class="wp-block-column">
+      <div class="wp-block-group is-layout-flex is-stacked">
+        <h2 class="wp-block-heading has-contrast-color" sb:html="{first-line}"></h2>
+        <h2 class="wp-block-heading" sb:html="{second-line}"></h2>
+      </div>
+    </div>
+    <div class="wp-block-column"><p sb:if="address" sb:html="{address}"></p></div>
+  </div>
+</template>

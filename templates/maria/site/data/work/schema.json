@@ -1,0 +1,124 @@
+{
+  "kind": "collection",
+  "label": "Case studies",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "client": {
+      "type": "text",
+      "label": "Client",
+      "required": true
+    },
+    "summary": {
+      "type": "text",
+      "label": "Summary",
+      "required": true
+    },
+    "year": {
+      "type": "number",
+      "label": "Year",
+      "required": true
+    },
+    "role": {
+      "type": "text",
+      "label": "Role",
+      "required": true
+    },
+    "services": {
+      "type": "list",
+      "label": "Services",
+      "of": "text"
+    },
+    "duration": {
+      "type": "text",
+      "label": "Duration"
+    },
+    "team": {
+      "type": "text",
+      "label": "Team"
+    },
+    "product_url": {
+      "type": "url",
+      "label": "Link to the product"
+    },
+    "cover": {
+      "type": "media",
+      "label": "Cover",
+      "required": true
+    },
+    "cover_alt": {
+      "type": "text",
+      "label": "Cover description",
+      "required": true
+    },
+    "tint": {
+      "type": "text",
+      "label": "Color behind the pictures, such as #dff59a",
+      "required": true
+    },
+    "order": {
+      "type": "number",
+      "label": "Order, lowest first",
+      "required": true
+    },
+    "featured": {
+      "type": "boolean",
+      "label": "On the home page"
+    },
+    "body": {
+      "type": "html",
+      "label": "Text"
+    },
+    "figures": {
+      "type": "list",
+      "label": "Pictures after the text",
+      "fields": {
+        "picture": {
+          "type": "media",
+          "label": "Picture"
+        },
+        "alt": {
+          "type": "text",
+          "label": "Picture description"
+        },
+        "caption": {
+          "type": "text",
+          "label": "Caption"
+        },
+        "plain": {
+          "type": "boolean",
+          "label": "Without the colored frame"
+        }
+      }
+    },
+    "decisions": {
+      "type": "html",
+      "label": "Text after the pictures"
+    },
+    "stats": {
+      "type": "list",
+      "label": "Results",
+      "fields": {
+        "value": {
+          "type": "text",
+          "label": "Number"
+        },
+        "label": {
+          "type": "text",
+          "label": "What it says"
+        }
+      }
+    },
+    "outcome": {
+      "type": "html",
+      "label": "Text after the results"
+    },
+    "share_picture": {
+      "type": "media",
+      "label": "Picture for social networks, 1200 × 630"
+    }
+  }
+}

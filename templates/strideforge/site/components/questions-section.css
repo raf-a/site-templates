@@ -1,0 +1,4 @@
+:host { display: grid; grid-template-columns: 1fr 1.6fr; gap: 35px; }
+@media (max-width: 900px) {
+  :host { grid-template-columns: 1fr; }
+}

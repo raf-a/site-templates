@@ -1,0 +1,8 @@
+:host { display: grid; gap: 12px; align-content: start; }
+.cut { aspect-ratio: 1; transition: background .4s; }
+.cut img { transition: transform .8s var(--ease); }
+:host:hover .cut img { transform: scale(1.06); }
+.nm { display: flex; justify-content: space-between; gap: 10px; font-size: 14.5px; font-weight: 500; }
+.nm code { font: 500 12px var(--f); color: var(--ink3); letter-spacing: .02em; }
+.sp { font-size: 13px; color: var(--ink2); }
+.pr { font-size: 13.5px; }

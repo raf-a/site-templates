@@ -1,0 +1,5 @@
+.bar { border-top: var(--bar-page) solid; padding-top: var(--wp--preset--spacing--40); padding-bottom: var(--wp--preset--spacing--70); }
+.wp-block-columns > .wp-block-column { align-self: center; }
+h1 { letter-spacing: -0.05rem; }
+.title { box-sizing: border-box; font-weight: 700; letter-spacing: -0.05rem; line-height: 0.9; }
+.tools { flex-wrap: nowrap; justify-content: flex-end; }

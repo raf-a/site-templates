@@ -1,0 +1,6 @@
+<template sb:props="title:text, text:text, image:media, alt:text, label:text, anchor:text?" sb:scoped>
+  <section class="sec" sb:bind:id="{anchor}"><div class="wrap catalogue">
+    <div class="cover"><span class="small muted" sb:text="{site.wordmark}"></span><div class="cut"><img sb:bind:src="{image}" sb:bind:alt="{alt}" sizes="480px"></div><b><slot></slot></b></div>
+    <div class="stack-lg"><h2 class="d2" sb:text="{title}"></h2><p class="lead" sb:text="{text}"></p><div><action-link arrow="down" sb:bind:label="{label}" sb:bind:link="{site.catalogue-pdf}" download></action-link></div></div>
+  </div></section>
+</template>

@@ -1,0 +1,24 @@
+{
+  "title": "Elysian Lounge Seat No. 6",
+  "collection": "elysian-lounge-seats",
+  "order": 6,
+  "year": 2024,
+  "price": 16800,
+  "materials": "Steel, Leather, Plastic",
+  "width": 74,
+  "depth": 70,
+  "height": 80,
+  "picture": "/assets/img/products/elysian-lounge-seat-no-6.webp",
+  "picture_alt": "White moulded shell lounge seat with a black leather cushion on slim chrome legs",
+  "more_pictures": [
+    {
+      "picture": "/assets/img/products/elysian-lounge-seat-no-6-view.webp",
+      "alt": "The same lounge seat from behind, showing the white moulded shell and the chrome wire legs"
+    },
+    {
+      "picture": "/assets/img/products/elysian-lounge-seat-no-6-detail.webp",
+      "alt": "Close-up of the black leather cushion in the glossy white shell"
+    }
+  ],
+  "summary": "Light in form yet striking in presence, the Elysian Lounge Seat No"
+}

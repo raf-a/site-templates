@@ -1,0 +1,10 @@
+{
+  "title": "Candle refill",
+  "code": "R-C400",
+  "group": "refills",
+  "format": "candle",
+  "size": "400 g",
+  "notes": "Fits every 400 g vessel",
+  "picture": "/assets/img/refill.jpg",
+  "position": 3
+}

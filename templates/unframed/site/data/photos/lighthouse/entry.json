@@ -1,5 +1,9 @@
 {
   "title": "Round window",
-  "picture": "/assets/img/lighthouse.webp",
-  "alt": "A slim white tower with a round opening at the top against a yellow and orange sky"
+  "picture": "/assets/img/photos/lighthouse.webp",
+  "alt": "A slim white tower with a round opening at the top against a yellow and orange sky.",
+  "order": 28,
+  "color_top": "#ffee94",
+  "color_middle": "#f5d89b",
+  "color_bottom": "#f5c698"
 }

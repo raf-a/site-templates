@@ -1,0 +1,31 @@
+{
+  "kind": "collection",
+  "label": "Conditions",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Name",
+      "required": true
+    },
+    "summary": {
+      "type": "text",
+      "label": "Summary, on cards and under the title"
+    },
+    "discussion": {
+      "type": "text",
+      "label": "What we would discuss"
+    },
+    "next-steps": {
+      "type": "text",
+      "label": "Practical next steps"
+    },
+    "search-text": {
+      "type": "text",
+      "label": "Search description, after the name and the place"
+    },
+    "position": {
+      "type": "number",
+      "label": "Position, and number on the card"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+<template sb:props="label:text, name:text, link:url">
+  <li>
+    <a sb:bind:href="{link}" target="_blank" rel="noopener" sb:bind:aria-label="Share on {name} (opens in a new tab)"><span class="inline-flex shrink-0 items-center justify-center rounded-full bg-black text-white size-8" sb:text="{label}"></span></a>
+  </li>
+</template>

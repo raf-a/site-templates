@@ -1,0 +1,49 @@
+/* The tag itself takes no room. */
+site-header {
+  display: contents;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--background);
+  transition: transform 0.35s var(--ease);
+  view-transition-name: site-header;
+}
+
+.site-header.is-hidden {
+  transform: translateY(-100%);
+}
+
+.site-header-inner {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  height: var(--header-height);
+}
+
+.site-nav {
+  grid-column: 3;
+  justify-self: end;
+}
+
+.site-nav ul {
+  display: flex;
+  gap: clamp(0.75rem, 1.6vw, 1.5rem);
+}
+
+.site-nav a {
+  display: block;
+  padding-block: 0.75rem;
+  transition: opacity 0.2s;
+}
+
+.site-nav a:hover {
+  opacity: 0.55;
+}
+
+.site-nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}

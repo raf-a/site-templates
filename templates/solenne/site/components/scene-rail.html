@@ -1,0 +1,6 @@
+<template sb:props="heading:text" sb:scoped>
+  <section class="sec">
+    <section-head sb:bind:title="{heading}"><div class="rail-nav"><button data-rail="-1" aria-label="Previous">←</button><button data-rail="1" aria-label="Next">→</button></div></section-head>
+    <div class="rail"><a class="scene" sb:for="scene in scenes(sort:position)" sb:bind:href="{scene.project.url}"><div class="media zoom"><img sb:bind:src="{scene.picture}" sb:bind:alt="{scene.alt | default: ''}" loading="lazy" sizes="clamp(507px, 57vw, 863px)"></div><h3 sb:text="{scene.title}"></h3><p sb:text="{scene.text}"></p></a></div>
+  </section>
+</template>

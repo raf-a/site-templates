@@ -1,0 +1,23 @@
+{
+  "kind": "collection",
+  "label": "Opening hours",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Days",
+      "required": true
+    },
+    "opens": {
+      "type": "text",
+      "label": "Opens at"
+    },
+    "closes": {
+      "type": "text",
+      "label": "Closes at"
+    },
+    "position": {
+      "type": "number",
+      "label": "Position"
+    }
+  }
+}

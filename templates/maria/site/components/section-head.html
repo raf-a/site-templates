@@ -1,0 +1,10 @@
+<template sb:props="eyebrow:text?, title:text, text:text?, anchor:text?">
+  <div class="reveal flex flex-wrap items-end justify-between gap-x-10 gap-y-6">
+    <div class="max-w-2xl">
+      <p sb:if="eyebrow" class="eyebrow" sb:html="{eyebrow}"></p>
+      <h2 sb:bind:id="{anchor}" class="mt-4 text-section" sb:html="{title}"></h2>
+      <p sb:if="text" class="mt-5 text-lead text-muted" sb:html="{text}"></p>
+    </div>
+    <slot></slot>
+  </div>
+</template>

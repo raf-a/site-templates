@@ -1,0 +1,10 @@
+/* From 1024px a card is at least this tall, however short its list. */
+@media (width >= 64rem) {
+  .red-list {
+    min-height: 24rem;
+  }
+
+  .red-list[data-size="tall"] {
+    min-height: 44rem;
+  }
+}

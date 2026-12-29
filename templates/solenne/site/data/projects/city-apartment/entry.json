@@ -1,0 +1,61 @@
+{
+  "title": "City apartment",
+  "code": "P-11",
+  "tagline": "A different scent for every room",
+  "client": "Private home",
+  "type": "home",
+  "site": "Apartment",
+  "space": "living-room",
+  "size": "small",
+  "collection": "Candles + Diffusers",
+  "area": "85 m²",
+  "overview": "A home scented room by room: a diffuser in the hall, candles in the living room and a soft blend in the bedroom.",
+  "strategy": "Scents from the same family, so moving between rooms feels like one home rather than four shops.",
+  "cover": "/assets/img/living-room.jpg",
+  "hover": "/assets/img/hallway.jpg",
+  "sections": [
+    {
+      "title": "Section 01",
+      "pictures": [
+        {
+          "picture": "/assets/img/hallway.jpg"
+        },
+        {
+          "picture": "/assets/img/bedroom.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Section 02",
+      "pictures": [
+        {
+          "picture": "/assets/img/still-life-day.jpg"
+        },
+        {
+          "picture": "/assets/img/bathroom-sill.jpg"
+        },
+        {
+          "picture": "/assets/img/living-room.jpg"
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "suffix": "a",
+      "name": "Diffuser 200 ml",
+      "detail": "Hall, Linen Line"
+    },
+    {
+      "suffix": "b",
+      "name": "Candle 400 g",
+      "detail": "Living room, Cedar Room"
+    },
+    {
+      "suffix": "c",
+      "name": "Candle 220 g",
+      "detail": "Bedroom, Iris Hour"
+    }
+  ],
+  "position": 11
+}

@@ -1,0 +1,7 @@
+<template>
+  <h2 sb:text="{site.address_title}"></h2>
+  <p sb:html="{site.address}"></p>
+  <h2 sb:text="{site.hours_title}"></h2>
+  <p sb:html="{site.hours}"></p>
+  <p><span sb:text="{site.phone}"></span><br><a sb:bind:href="mailto:{site.email}" sb:text="{site.email}"></a></p>
+</template>

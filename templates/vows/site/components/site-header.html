@@ -1,9 +1,0 @@
-<template sb:props="picture:media?, alt:text?" sb:scoped>
-  <header class="date-picture">
-    <img sb:if="picture" sb:bind:src="{picture}" sb:bind:alt="{alt}">
-    <div class="date">
-      <p class="label">Save the date</p>
-      <p><span sb:text="{site.date}"></span><br><span sb:text="{site.place}"></span><br><span sb:text="{site.party}"></span></p>
-    </div>
-  </header>
-</template>

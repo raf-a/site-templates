@@ -1,6 +1,0 @@
-<template sb:props="title:text, text:text?, picture:media, alt:text?, button:text?, link:url?, layout:select(picture-left|picture-right)?" sb:scoped>
-  <section class="picture-facts" sb:bind:data-layout="{layout}">
-    <img sb:bind:src="{picture}" sb:bind:alt="{alt}">
-    <div><h2 sb:html="{title}"></h2><p class="quiet" sb:if="text" sb:text="{text}"></p><div class="facts" sb:list><slot></slot></div><a class="button" sb:if="button" sb:bind:href="{link}" sb:text="{button}"></a></div>
-  </section>
-</template>

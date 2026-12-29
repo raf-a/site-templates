@@ -1,0 +1,6 @@
+:host { display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 19; background: var(--ink); color: var(--text); border-top: 1px solid var(--line); padding: 8px 12px calc(8px + env(safe-area-inset-bottom)); gap: 8px; }
+:host > a { flex: 1; text-align: center; align-self: center; font-weight: bold; }
+.button { min-height: 42px; padding: 10px; }
+@media (max-width: 900px) {
+  :host { display: flex; }
+}

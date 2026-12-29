@@ -1,0 +1,3 @@
+<template sb:scoped>
+  <div class="wrap"><div class="parts"><a sb:for="group in catalogue-groups(sort:position, where: group.picture)" sb:bind:href="/scents/#{group.slug}"><div class="cut"><img sb:bind:src="{group.picture}" sb:bind:alt="{group.alt | default: ''}" loading="lazy" sizes="(max-width: 760px) 75vw, (max-width: 1080px) 50vw, 30vw"></div><b sb:text="{group.title}"></b><span sb:if="group.note" sb:text="{group.note}"></span><span sb:else><i sb:for="scent in scents(sort:position, where: scent.family.slug == group.slug)"><i sb:if="$last" sb:text="{scent.title}"></i><i sb:else sb:text="{scent.title}, "></i></i></span></a></div></div>
+</template>

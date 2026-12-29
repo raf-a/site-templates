@@ -1,0 +1,43 @@
+<base-layout title="Resume" sb:bind:description="Resume of {site.name}: experience, capabilities, education, and tools across ten years of product design." kind="profile">
+  <page-hero eyebrow="Resume" title="10+ years shaping digital products through UX, UI, and" highlight="systems thinking." text="My work centres on product clarity: bringing structure to messy workflows, overloaded interfaces, and growing systems that need to scale without becoming harder to use.">
+    <div class="rise mt-8 flex flex-wrap gap-3" style="--rise-step: 3">
+      <a sb:if="site.resume_pdf" class="btn btn-primary" sb:bind:href="{site.resume_pdf}" download><svg-icon name="download" look="size-4"></svg-icon><span>Download PDF</span></a>
+      <a sb:if="site.resume_pdf" class="btn btn-ghost" sb:bind:href="mailto:{site.email}"><span sb:text="{site.email}"></span><svg-icon name="arrow-up-right" look="icon-nudge-diagonal size-4"></svg-icon></a>
+      <a sb:else class="btn btn-primary" sb:bind:href="mailto:{site.email}"><span sb:text="{site.email}"></span><svg-icon name="arrow-up-right" look="icon-nudge-diagonal size-4"></svg-icon></a>
+    </div>
+  </page-hero>
+
+  <div class="shell mt-20 sm:mt-28">
+    <resume-row title="Snapshot" anchor="snapshot-title">
+      <dl class="grid gap-x-10 gap-y-6 sm:grid-cols-2">
+        <snapshot-fact label="Location" sb:bind:value="{site.location}"></snapshot-fact>
+        <snapshot-fact label="Focus" value="UX and product design"></snapshot-fact>
+        <snapshot-fact label="Specialties" value="Dashboards, workflows, design systems"></snapshot-fact>
+        <snapshot-fact label="Languages" value="English, Portuguese, Romanian"></snapshot-fact>
+      </dl>
+    </resume-row>
+    <resume-row title="Experience" anchor="experience-title">
+      <ol class="grid gap-10">
+        <job-entry sb:for="job in experience(sort: order)" sb:bind:role="{job.role}" sb:bind:company="{job.company}" sb:bind:period="{job.period}" sb:bind:text="{job.text}"></job-entry>
+      </ol>
+    </resume-row>
+    <resume-row title="Capabilities" anchor="capabilities-title">
+      <ul class="grid gap-8 sm:grid-cols-3">
+        <li sb:for="item in capabilities(sort: order)">
+          <h3 class="font-semibold" sb:html="{item.title}"></h3>
+          <p class="mt-2 text-muted" sb:html="{item.text}"></p>
+        </li>
+      </ul>
+    </resume-row>
+    <resume-row title="Education" anchor="education-title">
+      <ul class="grid gap-6">
+        <school-entry sb:for="school in education(sort: order)" sb:bind:title="{school.title}" sb:bind:place="{school.place}" sb:bind:period="{school.period}"></school-entry>
+      </ul>
+    </resume-row>
+    <resume-row title="Tools" anchor="tools-title">
+      <ul class="grid grid-cols-2 gap-3 lg:grid-cols-4">
+        <tool-tile sb:for="tool in tools(sort: order)" sb:bind:name="{tool.name}" sb:bind:logo="{tool.logo}" sb:bind:dark="{tool.dark}"></tool-tile>
+      </ul>
+    </resume-row>
+  </div>
+</base-layout>

@@ -1,4 +1,0 @@
-:host { --time-width: 6rem; /* @label Time column @range 4 10 0.5 */ }
-:host { display: grid; grid-template-columns: var(--time-width) minmax(0, 1fr); gap: 1rem; padding-block: 1.25rem; border-top: 1px solid var(--color-line); }
-h2 { font-size: 1.6rem; }
-.time { padding-top: 0.35rem; }

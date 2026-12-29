@@ -1,0 +1,126 @@
+/* The tag itself takes no room. */
+photo-viewer {
+  display: contents;
+}
+
+.has-viewer,
+:root:has(.menu[open]) {
+  overflow: hidden;
+}
+
+.viewer {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+  overflow: hidden;
+  background: none;
+  border: 0;
+  color: var(--foreground);
+}
+
+.viewer[open] {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+}
+
+.viewer::backdrop {
+  background: none;
+}
+
+.viewer:focus,
+.viewer-track:focus {
+  outline: none;
+}
+
+.viewer-ground {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--background);
+}
+
+.viewer-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: var(--header-height);
+  padding-inline: max(var(--gutter), env(safe-area-inset-left)) max(var(--gutter), env(safe-area-inset-right));
+  transition: opacity 0.25s;
+}
+
+.viewer.is-flying .viewer-bar,
+.viewer.is-dragging .viewer-bar {
+  opacity: 0;
+  transition: none;
+}
+
+.viewer-caption,
+.viewer-count {
+  color: var(--muted-foreground);
+  font-variant-numeric: tabular-nums;
+}
+
+.viewer-button {
+  min-width: 2.75rem;
+  height: var(--header-height);
+  text-align: left;
+  transition: opacity 0.2s;
+}
+
+.viewer-button:last-child {
+  text-align: right;
+}
+
+@media (hover: hover) {
+  .viewer-button:hover {
+    opacity: 0.55;
+  }
+}
+
+.viewer-track {
+  display: flex;
+  overflow: auto hidden;
+  overscroll-behavior: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  touch-action: pan-x pinch-zoom;
+}
+
+.viewer-track::-webkit-scrollbar {
+  display: none;
+}
+
+/* Not `visibility`, which would drop keyboard focus out of the track. */
+.viewer.is-flying .viewer-track {
+  opacity: 0;
+}
+
+.viewer-slide {
+  display: grid;
+  flex: 0 0 100%;
+  place-items: center;
+  scroll-snap-align: center;
+  scroll-snap-stop: always;
+  container-type: size;
+}
+
+.viewer-slide img {
+  width: min(100cqw - 2 * var(--gutter), 100cqh * var(--ratio));
+  max-width: none;
+  aspect-ratio: var(--ratio);
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.viewer-flyer {
+  position: fixed;
+  max-width: none;
+  object-fit: cover;
+  transform-origin: 0 0;
+}

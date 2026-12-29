@@ -1,0 +1,24 @@
+{
+  "title": "Crescent Edge Armchair No. 2",
+  "collection": "crescent-edge-armchairs",
+  "order": 2,
+  "year": 2024,
+  "price": 9800,
+  "materials": "Plastic, Steel",
+  "width": 62,
+  "depth": 58,
+  "height": 80,
+  "picture": "/assets/img/products/crescent-edge-armchair-no-2.webp",
+  "picture_alt": "Glossy black moulded shell armchair on slim steel legs",
+  "more_pictures": [
+    {
+      "picture": "/assets/img/products/crescent-edge-armchair-no-2-view.webp",
+      "alt": "The same armchair in profile, on its chrome rod legs"
+    },
+    {
+      "picture": "/assets/img/products/crescent-edge-armchair-no-2-detail.webp",
+      "alt": "Close-up of the glossy black shell and the chrome rod legs"
+    }
+  ],
+  "summary": "Moulded in a single fluid gesture, the glossy black shell of the Crescent Edge Armchair No"
+}

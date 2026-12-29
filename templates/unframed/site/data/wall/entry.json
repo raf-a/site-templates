@@ -1,0 +1,15 @@
+{
+  "phone_start": 2,
+  "phone_min": 2,
+  "phone_max": 5,
+  "tablet_start": 3,
+  "tablet_min": 2,
+  "tablet_max": 7,
+  "laptop_start": 4,
+  "laptop_min": 2,
+  "laptop_max": 10,
+  "wide_start": 4,
+  "wide_min": 2,
+  "wide_max": 12,
+  "remember": true
+}

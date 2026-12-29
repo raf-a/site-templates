@@ -1,0 +1,3 @@
+<template sb:props="title:text, text:text, image:media, alt:text">
+  <div><div class="cut"><img sb:bind:src="{image}" sb:bind:alt="{alt}" loading="lazy" sizes="(max-width: 760px) 113vw, (max-width: 1080px) 83vw, 42vw"></div><b sb:text="{title}"></b><span sb:text="{text}"></span></div>
+</template>

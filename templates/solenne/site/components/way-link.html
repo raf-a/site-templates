@@ -1,0 +1,3 @@
+<template sb:props="label:text, link:url, arrow:select(right|down)?, download:boolean=false, target:select(_blank)?" sb:scoped>
+  <a class="big" sb:bind:href="{link}" sb:bind:download="{download}" sb:bind:target="{target}" sb:bind:data-arrow="{arrow}"><span sb:text="{label}"></span><span sb:if="arrow == 'right'">→</span><span sb:if="arrow == 'down'">↓</span></a>
+</template>

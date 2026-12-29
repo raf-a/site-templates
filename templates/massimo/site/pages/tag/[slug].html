@@ -1,0 +1,5 @@
+<base-layout sb:page-for="t in tags()" layout="list" sb:bind:title="{t.title}">
+  <event-list title="Tag" sb:bind:topic="{t.title}">
+    <event-row cut="short" sb:for="e in events(where: e.tag.slug == t.slug, sort:-date)" sb:bind:title="{e.title}" sb:bind:date="{e.date}" sb:bind:day="{e.day}" sb:bind:text="{e.excerpt}" sb:bind:url="{e.url}"></event-row>
+  </event-list>
+</base-layout>

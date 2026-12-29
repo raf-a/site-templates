@@ -1,20 +1,84 @@
 {
   "title": "Solenne",
+  "wordmark": "SOLENNE",
+  "legal-name": "Solenne Studio Ltd",
+  "email": "hello@example.com",
+  "phone": "+1 555 0100",
+  "phone-number": "+15550100",
+  "whatsapp": "15550100",
+  "street": "Example Street 1",
+  "city": "Example City",
+  "instagram": "https://www.instagram.com/",
+  "catalogue-pdf": "/catalogue.pdf",
+  "price-text": "Price on request",
   "menu": [
     {
-      "label": "Candles",
-      "url": "/candles/"
+      "label": "Gallery",
+      "url": "/gallery/"
     },
     {
-      "label": "Diffusers",
-      "url": "/diffusers/"
+      "label": "Projects",
+      "url": "/projects/"
     },
     {
-      "label": "Studio",
-      "url": "/studio/"
+      "label": "About",
+      "url": "/about/"
+    },
+    {
+      "label": "Contact",
+      "url": "/contact/"
     }
   ],
-  "social": [],
-  "email": "studio@example.com",
-  "address": "Workshop 4, 21 Mill Lane"
+  "footer": [
+    {
+      "title": "Discover",
+      "links": [
+        {
+          "label": "Gallery",
+          "url": "/gallery/"
+        },
+        {
+          "label": "Projects",
+          "url": "/projects/"
+        },
+        {
+          "label": "About",
+          "url": "/about/"
+        },
+        {
+          "label": "Ethos",
+          "url": "/ethos/"
+        },
+        {
+          "label": "Making",
+          "url": "/manufacturing/"
+        },
+        {
+          "label": "Principles",
+          "url": "/good-design/"
+        }
+      ]
+    },
+    {
+      "title": "Help",
+      "links": [
+        {
+          "label": "Trade enquiry",
+          "url": "/quote/"
+        },
+        {
+          "label": "FAQs",
+          "url": "/faqs/"
+        },
+        {
+          "label": "Contact",
+          "url": "/contact/"
+        },
+        {
+          "label": "Legal",
+          "url": "/legal/"
+        }
+      ]
+    }
+  ]
 }

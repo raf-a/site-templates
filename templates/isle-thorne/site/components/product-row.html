@@ -1,0 +1,12 @@
+<template sb:props="collection:text">
+  <!-- The space between photos is padding inside each slide, not a gap: where the row wraps around, the last photo keeps its space before the first. -->
+  <div class="scroll-row data-ready:cursor-grab data-ready:overflow-hidden data-ready:active:cursor-grabbing mt-12 lg:mt-16" data-carousel>
+    <!-- touch-pan-y: on touch screens, vertical swipes still scroll the page. -->
+    <ul class="flex touch-pan-y touch-pinch-zoom">
+      <li sb:for="product in products(where: product.collection.slug == collection, sort: order)" class="w-[312px] flex-none pr-3 lg:w-[calc((100%-132px)*5/12+60px)]">
+        <product-tile sb:bind:link="{product.url}" sb:bind:picture="{product.picture}" sb:bind:name="{product.title}" sizes="(width >= 64rem) 40vw, 300px"></product-tile>
+      </li>
+    </ul>
+  </div>
+  <script type="module" src="/assets/js/embla-carousel.js"></script>
+</template>

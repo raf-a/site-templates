@@ -1,9 +1,13 @@
-<template>
-  <header class="site-header">
-    <a class="site-name" href="/" sb:text="{site.title}"></a>
-    <nav aria-label="Main">
-      <a sb:for="item in site.menu" sb:bind:href="{item.url}" sb:text="{item.label}"></a>
-    </nav>
-    <a class="button" sb:bind:href="tel:{site.phone}" sb:text="Book now, {site.phone}"></a>
+<template sb:scoped>
+  <header class="site-header wp-block-group has-global-padding is-layout-constrained">
+    <div class="bar wp-block-group">
+      <div class="name wp-block-group is-layout-flex">
+        <site-menu></site-menu>
+        <h1 class="wp-block-site-title has-medium-font-size"><a sb:if="page.url == '/'" href="/" rel="home" aria-current="page" sb:text="{site.title}"></a><a sb:else href="/" rel="home" sb:text="{site.title}"></a></h1>
+      </div>
+      <div class="booking wp-block-buttons is-layout-flex">
+        <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" sb:bind:href="{site.booking_url | default:'#'}" sb:text="{site.booking_button}"></a></div>
+      </div>
+    </div>
   </header>
 </template>

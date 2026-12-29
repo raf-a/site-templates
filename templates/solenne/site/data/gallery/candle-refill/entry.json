@@ -1,0 +1,11 @@
+{
+  "title": "Candle refill",
+  "picture": "/assets/img/refill.jpg",
+  "alt": "Photo: a hand placing a 220 g wax refill into an empty glass vessel on a kitchen counter, daylight",
+  "space": "home",
+  "products": "Candles",
+  "tall": true,
+  "link-text": "Candles",
+  "link": "/candles/",
+  "position": 11
+}

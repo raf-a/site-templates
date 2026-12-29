@@ -1,6 +1,13 @@
-<base-layout title="Page not found">
-  <section class="not-found">
-    <h1>Page not found</h1>
-    <p>This page has moved or no longer exists. <a href="/">Go to the home page</a></p>
-  </section>
+<base-layout title="This page has moved" sb:bind:description="This page has moved at {site.title}, Harrogate. The page you were looking for is not part of this demonstration.">
+  <page-intro section="Page not found" title="This page has moved" lead="The page you were looking for is not part of this demonstration."></page-intro>
+  <page-columns>
+    <content-section title="Find your way back">
+      <p>Use the main navigation to explore services, conditions or prices. You can return to the homepage at any time.</p>
+      <action-button label="Back to homepage" link="/"></action-button>
+    </content-section>
+    <related-pages title="Explore related information">
+      <link-tile number="1" title="Services" text="Browse the appointment pathways." link="/services/"></link-tile>
+      <link-tile number="2" title="Contact" text="Explore contact options." link="/contact/"></link-tile>
+    </related-pages>
+  </page-columns>
 </base-layout>

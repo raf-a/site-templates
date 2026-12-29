@@ -1,0 +1,35 @@
+.project-card:has(a:focus-visible) {
+  outline: 2px solid var(--ink);
+  outline-offset: 8px;
+  border-radius: var(--radius-card);
+}
+
+.project-badge {
+  opacity: 0;
+  scale: 0.6;
+}
+
+.project-card:hover .project-badge,
+.project-card:has(a:focus-visible) .project-badge {
+  opacity: 1;
+  scale: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .project-shot {
+    transform-origin: 0 0;
+    transition: scale 700ms var(--ease-out-expo);
+  }
+
+  .project-badge {
+    transition:
+      opacity 250ms ease,
+      scale 450ms var(--ease-out-expo);
+  }
+
+  @media (hover: hover) {
+    .project-card:hover .project-shot {
+      scale: 1.04;
+    }
+  }
+}

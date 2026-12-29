@@ -1,0 +1,7 @@
+<base-layout title="Blog">
+  <page-section look="blog" title="Blog">
+    <post-list>
+      <post-row sb:for="p in posts(sort:-date, limit:10)" sb:bind:title="{p.title}" sb:bind:date="{p.date}" sb:bind:text="{p.excerpt}" sb:bind:url="{p.url}" sb:bind:image="{p.image}"></post-row>
+    </post-list>
+  </page-section>
+</base-layout>

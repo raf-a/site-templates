@@ -1,0 +1,15 @@
+:host { --site-footer-line: #ffffff40;  /* @label Line above the last row */ background: var(--band); color: var(--text); padding: 50px max(4vw, 20px) 20px; }
+.footer-grid { display: grid; grid-template-columns: 1.7fr repeat(3, 1fr); gap: 28px; max-width: var(--page-width); margin: auto; }
+.footbrand { font-family: var(--head); font-size: 24px; display: block; margin-bottom: 14px; }
+.footer-grid p { font-size: 13px; }
+.footer-grid h3 { font-size: 18px; }
+.column > a { display: block; font-size: 13px; margin: 8px 0; }
+.footline { border-top: 1px solid var(--site-footer-line); max-width: var(--page-width); margin: 30px auto 0; padding-top: 20px; display: flex; justify-content: space-between; gap: 12px; font-size: 11px; }
+@media (max-width: 900px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .footer-grid { gap: 18px; }
+  .footline { flex-direction: column; }
+  .footer-grid > div:first-child { grid-column: 1 / -1; }
+}

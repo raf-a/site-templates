@@ -1,0 +1,24 @@
+{
+  "title": "Lunar Glow Lamp No. 1",
+  "collection": "lunar-glow-lamps",
+  "order": 1,
+  "year": 2024,
+  "price": 12400,
+  "materials": "Steel",
+  "width": 30,
+  "depth": 30,
+  "height": 150,
+  "picture": "/assets/img/products/lunar-glow-lamp-no-1.webp",
+  "picture_alt": "Floor lamp of twisting brushed steel fins, glowing softly, on a square steel plinth",
+  "more_pictures": [
+    {
+      "picture": "/assets/img/products/lunar-glow-lamp-no-1-view.webp",
+      "alt": "The same floor lamp from another angle, the twisting steel fins glowing"
+    },
+    {
+      "picture": "/assets/img/products/lunar-glow-lamp-no-1-detail.webp",
+      "alt": "Close-up of the twisting steel fins and the light inside, above the square base"
+    }
+  ],
+  "summary": "Rising like a ribbon of moonlight, the Lunar Glow Lamp No"
+}

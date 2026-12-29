@@ -1,0 +1,9 @@
+:host { border-bottom: 1px dotted; padding-bottom: var(--wp--preset--spacing--30); }
+figure { margin: 0 0 var(--wp--preset--spacing--30); padding-bottom: var(--wp--preset--spacing--40); }
+figure a { display: block; }
+figure img { box-sizing: border-box; height: auto; max-width: 100%; object-fit: cover; vertical-align: bottom; width: 100%; }
+h2 { font-size: var(--wp--preset--font-size--medium); margin: 0; }
+.date { font-size: var(--wp--preset--font-size--small); line-height: 1.6; margin-block-start: var(--wp--preset--spacing--20); }
+.excerpt { margin: var(--wp--preset--spacing--30) 0 0; }
+.more { display: inline-block; text-decoration: none; }
+.more:hover { text-decoration: underline; }

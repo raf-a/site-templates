@@ -1,0 +1,9 @@
+{
+  "title": "Three blocks",
+  "picture": "/assets/img/photos/grid-blocks.webp",
+  "alt": "Three gridded office blocks overlapping under a peach sky.",
+  "order": 39,
+  "color_top": "#f2cfbe",
+  "color_middle": "#d7bcb0",
+  "color_bottom": "#8d8f95"
+}

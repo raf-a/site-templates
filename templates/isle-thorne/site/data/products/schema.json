@@ -1,0 +1,84 @@
+{
+  "kind": "collection",
+  "label": "Products",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Name. The cart puts an ending like “No. 7” in its own column",
+      "required": true
+    },
+    "collection": {
+      "type": "reference",
+      "to": "collections",
+      "label": "Collection",
+      "required": true
+    },
+    "order": {
+      "type": "number",
+      "label": "Place in its collection: 1, 2, 3… without gaps. The last one is the number of pieces",
+      "required": true
+    },
+    "year": {
+      "type": "number",
+      "label": "Year of the collection",
+      "required": true
+    },
+    "price": {
+      "type": "number",
+      "label": "Price, a whole number",
+      "required": true
+    },
+    "materials": {
+      "type": "text",
+      "label": "Materials",
+      "required": true
+    },
+    "width": {
+      "type": "number",
+      "label": "Width in cm",
+      "required": true
+    },
+    "depth": {
+      "type": "number",
+      "label": "Depth in cm",
+      "required": true
+    },
+    "height": {
+      "type": "number",
+      "label": "Height in cm",
+      "required": true
+    },
+    "picture": {
+      "type": "media",
+      "label": "Main photo",
+      "required": true
+    },
+    "picture_alt": {
+      "type": "text",
+      "label": "Description of the main photo",
+      "required": true
+    },
+    "more_pictures": {
+      "type": "list",
+      "label": "More photos",
+      "fields": {
+        "picture": {
+          "type": "media",
+          "label": "Photo"
+        },
+        "alt": {
+          "type": "text",
+          "label": "Description of the photo"
+        }
+      }
+    },
+    "summary": {
+      "type": "text",
+      "label": "Description for search results"
+    },
+    "body": {
+      "type": "html",
+      "label": "Description"
+    }
+  }
+}

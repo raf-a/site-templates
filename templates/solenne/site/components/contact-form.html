@@ -1,0 +1,22 @@
+<template sb:props="heading:text, thanks:text, anchor:text?" sb:scoped>
+  <section class="sec" sb:bind:id="{anchor}"><div class="wrap cform">
+    <h2 class="d2" sb:text="{heading}"></h2>
+    <form novalidate>
+      <div class="fgrid">
+        <div class="field"><label for="n">Name</label><input id="n" name="name" required autocomplete="name"></div>
+        <div class="field"><label for="e">Email</label><input id="e" name="email" type="email" required autocomplete="email"></div>
+        <div class="field"><label for="cc">Country</label><input id="cc" name="country" required autocomplete="country-name"></div>
+        <div class="field"><label for="ci">City</label><input id="ci" name="city" autocomplete="address-level2"></div>
+        <div class="field full"><label>About</label><div class="seg">
+          <label><input type="radio" name="topic" value="order" checked><span>An order</span></label>
+          <label><input type="radio" name="topic" value="scent"><span>A scent</span></label>
+          <label><input type="radio" name="topic" value="trade"><span>Trade / stockist</span></label>
+          <label><input type="radio" name="topic" value="visit"><span>A studio visit</span></label>
+        </div></div>
+        <div class="field full"><label for="m">Message</label><textarea id="m" name="message" required></textarea></div>
+      </div>
+      <div class="sbtn"><button class="btn" type="submit"><span>Send</span><span class="arr">→</span></button></div>
+      <p class="thanks lead" sb:text="{thanks}"></p>
+    </form>
+  </div></section>
+</template>

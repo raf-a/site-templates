@@ -1,0 +1,8 @@
+.proj { position: relative; display: block; overflow: hidden; color: var(--on-photo); }
+.media { aspect-ratio: 21 / 10; }
+.proj::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgb(0 0 0 / .6), rgb(0 0 0 / 0) 55%); }
+.cap { position: absolute; left: var(--pad); right: var(--pad); bottom: clamp(24px, 4vw, 56px); z-index: 2; display: flex; justify-content: space-between; align-items: end; gap: 20px; flex-wrap: wrap; }
+.cap .small { opacity: .8; margin-bottom: 10px; }
+@media (max-width: 760px) {
+  .media { aspect-ratio: 4 / 5; }
+}

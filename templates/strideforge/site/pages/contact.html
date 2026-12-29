@@ -1,4 +1,16 @@
-<base-layout title="Contact" description="How to reach the clinic.">
-  <section class="page-title"><h1>Come in</h1><p sb:text="{site.address}"></p><p sb:text="{site.hours}"></p></section>
-  <call-box title="Write or call" text="We answer the same day, usually between two patients." sb:bind:button="{site.phone}" sb:bind:link="tel:{site.phone}"></call-box>
+<base-layout title="Contact the clinic" sb:bind:description="Contact the clinic at {site.title}, Harrogate. Sample contact information for {site.title} in Harrogate. This is not a real clinic.">
+  <page-intro section="Contact" title="Contact the clinic" sb:bind:lead="Sample contact information for {site.title} in Harrogate. This is not a real clinic."></page-intro>
+  <page-columns>
+    <content-section title="Location and opening hours">
+      <p sb:text="{site.address}"></p>
+      <opening-times></opening-times>
+      <p><a sb:bind:href="tel:{site.phone-number}" sb:text="{site.phone}"></a> · <a sb:bind:href="mailto:{site.email}" sb:text="{site.email}"></a></p>
+      <p>Both contact details are illustrative. No actual address or map pin is provided.</p>
+    </content-section>
+    <contact-form note="DEMO ONLY · Do not enter real medical details." consent="I understand this form does not send information." button="Preview enquiry" done="Enquiry preview complete. No information was sent or saved by this demo."></contact-form>
+    <related-pages title="Explore related information">
+      <link-tile number="1" title="Book online" text="Preview appointment selection." link="/booking/"></link-tile>
+      <link-tile number="2" title="FAQs" text="Read answers to common questions." link="/faq/"></link-tile>
+    </related-pages>
+  </page-columns>
 </base-layout>

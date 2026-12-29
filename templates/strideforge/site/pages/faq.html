@@ -1,0 +1,12 @@
+<base-layout title="Frequently asked questions" sb:bind:description="Frequently asked questions at {site.title}, Harrogate. Answers to practical questions about the sample appointment pathway.">
+  <page-intro section="FAQs" title="Frequently asked questions" lead="Answers to practical questions about the sample appointment pathway."></page-intro>
+  <page-columns>
+    <question-list>
+      <question-item sb:for="q in questions(sort:position)" sb:bind:question="{q.title}" sb:bind:answer="{q.answer}"></question-item>
+    </question-list>
+    <content-section title="A question not covered here?">
+      <p>The contact page demonstrates how a patient might ask a non-urgent question. Please do not enter real medical or personal information in this design preview.</p>
+      <text-link label="Contact preview" link="/contact/"></text-link>
+    </content-section>
+  </page-columns>
+</base-layout>

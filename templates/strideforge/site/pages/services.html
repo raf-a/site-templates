@@ -1,12 +1,15 @@
-<base-layout title="Services" description="What we do, and what it costs.">
-  <section class="page-title"><h1>Services</h1><p>Every price includes the plan you take home.</p></section>
-  <section class="tiles"><ul sb:list>
-    <li><service-tile title="First visit" text="Your story, a careful look, and a first plan." price="50 minutes, €75"></service-tile></li>
-    <li><service-tile title="Next visits" text="What worked, what did not, what comes next." price="30 minutes, €50"></service-tile></li>
-    <li><service-tile title="Running check" text="Filmed from the side and from behind." price="50 minutes, €85"></service-tile></li>
-    <li><service-tile title="Strength group" text="Six people at most. All levels." price="60 minutes, €20"></service-tile></li>
-    <li><service-tile title="Return to sport" text="Tests that tell you if you are ready, and how nearly." price="50 minutes, €75"></service-tile></li>
-    <li><service-tile title="Club visits" text="We come to your club and look at everybody." price="On request"></service-tile></li>
-  </ul></section>
-  <picture-text layout="picture-right" title="A gym in the next room" text="You leave the table and try it at once, with the weight it needs." picture="/assets/img/weights.webp" alt="Row of black kettlebells"></picture-text>
+<base-layout title="Services and appointments" sb:bind:description="Services and appointments at {site.title}, Harrogate. Explore the three sample appointment pathways at {site.title}. If you are.">
+  <page-intro section="Services" title="Services and appointments" sb:bind:lead="Explore the three sample appointment pathways at {site.title}. If you are unsure, start with an assessment."></page-intro>
+  <page-columns>
+    <tile-grid>
+      <link-tile sb:for="service in services(sort:position)" sb:bind:number="{service.position}" sb:bind:title="{service.title}" sb:bind:text="{service.summary}" sb:bind:link="{service.url}"></link-tile>
+    </tile-grid>
+    <content-section title="Choosing the right appointment">
+      <p>The initial assessment is intended to understand your concerns and help decide which options are suitable. Follow-up sessions depend on your response and preferences. No outcome or number of visits is guaranteed.</p>
+    </content-section>
+    <related-pages title="Explore related information">
+      <link-tile number="1" title="Prices" text="View sample fees and appointment lengths." link="/prices/"></link-tile>
+      <link-tile number="2" title="Booking preview" text="Select an appointment and a preferred time." link="/booking/"></link-tile>
+    </related-pages>
+  </page-columns>
 </base-layout>

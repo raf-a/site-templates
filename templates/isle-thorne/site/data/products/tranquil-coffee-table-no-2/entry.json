@@ -1,0 +1,24 @@
+{
+  "title": "Tranquil Coffee Table No. 2",
+  "collection": "tranquil-coffee-tables",
+  "order": 2,
+  "year": 2024,
+  "price": 18200,
+  "materials": "Glass, Resin, Brass",
+  "width": 100,
+  "depth": 100,
+  "height": 40,
+  "picture": "/assets/img/products/tranquil-coffee-table-no-2.webp",
+  "picture_alt": "Round glass coffee table on a cylinder of teal and cream marbled resin, with a brass sphere",
+  "more_pictures": [
+    {
+      "picture": "/assets/img/products/tranquil-coffee-table-no-2-view.webp",
+      "alt": "The same coffee table from another angle"
+    },
+    {
+      "picture": "/assets/img/products/tranquil-coffee-table-no-2-detail.webp",
+      "alt": "Close-up of the glass edge against the marbled resin cylinder and the brass sphere"
+    }
+  ],
+  "summary": "Poured and swirled by hand, the marbled resin base of the Tranquil Coffee Table No"
+}

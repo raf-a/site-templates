@@ -1,5 +1,10 @@
 {
-  "title": "Isle Thorne",
+  "title": "Isle Thorne Collective",
+  "tagline": "Furniture & Interior Collections",
+  "since": 1991,
+  "description": "Bespoke furniture since 1991, merging timeless artistry with modern sensibility: lounge seats, lamps, coffee tables and armchairs in steel, leather, glass and oak.",
+  "share_picture": "/assets/img/share/home.jpg",
+  "address": "https://example.com",
   "menu": [
     {
       "label": "Shop",
@@ -8,14 +13,24 @@
     {
       "label": "About",
       "url": "/about/"
-    }
-  ],
-  "social": [
+    },
     {
-      "label": "Instagram",
-      "url": "https://www.instagram.com/"
+      "label": "Journal",
+      "url": "/journal/"
     }
   ],
-  "email": "shop@example.com",
-  "address": "3 Harbor Works"
+  "social_label": "@itc.furniture",
+  "social_url": "https://www.instagram.com/",
+  "copyright": "2026",
+  "currency": "kr.",
+  "shipping": "Every piece is made to order and ships within 6 to 8 weeks, fully assembled and carefully insured. Delivery within Denmark is complimentary; elsewhere in Europe it is quoted at checkout. Our white-glove service places each piece in your home and takes all packaging away.",
+  "checkout_note": "This is a demo shop: checkout isn’t part of it.",
+  "newsletter_action": "",
+  "newsletter_field": "email",
+  "newsletter_note": "This is a demo: the address wasn’t sent anywhere.",
+  "transition": "loading-curtain",
+  "cover_time": 0,
+  "intro": "loading-curtain",
+  "intro_time": 400,
+  "particles_word": "Isle Thorne"
 }

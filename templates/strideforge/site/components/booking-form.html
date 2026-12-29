@@ -1,0 +1,13 @@
+<template sb:props="note:text, hint:text, chosen:text, consent:text, button:text, done:text" sb:scoped>
+  <form class="demo-form booking-form">
+    <div class="form-note" sb:text="{note}"></div>
+    <label for="service">Appointment type</label><select id="service" name="service" required><option value="">Choose an appointment</option><option sb:for="price in prices(sort:position)" sb:bind:value="{price.title}" sb:bind:data-fee="{price.fee}" sb:bind:data-mins="{price.minutes}" sb:text="{price.title} · £{price.fee} / {price.minutes} min"></option></select>
+    <div class="form-summary" aria-live="polite" sb:text="{hint}"></div>
+    <div class="form-grid"><div><label for="date">Preferred date</label><input id="date" name="date" type="date" required></div><div><label for="time">Sample time</label><select id="time" required><option value="">Select time</option><option sb:for="slot in site.booking-times" sb:text="{slot.time}"></option></select></div></div>
+    <label for="name">Fictional name</label><input id="name" autocomplete="off" required placeholder="e.g. Demo Patient">
+    <label for="email">Sample email</label><input id="email" type="email" autocomplete="off" required placeholder="demo@example.co.uk">
+    <label class="check"><input type="checkbox" required> <span sb:text="{consent}"></span></label>
+    <button class="button" type="submit" sb:text="{button}"></button>
+    <p class="form-result" role="status" hidden></p>
+  </form>
+</template>

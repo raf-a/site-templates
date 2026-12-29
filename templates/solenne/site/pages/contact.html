@@ -1,0 +1,32 @@
+<base-layout title="Contact" sb:bind:description="Contact {site.title} by email, phone, WhatsApp or form. Studio visits and scent testing by appointment." section="/contact/" structured-data="contact">
+  <page-intro title="Contact" text="Questions about a scent, an order or a hotel project. Pick the quickest way to reach us."></page-intro>
+
+  <contact-ways>
+    <contact-way title="Find it yourself">
+      <way-link label="FAQs" link="/faqs/" arrow="right"></way-link>
+      <way-link label="Scent library" link="/scents/" arrow="right"></way-link>
+      <way-link label="Catalogue PDF" sb:bind:link="{site.catalogue-pdf}" arrow="down" download></way-link>
+    </contact-way>
+    <contact-way title="Talk to us directly">
+      <way-link sb:bind:label="{site.email}" sb:bind:link="mailto:{site.email}"></way-link>
+      <way-link sb:bind:label="{site.phone}" sb:bind:link="tel:{site.phone-number}"></way-link>
+      <way-link sb:if="site.whatsapp" label="WhatsApp" sb:bind:link="https://wa.me/{site.whatsapp}" arrow="right" target="_blank"></way-link>
+    </contact-way>
+    <contact-way title="Send a message">
+      <way-link label="Contact form" link="#form" arrow="down"></way-link>
+      <way-link label="Trade & custom scent" link="/quote/?from=contact" arrow="right"></way-link>
+    </contact-way>
+  </contact-ways>
+
+  <contact-form data-colors="soft" anchor="form" heading="Write to us." thanks="Thank you. We'll reply within 2 working days."></contact-form>
+
+  <picture-text style="--picture-text-gap: clamp(30px, 5vw, 90px)" title="Visit the studio." image="/assets/img/tester-table.jpg" alt="Photo: the studio tester table with open candles and reed diffusers in rows, a window behind, soft afternoon light">
+    <studio-details>
+      <div><dt>Company</dt><dd sb:text="{site.legal-name}"></dd></div>
+      <div><dt>Studio</dt><dd sb:text="{site.street}, {site.city}"></dd></div>
+      <div><dt>Phone</dt><dd><a sb:bind:href="tel:{site.phone-number}" sb:text="{site.phone}"></a></dd></div>
+      <div><dt>Email</dt><dd><a sb:bind:href="mailto:{site.email}" sb:text="{site.email}"></a></dd></div>
+      <div><dt>Visits</dt><dd>By appointment, to smell the full library. Message us to book.</dd></div>
+    </studio-details>
+  </picture-text>
+</base-layout>

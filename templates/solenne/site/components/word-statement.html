@@ -1,0 +1,6 @@
+<template sb:props="heading:text, anchor:text?" sb:scoped>
+  <section class="sec" sb:bind:id="{anchor}"><div class="wrap">
+    <h2 class="d1" sb:text="{heading}"></h2>
+    <p class="kw"><slot></slot></p>
+  </div></section>
+</template>

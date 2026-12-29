@@ -1,0 +1,7 @@
+:host { display: contents; }
+form { padding: clamp(16px, 3vw, 32px); border: 1px solid var(--line); background: var(--panel); color: var(--text); display: grid; gap: 10px; margin-bottom: 38px; }
+label { font-size: 14px; font-weight: bold; }
+input:not([type=checkbox]), textarea { width: 100%; padding: 13px; border: 1px solid var(--muted); background: var(--ink); color: var(--text); border-radius: 3px; min-height: 48px; }
+.form-note, .form-result { padding: 12px; background: var(--ink); color: var(--text); border-left: 4px solid var(--muted); font-size: 14px; }
+.check { display: flex; gap: 8px; align-items: start; margin: 12px 0; }
+.check input { margin-top: 5px; accent-color: var(--ink); }

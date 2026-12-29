@@ -1,0 +1,10 @@
+:host { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(25px, 6vw, 90px); align-items: center; }
+.feature-image { overflow: hidden; }
+.feature-image img { aspect-ratio: 1.4; object-fit: cover; }
+h2 { font-weight: 800; text-transform: uppercase; letter-spacing: -.05em; }
+@media (max-width: 900px) {
+  :host { gap: 25px; }
+}
+@media (max-width: 560px) {
+  :host { grid-template-columns: 1fr; }
+}

@@ -1,5 +1,20 @@
 {
   "title": "Maria",
+  "seo_title": "Maria - Product designer portfolio",
+  "description": "Maria is a product designer who turns dense workflows and fuzzy requirements into clear, trustworthy digital products. Selected work, case studies, and resume.",
+  "name": "Maria Ionescu",
+  "role": "Product Designer",
+  "role_in_text": "product designer",
+  "location": "Lisbon, Portugal",
+  "email": "hello@example.com",
+  "portrait": "/assets/img/maria.webp",
+  "portrait_alt": "Portrait of Maria smiling at her desk",
+  "headline": "Hi, I'm Maria. I design digital products that",
+  "headline_accent": "actually make sense.",
+  "availability": "Available for new projects from January 2027",
+  "action_label": "Get in touch",
+  "action_url": "mailto:hello@example.com",
+  "resume_pdf": "",
   "menu": [
     {
       "label": "Work",
@@ -8,17 +23,48 @@
     {
       "label": "About",
       "url": "/about/"
+    },
+    {
+      "label": "Resume",
+      "url": "/resume/"
     }
   ],
   "social": [
     {
       "label": "LinkedIn",
-      "url": "https://www.linkedin.com/"
+      "url": "https://www.linkedin.com/",
+      "icon": "social-linkedin"
     },
     {
       "label": "Dribbble",
-      "url": "https://dribbble.com/"
+      "url": "https://dribbble.com/",
+      "icon": "social-dribbble"
+    },
+    {
+      "label": "Behance",
+      "url": "https://www.behance.net/",
+      "icon": "social-behance"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/",
+      "icon": "social-instagram"
     }
   ],
-  "email": "hello@example.com"
+  "legal": [
+    {
+      "label": "Privacy",
+      "url": "/privacy/"
+    },
+    {
+      "label": "Terms",
+      "url": "/terms/"
+    },
+    {
+      "label": "Cookies",
+      "url": "/cookies/"
+    }
+  ],
+  "copyright": "2026",
+  "share_picture": "/assets/img/og-image.png"
 }

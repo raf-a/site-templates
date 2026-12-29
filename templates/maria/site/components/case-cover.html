@@ -1,0 +1,7 @@
+<template sb:props="picture:media, alt:text">
+  <div class="shell mt-12 sm:mt-16">
+    <div class="tint-panel overflow-hidden rounded-card p-[4%] sm:p-[6%]">
+      <img sb:bind:src="{picture}" sb:bind:alt="{alt}" sizes="(min-width: 80rem) 68rem, 90vw" fetchpriority="high" class="shot w-full object-cover">
+    </div>
+  </div>
+</template>

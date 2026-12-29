@@ -1,0 +1,31 @@
+{
+  "kind": "collection",
+  "label": "Practitioners",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Name",
+      "required": true
+    },
+    "initials": {
+      "type": "text",
+      "label": "Initials"
+    },
+    "role": {
+      "type": "text",
+      "label": "Role"
+    },
+    "interests": {
+      "type": "text",
+      "label": "Clinical interests"
+    },
+    "registration": {
+      "type": "text",
+      "label": "HCPC registration"
+    },
+    "position": {
+      "type": "number",
+      "label": "Position"
+    }
+  }
+}

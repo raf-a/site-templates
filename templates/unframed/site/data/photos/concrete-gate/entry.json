@@ -1,0 +1,9 @@
+{
+  "title": "Gate",
+  "picture": "/assets/img/photos/concrete-gate.webp",
+  "alt": "Two rows of tall concrete walls facing each other across a strip of sky.",
+  "order": 33,
+  "color_top": "#9dbdc0",
+  "color_middle": "#a8bcbb",
+  "color_bottom": "#a4b3af"
+}

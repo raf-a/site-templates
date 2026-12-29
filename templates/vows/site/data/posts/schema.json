@@ -1,0 +1,34 @@
+{
+  "kind": "collection",
+  "label": "Posts",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "date": {
+      "type": "date",
+      "label": "Date: the five latest are the menu",
+      "required": true
+    },
+    "category": {
+      "type": "reference",
+      "label": "Category",
+      "to": "categories"
+    },
+    "excerpt": {
+      "type": "text",
+      "label": "Text in the lists",
+      "required": true
+    },
+    "image": {
+      "type": "media",
+      "label": "Picture in the lists"
+    },
+    "body": {
+      "type": "html",
+      "label": "Text"
+    }
+  }
+}

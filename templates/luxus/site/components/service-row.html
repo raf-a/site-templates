@@ -1,0 +1,9 @@
+<template sb:props="name:text, text:text?, price:text?" sb:scoped>
+  <div class="service-row wp-block-group is-layout-flex">
+    <div class="what wp-block-group is-layout-flex">
+      <p class="has-medium-font-size" sb:html="{name}"></p>
+      <p class="text" sb:if="text" sb:html="{text}"></p>
+    </div>
+    <p class="has-medium-font-size" sb:if="price" sb:html="{price}"></p>
+  </div>
+</template>

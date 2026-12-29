@@ -1,0 +1,3 @@
+<template sb:props="title:text?, look:select(numbers|promises)=numbers" sb:scoped>
+  <section class="sec" data-space="tight"><div class="wrap"><h2 class="d3" sb:if="title" sb:text="{title}"></h2><fact-row sb:bind:look="{look}"><slot></slot></fact-row></div></section>
+</template>

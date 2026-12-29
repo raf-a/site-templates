@@ -1,0 +1,90 @@
+<template sb:props="heading:text, order-list:text='Order list:', files-added:text='file(s) added'" sb:scoped>
+  <div class="q">
+    <div class="form">
+      <h1 class="d1" sb:text="{heading}"></h1>
+      <fact-row look="short-steps">
+        <fact-item value="01" text="Tell us about your spaces"></fact-item>
+        <fact-item value="02" text="Smell the samples"></fact-item>
+        <fact-item value="03" text="Receive a proposal & price"></fact-item>
+      </fact-row>
+      <div class="expect"><span>About 5 minutes</span><span>We reply within 2 working days</span><span>Free, no obligation</span></div>
+      <div class="setchip"><span class="muted">Starting from</span><b></b><button type="button" class="ic" aria-label="Remove">×</button></div>
+      <form novalidate>
+        <input type="hidden" name="set">
+        <fieldset>
+          <legend>About your business</legend>
+          <div class="fgrid">
+            <div class="field"><label for="n">Name</label><input id="n" name="name" required autocomplete="name"></div>
+            <div class="field"><label for="e">Email</label><input id="e" name="email" type="email" required autocomplete="email"></div>
+            <div class="field full"><label for="co">Business name<span class="opt">optional</span></label><input id="co" name="company" autocomplete="organization"></div>
+            <div class="field full"><label>Business type</label>
+              <div class="seg">
+                <label><input type="radio" name="business" value="hotel" required><span>Hotel</span></label>
+                <label><input type="radio" name="business" value="retail"><span>Retail</span></label>
+                <label><input type="radio" name="business" value="wellness"><span>Spa / wellness</span></label>
+                <label><input type="radio" name="business" value="hospitality"><span>Restaurant / café</span></label>
+                <label><input type="radio" name="business" value="office"><span>Office</span></label>
+                <label><input type="radio" name="business" value="event"><span>Event</span></label>
+                <label><input type="radio" name="business" value="designer"><span>Interior designer</span></label>
+                <label><input type="radio" name="business" value="other"><span>Other</span></label>
+              </div>
+            </div>
+            <div class="field"><label for="c">Country</label><input id="c" name="country" required autocomplete="country-name"></div>
+            <div class="field"><label for="city">City<span class="opt">optional</span></label><input id="city" name="city" autocomplete="address-level2"></div>
+          </div>
+        </fieldset>
+  
+        <fieldset>
+          <legend>About your spaces<span class="opt"> &nbsp;optional</span></legend>
+          <div class="fgrid">
+            <div class="field"><label for="sp">Main space</label><select id="sp" name="space"><option value="">Select</option><option>Lobby / reception</option><option>Guest rooms</option><option>Store</option><option>Spa / treatment rooms</option><option>Restaurant / café</option><option>Office</option><option>Event venue</option><option>Other</option></select></div>
+            <div class="field"><label for="ns">Number of spaces or rooms</label><input id="ns" name="spaces" inputmode="numeric"></div>
+            <div class="field full"><label>Collection</label>
+              <div class="seg">
+                <label><input type="checkbox" name="collection" value="candles"><span>Candles</span></label>
+                <label><input type="checkbox" name="collection" value="diffusers"><span>Reed diffusers</span></label>
+                <label><input type="checkbox" name="collection" value="objects"><span>Objects &amp; gift boxes</span></label>
+              </div>
+            </div>
+            <div class="field"><label for="qty">Quantity per order</label><select id="qty" name="quantity"><option value="">Select</option><option>Under 50 pieces</option><option>50 – 200 pieces</option><option>200 – 1,000 pieces</option><option>1,000+ pieces</option><option>Not sure yet</option></select></div>
+            <div class="field"><label for="fr">How often</label><select id="fr" name="frequency"><option value="">Select</option><option>One-off (event or gift)</option><option>Monthly refills</option><option>Quarterly refills</option><option>Seasonal changes</option><option>Not sure yet</option></select></div>
+            <div class="field full"><label>Photos or floor plan</label><label class="drop"><input type="file" name="files" accept="image/*,.pdf" multiple hidden><span>Drop photos or a plan here or click to add</span></label></div>
+          </div>
+        </fieldset>
+  
+        <fieldset>
+          <legend>Scent<span class="opt"> &nbsp;optional</span></legend>
+          <div class="fgrid">
+            <div class="field full"><label>Families you like</label>
+              <div class="seg">
+                <label><input type="checkbox" name="family" value="woody"><span>Woody</span></label>
+                <label><input type="checkbox" name="family" value="floral"><span>Floral</span></label>
+                <label><input type="checkbox" name="family" value="fresh"><span>Fresh</span></label>
+                <label><input type="checkbox" name="family" value="amber"><span>Amber</span></label>
+                <label><input type="checkbox" name="family" value="unsure"><span>Not sure</span></label>
+              </div>
+            </div>
+            <div class="field full"><label>A custom scent for your brand?</label>
+              <div class="seg">
+                <label><input type="radio" name="custom" value="yes"><span>Yes</span></label>
+                <label><input type="radio" name="custom" value="no"><span>No, from the library</span></label>
+                <label><input type="radio" name="custom" value="maybe"><span>Let's talk</span></label>
+              </div>
+            </div>
+          </div>
+        </fieldset>
+  
+        <fieldset>
+          <legend>Anything else?</legend>
+          <div class="field"><label for="m">Message</label><textarea id="m" name="message" placeholder="Opening date, label or packaging needs, scents you already use, anything to avoid?"></textarea></div>
+        </fieldset>
+  
+        <div class="submit">
+          <p>We only use your details to prepare your proposal. See our <a class="underlined" href="/legal/#privacy">privacy policy</a>.</p>
+          <button class="btn" type="submit"><span>Send enquiry</span><span class="arr">→</span></button>
+        </div>
+      </form>
+    </div>
+    <div class="done" aria-live="polite"><slot></slot></div>
+  </div>
+</template>

@@ -1,5 +1,9 @@
 {
   "title": "Terraces",
-  "picture": "/assets/img/terraces.webp",
-  "alt": "Dark terraces stepping down diagonally across a turquoise sky"
+  "picture": "/assets/img/photos/terraces.webp",
+  "alt": "Dark terraces stepping down diagonally across a turquoise sky.",
+  "order": 23,
+  "color_top": "#77cad4",
+  "color_middle": "#80bdbf",
+  "color_bottom": "#769d99"
 }

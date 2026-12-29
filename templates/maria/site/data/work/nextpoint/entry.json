@@ -1,0 +1,43 @@
+{
+  "title": "Making legal transcripts easier to scan, summarize, and act on with AI",
+  "client": "Nextpoint",
+  "summary": "Nextpoint needed a calmer way to surface transcript activity, AI summaries, and open matters for legal teams already working under time pressure.",
+  "year": 2026,
+  "role": "Lead product designer",
+  "services": [
+    "UX audit",
+    "Dashboard redesign",
+    "AI interaction design",
+    "Design system"
+  ],
+  "duration": "14 weeks",
+  "team": "1 PM, 4 engineers, 1 ML engineer",
+  "cover": "/assets/img/work/nextpoint.webp",
+  "cover_alt": "Nextpoint dashboard with transcript counts, an AI summary of a deposition with a flagged contradiction, recent transcripts, and a weekly review chart",
+  "tint": "#dff59a",
+  "order": 1,
+  "featured": true,
+  "share_picture": "/assets/img/work/nextpoint-share.png",
+  "figures": [
+    {
+      "picture": "/assets/img/work/nextpoint-transcript-viewer.webp",
+      "alt": "Transcript viewer with a highlighted passage at 02:15:32, an audio waveform, and an AI summary panel listing key moments and a contradiction with Exhibit 9",
+      "caption": "The transcript viewer pairs every key moment with a timestamp, so a summary is always one click from the testimony behind it.",
+      "plain": false
+    }
+  ],
+  "stats": [
+    {
+      "value": "38%",
+      "label": "faster first review of a new transcript"
+    },
+    {
+      "value": "2.4x",
+      "label": "more AI summaries opened per week"
+    },
+    {
+      "value": "91%",
+      "label": "of flagged contradictions reviewed"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Diffuser refill",
+  "code": "R-D500",
+  "group": "refills",
+  "format": "diffuser",
+  "size": "500 ml",
+  "notes": "Shops, receptions",
+  "picture": "/assets/img/refill.jpg",
+  "position": 6
+}

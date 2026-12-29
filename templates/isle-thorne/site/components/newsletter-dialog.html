@@ -1,0 +1,12 @@
+<template sb:props="action:url?, field:text=email, note:text?">
+  <dialog id="newsletter" aria-labelledby="newsletter-title" class="fixed inset-x-3 top-auto bottom-[34px] m-0 w-auto bg-transparent p-0 text-white lg:right-3 lg:left-auto lg:w-[500px]">
+    <!-- data-astro-reload: the browser sends it, to a new tab, not the script of the page transitions. -->
+    <form class="card flex flex-col gap-3 bg-black" method="post" sb:bind:action="{action}" target="_blank" data-astro-reload data-newsletter-form>
+      <h2 id="newsletter-title">Newsletter</h2>
+      <p class="text-copy font-normal">Be the first to discover new collections and stories from the studio, a few times a year.</p>
+      <label class="flex flex-col gap-1">Email address <input type="email" sb:bind:name="{field}" required autocomplete="email" class="h-8 rounded-sm bg-white px-2 text-black"></label>
+      <button type="submit" class="h-8 rounded-sm bg-brand">Subscribe</button>
+    </form>
+    <p class="card mt-1 bg-white text-black empty:hidden" role="status" sb:bind:data-note="{note}" data-thanks="Thank you. The sign-up continues in the new tab." data-newsletter-status></p>
+  </dialog>
+</template>

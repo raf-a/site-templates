@@ -1,0 +1,6 @@
+<template sb:props="collection:text, name:text, number:number, materials:text?">
+  <section class="card mx-1 mt-1 bg-paper" sb:bind:aria-labelledby="{collection}-title">
+    <collection-heading sb:bind:collection="{collection}" sb:bind:name="{name}" sb:bind:number="{number}" sb:bind:materials="{materials}" sb:bind:link="/shop/#{collection}"></collection-heading>
+    <product-row sb:bind:collection="{collection}"></product-row>
+  </section>
+</template>

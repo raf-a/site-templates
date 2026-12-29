@@ -1,0 +1,32 @@
+{
+  "kind": "collection",
+  "label": "Scenes",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "text": {
+      "type": "text",
+      "label": "Text"
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture"
+    },
+    "alt": {
+      "type": "text",
+      "label": "Picture description"
+    },
+    "project": {
+      "type": "reference",
+      "label": "Project",
+      "to": "projects"
+    },
+    "position": {
+      "type": "number",
+      "label": "Position"
+    }
+  }
+}

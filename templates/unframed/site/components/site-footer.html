@@ -1,8 +1,12 @@
 <template>
   <footer class="site-footer">
-    <p sb:text="© {site.title}"></p>
-    <nav aria-label="Social">
-      <a sb:for="item in site.social" sb:bind:href="{item.url}" sb:text="{item.label}"></a>
-    </nav>
+    <div class="wrap site-footer-inner">
+      <p sb:text="© {site.copyright} {site.title}. All rights reserved."></p>
+      <ul class="site-footer-links">
+        <li sb:for="link in site.social"><a sb:bind:href="{link.url}" rel="me noopener" sb:text="{link.label}"></a></li>
+        <li><a href="/privacy/">Privacy</a></li>
+        <li><button type="button" class="site-footer-toggle" data-theme-toggle>Dark</button></li>
+      </ul>
+    </div>
   </footer>
 </template>

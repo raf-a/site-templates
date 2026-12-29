@@ -1,0 +1,21 @@
+<template sb:props="endpoint:url?, button:text=Send, note:text?">
+  <form class="contact-form" sb:bind:action="{endpoint}" method="post">
+    <label class="field">
+      <span class="page-label">Name</span>
+      <input type="text" name="name" autocomplete="name" required>
+    </label>
+    <label class="field">
+      <span class="page-label">Email</span>
+      <input type="email" name="email" autocomplete="email" required>
+    </label>
+    <label class="field">
+      <span class="page-label">Message</span>
+      <textarea name="message" rows="6" required></textarea>
+    </label>
+    <div class="contact-submit">
+      <button sb:if="endpoint" class="button" type="submit" sb:text="{button}"></button>
+      <button sb:else class="button" type="submit" disabled sb:text="{button}"></button>
+      <p sb:if="not endpoint and note" class="form-note" sb:text="{note}"></p>
+    </div>
+  </form>
+</template>

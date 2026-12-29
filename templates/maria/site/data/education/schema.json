@@ -1,0 +1,25 @@
+{
+  "kind": "collection",
+  "label": "Education",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Degree",
+      "required": true
+    },
+    "place": {
+      "type": "text",
+      "label": "School",
+      "required": true
+    },
+    "period": {
+      "type": "text",
+      "label": "Year"
+    },
+    "order": {
+      "type": "number",
+      "label": "Order, lowest first",
+      "required": true
+    }
+  }
+}

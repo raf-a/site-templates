@@ -1,0 +1,15 @@
+{
+  "kind": "collection",
+  "label": "Object kinds",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "position": {
+      "type": "number",
+      "label": "Position"
+    }
+  }
+}

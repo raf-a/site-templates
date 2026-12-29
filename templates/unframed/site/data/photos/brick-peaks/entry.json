@@ -1,5 +1,9 @@
 {
   "title": "Peaks",
-  "picture": "/assets/img/brick-peaks.webp",
-  "alt": "Stepped brown apartment blocks with their corners lined up like a mountain range"
+  "picture": "/assets/img/photos/brick-peaks.webp",
+  "alt": "Stepped brown apartment blocks with their corners lined up like a mountain range.",
+  "order": 7,
+  "color_top": "#b2dcd9",
+  "color_middle": "#b5cdcc",
+  "color_bottom": "#776e6a"
 }

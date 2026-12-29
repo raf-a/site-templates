@@ -1,0 +1,12 @@
+<template>
+  <dialog id="menu" aria-label="Menu" class="fixed inset-0 z-20 m-0 size-full bg-black p-3 text-white lg:hidden">
+    <div class="grid-site items-center">
+      <a href="/" class="tap" sb:text="{site.title}"></a>
+      <div class="flex justify-between">
+        <button type="button" class="tap" aria-label="Close menu" data-menu-close>Menu</button>
+        <button type="button" class="tap" aria-haspopup="dialog" aria-controls="cart" data-cart-open>Cart (<span data-cart-count>0</span>)</button>
+      </div>
+    </div>
+    <nav aria-label="Menu" class="absolute inset-x-3 top-1/2 -translate-y-1/2 text-title"><span sb:for="item in site.menu"><a sb:bind:href="{item.url}" sb:bind:data-transition="{item.transition}" class="tap" sb:text="{item.label}"></a><span sb:if="not $last">, </span></span></nav>
+  </dialog>
+</template>

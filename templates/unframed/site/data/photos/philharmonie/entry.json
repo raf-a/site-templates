@@ -1,5 +1,9 @@
 {
   "title": "Philharmonie, Berlin",
-  "picture": "/assets/img/philharmonie.webp",
-  "alt": "The curved golden roofline of the Berliner Philharmonie against a pale teal sky"
+  "picture": "/assets/img/photos/philharmonie.webp",
+  "alt": "The curved golden roofline of the Berliner Philharmonie against a pale teal sky.",
+  "order": 4,
+  "color_top": "#89b8be",
+  "color_middle": "#a5cccd",
+  "color_bottom": "#bba45e"
 }

@@ -1,0 +1,3 @@
+<template sb:props="label:text, link:url, arrow:boolean=true" sb:scoped>
+  <a class="link" sb:bind:href="{link}"><span sb:text="{label}"></span><span class="arr" sb:if="arrow">→</span></a>
+</template>

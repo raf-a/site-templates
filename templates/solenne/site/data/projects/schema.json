@@ -1,0 +1,114 @@
+{
+  "kind": "collection",
+  "label": "Projects",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "code": {
+      "type": "text",
+      "label": "Code"
+    },
+    "tagline": {
+      "type": "text",
+      "label": "Tagline"
+    },
+    "client": {
+      "type": "text",
+      "label": "Client"
+    },
+    "type": {
+      "type": "reference",
+      "label": "Type",
+      "to": "project-types"
+    },
+    "site": {
+      "type": "text",
+      "label": "Site"
+    },
+    "space": {
+      "type": "reference",
+      "label": "Space",
+      "to": "project-spaces"
+    },
+    "size": {
+      "type": "reference",
+      "label": "Size",
+      "to": "project-sizes"
+    },
+    "collection": {
+      "type": "select",
+      "label": "Collection, the main one first",
+      "options": [
+        "Candles",
+        "Diffusers",
+        "Candles + Diffusers",
+        "Diffusers + Candles"
+      ]
+    },
+    "area": {
+      "type": "text",
+      "label": "Area"
+    },
+    "overview": {
+      "type": "text",
+      "label": "Overview"
+    },
+    "strategy": {
+      "type": "text",
+      "label": "Strategy"
+    },
+    "cover": {
+      "type": "media",
+      "label": "Cover"
+    },
+    "hover": {
+      "type": "media",
+      "label": "Second picture on hover"
+    },
+    "sections": {
+      "type": "list",
+      "label": "Photo sections",
+      "fields": {
+        "title": {
+          "type": "text",
+          "label": "Title"
+        },
+        "pictures": {
+          "type": "list",
+          "label": "Pictures",
+          "fields": {
+            "picture": {
+              "type": "media",
+              "label": "Picture"
+            }
+          }
+        }
+      }
+    },
+    "fixtures": {
+      "type": "list",
+      "label": "What's in it",
+      "fields": {
+        "suffix": {
+          "type": "text",
+          "label": "Letter after the project code"
+        },
+        "name": {
+          "type": "text",
+          "label": "Name"
+        },
+        "detail": {
+          "type": "text",
+          "label": "Detail"
+        }
+      }
+    },
+    "position": {
+      "type": "number",
+      "label": "Position"
+    }
+  }
+}

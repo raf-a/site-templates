@@ -1,0 +1,24 @@
+{
+  "title": "Elysian Lounge Seat No. 7",
+  "collection": "elysian-lounge-seats",
+  "order": 7,
+  "year": 2024,
+  "price": 23000,
+  "materials": "Steel, Leather, Oak Wood",
+  "width": 114,
+  "depth": 98,
+  "height": 79,
+  "picture": "/assets/img/products/elysian-lounge-seat-no-7.webp",
+  "picture_alt": "Sage green leather lounge seat with a moulded oak shell on a chrome base",
+  "more_pictures": [
+    {
+      "picture": "/assets/img/products/elysian-lounge-seat-no-7-side.webp",
+      "alt": "The same lounge seat in profile"
+    },
+    {
+      "picture": "/assets/img/products/elysian-lounge-seat-no-7-detail.webp",
+      "alt": "Close-up of the stitched sage leather seat against the oak shell and chrome base"
+    }
+  ],
+  "summary": "Inspired by the serene beauty of tranquil gardens, the Elysian Lounge Seat is a masterful fusion of elegance and comfort that transforms any space into a sanctuary of relaxation"
+}

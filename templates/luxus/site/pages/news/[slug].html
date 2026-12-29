@@ -1,0 +1,13 @@
+<base-layout sb:page-for="post in posts()" sb:bind:title="{post.title}">
+  <page-column space="none">
+    <post-picture sb:if="post.picture" sb:bind:image="{post.picture}" sb:bind:alt="{post.picture_alt}"></post-picture>
+    <div class="article wp-block-group is-layout-constrained">
+      <div class="wp-block-spacer" aria-hidden="true"></div>
+      <h2 class="article-title wp-block-post-title has-text-align-center has-large-font-size" sb:html="{post.title}"></h2>
+      <div class="wp-block-spacer" aria-hidden="true"></div>
+      <div class="wp-block-post-content is-layout-flow" sb:html="{post.body}"></div>
+      <div class="wp-block-spacer" aria-hidden="true"></div>
+      <post-comments sb:bind:post="{post.slug}"></post-comments>
+    </div>
+  </page-column>
+</base-layout>

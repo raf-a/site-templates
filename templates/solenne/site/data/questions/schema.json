@@ -1,0 +1,32 @@
+{
+  "kind": "collection",
+  "label": "Questions",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Question",
+      "required": true
+    },
+    "answer": {
+      "type": "text",
+      "label": "Answer"
+    },
+    "page": {
+      "type": "select",
+      "label": "Shown on",
+      "options": [
+        "FAQs",
+        "Candles"
+      ]
+    },
+    "topic": {
+      "type": "reference",
+      "label": "Topic",
+      "to": "question-topics"
+    },
+    "position": {
+      "type": "number",
+      "label": "Position"
+    }
+  }
+}

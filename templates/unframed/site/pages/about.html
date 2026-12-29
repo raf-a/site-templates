@@ -1,7 +1,24 @@
-<base-layout title="About" description="Who takes the photographs." image="/assets/img/yellow-tower.webp">
-  <section class="words"><img src="/assets/img/yellow-tower.webp" alt="Yellow tower under a blue sky">
-    <div class="text"><h1>Buildings, one at a time, usually from across the street, with as much sky as the frame will hold.</h1><p>Commissions come from architects, hotels and magazines. Prints are made to order, in small editions.</p>
-      <fact-list title="Clients"><li>Calder Hotels</li><li>Norrow Studio</li><li>Ashby Press</li></fact-list>
-      <fact-list title="Exhibitions"><li>Plain Sky, Lisbon, 2025</li><li>Facades, Porto, 2024</li></fact-list></div>
-  </section>
+<base-layout title="About" description="Unframed is the portfolio of an architecture photographer working between Lisbon and wherever the next building is. One subject at a time, usually from across the street, with as much sky as the frame will hold.">
+  <article class="wrap page about">
+    <div class="about-text">
+      <h1 class="page-title">About</h1>
+      <div class="page-copy">
+        <p>Unframed is the portfolio of an architecture photographer working between Lisbon and wherever the next building is. One subject at a time, usually from across the street, with as much sky as the frame will hold.</p>
+        <p>Commissions come from architects, hotels and magazines. Prints are made to order in small editions.</p>
+      </div>
+      <div class="about-lists">
+        <about-list title="Selected clients">
+          <li sb:for="client in clients(sort: order)" sb:text="{client.name}"></li>
+        </about-list>
+        <about-list title="Exhibitions">
+          <li sb:for="show in exhibitions(sort: -year)" sb:text="{show.title}, {show.place}, {show.year}"></li>
+        </about-list>
+        <about-list title="Contact">
+          <li><a class="link" sb:bind:href="mailto:{site.email}" sb:text="{site.email}"></a></li>
+          <li><a class="link" href="/contact/">Send a message</a></li>
+        </about-list>
+      </div>
+    </div>
+    <about-portrait sb:for="photo in photos(pick: 'yellow-tower')" sb:bind:picture="{photo.picture}" sb:bind:alt="{photo.alt}"></about-portrait>
+  </article>
 </base-layout>

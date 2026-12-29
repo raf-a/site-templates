@@ -1,0 +1,5 @@
+<template sb:props="title:text, project:object" sb:scoped>
+  <section id="fixtures" class="wrap"><h2 class="d3" sb:text="{title}"></h2>
+    <div class="pd-fx"><div class="fx" sb:for="fixture in project.fixtures"><div class="fx-t"><code sb:text="{project.code}{fixture.suffix}"></code><h3 sb:text="{fixture.name}"></h3><p sb:if="fixture.detail" sb:text="{fixture.detail}"></p></div></div></div>
+  </section>
+</template>

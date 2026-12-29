@@ -1,0 +1,6 @@
+:host { flex: 0 0 100%; position: relative; height: 100%; }
+:host img { width: 100%; height: 100%; object-fit: cover; pointer-events: none; -webkit-user-drag: none; }
+:host::after { content: ""; position: absolute; inset: 0; background: linear-gradient(20deg, rgb(0 0 0 / .55) 0%, rgb(0 0 0 / .14) 45%, rgb(0 0 0 / 0) 70%); }
+.txt { position: absolute; left: var(--pad); right: var(--pad); bottom: clamp(90px, min(13vh, 9rem), 150px); z-index: 2; max-width: 980px; }
+.d1 { max-width: 12ch; }
+p { margin: 22px 0 30px; font-size: clamp(16px, 1.4vw, 19px); opacity: .88; max-width: 40ch; }

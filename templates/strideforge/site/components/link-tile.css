@@ -1,0 +1,9 @@
+:host { background: var(--panel); color: var(--text); border: 1px solid var(--line); padding: 28px; min-height: 220px; position: relative; display: flex; flex-direction: column; transition: transform .22s, border .22s; text-decoration: none !important; }
+:host:hover { transform: translateY(-4px); border-color: var(--muted); }
+h3 { margin: 22px 0 12px; font-weight: 800; text-transform: uppercase; letter-spacing: -.05em; }
+p { font-size: 14px; line-height: 1.6; margin-bottom: 26px; }
+.tile-index { font-size: 11px; font-weight: bold; letter-spacing: .12em; color: var(--accent); }
+.arrow { position: absolute; bottom: 14px; right: 20px; font-size: 24px; color: var(--accent); }
+@media (max-width: 560px) {
+  :host { min-height: 0; padding: 23px; }
+}

@@ -1,0 +1,5 @@
+:host { max-width: 720px; padding-bottom: 100px; }
+section { padding: 56px 0; border-top: 1px solid var(--line); scroll-margin-top: calc(var(--hdr) + 70px); }
+h2 { margin-bottom: 26px; }
+h3 { font: 500 17px var(--f); letter-spacing: 0; margin: 28px 0 8px; }
+p { color: var(--ink2); }

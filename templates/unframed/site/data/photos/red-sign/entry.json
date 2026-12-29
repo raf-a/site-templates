@@ -1,0 +1,9 @@
+{
+  "title": "Red sign",
+  "picture": "/assets/img/photos/red-sign.webp",
+  "alt": "A blank red sign on a long grey warehouse under a very large sky.",
+  "order": 42,
+  "color_top": "#a9dae0",
+  "color_middle": "#beecee",
+  "color_bottom": "#becac6"
+}

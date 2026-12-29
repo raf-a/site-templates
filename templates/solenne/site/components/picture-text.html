@@ -1,0 +1,10 @@
+<template sb:props="title:text, text:text?, image:media, alt:text, picture:select(left|right)=left, shape:select(landscape|square|almost-square)=landscape, space:select(normal|tight)=normal, anchor:text?" sb:scoped>
+  <section class="sec" sb:bind:id="{anchor}" sb:bind:data-space="{space}">
+    <div class="wrap row">
+      <div class="media" sb:if="picture == 'left'" sb:bind:data-shape="{shape}"><img sb:bind:src="{image}" sb:bind:alt="{alt}" loading="lazy" sizes="(max-width: 760px) 150vw, 75vw"></div>
+      <div class="stack-lg"><h2 class="d2" sb:text="{title}"></h2><p class="lead" sb:if="text" sb:text="{text}"></p><slot></slot></div>
+      <div class="media" sb:if="picture == 'right'" sb:bind:data-shape="{shape}"><img sb:bind:src="{image}" sb:bind:alt="{alt}" loading="lazy" sizes="(max-width: 760px) 150vw, 75vw"></div>
+    </div>
+    <slot name="below"></slot>
+  </section>
+</template>

@@ -1,0 +1,27 @@
+{
+  "kind": "collection",
+  "label": "Services",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Name",
+      "required": true
+    },
+    "summary": {
+      "type": "text",
+      "label": "Summary, on cards and under the title"
+    },
+    "involves": {
+      "type": "text",
+      "label": "What the appointment involves"
+    },
+    "search-text": {
+      "type": "text",
+      "label": "Search description, after the name and the place"
+    },
+    "position": {
+      "type": "number",
+      "label": "Position, and number on the card"
+    }
+  }
+}

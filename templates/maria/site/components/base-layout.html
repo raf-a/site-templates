@@ -1,17 +1,86 @@
 <!doctype html>
-<html sb:bind:lang="{page.lang}" sb:props="title:text, description:text?, image:media?">
+<html sb:bind:lang="{page.lang}" sb:props="title:text?, description:text?, image:media?, image-alt:text?, kind:select(website|article|profile)=website, noindex:boolean=false, closing:boolean=true, section:url?">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title sb:text="{title} · {site.title}"></title>
-    <meta name="description" sb:if="description" sb:bind:content="{description}">
-    <meta property="og:title" sb:bind:content="{title} · {site.title}">
+    <title sb:if="title" sb:text="{title} | {site.title}"></title>
+    <title sb:else sb:text="{site.seo_title}"></title>
+    <meta name="description" sb:bind:content="{description | default:''}" sb:if="description">
+    <meta name="description" sb:else sb:bind:content="{site.description}">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#fafaf7" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d0d0c" media="(prefers-color-scheme: dark)">
+    <meta name="robots" content="noindex, nofollow" sb:if="noindex">
+    <link rel="canonical" sb:bind:href="{page.url}">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:type" sb:bind:content="{kind}">
+    <meta property="og:site_name" sb:bind:content="{site.title}">
+    <meta property="og:title" sb:if="title" sb:bind:content="{title} | {site.title}">
+    <meta property="og:title" sb:else sb:bind:content="{site.seo_title}">
+    <meta property="og:description" sb:if="description" sb:bind:content="{description}">
+    <meta property="og:description" sb:else sb:bind:content="{site.description}">
     <meta property="og:image" sb:if="image" sb:bind:content="{image}">
+    <meta property="og:image" sb:else sb:bind:content="{site.share_picture}">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" sb:if="image-alt" sb:bind:content="{image-alt}">
+    <meta property="og:image:alt" sb:else sb:bind:content="{site.title}, {site.role_in_text}">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preload" href="/assets/fonts/hanken-grotesk/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/assets/css/main.css">
+    <script>
+      (() => {
+        const storageKey = 'maria-theme';
+        const root = document.documentElement;
+        const systemDark = window.matchMedia('(prefers-color-scheme: dark)');
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem(storageKey);
+        } catch {}
+
+        const apply = (isDark) => {
+          root.classList.toggle('dark', isDark);
+          document.querySelectorAll('[data-theme-toggle]').forEach((button) => {
+            button.setAttribute('aria-pressed', String(isDark));
+          });
+        };
+
+        apply(stored ? stored === 'dark' : systemDark.matches);
+
+        systemDark.addEventListener('change', (event) => {
+          if (!stored) apply(event.matches);
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+          apply(root.classList.contains('dark'));
+          document.querySelectorAll('[data-theme-toggle]').forEach((button) => {
+            button.addEventListener('click', () => {
+              const isDark = !root.classList.contains('dark');
+              stored = isDark ? 'dark' : 'light';
+              try {
+                localStorage.setItem(storageKey, stored);
+              } catch {}
+              apply(isDark);
+            });
+          });
+        });
+      })();
+    </script>
+    <noscript>
+      <style>
+        [data-needs-js] {
+          display: none !important;
+        }
+      </style>
+    </noscript>
   </head>
-  <body>
-    <site-header></site-header>
-    <main><slot></slot></main>
+  <body class="flex min-h-screen flex-col">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <site-header sb:bind:section="{section}"></site-header>
+    <main id="content" class="flex-1"><slot></slot></main>
+    <closing-panel sb:if="closing"></closing-panel>
     <site-footer></site-footer>
+    <cookie-consent sb:if="cookies.enabled"></cookie-consent>
   </body>
 </html>

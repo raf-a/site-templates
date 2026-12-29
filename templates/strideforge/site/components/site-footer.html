@@ -1,7 +1,15 @@
-<template>
-  <footer class="site-footer">
-    <div><a class="site-name" href="/" sb:text="{site.title}"></a><p sb:text="{site.address}"></p></div>
-    <p sb:text="{site.hours}"></p>
-    <p><a sb:bind:href="tel:{site.phone}" sb:text="{site.phone}"></a><br><a sb:bind:href="mailto:{site.email}" sb:text="{site.email}"></a></p>
+<template sb:scoped>
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <a class="footbrand" href="/" sb:text="{site.title}"></a>
+        <p sb:text="{site.address}"></p>
+        <opening-times></opening-times>
+        <p><a sb:bind:href="tel:{site.phone-number}" sb:text="{site.phone}"></a><br><a sb:bind:href="mailto:{site.email}" sb:text="{site.email}"></a></p>
+        <p class="small">Sample contact details — not a working clinic.</p>
+      </div>
+      <div class="column" sb:for="column in site.footer"><h3 sb:text="{column.title}"></h3><a sb:for="item in column.links" sb:bind:href="{item.url}" sb:text="{item.label}"></a></div>
+    </div>
+    <div class="footline"><span>Design concept for a fictional business</span><span>Illustrative content only · No actual medical service</span></div>
   </footer>
 </template>

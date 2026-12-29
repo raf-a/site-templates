@@ -1,0 +1,8 @@
+<template sb:props="title:text, date:date, text:text, url:url, image:media?" sb:scoped>
+  <li>
+    <figure sb:if="image"><a sb:bind:href="{url}"><img sb:bind:src="{image}" sb:bind:alt="{title}" sizes="(min-width: 782px) min(60vw, 660px), 100vw"></a></figure>
+    <h2 class="wp-block-post-title"><a sb:bind:href="{url}" sb:text="{title}"></a></h2>
+    <div class="date"><time sb:bind:datetime="{date | date:'iso'}" sb:text="{date | date:'long'}"></time></div>
+    <p class="excerpt"><span sb:text="{text}"></span> <a class="more" sb:bind:href="{url}">Read more »</a></p>
+  </li>
+</template>

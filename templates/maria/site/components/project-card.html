@@ -1,0 +1,18 @@
+<template sb:props="title:text, client:text, year:number, link:url, cover:media, cover-alt:text, tint:text?, services:list?, index:number?, heading:select(h2|h3)=h3">
+  <article class="project-card reveal relative" sb:bind:style="--tint: {tint | default:'#e9e9e3'}">
+    <div class="tint-panel relative aspect-5/4 overflow-hidden rounded-card">
+      <img sb:if="index < 2" sb:bind:src="{cover}" sb:bind:alt="{cover-alt}" sizes="(min-width: 80rem) 44rem, (min-width: 48rem) 55vw, 110vw" loading="eager" class="project-shot shot object-cover absolute top-[12%] left-[8%] w-[115%] max-w-none">
+      <img sb:else sb:bind:src="{cover}" sb:bind:alt="{cover-alt}" sizes="(min-width: 80rem) 44rem, (min-width: 48rem) 55vw, 110vw" loading="lazy" class="project-shot shot object-cover absolute top-[12%] left-[8%] w-[115%] max-w-none">
+      <span class="project-badge absolute top-5 right-5 grid size-11 place-items-center rounded-full bg-inverse text-on-inverse" aria-hidden="true"><svg-icon name="arrow-up-right" look="size-5"></svg-icon></span>
+    </div>
+    <div class="mt-5 flex items-center justify-between gap-4 text-sm text-muted">
+      <span class="font-medium text-ink" sb:html="{client}"></span>
+      <span sb:text="{year}"></span>
+    </div>
+    <h2 sb:if="heading == 'h2'" class="mt-2 text-title"><a sb:bind:href="{link}" class="after:absolute after:inset-0 focus-visible:outline-none" sb:html="{title}"></a></h2>
+    <h3 sb:else class="mt-2 text-title"><a sb:bind:href="{link}" class="after:absolute after:inset-0 focus-visible:outline-none" sb:html="{title}"></a></h3>
+    <ul sb:if="services" class="mt-4 flex flex-wrap gap-1.5" aria-label="Services">
+      <li sb:for="service in services" sb:if="$index < 3" class="chip" sb:text="{service}"></li>
+    </ul>
+  </article>
+</template>

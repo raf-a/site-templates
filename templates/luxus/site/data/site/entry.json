@@ -1,13 +1,28 @@
 {
-  "title": "Luxus",
+  "title": "Luxus Nail Bar",
+  "tagline": "Your friendly local nail salon in North Sydney.",
+  "booking_button": "Book now — (123) 456 – 789",
+  "address_title": "Location",
+  "address": {
+    "html": "123 Albert Street,\u2028<br>2060 North Sydney, NSW"
+  },
+  "hours_title": "Open Hours",
+  "hours": {
+    "html": "Monday – Saturday<br>\u20289:30am – 16:00pm"
+  },
+  "phone": "(123) 456-7890",
+  "email": "hi@example.com",
+  "about_title": "About Us",
+  "about": "Welcome to Luxus Nail Bar, your friendly local nail salon in North Sydney. Our skilled team of nail artists is committed to providing quality nail services tailored to your preferences. From manicures to nail art, we offer a range of treatments to suit your needs. Visit us for professional care and personalized attention.",
+  "style": "default",
   "menu": [
     {
-      "label": "Services",
-      "url": "/"
+      "label": "About Us",
+      "url": "/about-us/"
     },
     {
-      "label": "About",
-      "url": "/about/"
+      "label": "News",
+      "url": "/category/news/"
     },
     {
       "label": "Contact",
@@ -16,20 +31,20 @@
   ],
   "social": [
     {
-      "label": "Instagram",
-      "url": "https://www.instagram.com/"
+      "service": "whatsapp",
+      "label": "WhatsApp",
+      "url": "#"
     },
     {
-      "label": "WhatsApp",
-      "url": "https://wa.me/15550100"
+      "service": "instagram",
+      "label": "Instagram",
+      "url": "#"
+    },
+    {
+      "service": "facebook",
+      "label": "Facebook",
+      "url": "#"
     }
   ],
-  "phone": "555 0100",
-  "email": "hi@example.com",
-  "address": {
-    "html": "123 Albert Street<br>North Quarter"
-  },
-  "hours": {
-    "html": "Monday to Saturday<br>9.30 am to 6 pm"
-  }
+  "footer_note": "© Luxus Nail Bar"
 }

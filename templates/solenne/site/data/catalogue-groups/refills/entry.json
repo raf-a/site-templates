@@ -1,0 +1,9 @@
+{
+  "title": "Refills",
+  "description": "Keep the vessel, replace what is inside. Larger sizes for hotels, shops and offices.",
+  "look": "table",
+  "picture": "/assets/img/refill.jpg",
+  "alt": "Photo: a wax refill being lowered into an empty 220 g glass vessel",
+  "note": "120 / 220 / 400 g",
+  "position": 5
+}

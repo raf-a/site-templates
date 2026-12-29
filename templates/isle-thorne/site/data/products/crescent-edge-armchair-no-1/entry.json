@@ -1,0 +1,24 @@
+{
+  "title": "Crescent Edge Armchair No. 1",
+  "collection": "crescent-edge-armchairs",
+  "order": 1,
+  "year": 2024,
+  "price": 19600,
+  "materials": "Oak Wood, Leather, Steel",
+  "width": 76,
+  "depth": 74,
+  "height": 78,
+  "picture": "/assets/img/products/crescent-edge-armchair-no-1.webp",
+  "picture_alt": "Armchair with a curved oak back, cream leather cushions and a chrome frame",
+  "more_pictures": [
+    {
+      "picture": "/assets/img/products/crescent-edge-armchair-no-1-view.webp",
+      "alt": "The same armchair in profile, showing the curve of the oak back"
+    },
+    {
+      "picture": "/assets/img/products/crescent-edge-armchair-no-1-detail.webp",
+      "alt": "Close-up of the curved oak back and the cream leather cushion"
+    }
+  ],
+  "summary": "A single crescent of bent oak wraps the back and arms of the Crescent Edge Armchair No"
+}

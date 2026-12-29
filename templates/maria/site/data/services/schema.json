@@ -1,0 +1,43 @@
+{
+  "kind": "collection",
+  "label": "Services",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "icon": {
+      "type": "select",
+      "label": "Icon",
+      "options": [
+        "arrow-left",
+        "arrow-right",
+        "arrow-up-right",
+        "arrow-up",
+        "cookie",
+        "download",
+        "layers",
+        "lightbulb",
+        "map-pin",
+        "menu",
+        "moon",
+        "pen-tool",
+        "quote",
+        "sun",
+        "workflow",
+        "x"
+      ],
+      "required": true
+    },
+    "text": {
+      "type": "text",
+      "label": "Text"
+    },
+    "order": {
+      "type": "number",
+      "label": "Order, lowest first",
+      "required": true
+    }
+  }
+}

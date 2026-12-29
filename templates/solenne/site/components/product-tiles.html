@@ -1,0 +1,5 @@
+<template sb:props="anchor:text?" sb:scoped>
+  <section class="tiles" sb:bind:id="{anchor}">
+    <a class="tile" sb:for="line in product-lines(sort:position)" sb:bind:href="{line.link}"><img sb:bind:src="{line.picture}" sb:bind:alt="{line.alt | default: ''}" sizes="(max-width: 760px) 128vw, 69vw"><div class="lbl"><b sb:text="{line.title}"></b></div></a>
+  </section>
+</template>

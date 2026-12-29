@@ -1,0 +1,7 @@
+<template sb:props="role:text, company:text, period:text, text:text?">
+  <li class="grid gap-2 sm:grid-cols-[minmax(0,1fr)_auto] sm:gap-x-8">
+    <h3 class="text-title"><span sb:html="{role}"></span><span class="text-muted">, <span sb:html="{company}"></span></span></h3>
+    <p class="text-sm text-muted sm:row-start-1 sm:col-start-2 sm:pt-1.5" sb:html="{period}"></p>
+    <p class="max-w-2xl text-body" sb:html="{text}"></p>
+  </li>
+</template>

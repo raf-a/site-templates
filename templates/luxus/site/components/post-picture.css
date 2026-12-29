@@ -1,0 +1,2 @@
+:host { --post-picture-line: var(--wp--preset--color--theme-4); /* @label Line around the arch */ margin: 0; padding-top: var(--wp--preset--spacing--30); position: relative; }
+img { aspect-ratio: 3/2; border: solid var(--post-picture-line); border-top-left-radius: 1000px; border-top-right-radius: 1000px; border-width: 0 1px; box-sizing: border-box; height: auto; max-width: 100%; object-fit: cover; vertical-align: bottom; width: 100%; }

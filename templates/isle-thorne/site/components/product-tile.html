@@ -1,0 +1,4 @@
+<template sb:props="link:url, picture:media, name:text, sizes:text=50vw, transition:text?">
+  <!-- The name is there for screen readers (and as the link's name), not on screen. -->
+  <a sb:bind:href="{link}" sb:bind:data-transition="{transition}" class="relative block aspect-square overflow-hidden rounded-sm bg-white"><img sb:bind:src="{picture}" alt="" sb:bind:sizes="{sizes}" loading="lazy" decoding="async" class="size-full object-cover"><span class="sr-only" sb:text="{name}"></span></a>
+</template>

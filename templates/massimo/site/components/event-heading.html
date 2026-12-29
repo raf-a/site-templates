@@ -1,0 +1,25 @@
+<template sb:props="title:text, date:date, author:text?, category:text?, category-url:url?, tag:text?, tag-url:url?" sb:scoped>
+  <div class="event-heading wp-block-group has-global-padding is-layout-constrained">
+    <div class="wp-block-columns is-layout-flex">
+      <div class="wp-block-column is-third"></div>
+      <div class="wp-block-column is-nothing"></div>
+      <div class="wp-block-column is-two-thirds">
+        <div class="facts wp-block-columns is-not-stacked-on-mobile is-layout-flex">
+          <div class="wp-block-column">
+            <div class="wp-block-group is-layout-flex is-stacked">
+              <div class="date"><time sb:bind:datetime="{date | date:'iso'}" sb:text="{date | date:'long'}"></time></div>
+              <div class="author wp-block-group is-layout-flex" sb:if="author"><p>By</p><p class="name" sb:text="{author}"></p></div>
+            </div>
+          </div>
+          <div class="wp-block-column">
+            <div class="wp-block-group is-layout-flex is-stacked">
+              <div class="term no-underline" sb:if="category"><a rel="tag" sb:bind:href="{category-url}" sb:text="{category}"></a></div>
+              <div class="term" sb:if="tag"><a rel="tag" sb:bind:href="{tag-url}" sb:text="{tag}"></a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <h1 class="wp-block-post-title" sb:text="{title}"></h1>
+  </div>
+</template>

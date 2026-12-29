@@ -1,8 +1,11 @@
-<template>
-  <footer class="site-footer">
-    <nav aria-label="Main">
-      <a sb:for="item in site.menu" sb:bind:href="{item.url}" sb:text="{item.label}"></a>
-    </nav>
-    <a class="rsvp" sb:bind:href="mailto:{site.email}?subject=RSVP">RSVP</a>
+<template sb:scoped>
+  <footer class="wp-block-group has-global-padding is-layout-constrained">
+    <ul class="menu">
+      <menu-row sb:for="p in posts(sort:-date, limit:5)" sb:bind:title="{p.title}" sb:bind:url="{p.url}"></menu-row>
+    </ul>
+    <div class="reply">
+      <h1 class="no-underline"><a sb:bind:href="{site.rsvp_url}" sb:text="{site.rsvp}"></a></h1>
+      <p class="no-underline has-small-font-size" sb:if="site.footer_note" sb:html="{site.footer_note}"></p>
+    </div>
   </footer>
 </template>

@@ -1,0 +1,24 @@
+{
+  "title": "Lunar Glow Lamp No. 4",
+  "collection": "lunar-glow-lamps",
+  "order": 4,
+  "year": 2024,
+  "price": 7600,
+  "materials": "Ceramics, Brass, Linen",
+  "width": 30,
+  "depth": 30,
+  "height": 52,
+  "picture": "/assets/img/products/lunar-glow-lamp-no-4.webp",
+  "picture_alt": "Table lamp with a glossy green ceramic globe, a brass foot and a white linen shade",
+  "more_pictures": [
+    {
+      "picture": "/assets/img/products/lunar-glow-lamp-no-4-view.webp",
+      "alt": "The same lamp switched on, the linen shade glowing warmly"
+    },
+    {
+      "picture": "/assets/img/products/lunar-glow-lamp-no-4-detail.webp",
+      "alt": "Close-up of the glossy green ceramic and the brass base"
+    }
+  ],
+  "summary": "Glazed in a deep, luminous green, the rounded ceramic body of the Lunar Glow Lamp No"
+}

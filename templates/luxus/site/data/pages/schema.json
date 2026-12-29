@@ -1,0 +1,32 @@
+{
+  "kind": "collection",
+  "label": "Pages",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "date": {
+      "type": "date",
+      "label": "Date",
+      "required": true
+    },
+    "start": {
+      "type": "select",
+      "label": "Begins with facts of Content > Site",
+      "options": [
+        "about",
+        "contact"
+      ]
+    },
+    "excerpt": {
+      "type": "text",
+      "label": "Text in the search"
+    },
+    "body": {
+      "type": "html",
+      "label": "Text"
+    }
+  }
+}

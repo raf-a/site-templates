@@ -1,6 +1,0 @@
-:host { --picture-shape: 7 / 5; /* @label Picture shape @options Wide=7 / 5 | Square=1 / 1 */ }
-main > :host { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; gap: 2rem clamp(2rem, 6vw, 5rem); }
-:host[data-layout="picture-right"] img { order: 1; }
-img { width: 100%; aspect-ratio: var(--picture-shape); object-fit: cover; }
-p { margin-top: 1.5rem; font-size: 1.15rem; }
-@media (max-width: 45rem) { main > :host { grid-template-columns: minmax(0, 1fr); } :host[data-layout="picture-right"] img { order: 0; } }

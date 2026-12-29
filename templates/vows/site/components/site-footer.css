@@ -1,0 +1,4 @@
+:host { margin-bottom: var(--wp--preset--spacing--80); margin-top: var(--wp--preset--spacing--80); }
+.menu { box-sizing: border-box; list-style: none; padding: 0; }
+.reply { align-items: flex-end; box-sizing: border-box; display: flex; gap: var(--wp--preset--spacing--50); justify-content: space-between; margin-block-start: var(--wp--preset--spacing--70); }
+h1, p { margin: 0; }

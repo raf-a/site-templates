@@ -1,0 +1,9 @@
+<template sb:scoped>
+  <section class="sec" data-space="flush"><div class="wrap">
+    <div class="filters">
+      <filter-chips target="#wall"><button class="on" data-f="all">All</button><button sb:for="space in gallery-spaces(sort:position)" sb:bind:data-f="{space.slug}" sb:text="{space.title}"></button></filter-chips>
+      <filter-chips target="#wall" key="products"><button class="on" data-f="all">All collections</button><button data-f="candles">Candles</button><button data-f="diffusers">Diffusers</button></filter-chips>
+    </div>
+    <div class="wall" id="wall"><gallery-figure sb:for="picture in gallery(sort:position)" sb:bind:picture="{picture}"></gallery-figure></div>
+  </div></section>
+</template>

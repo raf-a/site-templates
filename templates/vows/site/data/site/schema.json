@@ -4,51 +4,51 @@
   "fields": {
     "title": {
       "type": "text",
-      "label": "Site title"
+      "label": "Names of the couple"
     },
-    "menu": {
-      "type": "list",
-      "label": "Menu",
-      "fields": {
-        "label": {
-          "type": "text",
-          "label": "Label"
-        },
-        "url": {
-          "type": "url",
-          "label": "Link"
-        }
-      }
-    },
-    "social": {
-      "type": "list",
-      "label": "Social links",
-      "fields": {
-        "label": {
-          "type": "text",
-          "label": "Label"
-        },
-        "url": {
-          "type": "url",
-          "label": "Link"
-        }
-      }
-    },
-    "date": {
+    "tagline": {
       "type": "text",
-      "label": "Date"
+      "label": "Tagline, in the browser tab"
     },
-    "place": {
+    "save_the_date": {
       "type": "text",
-      "label": "Place"
+      "label": "Words beside the date"
     },
-    "party": {
+    "details": {
       "type": "text",
-      "label": "After the ceremony"
+      "label": "Date and place"
     },
-    "email": {
+    "photo": {
+      "type": "media",
+      "label": "Picture"
+    },
+    "photo_alt": {
       "type": "text",
-      "label": "Email"
+      "label": "Picture in words"
+    },
+    "rsvp": {
+      "type": "text",
+      "label": "Large link at the bottom"
+    },
+    "rsvp_url": {
+      "type": "url",
+      "label": "Address of the large link"
+    },
+    "footer_note": {
+      "type": "text",
+      "label": "Line beside the large link"
+    },
+    "style": {
+      "type": "select",
+      "label": "Style: colors and fonts",
+      "options": [
+        "default",
+        "empress",
+        "lavastone",
+        "mallard",
+        "marine",
+        "pyramid"
+      ]
     }
   }
 }

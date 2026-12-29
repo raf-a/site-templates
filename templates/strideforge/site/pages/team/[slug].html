@@ -1,0 +1,21 @@
+<base-layout sb:page-for="person in practitioners()" sb:bind:title="{person.title}" sb:bind:description="{person.title} at {site.title}, {site.city}. {person.role} — fictional practitioner profile.">
+  <page-intro section="Practitioner profile" sb:bind:title="{person.title}" sb:bind:lead="{person.role} — fictional practitioner profile."></page-intro>
+  <page-columns>
+    <content-section title="Clinical interests">
+      <p sb:html="{person.interests}"></p>
+      <p sb:text="The proposed role at {site.title} is centred on clear communication, shared decisions and a plan that respects the individual’s circumstances."></p>
+    </content-section>
+    <content-section title="Sample professional details">
+      <p sb:text="{person.role}. HCPC registration: {person.registration}"></p>
+      <p>This profile is invented for design demonstration. It does not represent a real clinician, qualifications or availability.</p>
+    </content-section>
+    <content-section title="Appointments">
+      <p>Patients would be able to discuss their preferences and request an appropriate practitioner before attending.</p>
+      <action-button label="Book an appointment" link="/booking/"></action-button>
+    </content-section>
+    <related-pages title="Explore related information">
+      <link-tile number="1" title="All practitioners" text="View the sample team." link="/team/"></link-tile>
+      <link-tile number="2" title="Services" text="Explore appointment options." link="/services/"></link-tile>
+    </related-pages>
+  </page-columns>
+</base-layout>

@@ -6,6 +6,26 @@
       "type": "text",
       "label": "Site title"
     },
+    "tagline": {
+      "type": "text",
+      "label": "Tagline"
+    },
+    "seo_title": {
+      "type": "text",
+      "label": "Title of the home page in search results"
+    },
+    "description": {
+      "type": "text",
+      "label": "Description in search results"
+    },
+    "email": {
+      "type": "text",
+      "label": "Email"
+    },
+    "location": {
+      "type": "text",
+      "label": "Location"
+    },
     "menu": {
       "type": "list",
       "label": "Menu",
@@ -34,9 +54,22 @@
         }
       }
     },
-    "email": {
+    "color_mode": {
+      "type": "select",
+      "label": "Colors on a first visit",
+      "options": [
+        "light",
+        "dark",
+        "system"
+      ]
+    },
+    "copyright": {
       "type": "text",
-      "label": "Email"
+      "label": "Year of the copyright"
+    },
+    "share_picture": {
+      "type": "media",
+      "label": "Picture for social networks, 1200 × 630"
     }
   }
 }

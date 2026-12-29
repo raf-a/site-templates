@@ -1,4 +1,17 @@
-<base-layout title="About" description="Who makes the furniture." image="/assets/img/workshop.webp">
-  <room-photo level="h1" title="Eleven people and a very old press" picture="/assets/img/workshop.webp" alt="Tools and leather on a workbench"></room-photo>
-  <section class="about"><h2>The workshop</h2><div class="prose"><p>We make what we would like to keep. Every piece can be taken apart with one key, and every part can be ordered again.</p><p>Bring yours back when the leather is tired. We know it by its number.</p></div></section>
+<base-layout title="About" description="Since 1991, an exquisite legacy in bespoke furniture: our story, our collaborations and our press." ground="brand-deep" header="white" footer="black" section="/about/">
+  <h1 class="sr-only">About</h1>
+  <div class="m-1 flex flex-col gap-1 text-white">
+    <section class="card grid-site bg-brand pt-12 pb-4" aria-label="Our story">
+      <div class="col-span-2 flex flex-col text-copy font-normal lg:col-span-4 lg:col-start-4">
+        <p>Since 1991, Isle Thorne Collective has crafted an exquisite legacy in bespoke furniture, merging timeless artistry with modern sensibility. Known for its meticulous attention to detail and commitment to quality, each piece from the Collective embodies a harmonious blend of refined materials and understated elegance.</p>
+        <p>Drawing inspiration from the serene landscapes and natural textures that defined its early roots, Isle Thorne Collective remains dedicated to the art of creating furniture that transcends trends, offering sophisticated and enduring designs that invite warmth and sophistication into any space.</p>
+      </div>
+    </section>
+    <red-list anchor="collaborations" title="Collaborations">
+      <li sb:for="project in collaborations(sort: order)" sb:text="{project.studio} “{project.work}”, {project.year}"></li>
+    </red-list>
+    <red-list anchor="press" title="Press" size="tall">
+      <li sb:for="mention in press(sort: order)" sb:text="{mention.publication} {mention.issue}"></li>
+    </red-list>
+  </div>
 </base-layout>

@@ -1,0 +1,30 @@
+/* The menu of WordPress: a button on every screen, and the pages over the whole window. */
+:host {
+  --site-menu-background: #ffffff; /* @label Background */
+  --site-menu-text: #000000; /* @label Text */
+  display: contents;
+}
+nav { position: relative; font-weight: 600; gap: var(--wp--preset--spacing--40); }
+button { background: transparent; border: none; color: currentColor; cursor: pointer; margin: 0; padding: 0; font-family: inherit; font-size: inherit; font-weight: inherit; vertical-align: middle; }
+button svg { fill: currentColor; display: block; height: 24px; pointer-events: none; width: 24px; }
+.open { display: flex; }
+.wp-block-navigation__responsive-container { bottom: 0; display: none; left: 0; position: fixed; right: 0; top: 0; }
+.wp-block-navigation__responsive-container.is-menu-open {
+  display: flex; flex-direction: column; overflow: auto; z-index: 100000;
+  background-color: var(--site-menu-background); color: var(--site-menu-text);
+}
+@media not (prefers-reduced-motion) {
+  .wp-block-navigation__responsive-container.is-menu-open { animation: overlay-menu__fade-in-animation .1s ease-out; animation-fill-mode: forwards; }
+}
+@keyframes overlay-menu__fade-in-animation {
+  0% { opacity: 0; transform: translateY(.5em); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.frame { box-sizing: border-box; margin-left: auto; margin-right: auto; max-width: var(--wp--style--global--wide-size); width: 100%; }
+.frame:focus { outline: none; }
+.dialog { box-sizing: border-box; position: relative; }
+.close { position: absolute; right: 0; top: 0; z-index: 2; }
+.items { box-sizing: border-box; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: var(--wp--preset--spacing--40); list-style: none; margin: 0; padding: calc(2rem + 24px) 0 0; }
+li { align-items: flex-start; display: flex; flex-direction: column; position: relative; }
+li a { color: inherit; display: block; text-decoration: none; z-index: 1; }
+li a:hover { text-decoration: underline; }

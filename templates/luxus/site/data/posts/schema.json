@@ -1,0 +1,37 @@
+{
+  "kind": "collection",
+  "label": "Posts",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "date": {
+      "type": "date",
+      "label": "Date",
+      "required": true
+    },
+    "category": {
+      "type": "reference",
+      "label": "Category",
+      "to": "categories"
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture"
+    },
+    "picture_alt": {
+      "type": "text",
+      "label": "What the picture shows"
+    },
+    "excerpt": {
+      "type": "text",
+      "label": "Text in lists"
+    },
+    "body": {
+      "type": "html",
+      "label": "Text"
+    }
+  }
+}

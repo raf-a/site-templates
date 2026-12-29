@@ -1,0 +1,22 @@
+{
+  "enabled": true,
+  "title": "Cookies, briefly",
+  "text": "This site remembers your theme and this choice. Analytics and marketing stay off unless you allow them.",
+  "policy_label": "Cookie policy",
+  "policy_url": "/cookies/",
+  "accept": "Accept all",
+  "reject": "Reject",
+  "preferences": "Preferences",
+  "dialog_title": "Cookie preferences",
+  "dialog_text": "Choices are saved in this browser only.",
+  "essential_title": "Essential",
+  "essential_label": "Always on",
+  "essential_text": "Remembers your color theme and these preferences.",
+  "analytics_title": "Analytics",
+  "analytics_text": "Lets optional analytics tools load so the site owner can see which pages are visited.",
+  "marketing_title": "Marketing",
+  "marketing_text": "Lets optional advertising or conversion scripts load.",
+  "reject_all": "Reject all",
+  "save": "Save choices",
+  "accept_all": "Accept all"
+}

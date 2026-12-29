@@ -1,0 +1,5 @@
+:host.condition-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 16px; }
+:host.condition-list > a { border-bottom: 1px solid var(--line); padding: 18px 0; font-weight: bold; }
+@media (max-width: 560px) {
+  :host.condition-list { grid-template-columns: 1fr; }
+}

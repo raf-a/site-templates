@@ -1,0 +1,7 @@
+<template sb:props="title:text, text:text?, look:select(details|promises|habits|steps)=details, anchor:text?" sb:scoped>
+  <section class="sec" sb:bind:id="{anchor}">
+    <section-head sb:bind:title="{title}" sb:bind:text="{text}"></section-head>
+    <div class="wrap cards" sb:bind:data-look="{look}"><slot></slot></div>
+    <slot name="below"></slot>
+  </section>
+</template>

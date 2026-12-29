@@ -1,3 +1,12 @@
-:host { --dome-color: var(--color-accent); /* @label Dome color */ --dome-text: var(--color-accent-text); /* @label Text color */ position: relative; overflow: hidden; color: var(--dome-color); }
-.rays { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.6; }
-h1 { position: relative; display: grid; align-content: end; aspect-ratio: 2; padding: 0 12% 9%; border-radius: 1000px 1000px 0 0; background: var(--dome-color); color: var(--dome-text); font-size: clamp(2.5rem, 11vw, 5.75rem); line-height: 1; text-align: center; text-transform: uppercase; }
+:host {
+  --salon-dome-color: var(--wp--preset--color--theme-4); /* @label Dome */
+  --salon-dome-text: var(--wp--preset--color--theme-1); /* @label Name */
+  --salon-dome-rays: var(--wp--preset--color--theme-4); /* @label Rays */
+  --salon-dome-height: 22rem; /* @label Height @range 12 40 1 */
+  position: relative; z-index: 0;
+}
+/* The decorative lines behind the dome. */
+:host::before { background-color: var(--salon-dome-rays); content: ""; height: 100%; left: 0; mask: url("/assets/img/rays.svg") no-repeat center / cover; position: absolute; right: 0; top: 0; z-index: -1; }
+.dome { align-items: center; background-color: var(--salon-dome-color); border-top-left-radius: 1000px; border-top-right-radius: 1000px; color: var(--salon-dome-text); display: flex; flex-flow: column wrap; gap: var(--wp--preset--spacing--20); justify-content: flex-end; min-height: var(--salon-dome-height); padding: 0 var(--wp--preset--spacing--50) var(--wp--preset--spacing--40); }
+.dome h1 { margin: 0; }
+@media screen and (max-width: 640px) { .dome { min-height: 12rem; } }

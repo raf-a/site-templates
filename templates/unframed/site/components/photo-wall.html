@@ -1,3 +1,5 @@
-<template sb:scoped>
-  <div class="photo-wall"><slot></slot></div>
+<template>
+  <section class="wrap wall-section" aria-label="Photographs">
+    <div class="wall" sb:bind:style="--cols-phone: {wall.phone_start}; --cols-tablet: {wall.tablet_start}; --cols-laptop: {wall.laptop_start}; --cols-wide: {wall.wide_start}" data-wall><slot></slot></div>
+  </section>
 </template>

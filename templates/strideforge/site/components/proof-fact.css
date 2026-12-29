@@ -1,3 +1,10 @@
-:host { --value-size: 2.5rem; /* @label Number size @range 1.5 4 0.25 */ }
-:host { display: flex; align-items: center; gap: 1rem; font-weight: 600; }
-.value { font-size: var(--value-size); font-weight: 800; letter-spacing: -0.05em; line-height: 1.1; }
+:host { display: flex; align-items: center; gap: 15px; justify-content: center; }
+strong { font-family: var(--head); font-size: clamp(24px, 3vw, 40px); letter-spacing: -.06em; white-space: nowrap; }
+span { font-size: 12px; max-width: 19ch; }
+@media (max-width: 900px) {
+  :host { flex-direction: column; gap: 1px; align-items: start; }
+}
+@media (max-width: 560px) {
+  strong { font-size: 24px; }
+  span { font-size: 10px; }
+}

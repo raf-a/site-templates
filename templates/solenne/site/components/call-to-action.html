@@ -1,0 +1,8 @@
+<template sb:props="title:text, text:text?, size:select(large|medium)=medium, space:select(none|tight|wide|below|section)=none" sb:scoped>
+  <section sb:bind:data-space="{space}"><div class="wrap"><div class="cta">
+    <div class="stack" sb:if="text"><h2 class="d3" sb:text="{title}"></h2><p class="muted" sb:text="{text}"></p></div>
+    <h2 sb:if="not text and size == 'large'" class="d2" sb:text="{title}"></h2>
+    <h2 sb:if="not text and size == 'medium'" class="d3" sb:text="{title}"></h2>
+    <slot></slot>
+  </div></div></section>
+</template>

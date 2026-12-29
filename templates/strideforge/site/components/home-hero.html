@@ -1,0 +1,6 @@
+<template sb:props="eyebrow:text, heading:text, text:text, note:text?, image:media, image-text:text, caption-left:text?, caption-right:text?" sb:scoped>
+  <section class="hero">
+    <div class="hero-copy"><span class="eyebrow" sb:text="{eyebrow}"></span><h1 sb:text="{heading}"></h1><p sb:text="{text}"></p><div class="hero-actions"><slot></slot></div><span class="hero-note" sb:if="note" sb:text="{note}"></span></div>
+    <div class="hero-art"><img sb:bind:src="{image}" sb:bind:alt="{image-text | default: ''}" fetchpriority="high"><div class="art-label"><span sb:text="{caption-left}"></span><span sb:text="{caption-right}"></span></div></div>
+  </section>
+</template>

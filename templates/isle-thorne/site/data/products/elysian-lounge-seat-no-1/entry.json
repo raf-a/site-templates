@@ -1,0 +1,24 @@
+{
+  "title": "Elysian Lounge Seat No. 1",
+  "collection": "elysian-lounge-seats",
+  "order": 1,
+  "year": 2024,
+  "price": 21500,
+  "materials": "Steel, Leather, Oak Wood",
+  "width": 78,
+  "depth": 86,
+  "height": 104,
+  "picture": "/assets/img/products/elysian-lounge-seat-no-1.webp",
+  "picture_alt": "Lounge chair with a moulded oak shell, cream leather cushions and black leather arms on a chrome sled base",
+  "more_pictures": [
+    {
+      "picture": "/assets/img/products/elysian-lounge-seat-no-1-view.webp",
+      "alt": "The same lounge chair in profile, showing the curve of the oak shell"
+    },
+    {
+      "picture": "/assets/img/products/elysian-lounge-seat-no-1-detail.webp",
+      "alt": "Close-up of the cream leather seat, the black leather arm and the moulded oak shell"
+    }
+  ],
+  "summary": "Cradled in a sweeping shell of moulded oak, the Elysian Lounge Seat No"
+}

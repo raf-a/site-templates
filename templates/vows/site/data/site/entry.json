@@ -1,26 +1,16 @@
 {
-  "title": "Vows",
-  "menu": [
-    {
-      "label": "The invitation",
-      "url": "/"
-    },
-    {
-      "label": "The day",
-      "url": "/day/"
-    },
-    {
-      "label": "Getting there",
-      "url": "/travel/"
-    },
-    {
-      "label": "Gifts",
-      "url": "/gifts/"
-    }
-  ],
-  "social": [],
-  "date": "June 12, 16:00",
-  "place": "The lime tree farm, Oakfield",
-  "party": "Dinner and dancing afterwards",
-  "email": "alba.and.jonas@example.com"
+  "title": "Emily Johnson & Michael Brown",
+  "tagline": "Save the Date",
+  "save_the_date": {
+    "html": "Save<br>the<br>Date"
+  },
+  "details": {
+    "html": "September 15, 2024 — 4:00 PM<br>Whispering Pines Resort, Lake Tahoe, CA<br>Reception to follow ceremony"
+  },
+  "photo": "/assets/img/veil.jpg",
+  "photo_alt": "",
+  "rsvp": "RSVP",
+  "rsvp_url": "#",
+  "footer_note": "",
+  "style": "default"
 }

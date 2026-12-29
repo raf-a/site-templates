@@ -1,3 +1,9 @@
-<base-layout title="Photographs" description="Buildings, one at a time." image="/assets/img/red-point.webp">
-  <section class="wall-section"><h1 class="unseen">Photographs</h1><photo-wall><photo-link sb:for="p in photos(order: 'red-point nyhavn yellow-balconies curved-stairs round-tower four-silos brick-peaks terraces spiral pink-corner folded-balconies green-townhouse dark-waves cocoon glass-peaks philharmonie pink-boxes lighthouse stacked-timber yellow-tower')" sb:bind:title="{p.title}" sb:bind:picture="{p.picture}" sb:bind:alt="{p.alt}" sb:bind:link="{p.url}"></photo-link></photo-wall></section>
+<base-layout>
+  <size-control slot="header"></size-control>
+  <h1 class="sr-only" sb:text="{site.title} — {site.tagline}"></h1>
+  <photo-wall>
+    <photo-tile sb:for="photo in photos(sort: order)" sb:bind:name="{photo.slug}" sb:bind:position="{$index}" sb:bind:picture="{photo.picture}" sb:bind:alt="{photo.alt}" sb:bind:title="{photo.title}" sb:bind:color-top="{photo.color_top}" sb:bind:color-middle="{photo.color_middle}" sb:bind:color-bottom="{photo.color_bottom}"></photo-tile>
+    <p sb:empty class="wall-empty">No photographs yet.</p>
+  </photo-wall>
+  <photo-viewer slot="after"></photo-viewer>
 </base-layout>

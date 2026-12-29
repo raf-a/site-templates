@@ -1,0 +1,24 @@
+{
+  "title": "Elysian Lounge Seat No. 2",
+  "collection": "elysian-lounge-seats",
+  "order": 2,
+  "year": 2024,
+  "price": 18900,
+  "materials": "Steel, Leather",
+  "width": 82,
+  "depth": 84,
+  "height": 76,
+  "picture": "/assets/img/products/elysian-lounge-seat-no-2.webp",
+  "picture_alt": "Black leather armchair on a looping frame of polished chrome tube",
+  "more_pictures": [
+    {
+      "picture": "/assets/img/products/elysian-lounge-seat-no-2-view.webp",
+      "alt": "The same armchair in profile, showing the looping chrome tube frame"
+    },
+    {
+      "picture": "/assets/img/products/elysian-lounge-seat-no-2-detail.webp",
+      "alt": "Close-up of the black leather sling seat and the polished chrome tube of the armrest"
+    }
+  ],
+  "summary": "Defined by a single, continuous loop of polished steel, the Elysian Lounge Seat No"
+}

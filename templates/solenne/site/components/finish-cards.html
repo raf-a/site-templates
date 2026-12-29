@@ -1,0 +1,6 @@
+<template sb:props="title:text, text:text?, look:select(four|three)=four, anchor:text?" sb:scoped>
+  <section class="sec" sb:bind:id="{anchor}">
+    <section-head sb:bind:title="{title}" sb:bind:text="{text}"></section-head>
+    <div class="wrap finishes" sb:bind:data-look="{look}"><slot></slot></div>
+  </section>
+</template>

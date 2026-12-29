@@ -1,0 +1,5 @@
+<base-layout sb:page-for="p in posts()" sb:bind:title="{p.title}">
+  <page-section sb:bind:title="{p.title}">
+    <div class="wp-block-post-content is-layout-constrained" sb:html="{p.body}"></div>
+  </page-section>
+</base-layout>

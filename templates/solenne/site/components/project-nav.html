@@ -1,0 +1,9 @@
+<template sb:props="project:object" sb:scoped>
+  <nav class="pd-nav wrap">
+    <a sb:for="previous in projects(sort:-position, where: previous.position < project.position, limit:1)" sb:bind:href="{previous.url}"><span>← Previous</span><b sb:text="{previous.title}"></b></a>
+    <div class="around" sb:empty><a sb:for="last in projects(sort:-position, limit:1)" sb:bind:href="{last.url}"><span>← Previous</span><b sb:text="{last.title}"></b></a></div>
+    <a href="/projects/" class="all">All projects</a>
+    <a class="next" sb:for="following in projects(sort:position, where: following.position > project.position, limit:1)" sb:bind:href="{following.url}"><span>Next →</span><b sb:text="{following.title}"></b></a>
+    <div class="around" sb:empty><a class="next" sb:for="first in projects(sort:position, limit:1)" sb:bind:href="{first.url}"><span>Next →</span><b sb:text="{first.title}"></b></a></div>
+  </nav>
+</template>

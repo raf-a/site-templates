@@ -1,0 +1,10 @@
+{
+  "title": "Candle refill",
+  "code": "R-C120",
+  "group": "refills",
+  "format": "candle",
+  "size": "120 g",
+  "notes": "Travel size",
+  "picture": "/assets/img/refill.jpg",
+  "position": 1
+}

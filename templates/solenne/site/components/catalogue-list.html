@@ -1,0 +1,13 @@
+<template sb:scoped>
+  <div class="wrap"><section class="cat" sb:for="group in catalogue-groups(sort:position)" sb:bind:id="{group.slug}">
+    <div class="cat-head"><h2 class="d3" sb:text="{group.title}"></h2><p sb:text="{group.description}"></p></div>
+    <div data-formats sb:if="group.look == 'cards'">
+      <div class="pgrid"><product-card sb:for="scent in scents(sort:position, where: scent.family.slug == group.slug)" sb:bind:title="{scent.title}" sb:bind:code="{scent.candle-code}" sb:bind:first-line="{scent.notes}" sb:bind:second-line="{scent.candle-size}" sb:bind:price="{scent.price}" sb:bind:picture="{scent.candle-picture}" sb:bind:alt="{scent.title}"></product-card></div>
+      <template><div class="pgrid"><product-card sb:for="scent in scents(sort:position, where: scent.family.slug == group.slug)" sb:bind:title="{scent.title}" sb:bind:code="{scent.diffuser-code}" sb:bind:first-line="{scent.notes}" sb:bind:second-line="{scent.diffuser-size}" sb:bind:price="{scent.price}" sb:bind:picture="{scent.diffuser-picture}" sb:bind:alt="{scent.title}"></product-card></div></template>
+    </div>
+    <div data-formats sb:if="group.look == 'table'">
+      <supply-table format="candle" sb:bind:group="{group.slug}"></supply-table>
+      <template><supply-table format="diffuser" sb:bind:group="{group.slug}"></supply-table></template>
+    </div>
+  </section></div>
+</template>

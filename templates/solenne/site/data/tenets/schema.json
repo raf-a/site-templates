@@ -1,0 +1,31 @@
+{
+  "kind": "collection",
+  "label": "Tenets",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "number": {
+      "type": "text",
+      "label": "Number"
+    },
+    "text": {
+      "type": "text",
+      "label": "Text"
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture"
+    },
+    "alt": {
+      "type": "text",
+      "label": "Picture description"
+    },
+    "position": {
+      "type": "number",
+      "label": "Position"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "kind": "single",
+  "label": "Wall of photographs",
+  "fields": {
+    "phone_start": {
+      "type": "number",
+      "label": "Phone: columns at first",
+      "required": true
+    },
+    "phone_min": {
+      "type": "number",
+      "label": "Phone: fewest columns",
+      "required": true
+    },
+    "phone_max": {
+      "type": "number",
+      "label": "Phone: most columns",
+      "required": true
+    },
+    "tablet_start": {
+      "type": "number",
+      "label": "Tablet: columns at first",
+      "required": true
+    },
+    "tablet_min": {
+      "type": "number",
+      "label": "Tablet: fewest columns",
+      "required": true
+    },
+    "tablet_max": {
+      "type": "number",
+      "label": "Tablet: most columns",
+      "required": true
+    },
+    "laptop_start": {
+      "type": "number",
+      "label": "Laptop: columns at first",
+      "required": true
+    },
+    "laptop_min": {
+      "type": "number",
+      "label": "Laptop: fewest columns",
+      "required": true
+    },
+    "laptop_max": {
+      "type": "number",
+      "label": "Laptop: most columns",
+      "required": true
+    },
+    "wide_start": {
+      "type": "number",
+      "label": "Wide screen: columns at first",
+      "required": true
+    },
+    "wide_min": {
+      "type": "number",
+      "label": "Wide screen: fewest columns",
+      "required": true
+    },
+    "wide_max": {
+      "type": "number",
+      "label": "Wide screen: most columns",
+      "required": true
+    },
+    "remember": {
+      "type": "boolean",
+      "label": "Remember the size a visitor chose"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "kind": "collection",
+  "label": "Principles",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "number": {
+      "type": "text",
+      "label": "Number"
+    },
+    "text": {
+      "type": "text",
+      "label": "Text"
+    },
+    "example": {
+      "type": "text",
+      "label": "Example"
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture"
+    },
+    "alt": {
+      "type": "text",
+      "label": "Picture description"
+    },
+    "position": {
+      "type": "number",
+      "label": "Position"
+    }
+  }
+}

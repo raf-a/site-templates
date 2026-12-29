@@ -1,21 +1,23 @@
-# Vows
-
 ## Overview
-An invitation card, opened flat. Flowers and the date on the left, words on the right.
+A wedding invitation as a small site: one photograph and the date on one side, a sheet of paper with everything guests need on the other. A port of the WordPress theme Vows by Automattic.
 
 ## Colors
-- `--color-background`: warm paper. `--color-text` and `--color-accent`: burgundy.
-- The band with the date turns the two around.
+- `--wp--preset--color--base`: the paper.
+- `--wp--preset--color--contrast`: the text and the band with the date, a dark wine red.
+- `--wp--preset--color--primary`: "Save the Date", the line on the band and pressed buttons, a dusty rose.
+- The theme's five other styles (Empress, Lavastone, Mallard, Marine, Pyramid) are in Content > Site for the whole site, and as section colors for one part.
 
 ## Typography
-`--font-headings`, a serif with high contrast, for names and titles. `--font-text`, a friendly sans, for the rest.
+Playfair Display, very large, for the couple's names, titles and RSVP. Figtree for everything else. Gabarito, small, for the names above a title.
 
 ## Layout
-`--split` sets the width of the picture. The menu is a list with thin lines at the foot of every page, and ends with a large RSVP.
+Two halves, 40 and 60 percent. The picture stays while the paper scrolls. At the bottom of every page: the five latest posts as a list with dotted lines, then RSVP. On a phone the picture fills the first screen.
 
 ## Do's and Don'ts
-- One picture, the same on every page.
-- Practical facts in short sentences.
+- Do keep one picture and one text column.
+- Do keep the paper grain (`--page-paper`).
+- Don't add cards, icons, buttons in many colors or a second picture beside the first.
+- The picture of the veil was made with AI (Midjourney) and comes with the theme. Replace it with one of the couple's own.
 
 ## Directions
-- Built: the flat card, after the WordPress theme Vows, with peonies in place of its picture.
+- Built: the printed invitation, as the theme has it.

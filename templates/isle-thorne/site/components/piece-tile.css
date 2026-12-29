@@ -1,6 +1,0 @@
-:host { --picture-shape: 1 / 1; /* @label Picture shape @options Square=1 / 1 | Tall=4 / 5 */ }
-a { display: grid; grid-template-columns: 1fr auto; gap: 0.75rem 1rem; font-size: 0.875rem; font-weight: 600; text-decoration: none; }
-img { grid-column: 1 / -1; width: 100%; aspect-ratio: var(--picture-shape); object-fit: cover; border-radius: var(--corners); }
-h3 { padding-left: 0.5rem; font-size: 0.875rem; }
-p { padding-right: 0.5rem; }
-a:hover h3 { text-decoration: underline; }

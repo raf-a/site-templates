@@ -1,0 +1,7 @@
+<template sb:props="name:text, logo:media, dark:boolean=false">
+  <li class="flex items-center gap-3 rounded-panel border border-line bg-surface p-3.5">
+    <span sb:if="dark" class="grid size-11 place-items-center rounded-xl border border-[#121211] bg-[#121211]"><img sb:bind:src="{logo}" alt="" loading="lazy" class="size-6 object-contain"></span>
+    <span sb:else class="grid size-11 place-items-center rounded-xl border border-line bg-sunken"><img sb:bind:src="{logo}" alt="" loading="lazy" class="size-6 object-contain"></span>
+    <span class="font-medium" sb:html="{name}"></span>
+  </li>
+</template>

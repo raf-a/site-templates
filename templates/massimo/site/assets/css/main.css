@@ -1,154 +1,246 @@
-@font-face {
-  font-family: "Overused Grotesk";
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("/assets/fonts/overused-grotesk/overused-grotesk-latin-400-normal.woff2") format("woff2");
-}
-@font-face {
-  font-family: "Overused Grotesk";
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url("/assets/fonts/overused-grotesk/overused-grotesk-latin-500-normal.woff2") format("woff2");
-}
-@font-face {
-  font-family: "Overused Grotesk";
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url("/assets/fonts/overused-grotesk/overused-grotesk-latin-600-normal.woff2") format("woff2");
-}
-@font-face {
-  font-family: "Overused Grotesk";
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url("/assets/fonts/overused-grotesk/overused-grotesk-latin-700-normal.woff2") format("woff2");
-}
-@font-face {
-  font-family: "Overused Grotesk";
-  font-style: normal;
-  font-weight: 800;
-  font-display: swap;
-  src: url("/assets/fonts/overused-grotesk/overused-grotesk-latin-800-normal.woff2") format("woff2");
-}
-@font-face {
-  font-family: "Overused Grotesk";
-  font-style: normal;
-  font-weight: 900;
-  font-display: swap;
-  src: url("/assets/fonts/overused-grotesk/overused-grotesk-latin-900-normal.woff2") format("woff2");
-}
+/* The theme's fonts. The regular italic of Besley is the bold one, as in the theme. */
+@font-face { font-family: "Besley"; font-style: normal; font-weight: 400; font-display: fallback; src: url("/assets/fonts/besley/besley_normal_400.ttf") format("truetype"); }
+@font-face { font-family: "Besley"; font-style: italic; font-weight: 400; font-display: fallback; src: url("/assets/fonts/besley/besley_italic_700.ttf") format("truetype"); }
+@font-face { font-family: "Besley"; font-style: normal; font-weight: 700; font-display: fallback; src: url("/assets/fonts/besley/besley_normal_700.ttf") format("truetype"); }
+@font-face { font-family: "Besley"; font-style: italic; font-weight: 700; font-display: fallback; src: url("/assets/fonts/besley/besley_italic_700.ttf") format("truetype"); }
+@font-face { font-family: "Libre Bodoni"; font-style: normal; font-weight: 400; font-display: fallback; src: url("/assets/fonts/libre-bodoni/libre-bodoni_normal_400.ttf") format("truetype"); }
+@font-face { font-family: "Libre Bodoni"; font-style: italic; font-weight: 400; font-display: fallback; src: url("/assets/fonts/libre-bodoni/libre-bodoni_italic_400.ttf") format("truetype"); }
+@font-face { font-family: "Libre Bodoni"; font-style: normal; font-weight: 700; font-display: fallback; src: url("/assets/fonts/libre-bodoni/libre-bodoni_normal_700.ttf") format("truetype"); }
+@font-face { font-family: "Libre Bodoni"; font-style: italic; font-weight: 700; font-display: fallback; src: url("/assets/fonts/libre-bodoni/libre-bodoni_italic_700.ttf") format("truetype"); }
+@font-face { font-family: "Involve"; font-style: normal; font-weight: 400; font-display: fallback; src: url("/assets/fonts/involve/involve_normal_400.ttf") format("truetype"); }
+@font-face { font-family: "Involve"; font-style: italic; font-weight: 400; font-display: fallback; src: url("/assets/fonts/involve/involve_italic_400.ttf") format("truetype"); }
+@font-face { font-family: "Involve"; font-style: normal; font-weight: 700; font-display: fallback; src: url("/assets/fonts/involve/involve_normal_700.ttf") format("truetype"); }
+@font-face { font-family: "Involve"; font-style: italic; font-weight: 700; font-display: fallback; src: url("/assets/fonts/involve/involve_italic_700.ttf") format("truetype"); }
+@font-face { font-family: "Times Newer Roman"; font-style: normal; font-weight: 400; font-display: fallback; src: url("/assets/fonts/times-newer-roman/times-newer-roman_normal_400.ttf") format("truetype"); }
+@font-face { font-family: "Times Newer Roman"; font-style: italic; font-weight: 400; font-display: fallback; src: url("/assets/fonts/times-newer-roman/times-newer-roman_italic_400.ttf") format("truetype"); }
+@font-face { font-family: "Times Newer Roman"; font-style: normal; font-weight: 700; font-display: fallback; src: url("/assets/fonts/times-newer-roman/times-newer-roman_normal_700.ttf") format("truetype"); }
+@font-face { font-family: "Times Newer Roman"; font-style: italic; font-weight: 700; font-display: fallback; src: url("/assets/fonts/times-newer-roman/times-newer-roman_italic_700.ttf") format("truetype"); }
+@font-face { font-family: "Overused Grotesk"; font-style: normal; font-weight: 400; font-display: fallback; src: url("/assets/fonts/overused-grotesk/overused-grotesk_normal_400.woff2") format("woff2"); }
+@font-face { font-family: "Overused Grotesk"; font-style: italic; font-weight: 400; font-display: fallback; src: url("/assets/fonts/overused-grotesk/overused-grotesk_italic_400.woff2") format("woff2"); }
+@font-face { font-family: "Overused Grotesk"; font-style: normal; font-weight: 500; font-display: fallback; src: url("/assets/fonts/overused-grotesk/overused-grotesk_normal_500.woff2") format("woff2"); }
+@font-face { font-family: "Overused Grotesk"; font-style: italic; font-weight: 500; font-display: fallback; src: url("/assets/fonts/overused-grotesk/overused-grotesk_italic_500.woff2") format("woff2"); }
+@font-face { font-family: "Overused Grotesk"; font-style: normal; font-weight: 600; font-display: fallback; src: url("/assets/fonts/overused-grotesk/overused-grotesk_normal_600.woff2") format("woff2"); }
+@font-face { font-family: "Overused Grotesk"; font-style: italic; font-weight: 600; font-display: fallback; src: url("/assets/fonts/overused-grotesk/overused-grotesk_italic_600.woff2") format("woff2"); }
+
 :root {
   /* @group Colors */
-  --color-background: #fafafa;
-  --color-text: #292724;
-  --color-accent: #d9230f; /* @text --color-accent-text */
-  --color-accent-text: #ffffff;
-  --color-surface: #f0efef; /* @text --color-text */
-  --color-line: #d0d0cf;
+  --wp--preset--color--background: #fafafa; /* @label Background @text --wp--preset--color--secondary */
+  --wp--preset--color--secondary: #292724; /* @label Text and bars */
+  --wp--preset--color--contrast: #e62b1a; /* @label Accent @text --wp--preset--color--background */
+  --wp--preset--color--foreground: #292724; /* @label Lines inside texts */
+  --wp--preset--color--primary: #fafafa; /* @label Pressed buttons */
+
   /* @group Fonts */
-  --font-headings: "Overused Grotesk", system-ui, sans-serif;
-  --font-text: "Overused Grotesk", system-ui, sans-serif;
-  /* @group Shape */
-  --corners: 0px; /* @options Square=0px | Soft=8px | Round=20px */
-  --space: 5rem; /* @label Spacing @range 2 10 0.5 */
-  --width: 60rem; /* @label Page width @range 50 100 5 */
-  --bar: 1rem; /* @label Bars @range 0.25 3 0.25 */
-  --title: clamp(3.25rem, 9vw, 6.5rem); /* @label Title size @options Large=clamp(3.25rem, 9vw, 6.5rem) | Medium=clamp(2.75rem, 7vw, 4.75rem) | Small=clamp(2.25rem, 5vw, 3.5rem) */
-  --gutter: clamp(1.25rem, 4vw, 3rem); /* @hidden */
+  --font-headings: var(--wp--preset--font-family--overused-grotesk); /* @label Headings @options Overused Grotesk=var(--wp--preset--font-family--overused-grotesk) | Libre Bodoni=var(--wp--preset--font-family--libre-bodoni) | Besley=var(--wp--preset--font-family--besley) | Involve=var(--wp--preset--font-family--involve) | Times Newer Roman=var(--wp--preset--font-family--times-newer-roman) */
+  --font-text: var(--wp--preset--font-family--overused-grotesk); /* @label Text @options Overused Grotesk=var(--wp--preset--font-family--overused-grotesk) | Libre Bodoni=var(--wp--preset--font-family--libre-bodoni) | Besley=var(--wp--preset--font-family--besley) | Involve=var(--wp--preset--font-family--involve) | Times Newer Roman=var(--wp--preset--font-family--times-newer-roman) */
+  --weight-headings: 600; /* @label Weight of the headings @options Semibold=600 | Bold=700 */
+  --weight-text: 500; /* @label Weight of the text @options Regular=400 | Medium=500 */
+
+  /* @group Bars */
+  --bar-page: 2rem; /* @label Header and footer @range 0 4 0.25 */
+  --bar-event: 1rem; /* @label Between events @range 0 4 0.25 */
+
+  /* @group Sizes */
+  --wp--style--global--content-size: 960px; /* @label Width of the text @range 640 1200 20 */
+  --wp--style--global--wide-size: 1320px; /* @label Width of the bars @range 960 1920 20 */
+  --corners: 0.25rem; /* @label Corners of the buttons @range 0 2 0.05 */
+  --wp--preset--font-size--small: 1rem; /* @label Small text @range 0.75 1.5 0.05 */
+  --wp--preset--font-size--medium: 1.25rem; /* @label Text @range 0.75 2 0.05 */
+
+  --wp--preset--font-size--large: clamp(1.5rem, 1.5rem + ((1vw - 0.2rem) * 0.4), 1.75rem); /* @hidden */
+  --wp--preset--font-size--x-large: clamp(2rem, 2rem + ((1vw - 0.2rem) * 2.4), 3.5rem); /* @hidden */
+  --wp--preset--font-size--xx-large: clamp(3.5rem, 3.5rem + ((1vw - 0.2rem) * 4.8), 6.5rem); /* @hidden */
+  --wp--preset--spacing--20: 0.5rem; /* @hidden */
+  --wp--preset--spacing--30: clamp(0.5rem, 1vw, 1rem); /* @hidden */
+  --wp--preset--spacing--40: clamp(0.75rem, 1.5vw, 1.5rem); /* @hidden */
+  --wp--preset--spacing--50: clamp(1rem, 2vw, 2rem); /* @hidden */
+  --wp--preset--spacing--70: clamp(2rem, 4vw, 4rem); /* @hidden */
+  --wp--preset--spacing--80: clamp(3rem, 6vw, 6rem); /* @hidden */
+  --wp--preset--font-family--overused-grotesk: "Overused Grotesk"; /* @hidden */
+  --wp--preset--font-family--libre-bodoni: "Libre Bodoni", serif; /* @hidden */
+  --wp--preset--font-family--besley: Besley, serif; /* @hidden */
+  --wp--preset--font-family--involve: Involve, sans-serif; /* @hidden */
+  --wp--preset--font-family--times-newer-roman: "Times Newer Roman", serif; /* @hidden */
+  --wp--preset--duotone--default: url(#wp-duotone-default); /* @hidden */
+  --title-line: 0.9; /* @hidden */
+  --wp--style--block-gap: var(--wp--preset--spacing--50); /* @hidden */
+  --wp--style--root--padding-top: 0; /* @hidden */
+  --wp--style--root--padding-right: var(--wp--preset--spacing--40); /* @hidden */
+  --wp--style--root--padding-bottom: 0; /* @hidden */
+  --wp--style--root--padding-left: var(--wp--preset--spacing--40); /* @hidden */
+}
+
+/* The style variations of the theme. data-colors gives the colors to one section;
+   data-style, chosen in Content > Site, gives colors and fonts to the whole site. */
+[data-colors=bodoni],
+[data-style=bodoni] {
+  --wp--preset--color--primary: #04ae4b;
+  --wp--preset--color--secondary: #010203;
+  --wp--preset--color--contrast: #e7e9e2;
+  --wp--preset--color--foreground: #010203;
+  --wp--preset--color--background: #04ae4b;
+  --wp--preset--duotone--default: url(#wp-duotone-bodoni);
+}
+[data-colors=century],
+[data-style=century] {
+  --wp--preset--color--primary: #f2b90d;
+  --wp--preset--color--secondary: #2f2e2c;
+  --wp--preset--color--contrast: #2f2e2c;
+  --wp--preset--color--foreground: #2f2e2c;
+  --wp--preset--color--background: #f2b90d;
+  --wp--preset--duotone--default: url(#wp-duotone-century);
+}
+[data-colors=futura],
+[data-style=futura] {
+  --wp--preset--color--primary: #0e0e0b;
+  --wp--preset--color--secondary: #ebe9e0;
+  --wp--preset--color--contrast: #9e9c94;
+  --wp--preset--color--foreground: #ebe9e0;
+  --wp--preset--color--background: #0e0e0b;
+  --wp--preset--duotone--default: url(#wp-duotone-futura);
+}
+[data-colors=times],
+[data-style=times] {
+  --wp--preset--color--primary: #e87da1;
+  --wp--preset--color--secondary: #6c1322;
+  --wp--preset--color--contrast: #6c1322;
+  --wp--preset--color--foreground: #6c1322;
+  --wp--preset--color--background: #e87da1;
+  --wp--preset--duotone--default: url(#wp-duotone-times);
+}
+[data-style=bodoni] {
+  --font-headings: var(--wp--preset--font-family--libre-bodoni);
+  --font-text: var(--wp--preset--font-family--libre-bodoni);
+  --weight-headings: 700;
+  --weight-text: 400;
+}
+[data-style=century] {
+  --font-headings: var(--wp--preset--font-family--besley);
+  --font-text: var(--wp--preset--font-family--besley);
+  --weight-headings: 700;
+  --weight-text: 400;
+  --title-line: 1;
+}
+[data-style=futura] {
+  --font-headings: var(--wp--preset--font-family--involve);
+  --font-text: var(--wp--preset--font-family--involve);
+  --weight-headings: 700;
+  --weight-text: 400;
+}
+[data-style=times] {
+  --font-headings: var(--wp--preset--font-family--times-newer-roman);
+  --font-text: var(--wp--preset--font-family--times-newer-roman);
+  --weight-headings: 700;
+  --weight-text: 400;
+}
+[data-colors] {
+  background-color: var(--wp--preset--color--background);
+  color: var(--wp--preset--color--secondary);
+}
+
+/* The page: the layouts WordPress writes for this theme. */
+:where(body) { margin: 0; }
+body {
+  background-color: var(--wp--preset--color--background);
+  color: var(--wp--preset--color--secondary);
   font-family: var(--font-text);
-  color: var(--color-text);
-  background: var(--color-background);
+  font-size: var(--wp--preset--font-size--medium);
+  font-style: normal;
+  font-weight: var(--weight-text);
+  letter-spacing: 0rem;
+  line-height: 1.4;
 }
-*, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; line-height: 1.5; overflow-wrap: break-word; }
-h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
-h1, h2, h3 { font-family: var(--font-headings); font-weight: 600; line-height: 1.1; text-wrap: balance; }
-ul, ol { padding: 0; list-style: none; }
-/* Pictures get their width and height from the file. Without height: auto, one made narrower by CSS would look squashed. */
-img { display: block; max-width: 100%; height: auto; }
-a { color: inherit; text-underline-offset: 0.2em; }
-:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.has-global-padding { padding-right: var(--wp--style--root--padding-right); padding-left: var(--wp--style--root--padding-left); }
+.has-global-padding :where(:not(.alignfull.is-layout-flow) > .has-global-padding:not(.alignfull)) { padding-right: 0; padding-left: 0; }
+:where(.wp-site-blocks) > * { margin-block-start: var(--wp--preset--spacing--50); margin-block-end: 0; }
+:where(.wp-site-blocks) > :first-child { margin-block-start: 0; }
+:where(.wp-site-blocks) > :last-child { margin-block-end: 0; }
+:root :where(.is-layout-flow, .is-layout-constrained) > * { margin-block-start: var(--wp--preset--spacing--50); margin-block-end: 0; }
+:root :where(.is-layout-flow, .is-layout-constrained) > :first-child { margin-block-start: 0; }
+:root :where(.is-layout-flow, .is-layout-constrained) > :last-child { margin-block-end: 0; }
+.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)) { max-width: var(--wp--style--global--content-size); margin-left: auto !important; margin-right: auto !important; }
+.is-layout-constrained > .alignwide { max-width: var(--wp--style--global--wide-size); }
+:root :where(.is-layout-flex) { gap: var(--wp--preset--spacing--50); }
+body .is-layout-flex { display: flex; }
+.is-layout-flex { flex-wrap: wrap; align-items: center; }
+.is-layout-flex > :is(*, div) { margin: 0; }
 
-/* Every section runs over the full width, and its content keeps to the page width. */
-.site-header, .site-footer, main > section, main > article { padding-inline: max(var(--gutter), (100% - var(--width)) / 2); }
-main > section, main > article { padding-block: var(--space); }
+.wp-block-group { box-sizing: border-box; }
+:where(.wp-block-group.is-layout-constrained) { position: relative; }
+.is-stacked { gap: 0; flex-direction: column; align-items: stretch; }
 
-.button { display: inline-block; padding: 0.75rem 1.25rem; border-radius: var(--corners); background: var(--color-accent); color: var(--color-accent-text); font-weight: 600; text-decoration: none; }
-.button:hover { background: var(--color-text); color: var(--color-background); }
-
-/* The heavy bars of the poster run almost to the edge of the page. */
-.bar { height: calc(var(--bar) * 2); margin-inline: 1.25rem; background: var(--color-text); }
-
-.site-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.5rem 2rem; padding-block: 1.25rem; font-size: 1.25rem; font-weight: 600; letter-spacing: -0.02em; }
-.site-name { text-decoration: none; }
-.site-header nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
-.site-header nav a { text-decoration: none; }
-.site-header nav a:hover, .site-header nav a[aria-current="page"] { color: var(--color-accent); }
-.site-footer { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr)); gap: 1rem 3rem; padding-block: 1.5rem 3rem; font-size: 1.25rem; font-weight: 500; letter-spacing: -0.02em; }
-.site-footer nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
-.site-footer a { text-decoration: none; }
-.site-footer a:hover { color: var(--color-accent); }
-
-/* Formatted text: the body of an entry. */
-.prose { max-width: 42rem; }
-.prose > * + * { margin-top: 1.25em; }
-.prose h2, .prose h3 { margin-top: 2em; }
-.prose ul { padding-left: 1.2em; list-style: disc; }
-.prose ol { padding-left: 1.4em; list-style: decimal; }
-
-/* The parts of this site. */
-h1, h2, h3 { letter-spacing: -0.04em; line-height: 1; }
-h1 { font-size: var(--title); line-height: 0.88; }
-h2 { font-size: clamp(2rem, 5vw, 3.5rem); }
-h3 { font-size: 1.5rem; letter-spacing: -0.02em; }
-.red { color: var(--color-accent); }
-
-.large { font-size: 1.25rem; line-height: 1.4; }
-.two-columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(20rem, 100%), 1fr)); gap: 1.5rem 3rem; }
-.masthead { display: grid; gap: 4rem; }
-.masthead, main > section.program-title { padding-block: 1.5rem 3rem; }
-main > section.program { padding: 0; }
-.event-page { display: grid; gap: 3rem; }
-.event-page .facts { display: grid; gap: 1.5rem; font-size: 1.25rem; align-content: start; }
-.event-page .facts dt { font-weight: 600; color: var(--color-accent); }
-main > section.more { padding-top: 0; }
-
-/* What the sections with other colors read to follow the site. */
-:root {
-  --site-background: var(--color-background);
-  --site-text: var(--color-text);
-  --site-accent: var(--color-accent);
-  --site-accent-text: var(--color-accent-text);
-  --site-surface: var(--color-surface);
-  --site-line: var(--color-line);
+.wp-block-columns { box-sizing: border-box; display: flex; flex-wrap: wrap !important; align-items: normal !important; }
+:root :where(.wp-block-columns) { gap: var(--wp--preset--spacing--70) var(--wp--preset--spacing--50); }
+.wp-block-column { flex-grow: 1; min-width: 0; overflow-wrap: break-word; word-break: normal; }
+@media (max-width: 781px) {
+  .wp-block-columns:not(.is-not-stacked-on-mobile) > .wp-block-column { flex-basis: 100% !important; }
 }
+@media (min-width: 782px) {
+  .wp-block-columns { flex-wrap: nowrap !important; }
+  .wp-block-columns:not(.is-not-stacked-on-mobile) > .wp-block-column { flex-basis: 0; flex-grow: 1; }
+}
+.wp-block-columns.is-not-stacked-on-mobile { flex-wrap: nowrap !important; }
+.wp-block-columns.is-not-stacked-on-mobile > .wp-block-column { flex-basis: 0; flex-grow: 1; }
 
-[data-colors=soft] {
-  --color-background: color-mix(in oklab, var(--site-background) 94%, var(--site-text));
-  --color-text: var(--site-text);
-  --color-accent: var(--site-accent);
-  --color-accent-text: var(--site-accent-text);
-  --color-surface: var(--site-background);
-  --color-line: color-mix(in oklab, var(--site-background) 80%, var(--site-text));
-}
-[data-colors=contrast] {
-  --color-background: var(--site-text);
-  --color-text: var(--site-background);
-  --color-accent: var(--site-background);
-  --color-accent-text: var(--site-text);
-  --color-surface: color-mix(in oklab, var(--site-text) 90%, var(--site-background));
-  --color-line: color-mix(in oklab, var(--site-text) 70%, var(--site-background));
-}
-[data-colors=accent] {
-  --color-background: var(--site-accent);
-  --color-text: var(--site-accent-text);
-  --color-accent: var(--site-accent-text);
-  --color-accent-text: var(--site-accent);
-  --color-surface: color-mix(in oklab, var(--site-accent) 90%, var(--site-accent-text));
-  --color-line: color-mix(in oklab, var(--site-accent) 65%, var(--site-accent-text));
-}
-[data-colors] { background-color: var(--color-background); color: var(--color-text); }
+/* The three columns of the inner pages: 33 %, an empty one, 66 %. */
+.wp-block-columns > .wp-block-column.is-third { flex: 0 1 33.33%; width: 100%; }
+.wp-block-columns > .wp-block-column.is-nothing { flex: 0 1 0%; width: 100%; }
+.wp-block-columns > .wp-block-column.is-two-thirds { flex: 0 1 66.66%; width: 100%; }
+
+/* What goes around the parts of each kind of page. */
+main { display: block; }
+main[data-layout=home] { padding-bottom: var(--wp--preset--spacing--70); }
+.wp-site-blocks > main[data-layout=home] { margin-top: 0; margin-bottom: 0; }
+:root main[data-layout=home] > * + * { margin-block-start: var(--wp--preset--spacing--70); }
+main[data-layout=list] { padding-bottom: var(--wp--preset--spacing--70); }
+main[data-layout=article] { padding-bottom: var(--wp--preset--spacing--80); }
+
+/* Text. */
+a { color: var(--wp--preset--color--contrast); text-decoration-thickness: .0625em !important; text-underline-offset: .15em; }
+:root :where(a:hover) { text-decoration: none; }
+h1, h2, h3, h4, h5, h6 { font-family: var(--font-headings); font-style: normal; font-weight: var(--weight-headings); line-height: 1; }
+h1 { font-size: var(--wp--preset--font-size--xx-large); letter-spacing: -0.25rem; line-height: var(--title-line); }
+h2, h3 { font-size: var(--wp--preset--font-size--x-large); letter-spacing: -0.1rem; }
+h4 { font-size: var(--wp--preset--font-size--large); letter-spacing: -0.1rem; }
+h5 { font-size: var(--wp--preset--font-size--medium); letter-spacing: -0.1rem; }
+h6 { font-size: var(--wp--preset--font-size--small); letter-spacing: -0.1rem; }
+h1, h2, h3, h4, h5, h6, blockquote, caption, figcaption { text-wrap: balance; }
+p { text-wrap: pretty; }
+:root :where(.wp-block-heading, .wp-block-heading a) { color: var(--wp--preset--color--secondary); }
+.wp-block-post-title { box-sizing: border-box; overflow-wrap: anywhere; word-break: normal; }
+.wp-block-post-title :where(a) { font: inherit; letter-spacing: inherit; }
+:root :where(.wp-block-post-title a) { color: var(--wp--preset--color--secondary); text-decoration: none; }
+:root :where(.wp-block-post-title a:hover) { text-decoration: underline; }
+.wp-block-query-title { box-sizing: border-box; }
+.no-underline a { text-decoration: none; }
+.has-contrast-color { color: var(--wp--preset--color--contrast) !important; }
+.has-small-font-size { font-size: var(--wp--preset--font-size--small) !important; }
+.has-large-font-size { font-size: var(--wp--preset--font-size--large) !important; }
+
+/* Text written in the editor: the content of an event or a page. */
+.wp-block-post-content { display: flow-root; }
+:root :where(.wp-block-post-content) { padding-bottom: var(--wp--preset--spacing--70); }
+.wp-block-post-content :where(img) { height: auto; max-width: 100%; }
+.wp-block-post-content figcaption { color: var(--wp--preset--color--contrast); }
+.wp-block-post-content :where(ul, ol) { box-sizing: border-box; padding-left: var(--wp--preset--spacing--70); }
+.wp-block-post-content > :where(blockquote) { border: solid var(--wp--preset--color--primary); border-width: 0 0 0 1px; margin-inline: 0; padding-left: var(--wp--preset--spacing--50); }
+.wp-block-post-content :where(hr) { border: 0 solid; border-bottom-width: 1px; color: var(--wp--preset--color--foreground); }
+.wp-block-post-content :where(pre) { border: 2px solid var(--wp--preset--color--foreground); border-radius: 0.25rem; box-sizing: border-box; font-family: var(--font-code, monospace); padding: var(--wp--preset--spacing--50); white-space: break-spaces; }
+.wp-block-post-content :where(table) { border-collapse: collapse; width: 100%; }
+.wp-block-post-content thead { border-bottom: 3px solid; }
+.wp-block-post-content :where(td, th) { border: 1px solid; padding: var(--wp--preset--spacing--30); }
+
+/* Buttons. */
+:where(.wp-element-button) { cursor: pointer; }
+:root :where(.wp-element-button) { background-color: var(--wp--preset--color--contrast); border-radius: var(--corners); border-width: 0; color: var(--wp--preset--color--background); font: inherit; letter-spacing: inherit; padding: calc(0.667em + 2px) calc(1.333em + 2px); text-decoration: none; text-transform: inherit; }
+:root :where(.wp-element-button:hover) { background-color: var(--wp--preset--color--secondary); color: var(--wp--preset--color--background); }
+:root :where(.wp-element-button:focus) { background-color: var(--wp--preset--color--primary); color: var(--wp--preset--color--background); outline: 1px dotted var(--wp--preset--color--primary); outline-offset: 2px; }
+:root :where(.wp-element-button:active) { background-color: var(--wp--preset--color--primary); color: var(--wp--preset--color--background); }
+
+/* For screen readers. */
+.screen-reader-text { border: 0; clip-path: inset(50%); height: 1px; margin: -1px; overflow: hidden; overflow-wrap: normal !important; padding: 0; position: absolute; width: 1px; word-break: normal !important; }
+.skip-link.screen-reader-text { position: absolute !important; }
+.skip-link.screen-reader-text:focus { background-color: #eee; clip-path: none; color: #444; display: block; font-size: 1em; height: auto; left: 5px; line-height: normal; padding: 15px 23px 14px; text-decoration: none; top: 5px; width: auto; z-index: 100000; }
+
+/* While the menu is open, the page behind it stays still. */
+html.has-modal-open { overflow: hidden; }

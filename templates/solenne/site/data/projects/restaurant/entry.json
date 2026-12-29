@@ -1,0 +1,56 @@
+{
+  "title": "Restaurant",
+  "code": "P-06",
+  "tagline": "Candlelight without competing with the food",
+  "client": "Neighbourhood restaurant",
+  "type": "hospitality",
+  "site": "Dining room",
+  "space": "restaurant",
+  "size": "medium",
+  "collection": "Candles",
+  "area": "110 m²",
+  "overview": "Unscented and lightly scented candles for a 60-cover dining room, with a stronger scent only in the washrooms.",
+  "strategy": "Tables get unscented candles so nothing clashes with the menu; the scent lives where guests pause.",
+  "cover": "/assets/img/restaurant.jpg",
+  "hover": "/assets/img/melt-pool.jpg",
+  "sections": [
+    {
+      "title": "Section 01",
+      "pictures": [
+        {
+          "picture": "/assets/img/melt-pool.jpg"
+        },
+        {
+          "picture": "/assets/img/still-life-dusk.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Section 02",
+      "pictures": [
+        {
+          "picture": "/assets/img/candle-sizes.jpg"
+        },
+        {
+          "picture": "/assets/img/accessories.jpg"
+        },
+        {
+          "picture": "/assets/img/restaurant.jpg"
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "suffix": "a",
+      "name": "Candle 220 g, unscented",
+      "detail": "Tables ×20"
+    },
+    {
+      "suffix": "b",
+      "name": "Diffuser 200 ml",
+      "detail": "Washrooms, Sea Fennel"
+    }
+  ],
+  "position": 6
+}

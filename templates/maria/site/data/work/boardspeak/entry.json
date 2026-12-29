@@ -1,0 +1,43 @@
+{
+  "title": "Turning community participation into a habit people want to keep",
+  "client": "BoardSpeak",
+  "summary": "A civic platform that makes proposals, votes, and neighborhood discussion feel rewarding, visible, and easy to come back to.",
+  "year": 2024,
+  "role": "Product designer",
+  "services": [
+    "Concept",
+    "Engagement design",
+    "UI design",
+    "Design system"
+  ],
+  "duration": "10 weeks",
+  "team": "Founding team of 4",
+  "cover": "/assets/img/work/boardspeak.webp",
+  "cover_alt": "BoardSpeak overview with active neighbors, votes, and funded proposals, a participation chart, open proposals with vote bars, and a civic points panel",
+  "tint": "#bdeedb",
+  "order": 4,
+  "featured": true,
+  "share_picture": "/assets/img/work/boardspeak-share.png",
+  "figures": [
+    {
+      "picture": "/assets/img/work/boardspeak-proposal.webp",
+      "alt": "BoardSpeak proposal page for extending weekend library hours, with key figures, a discussion thread, a vote panel showing 68 percent in favor, funding progress, and a timeline",
+      "caption": "Every proposal leads with the numbers that matter, keeps the discussion on the same page, and shows exactly where the decision is in the process.",
+      "plain": false
+    }
+  ],
+  "stats": [
+    {
+      "value": "3.1x",
+      "label": "more neighbors returning within 30 days"
+    },
+    {
+      "value": "8,900",
+      "label": "votes cast in the first full month"
+    },
+    {
+      "value": "14",
+      "label": "proposals funded by the city"
+    }
+  ]
+}

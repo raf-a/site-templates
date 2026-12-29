@@ -1,0 +1,11 @@
+:host { --site-footer-line: var(--wp--preset--color--theme-4); /* @label Lines */ }
+.facts, .ways, .note { border: 1px solid var(--site-footer-line); }
+.facts { border-bottom: 0; border-top: 3px double var(--site-footer-line); gap: var(--wp--preset--spacing--50) 0; }
+.facts > .wp-block-column { padding-bottom: var(--wp--preset--spacing--40); padding-top: var(--wp--preset--spacing--40); }
+.facts > .wp-block-column:first-child, .ways > .wp-block-column:not(:last-child) { border-right: 1px solid var(--site-footer-line); }
+.ways { gap: var(--wp--preset--spacing--50) 0; }
+.ways > .wp-block-column { padding-bottom: var(--wp--preset--spacing--20); padding-top: var(--wp--preset--spacing--20); }
+.ways p, .note p { margin: 0; }
+.note { border-top: 0; padding-bottom: var(--wp--preset--spacing--20); padding-top: var(--wp--preset--spacing--20); }
+.note p { font-size: 14px; }
+@media (min-width: 782px) { .facts > .wp-block-column:first-child { flex: 0 1 50%; } }

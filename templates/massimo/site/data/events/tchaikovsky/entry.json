@@ -1,8 +1,10 @@
 {
   "title": "Tchaikovsky",
-  "date": "2027-04-10",
-  "time": "8 pm",
-  "stage": "Main Stage",
-  "price": "€42 and €28",
-  "summary": "Three string quartets in one evening, with the players in the middle of the room and the audience on all four sides."
+  "date": "2024-04-10",
+  "day": "Apr 10",
+  "category": "concerts",
+  "tag": "orchestra",
+  "author": "Piccolo Teatro",
+  "excerpt": "Get ready for a night of musical splendor with the performance of Pyotr Ilyich Tchaikovsky’s most beloved works. The Orbit City Philharmonic Orchestra’s exceptional musicians will showcase their remarkable talent and passion as they bring to life the depth and emotion of his symphonies and ballets.",
+  "comment_count": 0
 }

@@ -1,0 +1,10 @@
+<base-layout title="Search Results">
+  <div data-search-results>
+    <page-section look="search" title="Search results">
+      <search-form slot="under"></search-form>
+      <post-list>
+        <post-row sb:for="p in posts(sort:-date)" sb:bind:title="{p.title}" sb:bind:date="{p.date}" sb:bind:text="{p.excerpt}" sb:bind:url="{p.url}" sb:bind:image="{p.image}"></post-row>
+      </post-list>
+    </page-section>
+  </div>
+</base-layout>

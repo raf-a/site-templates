@@ -1,0 +1,4 @@
+<template sb:props="text:text, size:select(6|8)=6">
+  <!-- A number in a black circle: 24px next to labels, 32px next to headings. -->
+  <span sb:bind:class="inline-flex shrink-0 items-center justify-center rounded-full bg-black text-white size-{size}" aria-hidden="true" sb:text="{text}"></span>
+</template>

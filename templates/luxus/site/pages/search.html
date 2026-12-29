@@ -1,0 +1,20 @@
+<base-layout title="Search Results">
+  <page-column space="sides">
+    <div class="wp-block-spacer" aria-hidden="true"></div>
+    <h2 class="wp-block-query-title has-text-align-center has-large-font-size">Search results</h2>
+    <div class="wp-block-spacer" aria-hidden="true"></div>
+    <search-form button="inside"></search-form>
+    <div class="wp-block-spacer" aria-hidden="true"></div>
+    <div class="is-layout-flow" data-search-results>
+      <div data-no-results hidden><p class="has-text-align-center">No search results.</p></div>
+      <div>
+        <post-list>
+          <post-row compact sb:for="post in posts(sort:-date)" sb:bind:title="{post.title}" sb:bind:text="{post.excerpt}" sb:bind:body="{post.body}" sb:bind:url="{post.url}" sb:bind:date="{post.date}"></post-row>
+          <post-row compact sb:for="p in pages(sort:-date)" sb:bind:title="{p.title}" sb:bind:text="{p.excerpt}" sb:bind:body="{p.body}" sb:bind:url="{p.url}" sb:bind:date="{p.date}"></post-row>
+        </post-list>
+        <div class="wp-block-spacer is-40" aria-hidden="true"></div>
+      </div>
+    </div>
+    <div class="wp-block-spacer" aria-hidden="true"></div>
+  </page-column>
+</base-layout>

@@ -1,0 +1,12 @@
+<base-layout layout="list" title="Search Results">
+  <div class="wp-block-group has-global-padding is-layout-constrained">
+    <h1 class="wp-block-query-title">Search results</h1>
+    <search-form label="search"></search-form>
+  </div>
+  <div class="alignwide" data-search-results>
+    <event-list>
+      <event-row cut="short" sb:for="e in events(sort:-date)" sb:bind:title="{e.title}" sb:bind:date="{e.date}" sb:bind:day="{e.day}" sb:bind:text="{e.excerpt}" sb:bind:url="{e.url}"></event-row>
+      <page-row sb:for="p in pages(sort:-date)" sb:bind:title="{p.title}" sb:bind:date="{p.date}" sb:bind:day="{p.day}" sb:bind:start="{p.start}" sb:bind:text="{p.body}" sb:bind:url="{p.url}"></page-row>
+    </event-list>
+  </div>
+</base-layout>

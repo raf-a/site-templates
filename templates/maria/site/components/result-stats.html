@@ -1,0 +1,8 @@
+<template sb:props="items:list">
+  <dl class="not-prose mx-auto grid max-w-[44rem] gap-px overflow-hidden rounded-card border border-line bg-line sm:grid-cols-3">
+    <div sb:for="item in items" class="flex flex-col-reverse gap-2 bg-surface p-6">
+      <dt class="text-[0.95rem] text-muted" sb:html="{item.label}"></dt>
+      <dd class="text-section" sb:html="{item.value}"></dd>
+    </div>
+  </dl>
+</template>

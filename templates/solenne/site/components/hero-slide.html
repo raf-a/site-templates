@@ -1,0 +1,6 @@
+<template sb:props="title:text, text:text, image:media, alt:text, label:text, link:url, page-title:boolean=false" sb:scoped>
+  <div class="slide">
+    <img sb:bind:src="{image}" sb:bind:alt="{alt}" sizes="max(100vw, 780px, 150svh)">
+    <div class="txt"><h1 class="d1" sb:if="page-title" sb:text="{title}"></h1><h2 class="d1" sb:else sb:text="{title}"></h2><p sb:text="{text}"></p><action-link look="light" arrow="right" sb:bind:label="{label}" sb:bind:link="{link}"></action-link></div>
+  </div>
+</template>

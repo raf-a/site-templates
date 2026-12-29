@@ -1,0 +1,21 @@
+<base-layout sb:page-for="service in services()" sb:bind:title="{service.title}" sb:bind:description="{service.title} at {site.title}, {site.city}. {service.search-text}">
+  <page-intro section="Services" sb:bind:title="{service.title}" sb:bind:lead="{service.summary}"></page-intro>
+  <page-columns>
+    <content-section title="What the appointment involves">
+      <p sb:html="{service.involves}"></p>
+      <p sb:for="price in prices(sort:position, where: price.service.slug == service.slug, limit:1)" sb:text="Your appointment takes approximately {price.minutes} minutes in this sample pathway. We discuss the purpose of the session and request consent before any examination or hands-on care."></p>
+    </content-section>
+    <content-section title="Is it right for me?">
+      <p>This service is intended to support discussions around returning to sport and everyday activity. Suitability depends on your symptoms, medical history and preferences. If another professional is better placed to help, referral options are discussed.</p>
+    </content-section>
+    <content-section title="Sample appointment fee">
+      <fee-line sb:for="price in prices(sort:position, where: price.service.slug == service.slug)" sb:bind:fee="{price.fee}" sb:bind:minutes="{price.minutes}"></fee-line>
+      <p>No payment is taken through this demonstration. Any additional service or follow-up would be agreed separately.</p>
+      <action-button label="Book an appointment" link="/booking/"></action-button>
+    </content-section>
+    <related-pages title="Explore related information">
+      <link-tile number="1" title="Your first visit" text="See the consultation steps." link="/first-visit/"></link-tile>
+      <link-tile number="2" title="Conditions" text="Read about common reasons for assessment." link="/conditions-we-treat/"></link-tile>
+    </related-pages>
+  </page-columns>
+</base-layout>

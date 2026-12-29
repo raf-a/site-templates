@@ -1,0 +1,17 @@
+:host { display: contents; }
+.hero { position: relative; margin-top: var(--hdr); height: min(calc(100svh - var(--hdr)), 75rem); min-height: 520px; background: var(--on-photo-ink); color: var(--on-photo); overflow: hidden; touch-action: pan-y; user-select: none; }
+.track { display: flex; height: 100%; will-change: transform; transition: transform .9s cubic-bezier(.65, 0, .35, 1); }
+.track.dragging { transition: none; cursor: grabbing; }
+.ctrl { position: absolute; right: calc(var(--pad) + 70px); bottom: 34px; z-index: 3; display: flex; align-items: center; gap: 14px; filter: drop-shadow(0 1px 3px rgb(0 0 0 / .45)); }
+.ctrl button { background: none; border: 0; color: var(--on-photo); padding: 6px; opacity: .85; transition: opacity .2s; }
+.ctrl button:hover { opacity: 1; }
+.ctrl .dots { display: flex; gap: 8px; }
+.ctrl .dots button { width: 34px; height: 2px; padding: 0; background: rgb(255 255 255 / .32); position: relative; overflow: hidden; }
+.ctrl .dots button::after { content: ""; position: absolute; inset: 0; background: var(--on-photo); transform: scaleX(0); transform-origin: left; }
+.ctrl .dots button.on::after { animation: fill var(--dur, 6s) linear forwards; }
+.hero.hold .ctrl .dots button.on::after { animation-play-state: paused; }
+@keyframes fill { to { transform: scaleX(1); } }
+.ctrl svg { width: 16px; height: 16px; stroke: var(--on-photo); fill: none; stroke-width: 1.6; display: block; }
+@media (max-width: 760px) {
+  .ctrl { left: var(--pad); right: auto; }
+}

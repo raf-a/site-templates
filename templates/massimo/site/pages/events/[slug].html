@@ -1,14 +1,12 @@
-<base-layout sb:page-for="e in events()" sb:bind:title="{e.title}" sb:bind:description="{e.summary}">
-  <article class="event-page">
-    <h1><span class="red" sb:html="{e.title}"></span> <br><span sb:text="{e.date | date:'short'}"></span></h1>
-    <div class="two-columns">
-      <dl class="facts">
-        <div><dt>When</dt><dd sb:text="{e.date | date:'long'}, {e.time}"></dd></div>
-        <div><dt>Where</dt><dd sb:text="{e.stage}"></dd></div>
-        <div><dt>Tickets</dt><dd sb:text="{e.price}"></dd></div>
-      </dl>
-      <div class="prose large" sb:html="{e.body}"></div>
+<base-layout sb:page-for="e in events()" sb:bind:title="{e.title}">
+  <div class="wp-block-group alignwide is-layout-flow">
+    <event-heading sb:bind:title="{e.title}" sb:bind:date="{e.date}" sb:bind:author="{e.author}" sb:bind:category="{e.category.title}" sb:bind:category-url="{e.category.url}" sb:bind:tag="{e.tag.title}" sb:bind:tag-url="{e.tag.url}"></event-heading>
+    <div class="wp-block-group has-global-padding is-layout-constrained">
+      <div class="wp-block-post-content is-layout-flow" sb:html="{e.body}"></div>
+      <event-neighbors sb:bind:date="{e.date}" sb:bind:slug="{e.slug}"></event-neighbors>
     </div>
-    <p><a class="button" href="/tickets/">Buy tickets</a></p>
-  </article>
+    <div class="wp-block-group has-global-padding is-layout-constrained">
+      <event-comments sb:bind:event="{e.slug}" sb:bind:event-title="{e.title}" sb:bind:count="{e.comment_count}"></event-comments>
+    </div>
+  </div>
 </base-layout>

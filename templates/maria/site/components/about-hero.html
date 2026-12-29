@@ -1,0 +1,17 @@
+<template sb:props="eyebrow:text, title:text, highlight:text, text:text">
+  <header class="shell grid gap-12 pt-16 sm:pt-24 lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-end lg:gap-16">
+    <div>
+      <p class="rise eyebrow" sb:html="{eyebrow}"></p>
+      <h1 class="rise mt-6 max-w-[18ch] text-headline" style="--rise-step: 1"><span sb:html="{title}"></span> <span class="serif" sb:html="{highlight}"></span></h1>
+      <p class="rise mt-6 max-w-2xl text-lead text-body" style="--rise-step: 2" sb:html="{text}"></p>
+      <div class="rise mt-8 flex flex-wrap gap-3" style="--rise-step: 3">
+        <a class="btn btn-primary" href="/resume/"><span>View resume</span><svg-icon name="arrow-right" look="icon-nudge size-4"></svg-icon></a>
+        <a class="btn btn-ghost" sb:bind:href="mailto:{site.email}">Email me</a>
+      </div>
+    </div>
+    <div class="rise relative" style="--rise-step: 2">
+      <img sb:bind:src="{site.portrait}" sb:bind:alt="{site.portrait_alt}" sizes="(min-width: 64rem) 24rem, 98vw" fetchpriority="high" class="aspect-4/5 w-full rounded-card object-cover object-top">
+      <p class="absolute bottom-4 left-4 inline-flex items-center gap-2 rounded-full bg-surface/90 px-3.5 py-1.5 text-sm font-medium backdrop-blur"><span class="icon shrink-0 place-items-center [&amp;>svg]:size-full size-3.5" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" ><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg></span><span sb:html="{site.location}"></span></p>
+    </div>
+  </header>
+</template>

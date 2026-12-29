@@ -1,0 +1,25 @@
+{
+  "kind": "collection",
+  "label": "Services",
+  "fields": {
+    "name": {
+      "type": "text",
+      "label": "Name",
+      "required": true
+    },
+    "group": {
+      "type": "reference",
+      "label": "List",
+      "to": "service-groups",
+      "required": true
+    },
+    "text": {
+      "type": "text",
+      "label": "Text"
+    },
+    "price": {
+      "type": "text",
+      "label": "Price"
+    }
+  }
+}

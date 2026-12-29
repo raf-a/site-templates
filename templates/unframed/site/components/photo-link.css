@@ -1,4 +1,0 @@
-:host { --photo-corners: 0px; /* @label Corners @range 0 32 2 */ --fade: 1; /* @label Under the pointer @options Same=1 | Lighter=0.75 | Faint=0.5 */ }
-:host { display: block; }
-:host:hover { opacity: var(--fade); }
-img { width: 100%; border-radius: var(--photo-corners); }

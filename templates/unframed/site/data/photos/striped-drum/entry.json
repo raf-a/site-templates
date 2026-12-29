@@ -1,0 +1,9 @@
+{
+  "title": "Drum",
+  "picture": "/assets/img/photos/striped-drum.webp",
+  "alt": "A round car park tower banded in black and white.",
+  "order": 47,
+  "color_top": "#598295",
+  "color_middle": "#8ca0ac",
+  "color_bottom": "#98a3ab"
+}

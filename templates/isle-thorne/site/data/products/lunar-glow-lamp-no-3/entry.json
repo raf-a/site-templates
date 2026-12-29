@@ -1,0 +1,24 @@
+{
+  "title": "Lunar Glow Lamp No. 3",
+  "collection": "lunar-glow-lamps",
+  "order": 3,
+  "year": 2024,
+  "price": 19000,
+  "materials": "Glass, Steel",
+  "width": 28,
+  "depth": 28,
+  "height": 46,
+  "picture": "/assets/img/products/lunar-glow-lamp-no-3.webp",
+  "picture_alt": "Table lamp with a frosted opal glass globe on a slim black stem",
+  "more_pictures": [
+    {
+      "picture": "/assets/img/products/lunar-glow-lamp-no-3-view.webp",
+      "alt": "The same lamp switched on, the opal glass globe glowing warmly"
+    },
+    {
+      "picture": "/assets/img/products/lunar-glow-lamp-no-3-detail.webp",
+      "alt": "Close-up of the frosted opal glass globe on its black stem"
+    }
+  ],
+  "summary": "A mouth-blown globe of opal glass rests on a slender black steel stem, glowing evenly in every direction like a small, serene moon"
+}

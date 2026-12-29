@@ -1,0 +1,8 @@
+:host {
+  --section-head-width: var(--max);  /* @label Width */
+  display: flex; justify-content: space-between; align-items: end; gap: 30px; margin-bottom: clamp(32px, 4vw, 56px); flex-wrap: wrap; max-width: var(--section-head-width);
+}
+.lead { max-width: 40ch; }
+@media (max-width: 760px) {
+  :host { align-items: start; }
+}

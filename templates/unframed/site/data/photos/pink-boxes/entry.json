@@ -1,5 +1,9 @@
 {
   "title": "Pink boxes",
-  "picture": "/assets/img/pink-boxes.webp",
-  "alt": "Pink boxes jutting out of a facade at different depths, beside an empty blue sky"
+  "picture": "/assets/img/photos/pink-boxes.webp",
+  "alt": "Pink boxes jutting out of a facade at different depths, beside an empty blue sky.",
+  "order": 6,
+  "color_top": "#a3a6ad",
+  "color_middle": "#aba6ab",
+  "color_bottom": "#b8adb1"
 }

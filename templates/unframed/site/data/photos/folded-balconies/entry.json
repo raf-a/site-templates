@@ -1,5 +1,9 @@
 {
   "title": "Folded balconies",
-  "picture": "/assets/img/folded-balconies.webp",
-  "alt": "A white building with folded, zigzagging balconies against a deep blue sky"
+  "picture": "/assets/img/photos/folded-balconies.webp",
+  "alt": "A white building with folded, zigzagging balconies against a deep blue sky.",
+  "order": 3,
+  "color_top": "#206594",
+  "color_middle": "#6a96b2",
+  "color_bottom": "#89a5b5"
 }

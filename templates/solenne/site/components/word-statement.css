@@ -1,0 +1,6 @@
+:host { display: contents; }
+.d1 { max-width: 15ch; }
+/* the words stay in place; the current one is simply darker */
+.kw { display: flex; flex-wrap: wrap; gap: 0 .32em; margin: clamp(50px, 7vw, 100px) 0 0; font: 500 clamp(40px, 7vw, 108px)/1.05 var(--fd); letter-spacing: -.045em; }
+.kw span { color: var(--bg3); transition: color .8s var(--ease); }
+.kw span.on { color: var(--ink); }

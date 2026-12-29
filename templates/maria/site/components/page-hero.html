@@ -1,0 +1,8 @@
+<template sb:props="eyebrow:text?, title:text, highlight:text?, text:text?">
+  <header class="shell pt-16 sm:pt-24">
+    <p sb:if="eyebrow" class="rise eyebrow" sb:html="{eyebrow}"></p>
+    <h1 class="rise mt-6 max-w-[20ch] text-headline" style="--rise-step: 1"><span sb:html="{title}"></span> <span sb:if="highlight" class="serif" sb:html="{highlight}"></span></h1>
+    <p sb:if="text" class="rise mt-6 max-w-2xl text-lead text-body" style="--rise-step: 2" sb:html="{text}"></p>
+    <slot></slot>
+  </header>
+</template>

@@ -1,8 +1,0 @@
-:host { --picture-shape: 3 / 2; /* @label Picture shape @options Wide=3 / 2 | Square=1 / 1 */ }
-:host { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; }
-:host:nth-child(even) img { order: 1; }
-img { width: 100%; aspect-ratio: var(--picture-shape); object-fit: cover; }
-div { padding: 2rem clamp(1.5rem, 6vw, 6rem); }
-h3 { margin-bottom: 0.9rem; font-size: 1.75rem; }
-p { max-width: 24rem; }
-@media (max-width: 40rem) { :host { grid-template-columns: minmax(0, 1fr); } :host:nth-child(even) img { order: 0; } div { padding: 1.25rem 0 2.5rem; } }

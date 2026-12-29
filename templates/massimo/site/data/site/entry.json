@@ -1,28 +1,23 @@
 {
   "title": "Massimo",
-  "menu": [
-    {
-      "label": "Program",
-      "url": "/"
-    },
-    {
-      "label": "The theater",
-      "url": "/theater/"
-    },
-    {
-      "label": "Tickets",
-      "url": "/tickets/"
-    }
-  ],
+  "theater": "Piccolo Teatro",
+  "tagline": "An ode to elegance, structure, and timelessness.",
+  "intro": "Massimo is a theme that reverences the legendary designer Massimo Vignelli. It reproduces one of his famous projects, a series of posters for a famous theater in Milan.",
+  "intro_more": "Due to his fine experimentation, which echoes the communication of the 1960s, his design choices are still suitable for promoting programs, calendars, and similar events.",
+  "office": {
+    "html": "Subscriptions and Propaganda Office<br>Canyon Fort Street, 6, Mainland"
+  },
+  "logo": "/assets/img/logo.svg",
+  "style": "default",
   "social": [
     {
-      "label": "Instagram",
-      "url": "https://www.instagram.com/"
+      "label": "Tumblr"
     },
     {
-      "label": "Newsletter",
-      "url": "mailto:tickets@example.com?subject=Newsletter"
+      "label": "Instgrm"
+    },
+    {
+      "label": "Lnkdin"
     }
-  ],
-  "address": "6 Canyon Fort Street, Mainland"
+  ]
 }

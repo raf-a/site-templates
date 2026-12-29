@@ -1,0 +1,8 @@
+:host { display: contents; }
+.lb { position: fixed; inset: 0; z-index: 120; background: rgb(10 10 11 / .94); display: grid; place-items: center; opacity: 0; pointer-events: none; transition: opacity .35s; }
+.lb.open { opacity: 1; pointer-events: auto; }
+.lb img { max-width: 92vw; max-height: 82vh; object-fit: contain; transform: scale(.96); transition: transform .5s var(--ease); }
+.lb.open img { transform: none; }
+.lb .cap { position: absolute; bottom: 22px; left: 0; right: 0; text-align: center; color: #ddd; font-size: 14px; }
+.lb button { position: absolute; background: none; border: 0; color: var(--on-photo); font-size: 28px; width: 56px; height: 56px; }
+.lb .x { top: 12px; right: 12px; } .lb .pv { left: 10px; top: 50%; } .lb .nx { right: 10px; top: 50%; }

@@ -1,5 +1,9 @@
 {
   "title": "Yellow tower",
-  "picture": "/assets/img/yellow-tower.webp",
-  "alt": "A yellow tower with a rounded metal roof against a blue sky"
+  "picture": "/assets/img/photos/yellow-tower.webp",
+  "alt": "A yellow tower with a rounded metal roof against a blue sky.",
+  "order": 49,
+  "color_top": "#93b3ec",
+  "color_middle": "#b9b7b9",
+  "color_bottom": "#cfb38a"
 }

@@ -1,11 +1,30 @@
-<base-layout title="Product designer" description="Product design for teams with complicated problems." image="/assets/img/boardspeak.webp">
-  <big-hello note="Free for new projects from January" sb:bind:title="Hi, I’m {site.title}. I design digital products that" italic="actually make sense." text="Ten years of helping teams turn messy problems into things people can use without a manual."><one-number value="10" label="years in product design"></one-number><one-number value="40" label="products shipped"></one-number></big-hello>
-  <section><div class="head"><h2>Selected work</h2><a class="button line" href="/work/">All work</a></div><ul class="cases"><li sb:for="c in cases(order: 'town-hall next-page family-desk')"><case-card sb:bind:title="{c.title}" sb:bind:text="{c.summary}" sb:bind:picture="{c.picture}" sb:bind:tint="{c.tint}" sb:bind:link="{c.url}"></case-card></li></ul></section>
-  <section class="tiles"><div class="head"><h2>From a vague idea to a shipped product</h2></div><ul sb:list>
-    <li><skill-item title="Strategy" text="Finding the real problem, and deciding what not to build."></skill-item></li>
-    <li><skill-item title="Flows" text="Research and maps for work with a lot of steps."></skill-item></li>
-    <li><skill-item title="Systems" text="Components and words that stay the same while a product grows."></skill-item></li>
-    <li><skill-item title="Interfaces" text="Drawn, tried, and handed over with nothing left to guess."></skill-item></li></ul></section>
-  <kind-word quote="Every review left us with fewer screens and a clearer product." name="Daniel Brooks" role="Head of product, Next page"></kind-word>
-  <last-word title="Got something worth building?" italic="Let’s talk." text="I take on a few projects each quarter, from a short audit to a whole redesign."></last-word>
+<base-layout>
+  <home-hero text="Ten-plus years helping teams turn messy problems into clear, useful experiences. Corporations, startups, scrappy independents: if there is a user confused somewhere, I want to fix that." primary-label="See selected work" primary-link="/#work" secondary-label="About me" secondary-link="/about/">
+    <key-fact value="10+" label="years in product design"></key-fact>
+    <key-fact value="40+" label="products shipped"></key-fact>
+    <key-fact value="12" label="design systems built"></key-fact>
+  </home-hero>
+
+  <section id="work" class="shell" aria-labelledby="work-title">
+    <section-head anchor="work-title" eyebrow="Selected work" title="Case studies" text="A few projects where clarity was the whole job: dense workflows, high stakes, and people who needed the product to get out of the way.">
+      <a sb:for="more in work(sort: order, offset: 4, limit: 1)" class="btn btn-ghost" href="/work/"><span>All work</span><svg-icon name="arrow-right" look="icon-nudge size-4"></svg-icon></a>
+    </section-head>
+    <div class="mt-12 grid gap-x-8 gap-y-16 md:grid-cols-2">
+      <project-card sb:for="project in work(where: project.featured, sort: order, limit: 4)" sb:bind:index="{$index}" sb:bind:title="{project.title}" sb:bind:client="{project.client}" sb:bind:year="{project.year}" sb:bind:link="{project.url}" sb:bind:cover="{project.cover}" sb:bind:cover-alt="{project.cover_alt}" sb:bind:tint="{project.tint}" sb:bind:services="{project.services}"></project-card>
+    </div>
+  </section>
+
+  <section class="shell mt-28 sm:mt-36" aria-labelledby="services-title">
+    <section-head anchor="services-title" eyebrow="What I do" title="From fuzzy brief to shipped product"></section-head>
+    <ul class="mt-12 grid gap-px overflow-hidden rounded-card border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
+      <service-card sb:for="service in services(sort: order)" sb:bind:icon="{service.icon}" sb:bind:title="{service.title}" sb:bind:text="{service.text}"></service-card>
+    </ul>
+  </section>
+
+  <section class="shell mt-28 sm:mt-36" aria-labelledby="testimonials-title">
+    <section-head anchor="testimonials-title" eyebrow="Kind words" title="What teams say"></section-head>
+    <ul class="mt-12 grid gap-5 lg:grid-cols-3">
+      <testimonial-card sb:for="person in testimonials(sort: order)" sb:bind:quote="{person.quote}" sb:bind:name="{person.name}" sb:bind:initials="{person.initials}" sb:bind:role="{person.role}"></testimonial-card>
+    </ul>
+  </section>
 </base-layout>

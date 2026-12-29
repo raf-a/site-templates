@@ -1,0 +1,16 @@
+<template sb:scoped>
+  <section class="shell mt-24 sm:mt-32" aria-labelledby="closing-title">
+    <div class="relative overflow-hidden rounded-[2rem] bg-night px-6 py-14 text-night-ink sm:px-12 sm:py-20 lg:px-20 lg:py-24">
+      <div class="closing-grid" aria-hidden="true"></div>
+      <div class="relative">
+        <p class="eyebrow text-night-muted">Let's work together</p>
+        <h2 id="closing-title" class="mt-6 max-w-[18ch] text-headline">Got something worth building? <span class="serif text-accent">Let's talk.</span></h2>
+        <p class="mt-6 max-w-xl text-lead text-night-muted">I take on a few product design engagements each quarter, from a focused audit to a full redesign. Tell me what you are working on.</p>
+        <div class="mt-10 flex flex-wrap items-center gap-3">
+          <a class="btn btn-accent" sb:bind:href="mailto:{site.email}"><span sb:text="{site.email}"></span><svg-icon name="arrow-up-right" look="icon-nudge-diagonal size-4"></svg-icon></a>
+          <a class="btn text-night-ink underline-offset-4 hover:underline" href="/resume/">View resume</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</template>

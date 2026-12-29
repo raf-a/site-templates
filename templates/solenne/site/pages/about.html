@@ -1,0 +1,25 @@
+<base-layout title-form="page-only" sb:bind:title="About {site.title}" sb:bind:description="{site.title} is a small studio that blends and hand-pours scented candles and reed diffusers, in refillable vessels made by specialist makers." section="/about/" structured-data="about">
+  <page-intro sb:bind:title="About {site.title}" text="Scent, made slowly.">
+    <div class="txt stack">
+      <p><span sb:text="{site.title}"></span> is a small studio. We blend every scent ourselves and pour every candle and diffuser by hand, in small batches.</p>
+      <p>Twelve scents, two ways to live with them: candles and reed diffusers. The glass and ceramic vessels come from specialist makers, and each one is made to be refilled, not thrown away. They scent homes, hotels, stores and spas.</p>
+    </div>
+  </page-intro>
+
+  <wide-picture image="/assets/img/pouring.jpg" alt="Photo: the studio pouring table with rows of freshly poured candles in clear glass vessels, soft morning window light"></wide-picture>
+
+  <brand-links title="What we stand for.">
+    <div class="beliefs"><h3>Ethos</h3><div><b>Refill, don't replace.</b><p>Every vessel can be refilled. When the wax runs out, the glass stays.</p></div><div><b>A clean burn.</b><p>A coconut-and-rapeseed wax blend and a cotton wick, sized to its vessel.</p></div><text-link label="All six tenets" link="/ethos/"></text-link></div>
+    <page-teaser title="Making" text="How a candle goes from blend to box, by hand, in small batches." link="/manufacturing/" image="/assets/img/pouring.jpg" alt="Photo: hands pouring melted wax from a pouring jug into a glass vessel, close-up, warm side light"></page-teaser>
+    <page-teaser title="Principles" text="Five rules for a good scent and a good candle." link="/good-design/" image="/assets/img/still-life-day.jpg" alt="Photo: a lit 220 g candle beside a reed diffuser on a linen-covered side table, late afternoon light"></page-teaser>
+  </brand-links>
+
+  <fact-section look="numbers">
+    <fact-item value="12" text="Scents, blended in the studio"></fact-item>
+    <fact-item value="4" text="Scent families"></fact-item>
+    <fact-item value="3" text="Candle sizes, 120 to 400 g"></fact-item>
+    <fact-item value="Refill" text="Every vessel, candle or diffuser"></fact-item>
+  </fact-section>
+
+  <call-to-action space="tight" title="Find your scent."><action-link label="Explore the candles" link="/candles/" arrow="right"></action-link></call-to-action>
+</base-layout>

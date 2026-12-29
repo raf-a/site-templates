@@ -1,7 +1,0 @@
-:host { --piece-width: 25rem; /* @label Picture width @range 14 40 1 */ }
-main > :host { padding-block: 1rem; padding-inline: 0; }
-header { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem 2rem; min-height: 7rem; padding-inline: var(--gutter); font-weight: 600; }
-header p { max-width: 24rem; font-size: 0.9rem; }
-.row { display: grid; grid-auto-flow: column; grid-auto-columns: min(var(--piece-width), 78vw); gap: var(--gap); overflow-x: auto; padding-inline: var(--gap); scroll-snap-type: x proximity; scrollbar-width: thin; }
-.row > * { scroll-snap-align: start; }
-@media (max-width: 40rem) { header { grid-template-columns: minmax(0, 1fr); padding-bottom: 1.5rem; } }

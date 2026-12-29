@@ -1,0 +1,56 @@
+{
+  "title": "Studio showroom",
+  "code": "P-12",
+  "tagline": "Every scent, open to try",
+  "client": "Our studio",
+  "type": "showroom",
+  "site": "Showroom",
+  "space": "store",
+  "size": "medium",
+  "collection": "Candles + Diffusers",
+  "area": "60 m²",
+  "overview": "Our own showroom, with every scent on a tester wall and a small blending bar for custom orders.",
+  "strategy": "Visitors smell each family side by side before choosing a scent for their home or business.",
+  "cover": "/assets/img/tester-table.jpg",
+  "hover": "/assets/img/scent-samples.jpg",
+  "sections": [
+    {
+      "title": "Section 01",
+      "pictures": [
+        {
+          "picture": "/assets/img/scent-samples.jpg"
+        },
+        {
+          "picture": "/assets/img/weighing-oil.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Section 02",
+      "pictures": [
+        {
+          "picture": "/assets/img/pouring.jpg"
+        },
+        {
+          "picture": "/assets/img/studio-dusk.jpg"
+        },
+        {
+          "picture": "/assets/img/tester-table.jpg"
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "suffix": "a",
+      "name": "Tester wall",
+      "detail": "All scents"
+    },
+    {
+      "suffix": "b",
+      "name": "Blending bar",
+      "detail": "Custom orders"
+    }
+  ],
+  "position": 12
+}

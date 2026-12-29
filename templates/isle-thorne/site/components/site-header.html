@@ -1,6 +1,28 @@
-<template>
-  <header class="site-header">
-    <a href="/" sb:text="{site.title}"></a>
-    <nav aria-label="Main"><a sb:for="item in site.menu" sb:bind:href="{item.url}" sb:text="{item.label}"></a></nav>
+<template sb:props="tone:select(black|white)=black, section:url?">
+  <header sb:bind:class="absolute inset-x-0 top-0 z-10 p-3 text-{tone}">
+    <div class="grid-site items-center">
+      <a href="/" class="tap lg:col-span-3" sb:text="{site.title}"></a>
+      <nav aria-label="Main" class="max-lg:hidden lg:col-span-6 lg:col-start-4"><span sb:for="item in site.menu"><a sb:if="item.url == page.url" sb:bind:href="{item.url}" sb:bind:data-transition="{item.transition}" aria-current="page" class="tap [&[aria-current]]:italic" sb:text="{item.label}"></a><a sb:if="item.url == section and not item.url == page.url" sb:bind:href="{item.url}" sb:bind:data-transition="{item.transition}" aria-current="true" class="tap [&[aria-current]]:italic" sb:text="{item.label}"></a><a sb:if="not item.url == section and not item.url == page.url" sb:bind:href="{item.url}" sb:bind:data-transition="{item.transition}" class="tap [&[aria-current]]:italic" sb:text="{item.label}"></a><span sb:if="not $last">, </span></span></nav>
+      <div class="flex justify-between lg:col-span-3 lg:col-start-10 lg:justify-end lg:gap-6">
+        <button type="button" class="tap lg:hidden" aria-haspopup="dialog" aria-controls="menu" aria-expanded="false" data-menu-open>Menu</button>
+        <!-- Italic while the cart is open. -->
+        <button type="button" class="tap aria-expanded:italic" aria-haspopup="dialog" aria-controls="cart" aria-expanded="false" data-cart-open>Cart (<span data-cart-count>0</span>)</button>
+      </div>
+    </div>
+    <script>
+      // The count of the cart, before the page is painted, so it doesn't flash "0" first: on the first page,
+      // and on each next one as soon as it is swapped in.
+      (() => {
+        const paint = () => {
+          try {
+            const lines = JSON.parse(localStorage.getItem('itc-cart') ?? '[]');
+            const count = lines.reduce((sum, line) => sum + (line.quantity || 0), 0);
+            for (const el of document.querySelectorAll('[data-cart-count]')) el.textContent = count;
+          } catch {}
+        };
+        paint();
+        document.addEventListener('astro:after-swap', paint);
+      })();
+    </script>
   </header>
 </template>

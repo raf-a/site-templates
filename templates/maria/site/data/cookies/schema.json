@@ -1,0 +1,86 @@
+{
+  "kind": "single",
+  "label": "Cookie banner",
+  "fields": {
+    "enabled": {
+      "type": "boolean",
+      "label": "Show the banner"
+    },
+    "title": {
+      "type": "text",
+      "label": "Banner title"
+    },
+    "text": {
+      "type": "text",
+      "label": "Banner text"
+    },
+    "policy_label": {
+      "type": "text",
+      "label": "Policy link"
+    },
+    "policy_url": {
+      "type": "url",
+      "label": "Address of the policy"
+    },
+    "accept": {
+      "type": "text",
+      "label": "Accept button"
+    },
+    "reject": {
+      "type": "text",
+      "label": "Reject button"
+    },
+    "preferences": {
+      "type": "text",
+      "label": "Preferences button"
+    },
+    "dialog_title": {
+      "type": "text",
+      "label": "Dialog title"
+    },
+    "dialog_text": {
+      "type": "text",
+      "label": "Dialog text"
+    },
+    "essential_title": {
+      "type": "text",
+      "label": "Essential: title"
+    },
+    "essential_label": {
+      "type": "text",
+      "label": "Essential: label"
+    },
+    "essential_text": {
+      "type": "text",
+      "label": "Essential: text"
+    },
+    "analytics_title": {
+      "type": "text",
+      "label": "Analytics: title"
+    },
+    "analytics_text": {
+      "type": "text",
+      "label": "Analytics: text"
+    },
+    "marketing_title": {
+      "type": "text",
+      "label": "Marketing: title"
+    },
+    "marketing_text": {
+      "type": "text",
+      "label": "Marketing: text"
+    },
+    "reject_all": {
+      "type": "text",
+      "label": "Dialog: reject"
+    },
+    "save": {
+      "type": "text",
+      "label": "Dialog: save"
+    },
+    "accept_all": {
+      "type": "text",
+      "label": "Dialog: accept"
+    }
+  }
+}

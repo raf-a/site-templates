@@ -1,0 +1,15 @@
+<base-layout title="Scent Library – Every Scent, Size and Refill" sb:bind:description="The full {site.title} scent library: twelve scents in four families, as candles and reed diffusers, plus refills and accessories, with codes and prices." section="products" structured-data="scents">
+  <page-intro title="Scent library" text="Every scent, size and refill, with a code and a price."></page-intro>
+
+  <section-pills label="Categories">
+    <a sb:for="group in catalogue-groups(sort:position)" sb:bind:href="#{group.slug}" sb:text="{group.title}"></a>
+    <a href="#catalogue">Catalogue</a>
+    <format-switch slot="action"></format-switch>
+  </section-pills>
+
+  <catalogue-list></catalogue-list>
+
+  <catalogue-download data-colors="soft" anchor="catalogue" title="The full catalogue." text="Every scent, size and refill with codes and trade prices. For shops, hotels and interior designers." image="/assets/img/still-life-day.jpg" alt="Photo: catalogue cover with a candle and a diffuser" label="Download PDF">Scent<br>Catalogue</catalogue-download>
+
+  <call-to-action space="tight" title="Ordering for a shop or hotel? Send us your list."><action-link label="Get a quote" link="/quote/?from=scents" arrow="right"></action-link></call-to-action>
+</base-layout>

@@ -12,25 +12,32 @@
       "label": "Date",
       "required": true
     },
-    "time": {
+    "day": {
       "type": "text",
-      "label": "Time"
+      "label": "Date as the program shows it"
     },
-    "stage": {
-      "type": "select",
-      "label": "Stage",
-      "options": [
-        "Main Stage",
-        "Little Stage"
-      ]
+    "category": {
+      "type": "reference",
+      "label": "Category",
+      "to": "categories"
     },
-    "price": {
+    "tag": {
+      "type": "reference",
+      "label": "Tag",
+      "to": "tags"
+    },
+    "author": {
       "type": "text",
-      "label": "Price"
+      "label": "Author"
     },
-    "summary": {
+    "excerpt": {
       "type": "text",
-      "label": "Summary"
+      "label": "Text in the program",
+      "required": true
+    },
+    "comment_count": {
+      "type": "number",
+      "label": "Number in the heading of the comments (the comments show without it)"
     },
     "body": {
       "type": "html",

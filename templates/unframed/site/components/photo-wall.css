@@ -1,9 +1,97 @@
-:host {
-  --columns: 4; /* @label Columns @range 2 8 1 */
-  --phone-columns: 2; /* @label Columns on a phone @range 1 4 1 */
-  --wall-gap: 0.9rem; /* @label Gap @range 0 3 0.1 */
+/* The tag itself takes no room. */
+photo-wall {
+  display: contents;
 }
-:host { columns: var(--columns); column-gap: var(--wall-gap); }
-:host > * { break-inside: avoid; margin-bottom: var(--wall-gap); }
-@media (max-width: 64rem) { :host { columns: 3; } }
-@media (max-width: 40rem) { :host { columns: var(--phone-columns); } }
+
+.wall-section {
+  position: relative;
+  padding-top: 0.25rem;
+  overflow-x: clip;
+}
+
+/* Without JavaScript this is a CSS multi-column layout; the script swaps in
+   columns of its own and balances them. */
+.wall {
+  --cols-default: var(--cols-phone);
+  --grid-cols: var(--cols, var(--cols-default, 2));
+  --gap: clamp(0.375rem, calc(10vw / (var(--grid-cols) + 4)), var(--photo-gap));
+
+  columns: var(--grid-cols);
+  column-gap: var(--gap);
+  overflow-anchor: none;
+}
+
+@media (min-width: 640px) {
+  .wall {
+    --cols-default: var(--cols-tablet);
+  }
+}
+
+@media (min-width: 1024px) {
+  .wall {
+    --cols-default: var(--cols-laptop);
+  }
+}
+
+@media (min-width: 1600px) {
+  .wall {
+    --cols-default: var(--cols-wide);
+  }
+}
+
+/* Two fingers belong to the wall script, which turns a pinch into columns. */
+.js .wall {
+  touch-action: pan-x pan-y;
+}
+
+/* The old wall, fading out over the new one while the size changes. */
+.wall-ghost {
+  position: absolute;
+  z-index: 1;
+  width: 100vw;
+  overflow: hidden;
+  background: var(--background);
+  pointer-events: none;
+}
+
+.wall-ghost-stage {
+  position: absolute;
+  inset: 0;
+}
+
+.wall-ghost-stage > div {
+  position: absolute;
+  overflow: hidden;
+}
+
+.wall-ghost-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.wall.is-columned {
+  display: flex;
+  align-items: stretch;
+  gap: var(--gap);
+  columns: auto;
+}
+
+/* One column on a wide screen: keep a whole photograph in the window. */
+.wall.is-single {
+  max-width: max(32rem, min(90vh, 67.5rem));
+  margin-inline: auto;
+}
+
+.wall-column {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  gap: var(--gap);
+  min-width: 0;
+}
+
+.wall-empty {
+  padding-block: 6rem;
+  color: var(--muted-foreground);
+}

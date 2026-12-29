@@ -1,0 +1,48 @@
+{
+  "kind": "collection",
+  "label": "Refills and accessories",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "code": {
+      "type": "text",
+      "label": "Code"
+    },
+    "group": {
+      "type": "reference",
+      "label": "Group",
+      "to": "catalogue-groups"
+    },
+    "format": {
+      "type": "select",
+      "label": "For",
+      "options": [
+        "candle",
+        "diffuser"
+      ]
+    },
+    "size": {
+      "type": "text",
+      "label": "Size"
+    },
+    "notes": {
+      "type": "text",
+      "label": "Notes"
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture"
+    },
+    "price": {
+      "type": "text",
+      "label": "Price"
+    },
+    "position": {
+      "type": "number",
+      "label": "Position"
+    }
+  }
+}

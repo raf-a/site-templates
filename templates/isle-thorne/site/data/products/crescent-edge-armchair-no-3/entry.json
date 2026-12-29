@@ -1,0 +1,24 @@
+{
+  "title": "Crescent Edge Armchair No. 3",
+  "collection": "crescent-edge-armchairs",
+  "order": 3,
+  "year": 2024,
+  "price": 22000,
+  "materials": "Leather, Oak Wood, Steel",
+  "width": 74,
+  "depth": 80,
+  "height": 82,
+  "picture": "/assets/img/products/crescent-edge-armchair-no-3.webp",
+  "picture_alt": "Rust orange leather armchair with curved oak sides on slim black steel legs",
+  "more_pictures": [
+    {
+      "picture": "/assets/img/products/crescent-edge-armchair-no-3-view.webp",
+      "alt": "The same armchair in profile, showing the curved oak side"
+    },
+    {
+      "picture": "/assets/img/products/crescent-edge-armchair-no-3-detail.webp",
+      "alt": "Close-up of the rust orange leather seat and the curved oak side"
+    }
+  ],
+  "summary": "Rich rust-coloured leather is held between two softly curved sides of oak in the Crescent Edge Armchair No"
+}

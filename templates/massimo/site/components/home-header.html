@@ -1,0 +1,22 @@
+<template sb:scoped>
+  <div class="home-header wp-block-group has-global-padding is-layout-constrained">
+    <header class="alignwide">
+      <div class="bar wp-block-group alignwide has-global-padding is-layout-constrained">
+        <div class="top wp-block-group is-layout-flex">
+          <div class="names wp-block-group is-layout-flex is-stacked">
+            <h1 class="has-contrast-color" sb:html="{site.theater}"></h1>
+            <p class="title no-underline"><a href="/" rel="home" aria-current="page" sb:text="{site.title}"></a></p>
+          </div>
+          <site-logo size="96"></site-logo>
+        </div>
+        <div class="intro wp-block-group is-layout-flex is-stacked">
+          <p sb:html="{site.tagline}"></p>
+          <div class="wp-block-columns is-layout-flex">
+            <div class="wp-block-column"><p sb:html="{site.intro}"></p></div>
+            <div class="wp-block-column"><p sb:html="{site.intro_more}"></p></div>
+          </div>
+        </div>
+      </div>
+    </header>
+  </div>
+</template>

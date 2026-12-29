@@ -1,8 +1,10 @@
 {
   "title": "Richard Strauss",
-  "date": "2027-04-02",
-  "time": "8 pm",
-  "stage": "Main Stage",
-  "price": "€42 and €28",
-  "summary": "The tone poems, played by sixty musicians on a stage built for forty. Don Juan opens the evening, and the Alpine Symphony takes up all of the second half."
+  "date": "2024-04-11",
+  "day": "Apr 11",
+  "category": "concerts",
+  "tag": "orchestra",
+  "author": "Piccolo Teatro",
+  "excerpt": "Experience the grandeur and power of Richard Wagner’s music. The Coruscant Symphony Orchestra’s exceptional musicians will take you on a journey through Wagner’s most epic and unforgettable works, showcasing their remarkable skill and passion.",
+  "comment_count": 2
 }

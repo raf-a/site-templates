@@ -1,0 +1,6 @@
+<template sb:props="title:text, anchor:text" sb:scoped>
+  <section class="resume-row reveal" sb:bind:aria-labelledby="{anchor}">
+    <h2 sb:bind:id="{anchor}" class="eyebrow self-start" sb:html="{title}"></h2>
+    <slot></slot>
+  </section>
+</template>

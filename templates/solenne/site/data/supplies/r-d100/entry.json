@@ -1,0 +1,10 @@
+{
+  "title": "Diffuser refill",
+  "code": "R-D100",
+  "group": "refills",
+  "format": "diffuser",
+  "size": "100 ml",
+  "notes": "Small rooms",
+  "picture": "/assets/img/refill.jpg",
+  "position": 4
+}

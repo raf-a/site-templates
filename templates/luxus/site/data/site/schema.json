@@ -6,6 +6,59 @@
       "type": "text",
       "label": "Site title"
     },
+    "tagline": {
+      "type": "text",
+      "label": "Tagline"
+    },
+    "booking_button": {
+      "type": "text",
+      "label": "Button in the header"
+    },
+    "booking_url": {
+      "type": "url",
+      "label": "Link of all “Book now” buttons"
+    },
+    "address_title": {
+      "type": "text",
+      "label": "Heading of the address"
+    },
+    "address": {
+      "type": "text",
+      "label": "Address"
+    },
+    "hours_title": {
+      "type": "text",
+      "label": "Heading of the open hours"
+    },
+    "hours": {
+      "type": "text",
+      "label": "Open hours"
+    },
+    "phone": {
+      "type": "text",
+      "label": "Phone"
+    },
+    "email": {
+      "type": "text",
+      "label": "Email"
+    },
+    "about_title": {
+      "type": "text",
+      "label": "Heading of the text about the salon"
+    },
+    "about": {
+      "type": "text",
+      "label": "Text about the salon"
+    },
+    "style": {
+      "type": "select",
+      "label": "Style: colors and fonts",
+      "options": [
+        "default",
+        "boho",
+        "hot-pink"
+      ]
+    },
     "menu": {
       "type": "list",
       "label": "Menu",
@@ -24,9 +77,18 @@
       "type": "list",
       "label": "Social links",
       "fields": {
+        "service": {
+          "type": "select",
+          "label": "Icon",
+          "options": [
+            "whatsapp",
+            "instagram",
+            "facebook"
+          ]
+        },
         "label": {
           "type": "text",
-          "label": "Label"
+          "label": "Name, for screen readers"
         },
         "url": {
           "type": "url",
@@ -34,21 +96,13 @@
         }
       }
     },
-    "phone": {
+    "footer_note": {
       "type": "text",
-      "label": "Phone"
+      "label": "Last line of the footer"
     },
-    "email": {
-      "type": "text",
-      "label": "Email"
-    },
-    "address": {
-      "type": "text",
-      "label": "Address"
-    },
-    "hours": {
-      "type": "text",
-      "label": "Open hours"
+    "comments_address": {
+      "type": "url",
+      "label": "Address that receives the comments"
     }
   }
 }

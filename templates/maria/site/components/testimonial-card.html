@@ -1,0 +1,15 @@
+<template sb:props="quote:text, name:text, initials:text, role:text?">
+  <li class="reveal">
+    <figure class="flex h-full flex-col rounded-card border border-line bg-surface p-7 sm:p-8">
+      <svg-icon name="quote" look="size-6 text-muted"></svg-icon>
+      <blockquote class="mt-6 flex-1 text-[1.15rem] leading-relaxed text-ink"><p sb:html="{quote}"></p></blockquote>
+      <figcaption class="mt-8 flex items-center gap-3 border-t border-line pt-6">
+        <span class="grid size-10 place-items-center rounded-full bg-sunken text-sm font-semibold text-body" aria-hidden="true" sb:text="{initials}"></span>
+        <span>
+          <span class="block font-medium" sb:html="{name}"></span>
+          <span class="block text-sm text-muted" sb:html="{role}"></span>
+        </span>
+      </figcaption>
+    </figure>
+  </li>
+</template>

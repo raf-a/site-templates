@@ -1,0 +1,7 @@
+<template sb:props="picture:media, alt:text?, caption:text?, plain:boolean=false">
+  <figure class="not-prose">
+    <div sb:if="plain" class="overflow-hidden rounded-card"><img sb:bind:src="{picture}" sb:bind:alt="{alt | default:''}" sizes="(min-width: 80rem) 68rem, 90vw" loading="lazy" class="w-full object-cover"></div>
+    <div sb:else class="overflow-hidden rounded-card tint-panel p-[4%] sm:p-[6%]"><img sb:bind:src="{picture}" sb:bind:alt="{alt | default:''}" sizes="(min-width: 80rem) 68rem, 90vw" loading="lazy" class="w-full shot object-cover"></div>
+    <figcaption sb:if="caption" class="mx-auto mt-4 max-w-[44rem] text-[0.95rem] text-muted" sb:html="{caption}"></figcaption>
+  </figure>
+</template>

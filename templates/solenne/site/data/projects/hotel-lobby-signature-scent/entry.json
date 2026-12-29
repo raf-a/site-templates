@@ -1,0 +1,61 @@
+{
+  "title": "Hotel lobby, signature scent",
+  "code": "P-01",
+  "tagline": "A scent guests remember before they reach the desk",
+  "client": "City hotel",
+  "type": "hotel",
+  "site": "Lobby and lounge",
+  "space": "lobby",
+  "size": "large",
+  "collection": "Diffusers + Candles",
+  "area": "320 m²",
+  "overview": "A signature blend for a 120-room city hotel, diffused through the lobby and lounge and sold as a candle at reception.",
+  "strategy": "One scent, three strengths: stronger at the entrance, softer by the lounge, faint in the lifts. The candle lets guests take it home.",
+  "cover": "/assets/img/hotel-lounge.jpg",
+  "hover": "/assets/img/hotel-lobby-night.jpg",
+  "sections": [
+    {
+      "title": "Section 01",
+      "pictures": [
+        {
+          "picture": "/assets/img/hotel-lobby-night.jpg"
+        },
+        {
+          "picture": "/assets/img/refill.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Section 02",
+      "pictures": [
+        {
+          "picture": "/assets/img/diffuser-product.jpg"
+        },
+        {
+          "picture": "/assets/img/scent-samples.jpg"
+        },
+        {
+          "picture": "/assets/img/hotel-lounge.jpg"
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "suffix": "a",
+      "name": "Signature blend, custom",
+      "detail": "Woody floral, developed over three rounds"
+    },
+    {
+      "suffix": "b",
+      "name": "Diffuser 1 L",
+      "detail": "×6, refilled monthly"
+    },
+    {
+      "suffix": "c",
+      "name": "Candle 400 g, hotel label",
+      "detail": "Sold at reception"
+    }
+  ],
+  "position": 1
+}

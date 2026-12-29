@@ -1,0 +1,11 @@
+<template sb:props="first-line:text, second-line:text" sb:scoped>
+  <div class="not-found wp-block-group alignwide has-global-padding is-layout-constrained">
+    <div class="message wp-block-group is-layout-flow">
+      <div class="words wp-block-group is-layout-flex">
+        <p class="has-contrast-color" sb:html="{first-line}"></p>
+        <h1 class="wp-block-heading" sb:html="{second-line}"></h1>
+      </div>
+      <search-form></search-form>
+    </div>
+  </div>
+</template>

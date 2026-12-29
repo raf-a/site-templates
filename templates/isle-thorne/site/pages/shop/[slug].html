@@ -1,11 +1,14 @@
-<base-layout sb:page-for="p in pieces()" sb:bind:title="{p.title}" sb:bind:description="{p.alt}" sb:bind:image="{p.picture}">
-  <article class="piece">
-    <div class="piece-pictures"><img sb:bind:src="{p.picture}" sb:bind:alt="{p.alt}"><img sb:bind:src="{p.detail}" sb:bind:alt="{p.title}, detail"></div>
-    <div class="piece-text">
-      <h1 sb:html="{p.title}"></h1><p sb:text="{p.price}"></p>
-      <div class="prose" sb:html="{p.body}"></div>
-      <dl class="facts"><dt>Line</dt><dd sb:text="{p.line}"></dd><dt>Material</dt><dd sb:text="{p.material}"></dd><dt>Delivery</dt><dd>Six to eight weeks</dd></dl>
-      <a class="button" sb:bind:href="mailto:{site.email}?subject={p.title}">Ask about this piece</a>
-    </div>
-  </article>
+<base-layout sb:page-for="product in products()" sb:bind:title="{product.title}" sb:bind:description="{product.summary}" sb:bind:image="{product.picture}" sb:bind:image-alt="{product.picture_alt}" ground="paper" section="/shop/" bar>
+  <!-- From 1024px the page fits the screen. -->
+  <div class="flex flex-col gap-3 px-3 pt-16 lg:grid lg:h-svh lg:min-h-[40rem] lg:grid-cols-12 lg:grid-rows-[auto_1fr_auto] lg:gap-y-0 lg:pt-20 lg:pb-1">
+    <product-heading sb:bind:number="{product.collection.order}" sb:bind:name="{product.title}" sb:bind:year="{product.year}"></product-heading>
+    <product-facts sb:bind:materials="{product.materials}" sb:bind:width="{product.width}" sb:bind:depth="{product.depth}" sb:bind:height="{product.height}" sb:bind:price="{product.price}"></product-facts>
+    <product-gallery sb:bind:picture="{product.picture}" sb:bind:description="{product.picture_alt}" sb:bind:more="{product.more_pictures}"></product-gallery>
+  </div>
+  <product-bar slot="fixed" sb:bind:product="{product.slug}">
+    <product-panel label="Description"><div sb:html="{product.body}"></div></product-panel>
+    <product-panel label="Measurements"><p sb:text="Width {product.width} cm, depth {product.depth} cm, height {product.height} cm."></p></product-panel>
+    <product-panel label="Process"><p sb:text="{product.collection.process}"></p></product-panel>
+    <product-panel label="Shipping"><p sb:text="{site.shipping}"></p></product-panel>
+  </product-bar>
 </base-layout>

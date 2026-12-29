@@ -1,0 +1,6 @@
+:host { overflow-x: auto; margin-bottom: 38px; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+caption { text-align: left; font-weight: bold; padding: 10px 0; }
+th, td { padding: 17px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+thead { background: var(--ink); color: var(--paper); }
+tbody th a { text-decoration: underline; }

@@ -1,0 +1,9 @@
+<template sb:props="look:text?">
+  <a href="/" sb:bind:class="flex items-center gap-2.5 text-[1.15rem] font-semibold tracking-[-0.03em] {look}">
+    <svg class="size-7" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+      <rect width="32" height="32" rx="9" fill="var(--inverse)"></rect>
+      <path d="M9.5 22V10.5l6.5 8 6.5-8V22" stroke="var(--accent)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+    </svg>
+    <span sb:text="{site.title}"></span><span class="sr-only">, home</span>
+  </a>
+</template>

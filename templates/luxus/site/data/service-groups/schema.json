@@ -1,0 +1,15 @@
+{
+  "kind": "collection",
+  "label": "Service lists",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Name",
+      "required": true
+    },
+    "button": {
+      "type": "text",
+      "label": "Button below the list"
+    }
+  }
+}

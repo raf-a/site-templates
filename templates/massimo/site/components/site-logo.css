@@ -1,0 +1,4 @@
+/* The logo takes the two tones of the style, whatever the colors of the picture. */
+:host { box-sizing: border-box; line-height: 0; }
+a { display: inline-block; line-height: 0; }
+img { height: auto; max-width: 100%; filter: var(--wp--preset--duotone--default); }

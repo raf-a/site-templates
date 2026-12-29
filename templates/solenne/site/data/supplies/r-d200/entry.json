@@ -1,0 +1,10 @@
+{
+  "title": "Diffuser refill",
+  "code": "R-D200",
+  "group": "refills",
+  "format": "diffuser",
+  "size": "200 ml",
+  "notes": "Living rooms, halls",
+  "picture": "/assets/img/refill.jpg",
+  "position": 5
+}

@@ -1,43 +1,23 @@
 # Isle Thorne
 
-Design: [Isle Thorne](https://github.com/codrops/isle-thorne-collective) by Codrops, MIT. Rebuilt in 2026 as a site of plain HTML, CSS and JSON.
+Design: [Isle Thorne](https://github.com/codrops/isle-thorne-collective) by Codrops, on a design by Elena Smirnova, MIT. Converted in 2026 to a site of plain HTML, CSS and JSON.
 
 ## Pictures
 
-- `assets/img/hero.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/room.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/workshop.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/seat-1.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/seat-1-detail.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/seat-3.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/seat-3-detail.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/seat-4.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/seat-4-detail.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/seat-6.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/seat-6-detail.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/lamp-1.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/lamp-1-detail.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/lamp-2.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/lamp-2-detail.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/lamp-4.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/lamp-4-detail.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/lamp-8.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/lamp-8-detail.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/table-1.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/table-1-detail.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/table-2.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/table-2-detail.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/table-3.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/table-3-detail.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/armchair-3.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/armchair-3-detail.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/armchair-5.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/armchair-5-detail.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/armchair-6.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/armchair-6-detail.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/armchair-7.webp`: made with AI for the original template and released with it, MIT, Codrops
-- `assets/img/armchair-7-detail.webp`: made with AI for the original template and released with it, MIT, Codrops
+All pictures are made with AI: the README of the original says they were made with Google Nano Banana in Paper. They were released with the original, MIT, Codrops. The furniture and the brand are made up.
+
+- `assets/img/home/`: the rooms on the home page.
+- `assets/img/journal/`: the pictures of the stories.
+- `assets/img/products/`: the products.
+- `assets/img/share/`: the pictures for social networks, crops of the ones above.
+- `public/favicon.svg`: the original's own mark.
 
 ## Fonts
 
-- `assets/fonts/instrument-sans/`: Instrument Sans, from [Fontsource](https://fontsource.org/fonts/instrument-sans), SIL Open Font License 1.1.
+- `assets/fonts/instrument-sans/`: Instrument Sans by The Instrument Sans Project Authors, from the original, SIL Open Font License 1.1.
+
+## Scripts and styles
+
+- `assets/js/`: [Interlude](https://github.com/codrops/interlude) by Codrops, the client router of [Astro](https://astro.build/), [Lenis](https://lenis.dev/), [Embla Carousel](https://www.embla-carousel.com/) with its wheel gestures plugin, and [three.js](https://threejs.org/), all MIT. Their notices are in `assets/js/LICENSES.txt`. `scripts/README.md` tells how the files were made.
+- The original animates with GSAP, which has no open license. It is not in this template: `scripts/src/motion.js`, written for the conversion, does its work.
+- `assets/css/main.css`: contains the reset and utilities of [Tailwind CSS](https://tailwindcss.com/) 4, MIT, Copyright (c) Tailwind Labs, Inc.

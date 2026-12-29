@@ -1,5 +1,0 @@
-:host { --box-corners: 1.75rem; /* @label Corners @range 0 4 0.25 */ }
-.box { display: grid; justify-items: start; gap: 1.75rem; padding: clamp(1.75rem, 6vw, 5rem); border-radius: var(--box-corners); }
-h2 { font-size: clamp(2.25rem, 5vw, 4rem); }
-p { max-width: 34rem; font-size: 1.15rem; }
-.button { background: var(--tint-lime); border-color: var(--tint-lime); color: var(--site-text); }

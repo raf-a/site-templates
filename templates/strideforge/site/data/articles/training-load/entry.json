@@ -1,0 +1,25 @@
+{
+  "title": "Training load: a practical guide",
+  "summary": "Training includes hills, speed, gym sessions and work demands. Note changes in several areas rather than blaming one session.",
+  "parts": [
+    {
+      "title": "Look beyond mileage",
+      "text": {
+        "html": "<p>Training includes hills, speed, gym sessions and work demands. Note changes in several areas rather than blaming one session.</p>"
+      }
+    },
+    {
+      "title": "Plan recovery",
+      "text": {
+        "html": "<p>Schedule easier days and allow enough time for sleep and meals. Keep a simple record of your response.</p>"
+      }
+    },
+    {
+      "title": "Review your plan",
+      "text": {
+        "html": "<p>If you cannot tolerate your usual activities, discuss appropriate modifications with a qualified clinician.</p>"
+      }
+    }
+  ],
+  "position": 2
+}

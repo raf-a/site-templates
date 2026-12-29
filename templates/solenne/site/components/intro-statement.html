@@ -1,0 +1,6 @@
+<template sb:props="title:text, text:text, label:text, link:url" sb:scoped>
+  <section class="sec"><div class="wrap">
+    <h2 class="d2" sb:text="{title}"></h2>
+    <div class="row"><p class="lead" sb:text="{text}"></p><text-link sb:bind:label="{label}" sb:bind:link="{link}"></text-link></div>
+  </div></section>
+</template>

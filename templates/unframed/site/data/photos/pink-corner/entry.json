@@ -1,5 +1,9 @@
 {
   "title": "Pink corner",
-  "picture": "/assets/img/pink-corner.webp",
-  "alt": "The corner of a bright pink apartment building with rows of white windows"
+  "picture": "/assets/img/photos/pink-corner.webp",
+  "alt": "The corner of a bright pink apartment building with rows of white windows.",
+  "order": 15,
+  "color_top": "#d1d8f2",
+  "color_middle": "#d9b7c8",
+  "color_bottom": "#eab8c5"
 }
