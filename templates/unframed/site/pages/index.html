@@ -1,5 +1,5 @@
 <base-layout>
-  <size-control slot="header"></size-control>
+  <size-control sb:for="first in photos(limit: 1)" slot="header"></size-control>
   <h1 class="sr-only" sb:text="{site.title} — {site.tagline}"></h1>
   <photo-wall>
     <photo-tile sb:for="photo in photos(sort: order)" sb:bind:name="{photo.slug}" sb:bind:position="{$index}" sb:bind:picture="{photo.picture}" sb:bind:alt="{photo.alt}" sb:bind:title="{photo.title}" sb:bind:color-top="{photo.color_top}" sb:bind:color-middle="{photo.color_middle}" sb:bind:color-bottom="{photo.color_bottom}"></photo-tile>

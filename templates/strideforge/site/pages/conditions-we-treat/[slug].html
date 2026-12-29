@@ -2,11 +2,11 @@
   <page-intro section="Conditions" sb:bind:title="{condition.title}" sb:bind:lead="{condition.summary}"></page-intro>
   <page-columns>
     <content-section title="What we would discuss">
-      <p sb:html="{condition.discussion}"></p>
-      <p sb:text="At {site.title}, the sample consultation focuses on returning to sport and everyday activity. We explain the examination and options, and agree on a review or referral if appropriate."></p>
+      <div sb:html="{condition.discussion}"></div>
+      <p><span>At</span> <span sb:text="{site.title}"></span><span>, the sample consultation focuses on returning to sport and everyday activity. We explain the examination and options, and agree on a review or referral if appropriate.</span></p>
     </content-section>
     <content-section title="Practical next steps">
-      <p sb:html="{condition.next-steps}"></p>
+      <div sb:html="{condition.next-steps}"></div>
     </content-section>
     <content-section title="Your choices">
       <p>A clinician may discuss activity modifications, exercise, hands-on care when appropriate, or onward referral. You can ask about evidence, alternatives and likely risks before making a decision.</p>

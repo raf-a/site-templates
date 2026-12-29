@@ -329,7 +329,7 @@ html {
 
 body {
   min-width: 320px;
-  min-height: min(100vh, 75rem);
+  min-height: min(100vh, 90rem);
   margin: 0;
   background: var(--background);
   color: var(--foreground);
@@ -441,7 +441,7 @@ a {
 .viewport {
   display: flex;
   flex-direction: column;
-  min-height: min(100vh, 75rem);
+  min-height: min(100vh, 90rem);
 }
 
 .main {

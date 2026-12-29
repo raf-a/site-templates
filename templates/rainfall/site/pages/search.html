@@ -1,0 +1,9 @@
+<base-layout kind="search" title="Search Results">
+  <archive-heading slot="band" title="Search results" search="true"><search-form></search-form></archive-heading>
+  <div data-search-results>
+    <post-list>
+      <post-row sb:for="p in posts(sort:-date)" sb:bind:title="{p.title}" sb:bind:date="{p.date}" sb:bind:day="{p.day}" sb:bind:text="{p.excerpt}" sb:bind:url="{p.url}" sb:bind:image="{p.image}"></post-row>
+      <post-row sb:for="p in pages(sort:-date)" sb:bind:title="{p.title}" sb:bind:date="{p.date}" sb:bind:day="{p.day}" sb:bind:url="{p.url}" sb:bind:image="{p.image}"></post-row>
+    </post-list>
+  </div>
+</base-layout>

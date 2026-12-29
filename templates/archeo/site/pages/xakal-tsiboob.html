@@ -1,0 +1,10 @@
+<base-layout title="Xak’al ts’ibo’ob">
+  <div class="wp-block-post-content has-global-padding is-layout-constrained">
+    <dark-picture picture="/assets/img/palace-uxmal.jpg" alt="Photo of the Governor's Palace at Uxmal">
+      <p>Governor’s <br>palace at Uxmal, <br>detail of the <br>main gate</p>
+    </dark-picture>
+    <writing-list look="light">
+      <writing-row sb:for="w in writings(sort:-date)" sb:bind:title="{w.title}" sb:bind:author="{w.author}" sb:bind:url="{w.url}"></writing-row>
+    </writing-list>
+  </div>
+</base-layout>

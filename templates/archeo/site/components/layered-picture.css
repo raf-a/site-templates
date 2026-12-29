@@ -1,0 +1,10 @@
+:host {
+  --layered-picture-veil: 80%; /* @label Paper over the picture @range 0 100 5 */
+  --layered-picture-text: #000000; /* @label Text */
+  color: var(--layered-picture-text); margin-top: 0; min-height: min(100vh, 90rem); padding: 0 0 3vw;
+}
+.wp-block-cover__background { background-color: var(--wp--preset--color--background); opacity: var(--layered-picture-veil); }
+.words { align-self: flex-start; padding-top: calc(14vw + var(--wp--style--block-gap)); width: 100%; }
+.words > * { font-size: var(--size-headline); font-weight: var(--weight-headings); line-height: 1; text-transform: uppercase; }
+.picture { align-self: flex-start; padding-top: calc(8vw + var(--wp--style--block-gap)); width: 100%; }
+.picture figure { display: table; float: right; margin: 0.5em 0 0.5em 1em; }

@@ -1,22 +1,22 @@
-# Miko
-
 ## Overview
-The screen is cut in two: words on a gray ground, and one picture over the whole height.
+The site of an art director: one sentence and one portrait on the first screen, and room behind it for writing. A port of the WordPress theme Miko by Automattic.
 
 ## Colors
-- `--color-background`: warm dark gray.
-- `--color-text` and `--color-accent`: white.
-Pictures are black and white, so the gray is the only tone.
+- `--wp--preset--color--base`: the page, a dark gray.
+- `--wp--preset--color--contrast`: the text, the name on the picture and the buttons, white.
+- `--wp--preset--color--primary`: links, dates and pressed buttons, a light gray.
+- The theme's four other color styles (Sakura, Aizome, Mizumi, Akane) are in Content > Site for the whole site, and as section colors for one part.
 
 ## Typography
-One family, `--font-headings` and `--font-text`: light for what is said, extra bold only for the name over the picture.
+Mona Sans for everything, regular, with the name in its heaviest weight. Buttons use the font of the computer. Three other pairs of fonts are in Content > Site: Bricolage Grotesque, Dela Gothic, Funky Serif.
 
 ## Layout
-`--split` sets the width of the picture side. On a phone the picture comes under the menu and the words follow.
+Two equal halves. Words on the left: the menu at the top, the text in the middle, the footer at the bottom. The portrait on the right stays while the words scroll. On a phone the picture comes after the words.
 
 ## Do's and Don'ts
-- One picture per page.
-- Say one thing in large type, then stop.
+- Do keep one picture on the right and one narrow column on the left.
+- Do choose a picture with a dark or calm lower edge: the name stands on it.
+- Don't add cards, shadows, rounded corners or a second column of text.
 
 ## Directions
-- Built: the split screen, after the WordPress theme Miko.
+- Built: the portrait and the sentence, as the theme has it.

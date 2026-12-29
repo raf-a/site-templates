@@ -1,0 +1,10 @@
+<template sb:props="year:number, date:date, story:text">
+  <!-- Is there a newer story of the same year? Then that one shows the year, and nothing is shown here. -->
+  <div sb:for="newer in journal(where: newer.year == year and newer.date > date or newer.year == year and newer.date == date and newer.slug < story, limit: 1)" sb:if="false"></div>
+  <section sb:empty class="stories-of-year" sb:bind:aria-labelledby="stories-{year}">
+    <h2 sb:bind:id="stories-{year}" class="text-heading leading-none" sb:text="{year}"></h2>
+    <ul class="grid-site mt-12 gap-y-3 lg:mt-16 lg:gap-y-20">
+      <story-card sb:for="item in journal(where: item.year == year, sort: -date)" sb:bind:link="{item.url}" sb:bind:title="{item.title}" sb:bind:cover="{item.cover}" sb:bind:cover-alt="{item.cover_alt}"></story-card>
+    </ul>
+  </section>
+</template>

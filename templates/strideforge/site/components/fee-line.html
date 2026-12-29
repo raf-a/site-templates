@@ -1,3 +1,3 @@
-<template sb:props="fee:number, minutes:number" sb:scoped>
-  <div class="fee"><strong sb:text="£{fee}"></strong><span sb:text="{minutes} minutes · illustrative self-pay fee"></span></div>
+<template sb:props="fee:number, minutes:number?" sb:scoped>
+  <div class="fee"><strong><span>£</span><span sb:text="{fee}"></span></strong><span sb:if="minutes"><span sb:text="{minutes}"></span> <span>minutes · illustrative self-pay fee</span></span></div>
 </template>

@@ -2,7 +2,7 @@
   <page-intro section="Our team" title="Meet our practitioners" lead="Illustrative practitioner profiles for this fictional clinic. No real professional registration is claimed."></page-intro>
   <page-columns>
     <people-row>
-      <person-card sb:for="person in practitioners(sort:position)" sb:bind:name="{person.title}" sb:bind:initials="{person.initials}" sb:bind:text="{person.interests}" sb:bind:link="{person.url}" label="Read profile ↗"></person-card>
+      <person-card sb:for="person in practitioners(sort:position)" sb:bind:name="{person.title}" sb:bind:initials="{person.initials}" sb:bind:link="{person.url}" label="Read profile ↗"><div sb:html="{person.interests}"></div></person-card>
     </people-row>
     <content-section title="Professional registration">
       <p>HCPC registration is shown as a sample only for the relevant fictional regulated role. Actual registration must be checked against the appropriate public register before a live website is published.</p>

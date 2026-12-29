@@ -1,0 +1,8 @@
+<template sb:props="title:text, author:text?, url:url" sb:scoped>
+  <li>
+    <div class="row wp-block-group is-layout-flex">
+      <h2 class="wp-block-post-title has-huge-font-size"><a sb:bind:href="{url}" sb:text="{title}"></a></h2>
+      <p class="author has-medium-font-size" sb:if="author" sb:text="{author}"></p>
+    </div>
+  </li>
+</template>

@@ -1,0 +1,4 @@
+.bar { justify-content: space-between; padding-block: var(--wp--custom--spacing--outer); }
+.title { box-sizing: border-box; font-size: var(--wp--preset--font-size--normal); font-weight: 400; text-transform: uppercase; }
+.title a { color: inherit; }
+.title a:not(:hover) { text-decoration: none; }

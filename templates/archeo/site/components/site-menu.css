@@ -1,0 +1,39 @@
+/* The menu of WordPress: a row of links, and on a phone a button with the links over the whole window. */
+:host {
+  --site-menu-background: var(--wp--preset--color--foreground); /* @label Background on a phone */
+  --site-menu-text: var(--wp--preset--color--background); /* @label Text on a phone */
+  display: contents;
+}
+nav { position: relative; font-size: var(--wp--preset--font-size--small); gap: 2.5rem; justify-content: flex-start; }
+button { background: none; border: none; color: currentColor; cursor: pointer; margin: 0; padding: 0; font-family: inherit; font-size: inherit; font-weight: inherit; vertical-align: middle; }
+button svg { fill: currentColor; display: block; height: 24px; pointer-events: none; width: 24px; }
+.open { display: flex; }
+.wp-block-navigation__responsive-container { display: none; inset: 0; position: fixed; }
+.items { align-items: center; display: flex; flex-flow: row wrap; gap: 2.5rem; justify-content: flex-start; list-style: none; margin: 0; padding: 0; }
+.dialog { position: relative; }
+.close { position: absolute; right: 0; top: 0; z-index: 2; }
+li { align-items: center; display: flex; padding: 0; position: relative; }
+li a { color: inherit; display: block; z-index: 1; }
+li a:not(:hover) { text-decoration: none; }
+@media (min-width: 600px) {
+  .open { display: none; }
+  .wp-block-navigation__responsive-container:not(.is-menu-open) { display: block; position: relative; width: 100%; }
+  .wp-block-navigation__responsive-container:not(.is-menu-open) .close { display: none; }
+}
+.wp-block-navigation__responsive-container.is-menu-open {
+  display: flex; flex-direction: column; overflow: auto; z-index: 100000;
+  background-color: var(--site-menu-background); color: var(--site-menu-text);
+  padding: 1rem max(1rem, var(--wp--custom--spacing--outer));
+}
+@media not (prefers-reduced-motion) {
+  .wp-block-navigation__responsive-container.is-menu-open { animation: overlay-menu__fade-in-animation .1s ease-out; animation-fill-mode: forwards; }
+}
+@keyframes overlay-menu__fade-in-animation {
+  0% { opacity: 0; transform: translateY(.5em); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.frame { width: 100%; }
+.frame:focus { outline: none; }
+.is-menu-open .frame { box-sizing: border-box; margin-inline: auto; max-width: var(--wp--style--global--wide-size); }
+.is-menu-open .dialog { box-sizing: border-box; }
+.is-menu-open .items { align-items: flex-start; flex-flow: column; font-size: var(--wp--preset--font-size--large); font-weight: var(--weight-headings); padding-top: calc(24px + 2rem); }

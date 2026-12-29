@@ -15,7 +15,7 @@
     },
     "order": {
       "type": "number",
-      "label": "Place in its collection: 1, 2, 3… without gaps. The last one is the number of pieces",
+      "label": "Place in its collection: 1, 2, 3…",
       "required": true
     },
     "year": {

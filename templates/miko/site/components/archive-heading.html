@@ -1,0 +1,6 @@
+<template sb:props="title:text, text:text?" sb:scoped>
+  <div class="archive-heading wp-block-group is-layout-constrained">
+    <h1 sb:html="{title}"></h1>
+    <div class="about wp-block-group" sb:if="text"><p sb:html="{text}"></p></div>
+  </div>
+</template>

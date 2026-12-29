@@ -1,0 +1,12 @@
+<template sb:props="first-line:text, second-line:text, text:text, search-title:text" sb:scoped>
+  <div>
+    <div class="message alignwide">
+      <h1><span sb:text="{first-line}"></span><br><span sb:text="{second-line}"></span></h1>
+      <p sb:text="{text}"></p>
+    </div>
+    <div class="search alignwide">
+      <h2 sb:text="{search-title}"></h2>
+      <search-form></search-form>
+    </div>
+  </div>
+</template>

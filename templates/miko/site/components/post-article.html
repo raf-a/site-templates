@@ -1,0 +1,13 @@
+<template sb:props="title:text, date:date, image:media?, alt:text?" sb:scoped>
+  <div class="post-article wp-block-group is-layout-constrained">
+    <post-picture sb:if="image" sb:bind:image="{image}" sb:bind:alt="{alt}"></post-picture>
+    <div class="text wp-block-group is-layout-flex is-stacked">
+      <div class="heading wp-block-group is-layout-flex is-stacked">
+        <div class="wp-block-post-date"><time sb:bind:datetime="{date | date:'iso'}" sb:text="{date | date:'long'}"></time></div>
+        <h2 class="wp-block-post-title" sb:text="{title}"></h2>
+      </div>
+      <slot></slot>
+    </div>
+    <slot name="facts"></slot>
+  </div>
+</template>

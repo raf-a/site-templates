@@ -1,0 +1,44 @@
+<template sb:props="writing:text, writing-title:text, count:number=0" sb:scoped>
+  <div class="comments">
+    <h2 id="comments" sb:if="count > 1" sb:text="{count} responses to “{writing-title}”"></h2>
+    <h2 id="comments" sb:if="count == 1" sb:text="One response to “{writing-title}”"></h2>
+    <!-- The first loop of each list only asks whether there is a comment. Five levels, and no Reply on the last. -->
+    <ol sb:for="first in comments(where: first.writing.slug == writing and not first.reply_to, limit:1)">
+      <li sb:for="a in comments(where: a.writing.slug == writing and not a.reply_to, sort:date)" sb:bind:id="comment-{a.slug}">
+        <writing-comment sb:bind:name="{a.name}" sb:bind:date="{a.date}" sb:bind:text="{a.text}" sb:bind:slug="{a.slug}"></writing-comment>
+        <ol sb:for="first in comments(where: first.reply_to.slug == a.slug, limit:1)">
+          <li sb:for="b in comments(where: b.reply_to.slug == a.slug, sort:date)" sb:bind:id="comment-{b.slug}">
+            <writing-comment sb:bind:name="{b.name}" sb:bind:date="{b.date}" sb:bind:text="{b.text}" sb:bind:slug="{b.slug}"></writing-comment>
+            <ol sb:for="first in comments(where: first.reply_to.slug == b.slug, limit:1)">
+              <li sb:for="c in comments(where: c.reply_to.slug == b.slug, sort:date)" sb:bind:id="comment-{c.slug}">
+                <writing-comment sb:bind:name="{c.name}" sb:bind:date="{c.date}" sb:bind:text="{c.text}" sb:bind:slug="{c.slug}"></writing-comment>
+                <ol sb:for="first in comments(where: first.reply_to.slug == c.slug, limit:1)">
+                  <li sb:for="d in comments(where: d.reply_to.slug == c.slug, sort:date)" sb:bind:id="comment-{d.slug}">
+                    <writing-comment sb:bind:name="{d.name}" sb:bind:date="{d.date}" sb:bind:text="{d.text}" sb:bind:slug="{d.slug}"></writing-comment>
+                    <ol sb:for="first in comments(where: first.reply_to.slug == d.slug, limit:1)">
+                      <li sb:for="e in comments(where: e.reply_to.slug == d.slug, sort:date)" sb:bind:id="comment-{e.slug}">
+                        <writing-comment sb:bind:name="{e.name}" sb:bind:date="{e.date}" sb:bind:text="{e.text}" sb:bind:slug="{e.slug}" reply="false"></writing-comment>
+                      </li>
+                    </ol>
+                  </li>
+                </ol>
+              </li>
+            </ol>
+          </li>
+        </ol>
+      </li>
+    </ol>
+    <div id="respond" class="respond">
+      <h3 id="reply-title"><span class="reply-to">Leave a Reply </span><small><a rel="nofollow" class="cancel" href="#respond" hidden>Cancel reply</a></small></h3>
+      <form method="post" sb:bind:action="{site.comments_address}">
+        <p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> <span>Required fields are marked <span>*</span></span></p>
+        <p><label for="comment">Comment <span>*</span></label> <textarea id="comment" name="comment" cols="45" rows="8" maxlength="65525" required></textarea></p>
+        <p><label for="author">Name <span>*</span></label> <input id="author" name="author" type="text" size="30" maxlength="245" autocomplete="name" required></p>
+        <p><label for="email">Email <span>*</span></label> <input id="email" name="email" type="email" size="30" maxlength="100" aria-describedby="email-notes" autocomplete="email" required></p>
+        <p><label for="url">Website</label> <input id="url" name="url" type="url" size="30" maxlength="200" autocomplete="url"></p>
+        <p class="consent"><input id="remember" name="remember" type="checkbox" value="yes"> <label for="remember">Save my name, email, and website in this browser for the next time I comment.</label></p>
+        <p><input type="submit" class="wp-element-button" value="Post Comment"><input type="hidden" name="writing" sb:bind:value="{writing}"><input type="hidden" name="reply_to" value=""></p>
+      </form>
+    </div>
+  </div>
+</template>

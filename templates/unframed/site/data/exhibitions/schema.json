@@ -13,7 +13,7 @@
       "required": true
     },
     "year": {
-      "type": "text",
+      "type": "number",
       "label": "Year",
       "required": true
     }

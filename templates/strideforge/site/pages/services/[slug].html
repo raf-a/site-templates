@@ -2,14 +2,14 @@
   <page-intro section="Services" sb:bind:title="{service.title}" sb:bind:lead="{service.summary}"></page-intro>
   <page-columns>
     <content-section title="What the appointment involves">
-      <p sb:html="{service.involves}"></p>
-      <p sb:for="price in prices(sort:position, where: price.service.slug == service.slug, limit:1)" sb:text="Your appointment takes approximately {price.minutes} minutes in this sample pathway. We discuss the purpose of the session and request consent before any examination or hands-on care."></p>
+      <div sb:html="{service.involves}"></div>
+      <p sb:if="service.minutes"><span>Your appointment takes approximately</span> <span sb:text="{service.minutes}"></span> <span>minutes in this sample pathway. We discuss the purpose of the session and request consent before any examination or hands-on care.</span></p>
     </content-section>
     <content-section title="Is it right for me?">
       <p>This service is intended to support discussions around returning to sport and everyday activity. Suitability depends on your symptoms, medical history and preferences. If another professional is better placed to help, referral options are discussed.</p>
     </content-section>
-    <content-section title="Sample appointment fee">
-      <fee-line sb:for="price in prices(sort:position, where: price.service.slug == service.slug)" sb:bind:fee="{price.fee}" sb:bind:minutes="{price.minutes}"></fee-line>
+    <content-section sb:if="service.fee" title="Sample appointment fee">
+      <fee-line sb:bind:fee="{service.fee}" sb:bind:minutes="{service.minutes}"></fee-line>
       <p>No payment is taken through this demonstration. Any additional service or follow-up would be agreed separately.</p>
       <action-button label="Book an appointment" link="/booking/"></action-button>
     </content-section>

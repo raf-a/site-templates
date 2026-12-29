@@ -1,0 +1,6 @@
+<base-layout sb:page-for="t in tags()" sb:bind:title="{t.title}">
+  <archive-heading sb:bind:title="{t.title}" sb:bind:text="{t.text}"></archive-heading>
+  <post-list>
+    <post-row sb:for="a in posts(where: a.tag.slug == t.slug or a.tag_2.slug == t.slug or a.tag_3.slug == t.slug, sort:-date)" sb:bind:title="{a.title}" sb:bind:date="{a.date}" sb:bind:excerpt="{a.excerpt}" sb:bind:text="{a.body}" sb:bind:url="{a.url}"></post-row>
+  </post-list>
+</base-layout>

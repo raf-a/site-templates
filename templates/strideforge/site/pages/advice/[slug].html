@@ -1,5 +1,5 @@
 <base-layout sb:page-for="article in articles()" sb:bind:title="{article.title}" sb:bind:description="{article.title} at {site.title}, {site.city}. General reading from the {site.title} fictional advice library.">
-  <page-intro section="Advice" sb:bind:title="{article.title}" sb:bind:lead="General reading from the {site.title} fictional advice library."></page-intro>
+  <page-intro section="Advice" sb:bind:title="{article.title}"><p class="lead"><span>General reading from the</span> <span sb:text="{site.title}"></span> <span>fictional advice library.</span></p></page-intro>
   <page-columns>
     <content-section sb:for="part in article.parts" sb:bind:title="{part.title}"><div sb:html="{part.text}"></div></content-section>
     <content-section title="A useful next step">

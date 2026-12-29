@@ -1,0 +1,3 @@
+:host { margin-bottom: var(--wp--preset--spacing--70); }
+h1 { box-sizing: border-box; font-size: var(--wp--preset--font-size--medium); line-height: 1; text-transform: uppercase; }
+.about p { font-size: var(--wp--preset--font-size--small); line-height: 1.6; margin: var(--wp--preset--spacing--60) 0 0; max-width: 67%; }

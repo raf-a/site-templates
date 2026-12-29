@@ -1,3 +1,3 @@
-<template sb:props="section:text, title:text, lead:text" sb:scoped>
-  <div class="inner-hero"><div class="wrap"><div class="breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span><span sb:text=" {section}"></span></div><span class="eyebrow" sb:text="{section} / {site.city}"></span><h1 sb:text="{title}"></h1><p class="lead" sb:text="{lead}"></p></div></div>
+<template sb:props="section:text, title:text, lead:text?" sb:scoped>
+  <div class="inner-hero"><div class="wrap"><div class="breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span><span sb:text=" {section}"></span></div><span class="eyebrow" sb:text="{section} / {site.city}"></span><h1 sb:text="{title}"></h1><p class="lead" sb:if="lead" sb:text="{lead}"></p><slot></slot></div></div>
 </template>

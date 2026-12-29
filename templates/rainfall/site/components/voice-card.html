@@ -1,0 +1,7 @@
+<template sb:props="quote:text, name:text, image:media?" sb:scoped>
+  <li class="wp-block-column is-layout-flow">
+    <figure sb:if="image"><img sizes="180px" sb:bind:src="{image}" alt=""></figure>
+    <p sb:html="{quote}"></p>
+    <p class="is-uppercase"><em sb:text="{name}"></em></p>
+  </li>
+</template>

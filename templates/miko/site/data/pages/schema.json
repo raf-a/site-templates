@@ -1,0 +1,24 @@
+{
+  "kind": "collection",
+  "label": "Pages",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "date": {
+      "type": "date",
+      "label": "Date, shown in the search",
+      "required": true
+    },
+    "body": {
+      "type": "html",
+      "label": "Text"
+    },
+    "shows_posts": {
+      "type": "boolean",
+      "label": "Show the ten latest posts below the text"
+    }
+  }
+}

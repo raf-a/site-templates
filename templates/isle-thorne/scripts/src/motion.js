@@ -122,13 +122,16 @@ const listOf = (targets) => (targets == null ? [] : isElement(targets) || !(Symb
 
 class Animation {
   done = false
+  waiting = []
   constructor(vars) {
     this.vars = vars
     this.delay = vars.delay ?? 0
   }
   /** Runs by itself, from now. The steps of a timeline are run by the timeline instead. */
   play() {
-    this.began = clock()
+    // While the loop runs, the time is that of its last frame. The time now would count a hiccup against this animation too:
+    // the next frame takes that time off the clock, and it would stand still for as long.
+    this.began = frame ? (last - lost) / 1000 : clock()
     running.add(this)
     wake()
     return this
@@ -146,7 +149,7 @@ class Animation {
     this.done = true
     running.delete(this)
     this.vars.onComplete?.()
-    this.settled?.()
+    for (const settled of this.waiting) settled()
   }
   kill() {
     running.delete(this)
@@ -156,7 +159,7 @@ class Animation {
   then(resolve, reject) {
     return new Promise((settled) => {
       if (this.done) settled()
-      else this.settled = settled
+      else this.waiting.push(settled)
     }).then(() => resolve?.(), reject)
   }
 }
@@ -193,7 +196,8 @@ class Tween extends Animation {
       if (!item.changes) this.prepare(item)
       let local = Math.min(time, this.length) - item.wait
       if (this.vars.repeat) {
-        const turn = Math.floor(local / this.duration)
+        // The last turn has an end: without this it would jump back to its start there.
+        const turn = Math.min(Math.floor(local / this.duration), this.vars.repeat < 0 ? Infinity : this.vars.repeat)
         local -= turn * this.duration
         if (this.vars.yoyo && turn % 2) local = this.duration - local
       }

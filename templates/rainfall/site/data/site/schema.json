@@ -6,6 +6,10 @@
       "type": "text",
       "label": "Site title"
     },
+    "tagline": {
+      "type": "text",
+      "label": "Tagline"
+    },
     "menu": {
       "type": "list",
       "label": "Menu",
@@ -20,9 +24,29 @@
         }
       }
     },
+    "call_title": {
+      "type": "text",
+      "label": "Work with us, title"
+    },
+    "call_text": {
+      "type": "text",
+      "label": "Work with us, text"
+    },
+    "call_button": {
+      "type": "text",
+      "label": "Work with us, button"
+    },
+    "call_link": {
+      "type": "url",
+      "label": "Work with us, link of the button"
+    },
+    "address": {
+      "type": "text",
+      "label": "Mailing address"
+    },
     "social": {
       "type": "list",
-      "label": "Social links",
+      "label": "Social media",
       "fields": {
         "label": {
           "type": "text",
@@ -34,9 +58,9 @@
         }
       }
     },
-    "email": {
-      "type": "text",
-      "label": "Email"
+    "comments_address": {
+      "type": "url",
+      "label": "Address that receives the comments"
     }
   }
 }

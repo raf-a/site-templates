@@ -1,8 +1,12 @@
-<template>
-  <footer class="site-footer" data-colors="contrast">
-    <a class="site-name" href="/" sb:text="{site.title}"></a>
-    <nav aria-label="Footer">
-      <a sb:for="item in site.social" sb:bind:href="{item.url}" sb:text="{item.label}"></a>
-    </nav>
+<template sb:scoped>
+  <footer class="site-footer wp-block-group is-padded">
+    <div class="bar wp-block-group is-layout-flex">
+      <h1 class="title has-small-font-size"><a href="/" rel="home" sb:text="{site.title}"></a></h1>
+      <nav aria-label="Footer">
+        <ul>
+          <li sb:for="item in site.menu"><a sb:bind:href="{item.url}" sb:text="{item.label}"></a></li>
+        </ul>
+      </nav>
+    </div>
   </footer>
 </template>

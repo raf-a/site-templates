@@ -6,7 +6,6 @@
 
   // "Colors on a first visit" of the site: light, dark or system.
   const defaultColorMode = root.dataset.theme
-  const themeLabels = { light: "Dark", dark: "Light" }
 
   const themeKey = "unframed-color-mode"
   const themePreference = window.matchMedia("(prefers-color-scheme: dark)")
@@ -22,7 +21,8 @@
 
   const updateThemeButtons = (theme) => {
     document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
-      button.textContent = themeLabels[theme]
+      // The words come from the page: "Words of buttons and menus".
+      button.textContent = theme === "dark" ? button.dataset.toLight : button.dataset.toDark
     })
   }
 

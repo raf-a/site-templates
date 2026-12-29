@@ -2,23 +2,47 @@
   "title": "Rainfall",
   "menu": [
     {
-      "label": "Issues",
+      "label": "Home",
       "url": "/"
     },
     {
       "label": "About",
       "url": "/about/"
+    },
+    {
+      "label": "News",
+      "url": "/news/"
+    },
+    {
+      "label": "Contact",
+      "url": "/contact/"
     }
   ],
   "social": [
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/"
+    },
     {
       "label": "Instagram",
       "url": "https://www.instagram.com/"
     },
     {
-      "label": "Mastodon",
-      "url": "https://mastodon.social/"
+      "label": "Twitter",
+      "url": "https://www.twitter.com/"
+    },
+    {
+      "label": "TikTok",
+      "url": "https://www.tiktok.com/"
     }
   ],
-  "email": "hello@example.com"
+  "tagline": "Curated stories about real people",
+  "call_title": "Work With Us",
+  "call_text": "Rainfall is an online magazine featuring curated stories about real people. We are passionate about interviewing people from self-employed entrepreneurs to established CEO’s and represent the times.",
+  "call_button": "Browse Open Positions",
+  "call_link": "/open-positions/",
+  "address": {
+    "html": "Rainfall Mag<br>Linienstraße 121<br>10115 Berlin"
+  },
+  "comments_address": ""
 }

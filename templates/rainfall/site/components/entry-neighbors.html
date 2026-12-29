@@ -1,0 +1,21 @@
+<template sb:props="set:select(posts|pages)=posts, date:date, slug:text, wrap:boolean=true" sb:scoped>
+  <div class="entry-neighbors is-layout-flex" sb:bind:data-wrap="{wrap}">
+    <!-- The newest is the last. Two of one day follow each other by their address, from Z to A, as the lists show them. -->
+    <div class="link" sb:if="set == 'posts'">
+      <a rel="prev" sb:for="e in posts(where: e.date == date and e.slug > slug, sort:slug, limit:1)" sb:bind:href="{e.url}"><span>Previous:</span> <span sb:text="{e.title}"></span></a>
+      <span sb:empty><span sb:for="day in posts(where: day.date < date, sort:-date, limit:1)"><a rel="prev" sb:for="e in posts(where: e.date == day.date, sort:slug, limit:1)" sb:bind:href="{e.url}"><span>Previous:</span> <span sb:text="{e.title}"></span></a></span></span>
+    </div>
+    <div class="link" sb:if="set == 'posts'">
+      <a rel="next" sb:for="e in posts(where: e.date == date and e.slug < slug, sort:-slug, limit:1)" sb:bind:href="{e.url}"><span>Next:</span> <span sb:text="{e.title}"></span></a>
+      <span sb:empty><span sb:for="day in posts(where: day.date > date, sort:date, limit:1)"><a rel="next" sb:for="e in posts(where: e.date == day.date, sort:-slug, limit:1)" sb:bind:href="{e.url}"><span>Next:</span> <span sb:text="{e.title}"></span></a></span></span>
+    </div>
+    <div class="link" sb:if="set == 'pages'">
+      <a rel="prev" sb:for="e in pages(where: e.date == date and e.slug > slug, sort:slug, limit:1)" sb:bind:href="{e.url}"><span>Previous:</span> <span sb:text="{e.title}"></span></a>
+      <span sb:empty><span sb:for="day in pages(where: day.date < date, sort:-date, limit:1)"><a rel="prev" sb:for="e in pages(where: e.date == day.date, sort:slug, limit:1)" sb:bind:href="{e.url}"><span>Previous:</span> <span sb:text="{e.title}"></span></a></span></span>
+    </div>
+    <div class="link" sb:if="set == 'pages'">
+      <a rel="next" sb:for="e in pages(where: e.date == date and e.slug < slug, sort:-slug, limit:1)" sb:bind:href="{e.url}"><span>Next:</span> <span sb:text="{e.title}"></span></a>
+      <span sb:empty><span sb:for="day in pages(where: day.date > date, sort:date, limit:1)"><a rel="next" sb:for="e in pages(where: e.date == day.date, sort:-slug, limit:1)" sb:bind:href="{e.url}"><span>Next:</span> <span sb:text="{e.title}"></span></a></span></span>
+    </div>
+  </div>
+</template>

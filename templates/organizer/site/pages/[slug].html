@@ -1,0 +1,17 @@
+<base-layout sb:page-for="p in pages()" sb:bind:title="{p.title}">
+  <div sb:if="p.shows == 'works'">
+    <page-heading sb:bind:title="{p.title}"></page-heading>
+    <div class="all-works">
+      <work-list>
+        <work-row sb:for="w in works(where: w.large, sort:-date)" sb:bind:title="{w.title}" sb:bind:url="{w.url}" sb:bind:picture="{w.picture}" sb:bind:category="{w.category.title}" sb:bind:category-url="{w.category.url}"></work-row>
+        <work-row sb:for="w in works(where: not w.large, sort:-date)" sb:bind:title="{w.title}" sb:bind:url="{w.url}" sb:bind:picture="{w.picture}" sb:bind:category="{w.category.title}" sb:bind:category-url="{w.category.url}"></work-row>
+      </work-list>
+    </div>
+  </div>
+  <div sb:else>
+    <h1 class="screen-reader-text" sb:text="{p.title}"></h1>
+    <page-text sb:if="p.introduction" sb:bind:introduction="{site.introduction}"><div class="is-layout-flow" sb:html="{p.body}"></div></page-text>
+    <page-text sb:else><div class="is-layout-flow" sb:html="{p.body}"></div></page-text>
+    <framed-picture end="space" sb:bind:picture="{p.picture}" sb:bind:alt="{p.picture_text}"></framed-picture>
+  </div>
+</base-layout>

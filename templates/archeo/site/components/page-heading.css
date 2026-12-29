@@ -1,0 +1,3 @@
+:host:has(figure) { margin-bottom: var(--wp--custom--spacing--small); }
+figure { margin-top: calc(2 * var(--wp--style--block-gap) + 1px); }
+img { box-sizing: border-box; height: auto; max-width: 100%; object-fit: cover; vertical-align: bottom; width: 100%; }

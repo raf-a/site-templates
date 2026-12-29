@@ -1,0 +1,40 @@
+{
+  "kind": "collection",
+  "label": "Pages",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "date": {
+      "type": "date",
+      "label": "Date",
+      "required": true
+    },
+    "shows": {
+      "type": "select",
+      "label": "What the page shows",
+      "options": [
+        "text",
+        "works"
+      ]
+    },
+    "introduction": {
+      "type": "boolean",
+      "label": "Begins with the introduction of Content > Site"
+    },
+    "body": {
+      "type": "html",
+      "label": "Text"
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture"
+    },
+    "picture_text": {
+      "type": "text",
+      "label": "What the picture shows, for people who can’t see it"
+    }
+  }
+}

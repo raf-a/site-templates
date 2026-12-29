@@ -1,0 +1,9 @@
+<base-layout layout="list" title="Search Results">
+  <search-form></search-form>
+  <div class="results" data-search-results>
+    <writing-excerpts>
+      <writing-excerpt sb:for="w in writings(sort:-date)" sb:bind:title="{w.title}" sb:bind:date="{w.date}" sb:bind:text="{w.body | truncate:305}" sb:bind:url="{w.url}"></writing-excerpt>
+      <writing-excerpt sb:for="item in site.menu" sb:if="item.date" sb:bind:title="{item.label}" sb:bind:date="{item.date}" sb:bind:text="{item.text}" sb:bind:url="{item.url}"></writing-excerpt>
+    </writing-excerpts>
+  </div>
+</base-layout>

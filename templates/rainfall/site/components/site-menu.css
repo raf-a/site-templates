@@ -1,0 +1,44 @@
+/* The menu of WordPress: a row of links, and below 600 px a button that opens them over the whole window. */
+:host {
+  --site-menu-background: var(--site-black); /* @label Background when open */
+  --site-menu-text: var(--site-white); /* @label Text when open */
+  --site-menu-pressed: var(--site-orange); /* @label Pressed link when open */
+  display: contents;
+}
+nav { align-items: center; display: flex; flex-wrap: wrap; gap: var(--wp--style--block-gap); justify-content: flex-start; margin: 0; position: relative; text-transform: uppercase; }
+button { background: transparent; border: none; color: currentColor; cursor: pointer; font-family: inherit; font-size: inherit; font-weight: inherit; margin: 0; padding: 0; text-transform: inherit; vertical-align: middle; }
+button svg { display: block; fill: currentColor; height: 24px; pointer-events: none; width: 24px; }
+.open { display: flex; }
+.container { bottom: 0; display: none; gap: inherit; left: 0; position: fixed; right: 0; top: 0; }
+.frame { gap: inherit; width: 100%; }
+.frame:focus { outline: none; }
+.dialog { gap: inherit; position: relative; }
+.close { position: absolute; right: 0; top: 0; z-index: 2; }
+.items { align-items: center; display: flex; flex-wrap: wrap; gap: var(--wp--style--block-gap); justify-content: flex-start; list-style: none; margin: 0; padding: 0; }
+li { align-items: center; display: flex; padding: 0; position: relative; }
+li a { color: inherit; display: block; text-decoration: none; z-index: 1; }
+li a[aria-current=page] { font-weight: 700; }
+li a:hover { color: inherit; text-decoration: underline; }
+li a:focus { text-decoration: underline dotted; }
+li a:active { color: var(--menu-pressed); text-decoration: underline; }
+.container.is-menu-open {
+  background-color: var(--site-menu-background); color: var(--site-menu-text);
+  display: flex; flex-direction: column; overflow: auto; padding: 1rem; z-index: 100000;
+}
+@media not (prefers-reduced-motion) {
+  .container.is-menu-open { animation: overlay-menu__fade-in-animation .1s ease-out; animation-fill-mode: forwards; }
+}
+@keyframes overlay-menu__fade-in-animation {
+  0% { opacity: 0; transform: translateY(.5em); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.is-menu-open .frame { box-sizing: border-box; margin-left: auto; margin-right: auto; max-width: var(--wp--style--global--wide-size); }
+.is-menu-open .dialog { box-sizing: border-box; }
+.is-menu-open .items { align-items: flex-start; box-sizing: border-box; flex-direction: column; flex-wrap: nowrap; font-size: var(--wp--preset--font-size--x-large); gap: 0; padding-top: calc(2rem + 24px); }
+.is-menu-open li { align-items: flex-start; flex-direction: column; }
+.is-menu-open li a:active { color: var(--site-menu-pressed); }
+@media (min-width: 600px) {
+  .open { display: none; }
+  .container:not(.is-menu-open) { display: block; position: relative; width: 100%; z-index: auto; }
+  .container:not(.is-menu-open) .close { display: none; }
+}

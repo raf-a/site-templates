@@ -1,0 +1,12 @@
+<template sb:scoped>
+  <aside class="side-column is-layout-constrained">
+    <h6>Search for a Topic</h6>
+    <search-form label="Search for a Topic" placeholder="Type something..."></search-form>
+    <h6>Categories</h6>
+    <ul><li sb:for="c in categories(sort:title)"><a sb:bind:href="{c.url}" sb:text="{c.title}"></a></li></ul>
+    <h6>Posted Recently</h6>
+    <ul class="recent is-layout-flow"><li sb:for="p in posts(sort:-date, limit:3)"><a sb:bind:href="{p.url}" sb:text="{p.title}"></a></li></ul>
+    <h6>Submissions</h6>
+    <p>Would you like to contribute as an editor or a writer to our blog? Let us know all the details about yourself and send us a message.</p>
+  </aside>
+</template>

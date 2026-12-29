@@ -1,0 +1,6 @@
+<base-layout sb:page-for="c in categories()" kind="archive" sb:bind:title="{c.title}">
+  <archive-heading slot="band" title="Category" sb:bind:topic="{c.title}"></archive-heading>
+  <post-list>
+    <post-row sb:for="p in posts(where: p.category.slug == c.slug, sort:-date)" sb:bind:title="{p.title}" sb:bind:date="{p.date}" sb:bind:day="{p.day}" sb:bind:text="{p.excerpt}" sb:bind:url="{p.url}" sb:bind:image="{p.image}"></post-row>
+  </post-list>
+</base-layout>

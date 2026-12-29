@@ -1,0 +1,14 @@
+<template sb:props="picture:media, alt:text?" sb:scoped>
+  <section class="layered-picture wp-block-cover alignfull">
+    <span aria-hidden="true" class="wp-block-cover__background"></span>
+    <img class="wp-block-cover__image-background" sb:bind:src="{picture}" sb:bind:alt="{alt | default: ''}" sizes="max(100vw, 130vh)" loading="lazy">
+    <div class="wp-block-cover__inner-container">
+      <div class="wp-block-group has-global-padding is-layout-constrained">
+        <div class="wp-block-columns alignwide is-layout-flex">
+          <div class="words wp-block-column is-layout-flow"><slot></slot></div>
+          <div class="picture wp-block-column"><figure class="wp-block-image"><img sb:bind:src="{picture}" sb:bind:alt="{alt | default: ''}" sizes="(min-width: 1370px) 602px, (min-width: 782px) 45vw, 92vw" loading="lazy"></figure></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</template>

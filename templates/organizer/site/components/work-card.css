@@ -1,5 +1,5 @@
-:host { --picture-shape: 4 / 5; /* @label Picture shape @options Poster=4 / 5 | Square=1 / 1 | Wide=3 / 2 */ --picture-corners: 0px; /* @label Picture corners @range 0 40 4 */ }
-a { display: block; text-decoration: none; }
-img { width: 100%; margin-bottom: 0.75rem; aspect-ratio: var(--picture-shape); object-fit: cover; border-radius: var(--picture-corners); }
-p { font-size: 0.9rem; text-transform: uppercase; text-decoration: underline; }
-a:hover h2 { text-decoration: underline; }
+:host { --work-card-height: 25rem; /* @label Height of the picture @range 10 60 1 */ }
+:host[data-size=large] { --work-card-height: 50rem; }
+.wp-block-post-featured-image { margin-bottom: 1rem; }
+.wp-block-post-featured-image img { height: var(--work-card-height); }
+.words { display: flex; flex-direction: column; align-items: flex-start; gap: 0.1rem; padding-bottom: 1rem; }

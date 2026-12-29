@@ -1,16 +1,14 @@
-<base-layout title="Museum of stone" description="Sculpture and early photographs of the Maya cities." image="/assets/img/rain-deity.webp">
-  <object-hero title="Chahk: rain deity" image="/assets/img/rain-deity.webp" alt="Stone head of the rain deity Chahk">
-    <p>Chahk is shown here clutching his axe, ready to strike rain and thunder from the clouds. This sculpture was likely created in the Puuc hills of Yucatán and Campeche.</p>
-  </object-hero>
-  <section class="writings" data-colors="contrast">
-    <h2>Selected writings</h2>
-    <ul>
-      <li sb:for="a in writings(sort:-date, limit:5)"><a sb:bind:href="{a.url}" sb:html="{a.title}"></a> <span sb:text="{a.author}"></span></li>
-      <li sb:empty>Nothing published yet.</li>
-    </ul>
-  </section>
-  <layered-place image="/assets/img/palace-circus.webp" alt="The Palace of the Circus in 1862" link="/writings/palace-of-the-circus/">Palace of the Circus at Chichén Itzá, <em>bas-relief</em> of tigers</layered-place>
-  <picture-story title="The Nunnery Quadrangle at Uxmal" image="/assets/img/nunnery-quadrangle.webp" alt="The Nunnery Quadrangle, a long building with carved walls" caption="Photograph by Désiré Charnay, 1862 to 1863">
-    <p>Uxmal is an ancient Maya city in present-day Mexico. The Spanish gave this group of four buildings its name, because its small rooms reminded them of a convent.</p>
-  </picture-story>
+<base-layout>
+  <div class="has-global-padding is-layout-constrained">
+    <object-intro picture="/assets/img/rain-deity.webp" alt="Chahk: rain deity">
+      <h2 slot="title" class="wp-block-heading">Chak =<br>U k’ujil<br>Cha’ak</h2>
+      <p>Te'ela' Ku ye'esa'al Chak u machma' u Bat utia'al u chaik u lelem yetel u jats le chaak tu ka'anil le mu'uyalo'obo ku tukla'ale le pool bil tunchá j beta'ab tu pu'ukil Yucatan yetel Campeche</p>
+    </object-intro>
+    <writing-list title="Selected Writings">
+      <writing-row sb:for="w in writings(sort:-date, limit:10)" sb:bind:title="{w.title}" sb:bind:author="{w.author}" sb:bind:url="{w.url}"></writing-row>
+    </writing-list>
+    <layered-picture picture="/assets/img/palace-of-the-circus.jpg" alt="Photo of Palace of the Circus">
+      <p>Palace of <br>the Circus at <br>Chichen-Itza, <br><em>bas-relief</em> of <br>tigers</p>
+    </layered-picture>
+  </div>
 </base-layout>

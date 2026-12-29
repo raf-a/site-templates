@@ -1,7 +1,10 @@
 {
   "title": "Palace of the Circus",
-  "author": "Inés Ortega",
-  "date": "2026-10-04",
-  "summary": "What a photograph from 1862 shows that the site no longer does.",
-  "picture": "/assets/img/palace-circus.webp"
+  "date": "2022-03-10",
+  "author": "The Archivist",
+  "category": "chichen-itza",
+  "tag": "reliefs",
+  "picture": "/assets/img/palace-of-the-circus.jpg",
+  "picture_alt": "Photo of Palace of the Circus",
+  "comment_count": 0
 }

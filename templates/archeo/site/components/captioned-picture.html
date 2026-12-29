@@ -1,0 +1,11 @@
+<template sb:props="caption:text, source:text?, picture:media, alt:text?" sb:scoped>
+  <div class="captioned-picture wp-block-columns alignwide is-layout-flex">
+    <div class="wp-block-column is-third"></div>
+    <div class="wp-block-column is-two-thirds is-layout-flow">
+      <hr>
+      <p sb:html="{caption}"></p>
+      <p class="source has-small-font-size" sb:if="source" sb:html="{source}"></p>
+      <figure class="wp-block-image"><img sb:bind:src="{picture}" sb:bind:alt="{alt | default: ''}" sizes="(min-width: 1370px) 827px, (min-width: 782px) 61vw, 92vw" loading="lazy"></figure>
+    </div>
+  </div>
+</template>

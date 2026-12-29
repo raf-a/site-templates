@@ -1,0 +1,9 @@
+<template sb:props="title:text, date:date, day:text?, text:text?, url:url, image:media?" sb:scoped>
+  <li sb:bind:data-text="{text}">
+    <div class="wp-block-columns is-layout-flex">
+      <div class="day wp-block-column"><div class="is-uppercase has-small-font-size"><time sb:if="day" sb:bind:datetime="{date | date:'iso'}" sb:text="{day}"></time><time sb:else sb:bind:datetime="{date | date:'iso'}" sb:text="{date | date:'short'}"></time></div></div>
+      <div class="title wp-block-column"><h2 class="wp-block-post-title has-large-font-size"><a sb:bind:href="{url}" sb:text="{title}"></a></h2></div>
+      <div class="picture wp-block-column"><figure class="wp-block-post-featured-image" sb:if="image"><a sb:bind:href="{url}"><img sb:bind:src="{image}" sb:bind:alt="{title}"></a></figure></div>
+    </div>
+  </li>
+</template>

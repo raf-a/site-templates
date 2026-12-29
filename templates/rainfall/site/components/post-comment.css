@@ -1,0 +1,4 @@
+:host { margin-bottom: 30px; }
+:host > .date { margin-block-start: 0; }
+.date a { text-decoration: none; }
+.reply { text-transform: uppercase; }

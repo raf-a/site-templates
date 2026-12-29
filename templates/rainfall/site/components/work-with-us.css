@@ -1,0 +1,9 @@
+:host { padding: calc(var(--wp--preset--spacing--200) + var(--wp--style--block-gap)) 0; }
+:host[data-layout=box] { padding: var(--wp--preset--spacing--100); }
+.inside { margin: 0 auto; max-width: var(--wp--style--global--wide-size); }
+p { margin: 0; }
+.words, .action { align-self: center; width: 100%; }
+.space { flex: 0 1 var(--wp--preset--spacing--70); align-self: center; width: 100%; }
+.wp-element-button { align-content: center; box-sizing: border-box; display: block; overflow-wrap: anywhere; text-align: center; width: 100%; word-break: normal; }
+.wp-element-button:hover, .wp-element-button:focus { background-color: var(--wp--preset--color--black); border-color: var(--site-dark-grey); color: var(--wp--preset--color--white); }
+.wp-element-button:active { border-color: var(--wp--preset--color--light-grey); }

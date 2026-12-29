@@ -1,0 +1,9 @@
+<template sb:props="title:text, date:date, text:text?, url:url" sb:scoped>
+  <li>
+    <div class="wp-block-group is-layout-flow">
+      <div class="date"><a sb:bind:href="{url}"><time sb:bind:datetime="{date | date:'iso'}" sb:text="{date | date:'long'}"></time></a></div>
+      <h2 class="wp-block-post-title"><a sb:bind:href="{url}" sb:text="{title}"></a></h2>
+      <p class="text" sb:text="{text | default: ''}"></p>
+    </div>
+  </li>
+</template>

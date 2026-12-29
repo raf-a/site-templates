@@ -4,11 +4,40 @@
   "fields": {
     "title": {
       "type": "text",
-      "label": "Site title"
+      "label": "Name of the site"
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture beside every page"
+    },
+    "picture_alt": {
+      "type": "text",
+      "label": "Picture in words"
+    },
+    "style": {
+      "type": "select",
+      "label": "Style: colors",
+      "options": [
+        "default",
+        "sakura",
+        "aizome",
+        "mizumi",
+        "akane"
+      ]
+    },
+    "fonts": {
+      "type": "select",
+      "label": "Style: fonts",
+      "options": [
+        "default",
+        "bricolage-grotesque",
+        "dela-gothic",
+        "funky-serif"
+      ]
     },
     "menu": {
       "type": "list",
-      "label": "Menu",
+      "label": "Menu, more links after the pages",
       "fields": {
         "label": {
           "type": "text",
@@ -22,7 +51,7 @@
     },
     "social": {
       "type": "list",
-      "label": "Social links",
+      "label": "Footer, left",
       "fields": {
         "label": {
           "type": "text",
@@ -34,9 +63,13 @@
         }
       }
     },
-    "email": {
+    "footer_note": {
       "type": "text",
-      "label": "Email"
+      "label": "Footer, right"
+    },
+    "comments_address": {
+      "type": "url",
+      "label": "Address that receives the comments"
     }
   }
 }

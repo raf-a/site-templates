@@ -1,0 +1,6 @@
+<template sb:props="title:text, picture:media?, alt:text?" sb:scoped>
+  <div class="wp-block-group has-global-padding is-layout-constrained">
+    <h1 class="wp-block-post-title" sb:html="{title}"></h1>
+    <figure class="alignwide" sb:if="picture"><img sb:bind:src="{picture}" sb:bind:alt="{alt | default: ''}" sizes="(min-width: 1370px) 1260px, 92vw" fetchpriority="high"></figure>
+  </div>
+</template>

@@ -1,0 +1,3 @@
+:host { border-top: var(--line); padding-top: 0.5rem; padding-bottom: 2rem; }
+.wp-block-column { align-self: flex-end; }
+@media (min-width: 782px) { .wp-block-column { flex: 0 1 50%; } }

@@ -1,8 +1,9 @@
-<template>
-  <header class="site-header">
-    <a class="site-name" href="/" sb:text="{site.title}"></a>
-    <nav aria-label="Main">
-      <a sb:for="item in site.menu" sb:bind:href="{item.url}" sb:text="{item.label}"></a>
-    </nav>
+<template sb:scoped>
+  <header class="has-global-padding is-layout-constrained">
+    <div class="bar wp-block-group alignwide is-layout-flex">
+      <h1 class="title" sb:if="page.url == '/'"><a href="/" rel="home" aria-current="page" sb:text="{site.title}"></a></h1>
+      <p class="title" sb:else><a href="/" rel="home" sb:text="{site.title}"></a></p>
+      <site-menu></site-menu>
+    </div>
   </header>
 </template>

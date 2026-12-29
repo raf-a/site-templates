@@ -8,7 +8,7 @@
       "required": true
     },
     "answer": {
-      "type": "text",
+      "type": "html",
       "label": "Answer"
     },
     "position": {

@@ -1,7 +1,0 @@
-:host { --hero-picture: 60%; /* @label Picture width @range 40 70 5 */ display: grid; grid-template-columns: minmax(0, 1fr) var(--hero-picture); align-items: end; gap: 2rem; }
-main > :host { padding-block: 1rem 0; }
-.words { align-self: start; display: grid; gap: 2rem; padding-top: 2rem; }
-img { width: 100%; }
-:host[data-layout=object-left] { grid-template-columns: var(--hero-picture) minmax(0, 1fr); }
-:host[data-layout=object-left] .words { order: 1; }
-@media (max-width: 50rem) { :host, :host[data-layout=object-left] { grid-template-columns: minmax(0, 1fr); } :host[data-layout=object-left] .words { order: 0; } }

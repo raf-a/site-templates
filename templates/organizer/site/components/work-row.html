@@ -1,0 +1,11 @@
+<template sb:props="title:text, url:url, picture:media?, category:text?, category-url:url?, width:select(wide|half)=wide, words:text?" sb:scoped>
+  <li sb:bind:data-width="{width}" sb:bind:data-words="{words}">
+    <div class="wp-block-columns alignwide">
+      <div class="picture wp-block-column"><figure class="wp-block-post-featured-image" sb:if="picture"><a sb:bind:href="{url}"><img sb:bind:src="{picture}" sb:bind:alt="{title}" sizes="(min-width: 782px) 75vw, 100vw"></a></figure></div>
+      <div class="words wp-block-column">
+        <h2 class="wp-block-post-title is-serif"><a sb:bind:href="{url}" sb:text="{title}"></a></h2>
+        <div class="wp-block-post-terms" sb:if="category"><a rel="tag" sb:bind:href="{category-url}" sb:text="{category}"></a></div>
+      </div>
+    </div>
+  </li>
+</template>

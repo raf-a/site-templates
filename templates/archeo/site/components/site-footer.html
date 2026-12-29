@@ -1,8 +1,15 @@
-<template>
-  <footer class="site-footer">
-    <p sb:text="© {site.title}"></p>
-    <nav aria-label="Social">
-      <a sb:for="item in site.social" sb:bind:href="{item.url}" sb:text="{item.label}"></a>
-    </nav>
+<template sb:scoped>
+  <footer class="has-global-padding is-layout-constrained">
+    <div class="bar wp-block-group alignwide is-layout-flex">
+      <nav class="has-small-font-size" aria-label="Footer">
+        <ul>
+          <li sb:for="item in site.menu">
+            <a sb:if="item.url == page.url" aria-current="page" sb:bind:href="{item.url}" sb:text="{item.label}"></a>
+            <a sb:else sb:bind:href="{item.url}" sb:text="{item.label}"></a>
+          </li>
+        </ul>
+      </nav>
+      <p class="has-small-font-size" sb:if="site.footer_note" sb:html="{site.footer_note}"></p>
+    </div>
   </footer>
 </template>

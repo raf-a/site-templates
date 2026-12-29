@@ -1,0 +1,9 @@
+:host { --work-row-height: 25rem; /* @label Height of the picture @range 10 60 1 */ border-top: var(--line); padding-bottom: 1rem; }
+.wp-block-column { align-self: flex-start; }
+.wp-block-post-featured-image img { height: var(--work-row-height); }
+.words { box-sizing: border-box; display: flex; flex-direction: column; gap: 0.5rem; padding-top: 2rem; padding-bottom: 2rem; }
+@media (min-width: 782px) {
+  .picture { flex: 0 1 74.5%; }
+  :host[data-width=half] .picture { flex-basis: 50%; }
+  .words { flex: 0 1 25%; }
+}

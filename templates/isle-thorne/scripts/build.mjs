@@ -5,6 +5,8 @@ import { createRequire } from "node:module"
 import { dirname, join, resolve } from "node:path"
 import { fileURLToPath } from "node:url"
 
+/** Where this folder is, for who finds only the files it makes. */
+const HOME = "https://github.com/raf-a/site-templates/tree/main/templates/isle-thorne/scripts"
 const here = dirname(fileURLToPath(import.meta.url))
 const from = resolve(process.argv[2] ?? "")
 const esbuild = createRequire(join(from, "package.json"))("esbuild")
@@ -70,7 +72,7 @@ const make = async (name, entry, { banner, minify = false, shared = false }) => 
     charset: "utf8",
     nodePaths: [join(from, "node_modules")],
     loader: { ".css": "empty" }, // Lenis's few rules are in main.css
-    banner: { js: `/* ${banner} Made with scripts/build.mjs. Licenses: assets/js/LICENSES.txt. */` },
+    banner: { js: `/* ${banner} Made with build.mjs in ${HOME}. Licenses: assets/js/LICENSES.txt. */` },
     define: {
       "import.meta.env.DEV": "false",
       "import.meta.env.SSR": "false",

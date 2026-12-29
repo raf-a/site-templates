@@ -1,8 +1,10 @@
-<template>
-  <footer class="site-footer">
-    <p sb:text="© {site.title}"></p>
-    <nav aria-label="Social">
-      <a sb:for="item in site.social" sb:bind:href="{item.url}" sb:text="{item.label}"></a>
-    </nav>
+<template sb:scoped>
+  <footer class="has-global-padding">
+    <div class="alignwide is-layout-flex is-nowrap">
+      <ul class="is-layout-flex">
+        <li sb:for="item in site.social" sb:bind:class="wp-social-link wp-social-link-{item.network}"><a sb:bind:href="{item.url}"><social-icon sb:bind:network="{item.network}"></social-icon><span class="screen-reader-text" sb:text="{item.label}"></span></a></li>
+      </ul>
+      <p class="note" sb:if="site.footer_note" sb:html="{site.footer_note}"></p>
+    </div>
   </footer>
 </template>

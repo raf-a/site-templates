@@ -9,12 +9,31 @@
     },
     "date": {
       "type": "date",
-      "label": "Date, newest first",
+      "label": "Date. Puts the newest story first",
       "required": true
     },
-    "date_label": {
-      "type": "text",
-      "label": "Date as it is shown, such as “2024, November”",
+    "year": {
+      "type": "number",
+      "label": "Year, as it is shown: “2024, November”. The archive has a heading for each year",
+      "required": true
+    },
+    "month": {
+      "type": "select",
+      "label": "Month, as it is shown",
+      "options": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "November",
+        "December"
+      ],
       "required": true
     },
     "words": {

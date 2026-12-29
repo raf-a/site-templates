@@ -13,7 +13,7 @@
     </div>
     <nav class="wrap menu-nav" aria-label="Main">
       <ul class="menu-links">
-        <li><a href="/">Photographs</a></li>
+        <li><a href="/" sb:text="{words.photographs}"></a></li>
         <li sb:for="item in site.menu"><a sb:bind:href="{item.url}" sb:text="{item.label}"></a></li>
       </ul>
     </nav>
@@ -22,7 +22,7 @@
         <li><a sb:bind:href="mailto:{site.email}" sb:text="{site.email}"></a></li>
         <li sb:for="link in site.social"><a sb:bind:href="{link.url}" rel="me noopener" sb:text="{link.label}"></a></li>
       </ul>
-      <button type="button" class="menu-theme" data-theme-toggle>Dark</button>
+      <button type="button" class="menu-theme" data-theme-toggle sb:bind:data-to-dark="{words.to_dark}" sb:bind:data-to-light="{words.to_light}" sb:text="{words.to_dark}"></button>
     </div>
   </dialog>
 </template>

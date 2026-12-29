@@ -1,21 +1,22 @@
-# Rainfall
-
 ## Overview
-A magazine that shouts its cover and whispers the rest. Black and white, with one orange.
+A magazine in issues. The first screen is a cover: one orange, one very large title, one black and white photo. A port of the WordPress theme Rainfall by Automattic, inspired by Swiss design.
 
 ## Colors
-- `--color-accent`: orange, only for the cover and the heads of stories.
-- `--color-background` white, `--color-text` black. The end of each page is black.
+- `--wp--preset--color--orange`: the cover, the contacts and the voices. Never for text.
+- `--wp--preset--color--light-orange`: the top of quiet pages, such as a category or a page of text.
+- `--wp--preset--color--black`: text, lines and buttons, and the band at the end of the home page.
+- `--wp--preset--color--white`: the page.
 
 ## Typography
-One plain sans. Titles in thin capitals, very large; `--font-text` for the rest.
+Helvetica Neue, or else Arial, for everything. Titles are very large, regular and in capitals, with the second line indented. Labels and buttons are small, bold and in capitals.
 
 ## Layout
-The cover: two lines of title, the second set in, a number on the left and a wide picture on the right. Below, stories in two columns with a narrow side column.
+Full-width bands of one flat color. Under them a wide column and a narrow side column with the search and the categories.
 
 ## Do's and Don'ts
-- Pictures are black and white, in round frames in the list and square in the story.
-- Orange is never used for text.
+- Do let one color fill a whole band, and set titles large.
+- Do use photos with strong contrast: the site shows those of posts in black and white.
+- Don't add a second accent, shadows, rounded cards or gradients.
 
 ## Directions
-- Built: the orange cover, after the WordPress theme Rainfall.
+- Built: the cover of a Swiss magazine, as the theme has it.

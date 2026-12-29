@@ -1,0 +1,1 @@
+:host { padding-top: calc(var(--wp--preset--spacing--50) + var(--wp--style--block-gap)); padding-bottom: calc(min(30vh, 22.5rem) + var(--wp--style--block-gap)); }

@@ -1,0 +1,11 @@
+<base-layout title="Search">
+  <page-heading title="Search"></page-heading>
+  <div class="has-global-padding"><div class="search-field alignwide"><search-form></search-form></div></div>
+  <div class="search-results" data-search-results>
+    <work-list>
+      <work-row width="half" sb:for="w in works(sort:-date)" sb:bind:title="{w.title}" sb:bind:url="{w.url}" sb:bind:picture="{w.picture}" sb:bind:category="{w.category.title}" sb:bind:category-url="{w.category.url}" sb:bind:words="{w.body}"></work-row>
+      <work-row width="half" sb:for="p in pages(where: p.introduction, sort:-date)" sb:bind:title="{p.title}" sb:bind:url="{p.url}" sb:bind:picture="{p.picture}" sb:bind:words="{site.introduction} {p.body}"></work-row>
+      <work-row width="half" sb:for="p in pages(where: not p.introduction, sort:-date)" sb:bind:title="{p.title}" sb:bind:url="{p.url}" sb:bind:picture="{p.picture}" sb:bind:words="{p.body}"></work-row>
+    </work-list>
+  </div>
+</base-layout>

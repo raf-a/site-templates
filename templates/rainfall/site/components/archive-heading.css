@@ -1,0 +1,5 @@
+:host { --archive-heading-space: var(--wp--preset--spacing--100); /* @label Space below */ padding-bottom: calc(var(--archive-heading-space) + var(--wp--style--block-gap)); }
+h1 { margin: 0; overflow-wrap: break-word; }
+:host[data-search] h1 { overflow-wrap: normal; }
+:host[data-search] button:hover, :host[data-search] button:focus { color: var(--wp--preset--color--white); }
+h1 + * { margin-top: var(--wp--style--block-gap); }

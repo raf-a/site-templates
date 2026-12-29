@@ -1,5 +1,5 @@
-<base-layout title="Your first visit" sb:bind:description="Your first visit at {site.title}, Harrogate. An initial 50-minute sample consultation gives you time to discuss symptoms, goals and next steps.">
-  <page-intro section="First visit" title="Your first visit" lead="An initial 50-minute sample consultation gives you time to discuss symptoms, goals and next steps."></page-intro>
+<base-layout title="Your first visit" sb:bind:description="Your first visit at {site.title}, Harrogate. An initial {site.first-appointment.minutes}-minute sample consultation gives you time to discuss symptoms, goals and next steps.">
+  <page-intro section="First visit" title="Your first visit"><p class="lead"><span>An initial</span> <span sb:text="{site.first-appointment.minutes}"></span><span>-minute sample consultation gives you time to discuss symptoms, goals and next steps.</span></p></page-intro>
   <page-columns>
     <content-section title="01 — Before you arrive">
       <p>Bring a list of medication, relevant medical information and any recent reports you wish to share. Wear comfortable clothing that allows movement; let us know if you need an adjustment or a companion.</p>
@@ -14,7 +14,7 @@
       <p>You would receive a clear summary of agreed next steps and how to seek advice if your symptoms change. There is no obligation to purchase a package.</p>
     </content-section>
     <related-pages title="Explore related information">
-      <link-tile number="1" title="Sample fees" text="Initial consultation example: £75." link="/prices/"></link-tile>
+      <link-tile number="1" title="Sample fees" link="/prices/"><p><span>Initial consultation example: £</span><span sb:text="{site.first-appointment.fee}"></span><span>.</span></p></link-tile>
       <link-tile number="2" title="Booking preview" text="Try the appointment selection." link="/booking/"></link-tile>
     </related-pages>
   </page-columns>

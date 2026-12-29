@@ -1,0 +1,6 @@
+<base-layout title="Search Results">
+  <search-results heading="Search results" heading-with-words="Search results for:" nothing="Sorry, but nothing matched your search terms. Please try again with some different keywords.">
+    <post-row sb:for="a in posts(sort:-date)" sb:bind:title="{a.title}" sb:bind:date="{a.date}" sb:bind:excerpt="{a.excerpt}" sb:bind:text="{a.body}" sb:bind:url="{a.url}"></post-row>
+    <post-row sb:for="a in pages(sort:-date)" sb:bind:title="{a.title}" sb:bind:date="{a.date}" sb:bind:text="{a.body}" sb:bind:url="{a.url}"></post-row>
+  </search-results>
+</base-layout>

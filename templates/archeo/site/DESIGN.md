@@ -1,21 +1,22 @@
-# Archeo
-
 ## Overview
-A museum or an archive that shows one object at a time, very large. Calm, precise, a little solemn.
+A quiet archive of old photographs and carved stone, for a museum, a collection or a place with a past. A port of the WordPress theme Archeo by Automattic.
 
 ## Colors
-- `--color-background`: warm paper white.
-- `--color-text` and `--color-accent`: near-black, for text and buttons. The photographs bring the only tone.
+- `--wp--preset--color--background`: the paper, a warm white.
+- `--wp--preset--color--foreground`: the text, and the ground of the dark sections.
+- `--wp--preset--color--primary`: lines, credits and pressed buttons.
+- The pictures bring the only other tone, the brown of old prints.
 
 ## Typography
-`--font-headings` in thin capitals (`--title-weight`), the same family at regular weight for the text.
+Chivo for everything: thin and very large for headlines, mostly in capitals, bold for the titles of writings, regular for texts.
 
 ## Layout
-One picture fills most of the screen, with a short text beside it. A dark band of large titles comes between two pictures.
+One subject at a time. A large picture stands beside or behind a few thin words, dark and light sections take turns, and texts keep to a narrow column.
 
 ## Do's and Don'ts
-- Let the object stand free on the page, without a frame.
-- No color accent, no rounded corners, no shadow.
+- Do let one picture fill its half of the screen, or all of it.
+- Do keep headlines short, and break their lines by hand.
+- Don't add accent colors, cards, shadows, rounded corners or rows of small pictures.
 
 ## Directions
-- Built: thin capitals and old photographs, after the WordPress theme Archeo.
+- Built: the archive of photographs, as the theme has it.

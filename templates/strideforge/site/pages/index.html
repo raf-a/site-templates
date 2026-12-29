@@ -5,8 +5,8 @@
   </home-hero>
 
   <proof-strip>
-    <proof-fact sb:for="price in prices(pick:'sports-physiotherapy')" sb:bind:value="{price.minutes} min" text="Sample initial appointment"></proof-fact>
-    <proof-fact sb:for="price in prices(pick:'sports-physiotherapy')" sb:bind:value="£{price.fee}" text="Illustrative first-visit fee"></proof-fact>
+    <proof-fact sb:if="site.first-appointment.minutes" sb:bind:value="{site.first-appointment.minutes} min" text="Sample initial appointment"></proof-fact>
+    <proof-fact sb:if="site.first-appointment.fee" sb:bind:value="£{site.first-appointment.fee}" text="Illustrative first-visit fee"></proof-fact>
     <proof-fact value="HCPC" text="Sample registration only"></proof-fact>
   </proof-strip>
 
@@ -24,13 +24,13 @@
 
   <titled-section eyebrow="04 / OUR PEOPLE" title="Meet the sample team." label="Meet all practitioners ↗" link="/team/">
     <people-row>
-      <person-card sb:for="person in practitioners(sort:position)" sb:bind:name="{person.title}" sb:bind:initials="{person.initials}" sb:bind:text="{person.interests}" sb:bind:link="{person.url}" label="Profile ↗"></person-card>
+      <person-card sb:for="person in practitioners(sort:position)" sb:bind:name="{person.title}" sb:bind:initials="{person.initials}" sb:bind:link="{person.url}" label="Profile ↗"><div sb:html="{person.interests}"></div></person-card>
     </people-row>
   </titled-section>
 
   <questions-section eyebrow="05 / GOOD TO KNOW" title="Before you book." label="More questions ↗" link="/faq/">
     <question-list>
-      <question-item sb:for="q in questions(sort:position, limit:4)" sb:bind:question="{q.title}" sb:bind:answer="{q.answer}"></question-item>
+      <question-item sb:for="q in questions(sort:position, limit:4)" sb:bind:question="{q.title}"><div sb:html="{q.answer}"></div></question-item>
     </question-list>
   </questions-section>
 </base-layout>

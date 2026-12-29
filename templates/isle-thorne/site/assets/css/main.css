@@ -718,10 +718,10 @@ html.lenis body {
     height: calc(var(--spacing) * 8);
   }
   .h-\[calc\(100svh-8px\)\] {
-    height: calc(min(100svh, 75rem) - 8px);
+    height: calc(min(100svh, 90rem) - 8px);
   }
   .h-svh {
-    height: min(100svh, 75rem);
+    height: min(100svh, 90rem);
   }
   .max-h-\[50svh\] {
     max-height: min(50svh, 37.5rem);
@@ -733,7 +733,7 @@ html.lenis body {
     min-height: 30rem;
   }
   .min-h-\[calc\(100svh-8px\)\] {
-    min-height: calc(min(100svh, 75rem) - 8px);
+    min-height: calc(min(100svh, 90rem) - 8px);
   }
   .min-h-svh {
     min-height: 100svh;
@@ -1328,7 +1328,7 @@ html.lenis body {
       height: 100%;
     }
     .lg\:h-svh {
-      height: min(100svh, 75rem);
+      height: min(100svh, 90rem);
     }
     .lg\:min-h-96 {
       min-height: calc(var(--spacing) * 96);

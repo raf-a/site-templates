@@ -1,0 +1,4 @@
+.row { align-items: baseline; }
+h2, .author { font-weight: var(--weight-headings); line-height: 1.2; }
+.row > h2 { margin-top: 1.25rem; }
+a { color: inherit; }

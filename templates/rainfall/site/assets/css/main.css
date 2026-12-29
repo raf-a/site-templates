@@ -1,121 +1,180 @@
-@font-face {
-  font-family: "Inter";
-  font-style: normal;
-  font-weight: 100 900;
-  font-display: swap;
-  src: url("/assets/fonts/inter/inter-latin-ext-wght-normal.woff2") format("woff2");
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
-  font-family: "Inter";
-  font-style: normal;
-  font-weight: 100 900;
-  font-display: swap;
-  src: url("/assets/fonts/inter/inter-latin-wght-normal.woff2") format("woff2");
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
 :root {
   /* @group Colors */
-  --color-background: #ffffff;
-  --color-text: #000000;
-  --color-accent: #ff7d2f; /* @text --color-accent-text */
-  --color-accent-text: #000000;
-  --color-surface: #f2f2f2; /* @text --color-text */
-  --color-line: #cccccc;
+  --wp--preset--color--white: #ffffff; /* @label Background @text --wp--preset--color--black */
+  --wp--preset--color--black: #000000; /* @label Text, lines and buttons */
+  --wp--preset--color--orange: #ff7d2f; /* @label Accent @text --wp--preset--color--black */
+  --wp--preset--color--light-orange: #fdeee5; /* @label Quiet background @text --wp--preset--color--black */
+  --wp--preset--color--dark-grey: #4d4d4d; /* @label Links, pointed at */
+  --wp--preset--color--brown: #a43d00; /* @label Links, pressed */
+  --wp--preset--color--light-grey: #dfdfdf; /* @label Buttons on black, pressed */
+
   /* @group Fonts */
-  --font-headings: Inter, system-ui, sans-serif;
-  --font-text: Inter, system-ui, sans-serif;
-  /* @group Shape */
-  --corners: 0px; /* @options Square=0px | Soft=8px | Round=20px */
-  --space: 4.5rem; /* @label Spacing @range 2 10 0.5 */
-  --width: 76rem; /* @label Page width @range 50 100 5 */
-  --gutter: clamp(1.25rem, 4vw, 3rem); /* @hidden */
-  font-family: var(--font-text);
-  color: var(--color-text);
-  background: var(--color-background);
+  --wp--preset--font-family--helvetica-neue: "Helvetica Neue", Arial, sans-serif; /* @label Font */
+  --line-text: 1.8; /* @label Space between lines @range 1.2 2.2 0.1 */
+  --weight-headings: 400; /* @label Weight of the headings @options Regular=400 | Bold=700 */
+
+  /* @group Sizes */
+  --wp--style--global--content-size: 700px; /* @label Width of the text @range 480 960 20 */
+  --wp--style--global--wide-size: 1280px; /* @label Width of the page @range 960 1760 20 */
+  --wp--preset--spacing--50: 2rem; /* @label Space at the sides @range 0 5 0.25 */
+  --wp--style--block-gap: 20px; /* @label Space between parts @range 8 48 2 */
+  --corners: 0px; /* @label Corners of the buttons @range 0 40 2 */
+
+  --wp--preset--font-size--small: clamp(0.8rem, 0.8rem + ((1vw - 0.2rem) * 0.542), 1.125rem); /* @hidden */
+  --wp--preset--font-size--medium: clamp(1rem, 1rem + ((1vw - 0.2rem) * 0.833), 1.5rem); /* @hidden */
+  --wp--preset--font-size--large: clamp(1.5rem, 1.5rem + ((1vw - 0.2rem) * 0.625), 1.875rem); /* @hidden */
+  --wp--preset--font-size--x-large: clamp(1.75rem, 1.75rem + ((1vw - 0.2rem) * 1.458), 2.625rem); /* @hidden */
+  --wp--preset--font-size--xx-large: clamp(4rem, 4rem + ((1vw - 0.2rem) * 5), 7rem); /* @hidden */
+  --wp--preset--spacing--30: 0.67rem; /* @hidden */
+  --wp--preset--spacing--40: 1rem; /* @hidden */
+  --wp--preset--spacing--60: 2.25rem; /* @hidden */
+  --wp--preset--spacing--70: 3.38rem; /* @hidden */
+  --wp--preset--spacing--100: 3.125rem; /* @hidden */
+  --wp--preset--spacing--110: 3.75rem; /* @hidden */
+  --wp--preset--spacing--200: 7rem; /* @hidden */
+  --wp--preset--duotone--grayscale: url(#wp-duotone-grayscale); /* @hidden */
+  --menu-pressed: #ff7d2f; /* @hidden */
 }
-*, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; line-height: 1.5; overflow-wrap: break-word; }
-h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
-h1, h2, h3 { font-family: var(--font-headings); font-weight: 600; line-height: 1.1; text-wrap: balance; }
-ul, ol { padding: 0; list-style: none; }
-/* Pictures get their width and height from the file. Without height: auto, one made narrower by CSS would look squashed. */
-img { display: block; max-width: 100%; height: auto; }
-a { color: inherit; text-underline-offset: 0.2em; }
-:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
-
-/* Every section runs over the full width, and its content keeps to the page width. */
-.site-header, .site-footer, main > section, main > article { padding-inline: max(var(--gutter), (100% - var(--width)) / 2); }
-main > section, main > article { padding-block: var(--space); }
-
-.button { display: block; padding: 0.9rem 2rem; border-radius: var(--corners); background: var(--color-text); color: var(--color-background); font-weight: 700; text-align: center; text-transform: uppercase; text-decoration: none; }
-.button:hover { text-decoration: underline; }
-.site-header, .site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; padding-block: 1.75rem; text-transform: uppercase; }
-.site-name { font-weight: 700; text-decoration: none; }
-.site-header { background: var(--color-accent); color: var(--color-accent-text); }
-.site-header nav, .site-footer nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
-.site-header nav a, .site-footer nav a { text-decoration: none; }
-.site-header nav a:hover, .site-header nav a[aria-current="page"], .site-footer nav a:hover { text-decoration: underline; }
-.site-footer { padding-block: 6rem 3rem; }
-
-/* Formatted text: the body of an entry. */
-.prose { max-width: 42rem; }
-.prose > * + * { margin-top: 1.25em; }
-.prose h2, .prose h3 { margin-top: 2em; }
-.prose ul { padding-left: 1.2em; list-style: disc; }
-.prose ol { padding-left: 1.4em; list-style: decimal; }
-
-/* The parts of this site. */
-h1, h2, h3 { font-weight: 400; text-transform: uppercase; }
-.big { font-size: clamp(2.75rem, 8.6vw, 7rem); line-height: 1; }
-.issues { display: grid; grid-template-columns: minmax(0, 1fr) 16rem; gap: 3rem 5rem; }
-.issues .big { margin-bottom: 2rem; }
-.issues ul:not(.plain) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3.5rem 2.5rem; }
-.issues aside { display: grid; gap: 2.5rem; align-content: start; padding-top: 1.5rem; }
-.issues aside h2 { margin-bottom: 0.9rem; font-size: 1rem; font-weight: 700; }
-.issues aside li + li { margin-top: 0.75rem; }
-@media (max-width: 56rem) { .issues { grid-template-columns: minmax(0, 1fr); } }
-@media (max-width: 34rem) { .issues ul:not(.plain) { grid-template-columns: minmax(0, 1fr); } }
-main > article.story { padding-top: 0; }
-.story-head { display: grid; gap: 1.5rem; margin-inline: calc(-1 * max(var(--gutter), (100vw - var(--width)) / 2)); padding: 3rem max(var(--gutter), (100% - var(--width)) / 2); }
-.story img { width: 100%; max-height: 42rem; margin-block: 2.5rem; object-fit: cover; }
-.story .prose { margin-inline: auto; font-size: 1.2rem; line-height: 1.7; }
-.page-text { display: grid; gap: 2rem; }
-.page-text .prose { font-size: 1.2rem; }
-
-/* What the sections with other colors read to follow the site. */
 :root {
-  --site-background: var(--color-background);
-  --site-text: var(--color-text);
-  --site-accent: var(--color-accent);
-  --site-accent-text: var(--color-accent-text);
-  --site-surface: var(--color-surface);
-  --site-line: var(--color-line);
+  --site-white: var(--wp--preset--color--white);
+  --site-black: var(--wp--preset--color--black);
+  --site-orange: var(--wp--preset--color--orange);
+  --site-light-orange: var(--wp--preset--color--light-orange);
+  --site-dark-grey: var(--wp--preset--color--dark-grey);
+  --site-brown: var(--wp--preset--color--brown);
+  --site-light-grey: var(--wp--preset--color--light-grey);
 }
 
-[data-colors=soft] {
-  --color-background: color-mix(in oklab, var(--site-background) 94%, var(--site-text));
-  --color-text: var(--site-text);
-  --color-accent: var(--site-accent);
-  --color-accent-text: var(--site-accent-text);
-  --color-surface: var(--site-background);
-  --color-line: color-mix(in oklab, var(--site-background) 80%, var(--site-text));
+/* Section colors. The top (data-band) and the end (data-end) of a page take theirs from the kind of page. */
+[data-colors=orange],
+[data-band^=home] {
+  --wp--preset--color--white: var(--site-orange);
+  --wp--preset--color--black: var(--site-black);
+  --wp--preset--color--orange: var(--site-white);
+  --wp--preset--color--light-orange: var(--site-light-orange);
+  --wp--preset--color--dark-grey: var(--site-dark-grey);
+  --wp--preset--color--brown: var(--site-brown);
+  --wp--preset--color--light-grey: var(--site-light-grey);
 }
-[data-colors=contrast] {
-  --color-background: var(--site-text);
-  --color-text: var(--site-background);
-  --color-accent: var(--site-background);
-  --color-accent-text: var(--site-text);
-  --color-surface: color-mix(in oklab, var(--site-text) 90%, var(--site-background));
-  --color-line: color-mix(in oklab, var(--site-text) 70%, var(--site-background));
+[data-colors=light-orange],
+[data-band=page-standard],
+[data-band^=archive],
+[data-band^=missing] {
+  --wp--preset--color--white: var(--site-light-orange);
+  --wp--preset--color--black: var(--site-black);
+  --wp--preset--color--orange: var(--site-orange);
+  --wp--preset--color--light-orange: var(--site-white);
+  --wp--preset--color--dark-grey: var(--site-dark-grey);
+  --wp--preset--color--brown: var(--site-brown);
+  --wp--preset--color--light-grey: var(--site-light-grey);
 }
-[data-colors=accent] {
-  --color-background: var(--site-accent);
-  --color-text: var(--site-accent-text);
-  --color-accent: var(--site-accent-text);
-  --color-accent-text: var(--site-accent);
-  --color-surface: color-mix(in oklab, var(--site-accent) 90%, var(--site-accent-text));
-  --color-line: color-mix(in oklab, var(--site-accent) 65%, var(--site-accent-text));
+[data-colors=black],
+[data-band$=black-header],
+[data-band^=search],
+[data-end^=home],
+[data-end=post-standard] {
+  --wp--preset--color--white: var(--site-black);
+  --wp--preset--color--black: var(--site-white);
+  --wp--preset--color--orange: var(--site-orange);
+  --wp--preset--color--light-orange: var(--site-dark-grey);
+  --wp--preset--color--dark-grey: var(--site-white);
+  --wp--preset--color--brown: var(--site-white);
+  --wp--preset--color--light-grey: var(--site-light-grey);
 }
-[data-colors] { background-color: var(--color-background); color: var(--color-text); }
+[data-colors], [data-band], [data-end] { background-color: var(--wp--preset--color--white); color: var(--wp--preset--color--black); }
+/* The menu link while it is pressed. */
+[data-band] { --menu-pressed: var(--site-orange); }
+[data-band^=home] { --menu-pressed: var(--site-brown); }
+[data-end] { --menu-pressed: currentColor; }
+[data-end^=home], [data-end=post-standard] { --menu-pressed: var(--site-orange); }
+
+/* The page: the layouts WordPress writes for this theme. */
+:where(body) { margin: 0; }
+body {
+  background-color: var(--wp--preset--color--white);
+  color: var(--wp--preset--color--black);
+  font-family: var(--wp--preset--font-family--helvetica-neue);
+  line-height: var(--line-text);
+}
+:root :where(.is-layout-flow, .is-layout-constrained) > * { margin-block-start: var(--wp--style--block-gap); margin-block-end: 0; }
+:root :where(.is-layout-flow, .is-layout-constrained) > :first-child { margin-block-start: 0; }
+:root :where(.is-layout-flow, .is-layout-constrained) > :last-child { margin-block-end: 0; }
+.is-layout-constrained > :where(:not(.alignfull)) { max-width: var(--wp--style--global--content-size); margin-left: auto !important; margin-right: auto !important; }
+.is-layout-constrained > .alignwide { max-width: var(--wp--style--global--wide-size); }
+:root :where(.is-layout-flex) { gap: var(--wp--style--block-gap); }
+.is-layout-flex { display: flex; flex-wrap: wrap; align-items: center; }
+.is-layout-flex > :is(*, div) { margin: 0; }
+:where(figure) { margin: 0 0 1em; }
+
+.wp-block-group { box-sizing: border-box; }
+/* The space at the sides of the page. */
+.is-padded { padding-right: var(--wp--preset--spacing--50); padding-left: var(--wp--preset--spacing--50); }
+
+.wp-block-columns { box-sizing: border-box; flex-wrap: wrap !important; align-items: normal; }
+.wp-block-column { flex-grow: 1; min-width: 0; overflow-wrap: break-word; word-break: normal; }
+@media (max-width: 781px) { .wp-block-columns > .wp-block-column { flex-basis: 100% !important; } }
+@media (min-width: 782px) {
+  .wp-block-columns { flex-wrap: nowrap !important; }
+  .wp-block-columns > .wp-block-column { flex-basis: 0; }
+}
+
+/* What goes around the parts of each kind of page. */
+[data-band=post-standard] > .page-heading, [data-band=page-standard] > .page-heading,
+[data-band$=no-sidebar] > .page-heading, [data-band$=wide] > .page-heading, [data-band$=full] > .page-heading { padding-bottom: calc(var(--wp--style--block-gap) + var(--wp--preset--spacing--50)); }
+[data-band$=black-header] > .page-heading { padding-bottom: calc(var(--wp--style--block-gap) + var(--wp--preset--spacing--100)); }
+main { display: block; }
+
+/* Text. */
+a { color: var(--wp--preset--color--black); text-decoration: underline; }
+:root :where(a:hover) { text-decoration: none; }
+a:where(:hover) { color: var(--wp--preset--color--dark-grey); }
+:root :where(a:focus) { text-decoration: underline dotted; }
+:root :where(a:active) { text-decoration: none; }
+a:where(:active) { color: var(--wp--preset--color--brown); }
+h1, h2, h3, h4, h5, h6 { font-weight: 700; text-transform: uppercase; }
+h1 { font-size: clamp(4rem, 6vw, 6.5rem); font-weight: var(--weight-headings); line-height: 0.92; }
+h2 { font-size: clamp(2rem, 5vw, 2.375rem); font-weight: var(--weight-headings); line-height: 1; }
+h3 { font-size: var(--wp--preset--font-size--x-large); line-height: 1.2; }
+h4 { font-size: var(--wp--preset--spacing--60); line-height: 1.1; }
+h5 { font-size: var(--wp--preset--spacing--50); line-height: 1.2; }
+h6 { font-size: var(--wp--preset--font-size--small); line-height: 1.3; }
+.has-small-font-size { font-size: var(--wp--preset--font-size--small); }
+.has-large-font-size { font-size: var(--wp--preset--font-size--large); }
+.has-x-large-font-size { font-size: var(--wp--preset--font-size--x-large); }
+.has-xx-large-font-size { font-size: var(--wp--preset--font-size--xx-large); }
+.is-uppercase { text-transform: uppercase; }
+.indented-post-title { margin-left: 1ch; text-indent: -1ch; }
+/* Titles of posts and pages. A linked one keeps its color. */
+.wp-block-post-title { box-sizing: border-box; overflow-wrap: anywhere; word-break: normal; }
+.wp-block-post-title a, .wp-block-post-title a:active { color: var(--wp--preset--color--black); text-decoration: none; }
+.wp-block-post-title a:hover { color: var(--wp--preset--color--black); text-decoration: underline; }
+.wp-block-post-title a:focus { text-decoration: underline dotted; }
+.wp-block-post-title a:active { text-decoration: underline; }
+
+/* The pictures of posts are black and white, whatever the file is. */
+.wp-block-post-featured-image { margin: 0; position: relative; }
+.wp-block-post-featured-image a { display: block; height: 100%; }
+.wp-block-post-featured-image img { box-sizing: border-box; display: inline-block; filter: var(--wp--preset--duotone--grayscale); height: auto; max-width: 100%; object-fit: cover; vertical-align: bottom; width: 100%; }
+
+/* Text written in the editor: the content of a post or a page. */
+.wp-block-post-content { display: flow-root; }
+.wp-block-post-content :where(img) { height: auto; max-width: 100%; }
+.wp-block-post-content :where(blockquote) { box-sizing: border-box; border: solid var(--wp--preset--color--black); border-width: 0 0 0 1px; font-size: var(--wp--preset--font-size--large); font-weight: 700; line-height: 1.1; margin: var(--wp--preset--spacing--50) 0; overflow-wrap: break-word; padding: 0 var(--wp--preset--spacing--50); text-transform: uppercase; }
+.wp-block-post-content :where(blockquote > *) { margin-block: 0; }
+.wp-block-post-content :where(blockquote > * + *) { margin-block-start: var(--wp--style--block-gap); }
+.wp-block-post-content :where(blockquote cite) { display: block; font-size: var(--wp--preset--font-size--small); font-style: normal; font-weight: 400; }
+/* A quote inside a figure is a pull quote: larger, centered, without the line. */
+.wp-block-post-content :where(figure:has(> blockquote)) { box-sizing: border-box; font-size: var(--wp--preset--font-size--large); line-height: 1.4; margin-inline: 0; overflow-wrap: break-word; padding: var(--wp--preset--spacing--100); text-align: center; }
+.wp-block-post-content :where(figure > blockquote) { border: 0; font: inherit; line-height: inherit; margin: 0; padding: 0; text-transform: none; }
+.wp-block-post-content :where(figure > blockquote > p) { margin-block: 0 1em; }
+
+/* Buttons. */
+:where(.wp-element-button) { font-size: inherit; }
+.wp-element-button { background-color: var(--wp--preset--color--black); border: 2px solid var(--wp--preset--color--black); border-radius: var(--corners); color: var(--wp--preset--color--white); cursor: pointer; font-family: inherit; font-style: inherit; font-weight: 700; letter-spacing: inherit; line-height: 1.2; padding: var(--wp--preset--spacing--40) 2rem; text-decoration: none; text-transform: uppercase; }
+.wp-element-button:hover { background-color: var(--wp--preset--color--orange); border-color: var(--wp--preset--color--orange); color: var(--wp--preset--color--black); }
+
+/* For screen readers. */
+.screen-reader-text { border: 0; clip-path: inset(50%); height: 1px; margin: -1px; overflow: hidden; overflow-wrap: normal !important; padding: 0; position: absolute; width: 1px; word-break: normal !important; }
+
+/* While the menu is open, the page behind it stays still. */
+html.has-modal-open { overflow: hidden; }

@@ -1,21 +1,23 @@
-# Organizer
-
 ## Overview
-The folder of an illustrator, laid open on a yellow table. Works first, words short.
+The folder of an illustrator: only the works, their names and an address, on one bright color. A port of the WordPress theme Organizer by Automattic.
 
 ## Colors
-- `--color-background`: strong yellow, over the whole page.
-- `--color-text`, `--color-line` and `--color-accent`: near-black, like ink on the folder.
+- `--wp--preset--color--base`: the paper, a warm yellow.
+- `--wp--preset--color--contrast`: the text and the dotted lines, almost black.
+- `--wp--preset--color--primary`: links and the button of the search.
+- `--wp--preset--color--secondary`: the button under the pointer.
+- The theme's three other styles (Mint, Salmon, Snow) are in Content > Site for the whole site, and as section colors for one part.
 
 ## Typography
-`--font-headings`, a book serif, only for the opening sentence. `--font-text` in small capitals for titles, menus and labels.
+Golos Text in small capitals for every label. Libre Baskerville, larger, for the introduction and the titles in lists.
 
 ## Layout
-Bands from edge to edge, divided by a thin line (`--rule`). One row of four small works, then larger ones in pairs.
+Dotted lines run across the whole window and divide the page as the tabs of a folder. Pictures hang from the line, without a gap above them. Four on a row, then two large ones.
 
 ## Do's and Don'ts
-- Titles stay small: the pictures are loud enough.
-- No frame or shadow around a work.
+- Do let the pictures bring the other colors.
+- Do keep all labels in one size.
+- Don't add shadows, rounded pictures, cards or a second background color.
 
 ## Directions
-- Built: the yellow folder with rows of works, after the WordPress theme Organizer.
+- Built: the folder, as the theme has it.

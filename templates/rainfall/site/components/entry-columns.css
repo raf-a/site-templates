@@ -1,0 +1,29 @@
+/* Five layouts, the templates of the theme. In all of them the space above and below is that of the theme. */
+.above { box-sizing: border-box; margin-bottom: var(--wp--style--block-gap); }
+.body { padding-top: calc(var(--wp--preset--spacing--100) + var(--wp--style--block-gap)); padding-bottom: calc(var(--wp--preset--spacing--100) + var(--wp--style--block-gap)); }
+.body > .wp-block-columns { margin: 0 auto; max-width: var(--wp--style--global--wide-size); }
+.after { margin-block-start: calc(var(--wp--preset--spacing--100) + 2 * var(--wp--style--block-gap)); }
+
+/* A post: the picture over the whole width, a narrow side column. */
+.body > .wp-block-columns { gap: 9.36rem; }
+.side { flex: 0 1 18rem; }
+
+/* A page: the picture in the column. */
+:host[data-kind=page] .body > .wp-block-columns { gap: var(--wp--preset--spacing--50) var(--wp--preset--spacing--110); }
+:host[data-kind=page] .text, :host[data-layout=black-header] .text { flex: 0 1 60%; }
+:host[data-kind=page] .side, :host[data-layout=black-header] .side { flex: 0 1 35%; }
+
+/* With a black header. */
+:host[data-layout=black-header] .body > .wp-block-columns { gap: var(--wp--preset--spacing--100) var(--wp--preset--spacing--200); }
+:host[data-layout=black-header] .body { padding-top: calc(var(--wp--preset--spacing--50) + var(--wp--style--block-gap)); }
+:host[data-layout=black-header] .after { margin-block-start: calc(var(--wp--preset--spacing--110) + 2 * var(--wp--style--block-gap)); }
+
+/* Without the side column: the text in the middle. Wide and full are for pages made of sections. */
+:host[data-layout=no-sidebar] .body > .wp-block-columns, :host[data-layout=wide] .body > .wp-block-columns, :host[data-layout=full] .body > .wp-block-columns { display: block; max-width: none; }
+:host[data-layout=no-sidebar] .text, :host[data-layout=wide] .text, :host[data-layout=full] .text { overflow-wrap: normal; }
+:host[data-layout=no-sidebar] .after, :host[data-layout=wide] .after, :host[data-layout=full] .after { margin: calc(20px + 2 * var(--wp--style--block-gap)) auto 0; max-width: var(--wp--style--global--content-size); }
+:host[data-layout=no-sidebar] .wp-block-post-content { margin-inline: auto; max-width: var(--wp--style--global--content-size); }
+:host[data-layout=wide] .wp-block-post-content { margin-inline: auto; max-width: var(--wp--style--global--wide-size); }
+:host[data-layout=full] .wp-block-post-content { margin-inline: calc(var(--wp--preset--spacing--50) * -1); }
+/* A text without sections keeps the width of a text. */
+:host[data-layout=wide] .prose > *, :host[data-layout=full] .prose > * { margin-inline: auto; max-width: var(--wp--style--global--content-size); }

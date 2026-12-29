@@ -1,0 +1,46 @@
+{
+  "kind": "single",
+  "label": "Words of buttons and menus",
+  "fields": {
+    "to_dark": {
+      "type": "text",
+      "label": "Button to dark colors",
+      "required": true
+    },
+    "to_light": {
+      "type": "text",
+      "label": "Button back to light colors",
+      "required": true
+    },
+    "photographs": {
+      "type": "text",
+      "label": "Link to the wall in the phone menu",
+      "required": true
+    },
+    "close": {
+      "type": "text",
+      "label": "Viewer: close",
+      "required": true
+    },
+    "previous": {
+      "type": "text",
+      "label": "Viewer: previous photograph",
+      "required": true
+    },
+    "next": {
+      "type": "text",
+      "label": "Viewer: next photograph",
+      "required": true
+    },
+    "column": {
+      "type": "text",
+      "label": "Slider, for screen readers: after the number 1",
+      "required": true
+    },
+    "columns": {
+      "type": "text",
+      "label": "Slider, for screen readers: after any other number",
+      "required": true
+    }
+  }
+}

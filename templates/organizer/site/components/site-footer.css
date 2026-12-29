@@ -1,0 +1,9 @@
+:host { border-top: var(--line); padding-top: 0.5rem; padding-bottom: 2.5rem; }
+ul { font-size: 16px; justify-content: center; letter-spacing: -0.02rem; list-style: none; padding: 0; }
+li { border-radius: 9999px; color: var(--wp--preset--color--contrast); display: inline-block; }
+@media not (prefers-reduced-motion) { li { transition: transform .1s ease; } }
+li:hover { transform: scale(1.1); }
+li a { align-items: center; color: currentColor; display: flex; line-height: 0; text-decoration: none; }
+li svg { fill: currentColor; height: 1em; width: 1em; }
+.alignwide { min-height: calc(var(--wp--preset--font-size--label) * 1.6); }
+.note { font-size: var(--wp--preset--font-size--label); letter-spacing: -0.02rem; text-align: right; text-transform: uppercase; }

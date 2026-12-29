@@ -11,7 +11,7 @@ customElements.define(
 
         const paint = () => {
           const { min, max } = getRange()
-          input.setAttribute("aria-valuetext", `${getCount()} ${getCount() === 1 ? "column" : "columns"}`)
+          input.setAttribute("aria-valuetext", `${getCount()} ${getCount() === 1 ? input.dataset.column : input.dataset.columns}`)
           if (dragging) return
           input.min = String(min)
           input.max = String(max)

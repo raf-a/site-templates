@@ -1,0 +1,54 @@
+{
+  "kind": "collection",
+  "label": "Posts",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "date": {
+      "type": "date",
+      "label": "Date",
+      "required": true
+    },
+    "day": {
+      "type": "text",
+      "label": "Date as the lists show it"
+    },
+    "category": {
+      "type": "reference",
+      "label": "Category",
+      "to": "categories"
+    },
+    "layout": {
+      "type": "select",
+      "label": "Layout of the page (comments: standard only)",
+      "options": [
+        "standard",
+        "black-header",
+        "no-sidebar"
+      ]
+    },
+    "image": {
+      "type": "media",
+      "label": "Picture (shown in black and white)"
+    },
+    "alt": {
+      "type": "text",
+      "label": "Picture, in words"
+    },
+    "excerpt": {
+      "type": "text",
+      "label": "Text in the lists"
+    },
+    "comment_count": {
+      "type": "number",
+      "label": "Number in the heading of the comments (the comments show without it)"
+    },
+    "body": {
+      "type": "html",
+      "label": "Text"
+    }
+  }
+}

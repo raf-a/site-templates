@@ -1,0 +1,12 @@
+<template sb:props="layout:select(band|box)=band" sb:scoped>
+  <div class="work-with-us wp-block-group alignwide" sb:bind:data-layout="{layout}">
+    <div class="inside is-layout-flow">
+      <h1 sb:html="{site.call_title}"></h1>
+      <div class="wp-block-columns is-layout-flex">
+        <div class="words wp-block-column"><p sb:html="{site.call_text}"></p></div>
+        <div class="space wp-block-column"></div>
+        <div class="action wp-block-column"><a class="wp-element-button has-small-font-size" sb:bind:href="{site.call_link}" sb:text="{site.call_button}"></a></div>
+      </div>
+    </div>
+  </div>
+</template>

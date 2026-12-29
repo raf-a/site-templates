@@ -1,0 +1,8 @@
+<template sb:props="title:text?, look:select(dark|light)=dark" sb:scoped>
+  <section class="writing-list wp-block-group alignfull" sb:bind:data-look="{look}">
+    <div class="is-layout-flow">
+      <h3 class="wp-block-heading has-medium-font-size" sb:if="title" sb:html="{title}"></h3>
+      <ul class="is-layout-flow"><slot></slot></ul>
+    </div>
+  </section>
+</template>

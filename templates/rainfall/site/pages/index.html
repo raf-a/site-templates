@@ -1,16 +1,7 @@
-<base-layout title="Stories from the street" description="A magazine about cities and the people awake in them." image="/assets/img/rain.webp">
-  <cover-hero title="The city that" second-line="never sleeps" number="002" picture="/assets/img/rain.webp" alt="Reflection of a person walking over a wet street" link="/issues/never-sleeps/" link-text="Read issue"></cover-hero>
-  <section class="issues">
-    <div>
-      <h2 class="big">Issues</h2>
-      <ul>
-        <li sb:for="i in issues(order: 'long-shadows by-the-sea right-on-time a-window-each never-sleeps', limit:4)"><issue-card sb:bind:title="{i.title}" sb:bind:date="{i.month}" sb:bind:text="{i.summary}" sb:bind:picture="{i.picture}" sb:bind:link="{i.url}"></issue-card></li>
-      </ul>
-    </div>
-    <aside>
-      <div><h2>All issues</h2><ul class="plain"><li sb:for="i in issues(order: 'long-shadows by-the-sea right-on-time a-window-each never-sleeps')"><a sb:bind:href="{i.url}" sb:text="{i.title}"></a></li></ul></div>
-      <div><h2>Submissions</h2><p>Would you like to write or photograph for us? <a sb:bind:href="mailto:{site.email}">Send us one page</a> and tell us which street it happens in.</p></div>
-    </aside>
-  </section>
-  <call-band title="Work with us" sb:bind:text="{site.title} is made by six people and a kettle. Now and then there is room for one more." link="/about/" link-text="About the magazine"></call-band>
+<base-layout kind="home">
+  <issue-cover slot="band" title="The City That Never Sleeps" number="002" link-label="Read Issue" url="/about/" image="/assets/img/rain.jpg" alt="Person with umbrella"></issue-cover>
+  <issue-list title="Issues">
+    <issue-card sb:for="p in posts(sort:-date, limit:4)" sb:bind:title="{p.title}" sb:bind:date="{p.date}" sb:bind:day="{p.day}" sb:bind:text="{p.excerpt}" sb:bind:url="{p.url}" sb:bind:image="{p.image}" sb:bind:alt="{p.alt}"></issue-card>
+  </issue-list>
+  <work-with-us slot="end"></work-with-us>
 </base-layout>

@@ -1,0 +1,7 @@
+<template sb:props="picture:media, alt:text?" sb:scoped>
+  <section class="dark-picture wp-block-cover alignfull">
+    <span aria-hidden="true" class="wp-block-cover__background"></span>
+    <img class="wp-block-cover__image-background" sb:bind:src="{picture}" sb:bind:alt="{alt | default: ''}" sizes="max(100vw, 150vh)" fetchpriority="high">
+    <div class="wp-block-cover__inner-container is-layout-flow"><slot></slot></div>
+  </section>
+</template>

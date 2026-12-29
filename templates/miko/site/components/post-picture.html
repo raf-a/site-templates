@@ -1,0 +1,6 @@
+<template sb:props="image:media, alt:text?, link:url?" sb:scoped>
+  <figure class="post-picture">
+    <a sb:if="link" sb:bind:href="{link}"><img sb:bind:src="{image}" sb:bind:alt="{alt | default: ''}" sizes="(min-width: 782px) min(50vw, 704px), min(100vw, 704px)"></a>
+    <img sb:else sb:bind:src="{image}" sb:bind:alt="{alt | default: ''}" sizes="(min-width: 782px) min(50vw, 704px), min(100vw, 704px)">
+  </figure>
+</template>

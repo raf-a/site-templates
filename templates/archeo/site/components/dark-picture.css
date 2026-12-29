@@ -1,0 +1,8 @@
+:host {
+  --dark-picture-veil: 80%; /* @label Dark over the picture @range 0 100 5 */
+  --dark-picture-text: #ffffff; /* @label Text */
+  align-items: flex-end; color: var(--dark-picture-text); justify-content: flex-start; min-height: min(100vh, 90rem);
+}
+.wp-block-cover__background { background-color: var(--wp--preset--color--foreground); opacity: var(--dark-picture-veil); }
+.wp-block-cover__inner-container { width: auto; }
+.wp-block-cover__inner-container > * { font-size: var(--wp--preset--font-size--huge); font-weight: var(--weight-headings); line-height: 1; text-align: left; text-transform: uppercase; }

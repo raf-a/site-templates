@@ -16,7 +16,7 @@
       "label": "Role"
     },
     "interests": {
-      "type": "text",
+      "type": "html",
       "label": "Clinical interests"
     },
     "registration": {

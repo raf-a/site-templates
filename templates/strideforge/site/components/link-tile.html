@@ -1,3 +1,3 @@
-<template sb:props="number:number, title:text, text:text, link:url" sb:scoped>
-  <a class="tile" sb:bind:href="{link}"><span class="tile-index" sb:if="number < 10" sb:text="0{number} /"></span><span class="tile-index" sb:else sb:text="{number} /"></span><h3 sb:text="{title}"></h3><p sb:text="{text}"></p><span class="arrow" aria-hidden="true">↗</span></a>
+<template sb:props="number:number, title:text, text:text?, link:url" sb:scoped>
+  <a class="tile" sb:bind:href="{link}"><span class="tile-index" sb:if="number < 10" sb:text="0{number} /"></span><span class="tile-index" sb:else sb:text="{number} /"></span><h3 sb:text="{title}"></h3><p sb:if="text" sb:text="{text}"></p><slot></slot><span class="arrow" aria-hidden="true">↗</span></a>
 </template>

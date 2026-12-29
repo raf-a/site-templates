@@ -1,5 +1,5 @@
 <base-layout title="Services and appointments" sb:bind:description="Services and appointments at {site.title}, Harrogate. Explore the three sample appointment pathways at {site.title}. If you are.">
-  <page-intro section="Services" title="Services and appointments" sb:bind:lead="Explore the three sample appointment pathways at {site.title}. If you are unsure, start with an assessment."></page-intro>
+  <page-intro section="Services" title="Services and appointments"><p class="lead"><span>Explore the three sample appointment pathways at</span> <span sb:text="{site.title}"></span><span>. If you are unsure, start with an assessment.</span></p></page-intro>
   <page-columns>
     <tile-grid>
       <link-tile sb:for="service in services(sort:position)" sb:bind:number="{service.position}" sb:bind:title="{service.title}" sb:bind:text="{service.summary}" sb:bind:link="{service.url}"></link-tile>

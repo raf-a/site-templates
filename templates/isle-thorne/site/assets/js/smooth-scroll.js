@@ -1,4 +1,4 @@
-/* Smooth scrolling: Lenis by darkroom.engineering, and the original's settings for it. MIT. Made with scripts/build.mjs. Licenses: assets/js/LICENSES.txt. */
+/* Smooth scrolling: Lenis by darkroom.engineering, and the original's settings for it. MIT. Made with build.mjs in https://github.com/raf-a/site-templates/tree/main/templates/isle-thorne/scripts. Licenses: assets/js/LICENSES.txt. */
 
 // node_modules/lenis/dist/lenis.mjs
 var version = "1.3.26";

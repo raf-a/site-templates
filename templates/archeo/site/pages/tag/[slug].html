@@ -1,0 +1,6 @@
+<base-layout sb:page-for="t in tags()" layout="list" sb:bind:title="{t.title}">
+  <list-heading kind="Tag" sb:bind:name="{t.title}"></list-heading>
+  <writing-excerpts>
+    <writing-excerpt sb:for="w in writings(where: w.tag.slug == t.slug, sort:-date)" sb:bind:title="{w.title}" sb:bind:date="{w.date}" sb:bind:text="{w.body | truncate:305}" sb:bind:url="{w.url}"></writing-excerpt>
+  </writing-excerpts>
+</base-layout>

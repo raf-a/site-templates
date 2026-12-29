@@ -1,7 +1,7 @@
 {
   "name": "Archeo",
   "category": "Museum & archive",
-  "description": "A museum of large photographs and thin capitals, with room for one object at a time.",
+  "description": "Large photographs of stone and thin capitals, with a dark list of writings between them.",
   "author": "Automattic",
   "license": "GPL-2.0-or-later",
   "source": "https://github.com/Automattic/themes/tree/trunk/archeo"

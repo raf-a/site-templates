@@ -1,0 +1,5 @@
+:host { margin-top: 0; padding-top: var(--wp--custom--spacing--medium); padding-bottom: calc(var(--wp--custom--spacing--medium) + var(--wp--style--block-gap) + 40px); padding-inline: var(--wp--style--root--padding-right); }
+:host[data-look=dark] { background-color: var(--wp--preset--color--foreground); color: var(--wp--preset--color--background); }
+:host > div { margin-inline: auto; max-width: var(--wp--style--global--wide-size); }
+h3 { margin-bottom: 40px; }
+ul { box-sizing: border-box; list-style: none; max-width: 100%; padding: 0; }

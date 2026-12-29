@@ -13,8 +13,28 @@ The other scripts are short and belong to a component: `site/components/*.js`.
 
 ## Make them again
 
-1. Get the original, `https://github.com/codrops/isle-thorne-collective`, and run `npm install` in it.
-2. Run `node build.mjs <folder of the original>`.
+1. Get the original at the commit these files were made from, and install exactly what its `package-lock.json` names:
+
+   ```sh
+   git clone https://github.com/codrops/isle-thorne-collective
+   cd isle-thorne-collective
+   git checkout 0d859ac0f3f69e8051e22873ba1eeb328f95c736
+   npm ci
+   ```
+
+2. In this folder, run `node build.mjs <folder of the original>`. Without changes, the four files come out the same to the byte.
+
+| Made with | Version |
+| --- | --- |
+| Node.js | 22.24.0 |
+| Astro | 7.3.5 |
+| esbuild, which Astro brings | 0.28.2 |
+| Lenis | 1.3.26 |
+| Embla Carousel | 8.6.0 |
+| Embla Carousel Wheel Gestures | 8.1.0 |
+| three.js | 0.186.1 |
+
+Another version of Astro may not work: `build.mjs` reads files from inside it (`dist/transitions/router.js`, `dist/prefetch/index.js` and the script in `components/ClientRouter.astro`), which can change with any release.
 
 `build.mjs` bundles the original's own files with the esbuild that Astro brings. It changes four things:
 

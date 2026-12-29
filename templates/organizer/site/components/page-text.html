@@ -1,0 +1,8 @@
+<template sb:props="introduction:text?" sb:scoped>
+  <div>
+    <div class="wp-block-post-content is-layout-flow">
+      <p sb:if="introduction" sb:text="{introduction}"></p>
+      <slot></slot>
+    </div>
+  </div>
+</template>

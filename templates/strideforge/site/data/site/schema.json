@@ -42,6 +42,11 @@
       "type": "text",
       "label": "Line above the header, after the city"
     },
+    "first-appointment": {
+      "type": "reference",
+      "label": "Service for a first visit (its minutes and fee are shown)",
+      "to": "services"
+    },
     "booking-times": {
       "type": "list",
       "label": "Times in the booking form",

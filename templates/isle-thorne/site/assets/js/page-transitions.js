@@ -1,4 +1,4 @@
-/* The page transitions: Interlude by Codrops, on Astro's client router. MIT. Made with scripts/build.mjs. Licenses: assets/js/LICENSES.txt. */
+/* The page transitions: Interlude by Codrops, on Astro's client router. MIT. Made with build.mjs in https://github.com/raf-a/site-templates/tree/main/templates/isle-thorne/scripts. Licenses: assets/js/LICENSES.txt. */
 var __defProp = Object.defineProperty;
 var __export = (target, all) => {
   for (var name in all)
@@ -788,12 +788,13 @@ var curve = (into) => ({
   return (p) => words.map((word, i) => i < ends.length ? word + (Number(starts[i]) + (ends[i] - starts[i]) * p) : word).join("");
 }, SETTINGS = /* @__PURE__ */ new Set(["duration", "delay", "ease", "stagger", "repeat", "yoyo", "onUpdate", "onComplete", "clearProps", "defaults"]), listOf = (targets) => targets == null ? [] : isElement(targets) || !(Symbol.iterator in Object(targets)) ? [targets] : [...targets], Animation = class {
   done = !1;
+  waiting = [];
   constructor(vars) {
     this.vars = vars, this.delay = vars.delay ?? 0;
   }
   /** Runs by itself, from now. The steps of a timeline are run by the timeline instead. */
   play() {
-    return this.began = clock(), running.add(this), wake(), this;
+    return this.began = frame ? (last - lost) / 1e3 : clock(), running.add(this), wake(), this;
   }
   advance(now) {
     this.elapsed = now - this.began, this.elapsed >= this.delay && this.seek(this.elapsed - this.delay);
@@ -803,7 +804,10 @@ var curve = (into) => ({
     return Math.min(Math.max((this.elapsed ?? 0) - this.delay, 0), this.length);
   }
   finish() {
-    this.done || (this.done = !0, running.delete(this), this.vars.onComplete?.(), this.settled?.());
+    if (!this.done) {
+      this.done = !0, running.delete(this), this.vars.onComplete?.();
+      for (let settled of this.waiting) settled();
+    }
   }
   kill() {
     return running.delete(this), this;
@@ -811,7 +815,7 @@ var curve = (into) => ({
   /** `await animation`: waits for its end. One that is stopped never ends. */
   then(resolve2, reject) {
     return new Promise((settled) => {
-      this.done ? settled() : this.settled = settled;
+      this.done ? settled() : this.waiting.push(settled);
     }).then(() => resolve2?.(), reject);
   }
 }, Tween = class extends Animation {
@@ -837,7 +841,7 @@ var curve = (into) => ({
       item.changes || this.prepare(item);
       let local = Math.min(time, this.length) - item.wait;
       if (this.vars.repeat) {
-        let turn = Math.floor(local / this.duration);
+        let turn = Math.min(Math.floor(local / this.duration), this.vars.repeat < 0 ? 1 / 0 : this.vars.repeat);
         local -= turn * this.duration, this.vars.yoyo && turn % 2 && (local = this.duration - local);
       }
       let p = this.duration ? Math.min(local / this.duration, 1) : 1, eased = this.ease(p);

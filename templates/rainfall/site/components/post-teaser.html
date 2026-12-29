@@ -1,0 +1,10 @@
+<template sb:props="title:text, category:text?, category-url:url?, text:text?, url:url, image:media?, layout:select(large|black|small)=large" sb:scoped>
+  <article class="post-teaser" sb:bind:data-layout="{layout}">
+    <figure class="wp-block-post-featured-image" sb:if="image"><a sb:bind:href="{url}"><img sb:bind:src="{image}" sb:bind:alt="{title}"></a></figure>
+    <div class="words">
+      <div class="is-uppercase" sb:if="category"><a rel="tag" sb:bind:href="{category-url}" sb:text="{category}"></a></div>
+      <h2 class="wp-block-post-title"><a sb:bind:href="{url}" sb:text="{title}"></a></h2>
+      <p sb:if="text" sb:html="{text}"></p>
+    </div>
+  </article>
+</template>

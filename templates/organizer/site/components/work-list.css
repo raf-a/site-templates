@@ -1,0 +1,4 @@
+:host { list-style: none; margin: 0; padding: 0; }
+:host > * + * { margin-block-start: 1rem; }
+/* The empty line the theme shows when the search finds nothing. */
+:host:not(:has(li)) { padding-bottom: var(--wp--preset--font-size--reading); }

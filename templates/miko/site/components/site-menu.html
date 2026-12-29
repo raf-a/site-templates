@@ -1,0 +1,13 @@
+<template sb:scoped>
+  <div class="site-menu wp-block-group has-global-padding is-layout-constrained">
+    <nav>
+      <ul>
+        <li sb:for="p in pages(sort:title)">
+          <a sb:if="p.url == page.url" aria-current="page" sb:bind:href="{p.url}" sb:text="{p.title}"></a>
+          <a sb:else sb:bind:href="{p.url}" sb:text="{p.title}"></a>
+        </li>
+        <li sb:for="item in site.menu"><a sb:bind:href="{item.url}" sb:text="{item.label}"></a></li>
+      </ul>
+    </nav>
+  </div>
+</template>

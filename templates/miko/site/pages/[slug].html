@@ -1,0 +1,10 @@
+<base-layout sb:page-for="p in pages()" sb:bind:title="{p.title}">
+  <page-article sb:bind:title="{p.title}">
+    <div class="wp-block-post-content is-layout-constrained">
+      <div class="written is-layout-constrained" sb:if="p.body" sb:html="{p.body}"></div>
+      <post-list sb:if="p.shows_posts">
+        <post-row sb:for="a in posts(sort:-date, limit:10)" sb:bind:title="{a.title}" sb:bind:date="{a.date}" sb:bind:excerpt="{a.excerpt}" sb:bind:text="{a.body}" sb:bind:url="{a.url}" sb:bind:image="{a.picture}"></post-row>
+      </post-list>
+    </div>
+  </page-article>
+</base-layout>

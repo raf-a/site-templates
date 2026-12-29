@@ -12,11 +12,11 @@
       "label": "Summary, on cards and under the title"
     },
     "discussion": {
-      "type": "text",
+      "type": "html",
       "label": "What we would discuss"
     },
     "next-steps": {
-      "type": "text",
+      "type": "html",
       "label": "Practical next steps"
     },
     "search-text": {

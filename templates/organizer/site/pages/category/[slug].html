@@ -1,0 +1,8 @@
+<base-layout sb:page-for="c in categories()" layout="list" sb:bind:title="{c.title}">
+  <page-heading title="Category" sb:bind:topic="{c.title}"></page-heading>
+  <div class="category-works">
+    <work-list>
+      <work-line sb:for="w in works(where: w.category.slug == c.slug, sort:-date)" sb:bind:title="{w.title}" sb:bind:url="{w.url}" sb:bind:category="{w.category.title}" sb:bind:category-url="{w.category.url}"></work-line>
+    </work-list>
+  </div>
+</base-layout>

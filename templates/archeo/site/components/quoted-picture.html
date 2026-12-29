@@ -1,0 +1,6 @@
+<template sb:props="picture:media, alt:text?" sb:scoped>
+  <section class="wp-block-media-text is-dark alignwide">
+    <figure class="wp-block-media-text__media"><img sb:bind:src="{picture}" sb:bind:alt="{alt | default: ''}" sizes="(min-width: 1370px) 630px, (max-width: 600px) 92vw, 46vw" loading="lazy"></figure>
+    <div class="wp-block-media-text__content"><div class="words wp-block-group is-layout-flow"><slot></slot></div></div>
+  </section>
+</template>

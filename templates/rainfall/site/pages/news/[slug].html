@@ -1,0 +1,9 @@
+<base-layout sb:page-for="p in posts()" kind="post" sb:bind:layout="{p.layout | default: 'standard'}" sb:bind:title="{p.title}" sb:bind:description="{p.excerpt}">
+  <page-heading slot="band" sb:bind:title="{p.title}" sb:bind:date="{p.date}"></page-heading>
+  <entry-columns kind="post" sb:bind:layout="{p.layout | default: 'standard'}" sb:bind:image="{p.image}" sb:bind:alt="{p.alt}">
+    <div class="wp-block-post-content is-layout-flow" sb:html="{p.body}"></div>
+    <entry-neighbors slot="after" set="posts" sb:if="p.layout == 'black-header' or p.layout == 'no-sidebar'" sb:bind:date="{p.date}" sb:bind:slug="{p.slug}" wrap="false"></entry-neighbors>
+    <entry-neighbors slot="after" set="posts" sb:else sb:bind:date="{p.date}" sb:bind:slug="{p.slug}"></entry-neighbors>
+  </entry-columns>
+  <post-comments slot="end" sb:if="p.layout != 'black-header' and p.layout != 'no-sidebar'" sb:bind:post="{p.slug}" sb:bind:post-title="{p.title}" sb:bind:count="{p.comment_count}"></post-comments>
+</base-layout>

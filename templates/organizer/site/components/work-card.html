@@ -1,9 +1,9 @@
-<template sb:props="title:text, kind:text?, picture:media, link:url?" sb:scoped>
-  <article class="work-card">
-    <a sb:bind:href="{link}">
-      <img sb:bind:src="{picture}" alt="">
-      <h2 class="small-title" sb:html="{title}"></h2>
-      <p sb:if="kind" sb:text="{kind}"></p>
-    </a>
-  </article>
+<template sb:props="title:text, url:url, picture:media?, category:text?, category-url:url?, size:select(small|large)=small" sb:scoped>
+  <li sb:bind:data-size="{size}">
+    <figure class="wp-block-post-featured-image" sb:if="picture"><a sb:bind:href="{url}"><img sb:if="size == 'large'" sb:bind:src="{picture}" sb:bind:alt="{title}" sizes="(min-width: 600px) max(50vw, 38rem), max(100vw, 38rem)"><img sb:else sb:bind:src="{picture}" sb:bind:alt="{title}" sizes="(min-width: 600px) max(25vw, 19rem), 100vw"></a></figure>
+    <div class="words">
+      <h2 class="wp-block-post-title"><a sb:bind:href="{url}" sb:text="{title}"></a></h2>
+      <div class="wp-block-post-terms" sb:if="category"><a rel="tag" sb:bind:href="{category-url}" sb:text="{category}"></a></div>
+    </div>
+  </li>
 </template>

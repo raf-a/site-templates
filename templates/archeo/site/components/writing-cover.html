@@ -1,0 +1,11 @@
+<template sb:props="title:text, date:date, picture:media?, alt:text?" sb:scoped>
+  <div class="writing-cover wp-block-columns is-dark is-layout-flex">
+    <div class="words wp-block-column">
+      <div class="inner">
+        <div class="date"><time sb:bind:datetime="{date | date:'iso'}" sb:text="{date | date:'long'}"></time></div>
+        <h1 class="wp-block-post-title has-huge-font-size" sb:text="{title}"></h1>
+      </div>
+    </div>
+    <div class="wp-block-column"><img sb:if="picture" sb:bind:src="{picture}" sb:bind:alt="{alt | default: ''}" sizes="(max-width: 781px) max(100vw, 120vh), max(50vw, 120vh)" fetchpriority="high"></div>
+  </div>
+</template>

@@ -1,6 +1,10 @@
-<template sb:props="picture:media, alt:text?, title:text?" sb:scoped>
-  <figure class="side-picture">
-    <img sb:bind:src="{picture}" sb:bind:alt="{alt}">
-    <figcaption sb:if="title" data-over-picture sb:text="{title}"></figcaption>
-  </figure>
+<template sb:scoped>
+  <header class="side-picture">
+    <img class="picture" sb:if="site.picture" sb:bind:src="{site.picture}" sb:bind:alt="{site.picture_alt | default: ''}" sizes="(min-width: 782px) max(50vw, 80vh), max(100vw, 80vh)">
+    <div class="front wp-block-group is-layout-flex is-stacked">
+      <div class="wp-block-group has-global-padding is-layout-constrained">
+        <div class="name wp-block-group is-layout-flex"><h1><a href="/" rel="home" sb:text="{site.title}"></a></h1></div>
+      </div>
+    </div>
+  </header>
 </template>

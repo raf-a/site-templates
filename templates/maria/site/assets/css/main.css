@@ -1006,7 +1006,7 @@
     min-height: min(70vh, 53rem);
   }
   .min-h-screen {
-    min-height: min(100vh, 75rem);
+    min-height: min(100vh, 90rem);
   }
   .w-\[115\%\] {
     width: 115%;

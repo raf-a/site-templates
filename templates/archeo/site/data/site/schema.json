@@ -2,22 +2,43 @@
   "kind": "single",
   "label": "Site",
   "fields": {
-    "title": { "type": "text", "label": "Site title" },
+    "title": {
+      "type": "text",
+      "label": "Site title"
+    },
+    "tagline": {
+      "type": "text",
+      "label": "Tagline"
+    },
     "menu": {
       "type": "list",
       "label": "Menu",
       "fields": {
-        "label": { "type": "text", "label": "Label" },
-        "url": { "type": "url", "label": "Link" }
+        "label": {
+          "type": "text",
+          "label": "Label"
+        },
+        "url": {
+          "type": "url",
+          "label": "Link"
+        },
+        "date": {
+          "type": "date",
+          "label": "Date in the search (without it, the page is not found there)"
+        },
+        "text": {
+          "type": "text",
+          "label": "Text in the search"
+        }
       }
     },
-    "social": {
-      "type": "list",
-      "label": "Social links",
-      "fields": {
-        "label": { "type": "text", "label": "Label" },
-        "url": { "type": "url", "label": "Link" }
-      }
+    "footer_note": {
+      "type": "text",
+      "label": "Footer, right"
+    },
+    "comments_address": {
+      "type": "url",
+      "label": "Address that receives the comments"
     }
   }
 }

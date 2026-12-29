@@ -1,9 +1,0 @@
-<base-layout title="Writings" description="Notes on the collection.">
-  <section class="writings">
-    <h1 class="page-title">Writings</h1>
-    <ul>
-      <li sb:for="a in writings(sort:-date)"><a sb:bind:href="{a.url}" sb:html="{a.title}"></a> <span sb:text="{a.author}"></span></li>
-      <li sb:empty>Nothing published yet.</li>
-    </ul>
-  </section>
-</base-layout>

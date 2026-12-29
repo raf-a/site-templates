@@ -13,7 +13,7 @@
   </div></header>
   <div class="mega"><div class="wrap grid">
     <div class="grp"><a sb:for="line in product-lines(sort:position, limit:2)" sb:bind:href="{line.link}"><div class="pic"><img sb:bind:src="{line.menu-picture}" alt="" sizes="25vw"></div><span sb:text="{line.title}"></span></a></div>
-    <div class="grp"><a sb:for="line in product-lines(sort:position, offset:2, limit:2)" sb:bind:href="{line.link}"><div class="pic"><img sb:bind:src="{line.menu-picture}" alt="" sizes="25vw"></div><span sb:text="{line.title}"></span></a></div>
+    <div class="grp"><a sb:for="line in product-lines(sort:position, offset:2)" sb:bind:href="{line.link}"><div class="pic"><img sb:bind:src="{line.menu-picture}" alt="" sizes="25vw"></div><span sb:text="{line.title}"></span></a></div>
   </div></div>
   <div class="scrim"></div>
   <div class="mnav">

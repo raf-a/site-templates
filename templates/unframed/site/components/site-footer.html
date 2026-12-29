@@ -5,7 +5,7 @@
       <ul class="site-footer-links">
         <li sb:for="link in site.social"><a sb:bind:href="{link.url}" rel="me noopener" sb:text="{link.label}"></a></li>
         <li><a href="/privacy/">Privacy</a></li>
-        <li><button type="button" class="site-footer-toggle" data-theme-toggle>Dark</button></li>
+        <li><button type="button" class="site-footer-toggle" data-theme-toggle sb:bind:data-to-dark="{words.to_dark}" sb:bind:data-to-light="{words.to_light}" sb:text="{words.to_dark}"></button></li>
       </ul>
     </div>
   </footer>

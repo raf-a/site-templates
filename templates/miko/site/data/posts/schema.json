@@ -1,0 +1,60 @@
+{
+  "kind": "collection",
+  "label": "Posts",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "date": {
+      "type": "date",
+      "label": "Date",
+      "required": true
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture"
+    },
+    "picture_alt": {
+      "type": "text",
+      "label": "Picture in words"
+    },
+    "excerpt": {
+      "type": "text",
+      "label": "Text in the lists (empty: the beginning of the text)"
+    },
+    "body": {
+      "type": "html",
+      "label": "Text"
+    },
+    "author": {
+      "type": "text",
+      "label": "Author"
+    },
+    "category": {
+      "type": "reference",
+      "label": "Category",
+      "to": "categories"
+    },
+    "tag": {
+      "type": "reference",
+      "label": "Tag",
+      "to": "tags"
+    },
+    "tag_2": {
+      "type": "reference",
+      "label": "Second tag",
+      "to": "tags"
+    },
+    "tag_3": {
+      "type": "reference",
+      "label": "Third tag",
+      "to": "tags"
+    },
+    "comment_count": {
+      "type": "number",
+      "label": "Number in the heading of the comments (the comments show without it)"
+    }
+  }
+}

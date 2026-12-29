@@ -12,8 +12,16 @@
       "label": "Summary, on cards and under the title"
     },
     "involves": {
-      "type": "text",
+      "type": "html",
       "label": "What the appointment involves"
+    },
+    "minutes": {
+      "type": "number",
+      "label": "Minutes"
+    },
+    "fee": {
+      "type": "number",
+      "label": "Fee in pounds"
     },
     "search-text": {
       "type": "text",

@@ -1,0 +1,4 @@
+/* Between two years: as much as between two rows of stories on a wide screen. */
+.stories-of-year + .stories-of-year {
+  margin-top: 5rem;
+}

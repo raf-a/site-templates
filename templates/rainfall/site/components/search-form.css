@@ -1,0 +1,6 @@
+:host { --search-form-line: #949494; /* @label Line around the field */ display: block; }
+.field { display: flex; flex: auto; flex-wrap: nowrap; max-width: 100%; }
+input { appearance: none; background-color: var(--wp--preset--color--white); border: 1px solid var(--search-form-line); border-radius: 0; color: inherit; flex-grow: 1; font: inherit; letter-spacing: inherit; margin: 0; min-width: 3rem; padding: 8px; text-transform: inherit; }
+button { margin-left: 0; word-break: normal; }
+button:hover, button:focus { background-color: var(--wp--preset--color--black); color: var(--wp--preset--color--orange); }
+button:hover { border-color: var(--wp--preset--color--black); }

@@ -1,0 +1,13 @@
+<template sb:props="date:date, slug:text" sb:scoped>
+  <div class="post-neighbors wp-block-group is-layout-flex">
+    <!-- The newest day first, and posts of one day by their address, from A to Z. -->
+    <div class="link">
+      <a rel="prev" sb:for="p in posts(where: p.date == date and p.slug > slug, sort:slug, limit:1)" sb:bind:href="{p.url}"><span>Previous:</span> <span sb:text="{p.title}"></span></a>
+      <span sb:empty><a rel="prev" sb:for="p in posts(where: p.date < date, sort:-date, limit:1)" sb:bind:href="{p.url}"><span>Previous:</span> <span sb:text="{p.title}"></span></a></span>
+    </div>
+    <div class="link">
+      <a rel="next" sb:for="p in posts(where: p.date == date and p.slug < slug, sort:-slug, limit:1)" sb:bind:href="{p.url}"><span>Next:</span> <span sb:text="{p.title}"></span></a>
+      <span sb:empty><span sb:for="day in posts(where: day.date > date, sort:date, limit:1)"><a rel="next" sb:for="p in posts(where: p.date == day.date, sort:-slug, limit:1)" sb:bind:href="{p.url}"><span>Next:</span> <span sb:text="{p.title}"></span></a></span></span>
+    </div>
+  </div>
+</template>

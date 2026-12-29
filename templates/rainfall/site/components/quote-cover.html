@@ -1,0 +1,17 @@
+<template sb:props="quote:text, name:text?, image:media, alt:text?, background:media?" sb:scoped>
+  <div class="quote-cover wp-block-columns alignwide is-layout-flex">
+    <div class="wp-block-column">
+      <div class="cover quote"><div class="is-layout-flow">
+        <h4 sb:html="{quote}"></h4>
+        <p class="is-uppercase" sb:if="name" sb:text="{name}"></p>
+      </div></div>
+    </div>
+    <div class="wp-block-column">
+      <div class="cover picture">
+        <img class="behind" sb:if="background" sb:bind:src="{background}" alt="">
+        <span class="dim" aria-hidden="true"></span>
+        <figure><img sizes="540px" sb:bind:src="{image}" sb:bind:alt="{alt | default: ''}"></figure>
+      </div>
+    </div>
+  </div>
+</template>

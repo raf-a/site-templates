@@ -1,0 +1,7 @@
+<template sb:props="title:text, topic:text?, search:boolean=false" sb:scoped>
+  <div class="archive-heading wp-block-group is-padded" sb:bind:data-search="{search}">
+    <h1 class="has-xx-large-font-size" sb:if="topic"><span sb:text="{title}: "></span><span sb:text="{topic}"></span></h1>
+    <h1 class="has-xx-large-font-size" sb:else sb:text="{title}"></h1>
+    <slot></slot>
+  </div>
+</template>

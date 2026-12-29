@@ -1,9 +1,0 @@
-<template sb:props="title:text, kind:text?, year:text?, link:url?" sb:scoped>
-  <article class="project-row">
-    <a sb:bind:href="{link}">
-      <h2 sb:html="{title}"></h2>
-      <p sb:if="kind" sb:text="{kind}"></p>
-      <p class="year" sb:if="year" sb:text="{year}"></p>
-    </a>
-  </article>
-</template>

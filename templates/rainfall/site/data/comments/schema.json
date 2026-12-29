@@ -1,0 +1,32 @@
+{
+  "kind": "collection",
+  "label": "Comments",
+  "fields": {
+    "name": {
+      "type": "text",
+      "label": "Name",
+      "required": true
+    },
+    "date": {
+      "type": "date",
+      "label": "Date",
+      "required": true
+    },
+    "post": {
+      "type": "reference",
+      "label": "Post",
+      "to": "posts",
+      "required": true
+    },
+    "reply_to": {
+      "type": "reference",
+      "label": "Reply to (up to five levels)",
+      "to": "comments"
+    },
+    "text": {
+      "type": "text",
+      "label": "Comment",
+      "required": true
+    }
+  }
+}

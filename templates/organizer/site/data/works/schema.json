@@ -7,28 +7,27 @@
       "label": "Title",
       "required": true
     },
-    "kind": {
-      "type": "select",
-      "label": "Kind",
-      "options": [
-        "Posters",
-        "Book covers",
-        "Illustrations",
-        "Records"
-      ]
+    "date": {
+      "type": "date",
+      "label": "Date",
+      "required": true
     },
-    "year": {
-      "type": "text",
-      "label": "Year"
+    "category": {
+      "type": "reference",
+      "label": "Category",
+      "to": "categories"
     },
     "picture": {
       "type": "media",
-      "label": "Picture",
-      "required": true
+      "label": "Picture"
     },
-    "summary": {
+    "picture_text": {
       "type": "text",
-      "label": "Summary"
+      "label": "What the picture shows, for people who can’t see it"
+    },
+    "large": {
+      "type": "boolean",
+      "label": "Large, on the second row of the home page"
     },
     "body": {
       "type": "html",

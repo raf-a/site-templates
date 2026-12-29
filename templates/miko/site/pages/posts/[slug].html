@@ -1,0 +1,11 @@
+<base-layout sb:page-for="p in posts()" sb:bind:title="{p.title}">
+  <post-article sb:bind:title="{p.title}" sb:bind:date="{p.date}" sb:bind:image="{p.picture}" sb:bind:alt="{p.picture_alt}">
+    <div class="written wp-block-post-content is-layout-constrained" sb:html="{p.body}"></div>
+    <post-facts slot="facts" sb:bind:author="{p.author}">
+      <div sb:if="p.category"><a rel="tag" sb:bind:href="{p.category.url}" sb:text="{p.category.title}"></a></div>
+      <div sb:if="p.tag"><a rel="tag" sb:bind:href="{p.tag.url}" sb:text="{p.tag.title}"></a><span sb:if="p.tag_2">, <a rel="tag" sb:bind:href="{p.tag_2.url}" sb:text="{p.tag_2.title}"></a></span><span sb:if="p.tag_3">, <a rel="tag" sb:bind:href="{p.tag_3.url}" sb:text="{p.tag_3.title}"></a></span></div>
+    </post-facts>
+  </post-article>
+  <post-neighbors sb:bind:date="{p.date}" sb:bind:slug="{p.slug}"></post-neighbors>
+  <post-comments sb:bind:post="{p.slug}" sb:bind:post-title="{p.title}" sb:bind:count="{p.comment_count}"></post-comments>
+</base-layout>

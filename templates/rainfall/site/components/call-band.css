@@ -1,6 +1,0 @@
-:host { --title-size: clamp(2.5rem, 6.4vw, 5rem); /* @label Title size @options Medium=clamp(2rem, 4vw, 3rem) | Large=clamp(2.5rem, 6.4vw, 5rem) */ }
-main > :host { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2rem 4rem; }
-h2 { font-size: var(--title-size); line-height: 1; }
-div { flex: 1 1 24rem; }
-p { max-width: 36rem; margin-top: 1.25rem; }
-.button { flex: 1 1 16rem; }

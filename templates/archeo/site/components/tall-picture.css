@@ -1,0 +1,4 @@
+:host { grid-template-columns: auto 56%; }
+.wp-block-media-text__media img { object-position: 50% 28%; }
+.wp-block-media-text__content > :first-child { font-size: var(--wp--preset--font-size--huge); font-weight: var(--weight-headings); letter-spacing: -0.02em; line-height: 1; text-transform: uppercase; }
+.text { font-size: var(--wp--preset--font-size--small); padding-top: min(26rem, 26vw); padding-bottom: min(6rem, 6vw); }

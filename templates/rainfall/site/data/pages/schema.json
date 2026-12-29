@@ -1,0 +1,52 @@
+{
+  "kind": "collection",
+  "label": "Pages",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "date": {
+      "type": "date",
+      "label": "Date",
+      "required": true
+    },
+    "day": {
+      "type": "text",
+      "label": "Date as the search shows it"
+    },
+    "layout": {
+      "type": "select",
+      "label": "Layout of the page",
+      "options": [
+        "standard",
+        "black-header",
+        "no-sidebar",
+        "wide",
+        "full"
+      ]
+    },
+    "sections": {
+      "type": "select",
+      "label": "Sections after the text",
+      "options": [
+        "about",
+        "news",
+        "contact"
+      ]
+    },
+    "image": {
+      "type": "media",
+      "label": "Picture (shown in black and white)"
+    },
+    "alt": {
+      "type": "text",
+      "label": "Picture, in words"
+    },
+    "body": {
+      "type": "html",
+      "label": "Text"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+<template sb:props="picture:media, alt:text?" sb:scoped>
+  <div class="wp-block-columns alignwide is-layout-flex">
+    <div class="wp-block-column is-layout-flow">
+      <slot name="title"></slot>
+      <div class="wp-block-columns is-layout-flex"><div class="text wp-block-column is-layout-flow"><slot></slot></div></div>
+    </div>
+    <div class="picture wp-block-column is-layout-flow">
+      <figure class="wp-block-image"><img sb:bind:src="{picture}" sb:bind:alt="{alt | default: ''}" sizes="(min-width: 1370px) 882px, (min-width: 782px) 65vw, 92vw" fetchpriority="high"></figure>
+    </div>
+  </div>
+</template>

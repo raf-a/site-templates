@@ -19,6 +19,11 @@ customElements.define(
       let behind = []
       /** The button that opened it, to give focus back to. */
       let opener = null
+      /** Gives the page behind back. */
+      this.release = () => {
+        for (const el of behind) el.removeAttribute("inert")
+        behind = []
+      }
 
       const open = (button) => {
         opener = button
@@ -34,8 +39,7 @@ customElements.define(
       menu.addEventListener(
         "close",
         () => {
-          for (const el of behind) el.removeAttribute("inert")
-          behind = []
+          this.release()
           for (const button of openers) button.setAttribute("aria-expanded", "false")
           // Focus back on the "Menu" button, unless something else has it (the cart, opened from here).
           const focused = document.activeElement
@@ -48,6 +52,8 @@ customElements.define(
       matchMedia("(width >= 64rem)").addEventListener("change", (event) => event.matches && menu.close(), { signal })
     }
     disconnectedCallback() {
+      // Left by one of its links: "close" comes too late to be heard, and what stays from page to page would remain inert.
+      this.release?.()
       this.gone?.abort()
     }
   },

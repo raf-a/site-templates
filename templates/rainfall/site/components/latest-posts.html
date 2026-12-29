@@ -1,0 +1,14 @@
+<template sb:props="title:text" sb:scoped>
+  <div class="latest-posts is-layout-flow alignwide">
+    <h1 class="has-xx-large-font-size" sb:text="{title}"></h1>
+    <div class="wp-block-columns is-layout-flex">
+      <div class="wp-block-column"><post-teaser sb:for="p in posts(sort:-date, limit:1)" sb:bind:title="{p.title}" sb:bind:category="{p.category.title}" sb:bind:category-url="{p.category.url}" sb:bind:text="{p.excerpt}" sb:bind:url="{p.url}" sb:bind:image="{p.image}"></post-teaser></div>
+      <div class="wp-block-column">
+        <post-teaser layout="black" sb:for="p in posts(sort:-date, offset:1, limit:1)" sb:bind:title="{p.title}" sb:bind:category="{p.category.title}" sb:bind:category-url="{p.category.url}" sb:bind:text="{p.excerpt}" sb:bind:url="{p.url}" sb:bind:image="{p.image}"></post-teaser>
+        <div class="more">
+          <post-teaser layout="small" sb:for="p in posts(sort:-date, offset:2, limit:2)" sb:bind:title="{p.title}" sb:bind:category="{p.category.title}" sb:bind:category-url="{p.category.url}" sb:bind:text="{p.excerpt}" sb:bind:url="{p.url}" sb:bind:image="{p.image}"></post-teaser>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>

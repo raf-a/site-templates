@@ -1,24 +1,35 @@
 {
   "title": "Organizer",
-  "menu": [
-    {
-      "label": "Work",
-      "url": "/"
-    },
-    {
-      "label": "Info",
-      "url": "/about/"
-    }
-  ],
+  "tagline": "R. das Trinas 20B, Lisboa",
+  "introduction": "Stella Sánchez is an illustrator and graphic designer based in Portugal. With over a decade of experience, she aims to blend creativity and strategic thinking in every project, with attention to detail to create visually captivating works.",
+  "contact_label": "Reach me",
+  "contact_link": "mailto:mail@example.com",
+  "style": "default",
   "social": [
     {
-      "label": "Instagram",
-      "url": "https://www.instagram.com/"
+      "network": "tumblr",
+      "label": "Tumblr",
+      "url": "https://www.tumblr.com/"
     },
     {
+      "network": "mastodon",
       "label": "Mastodon",
-      "url": "https://mastodon.social/"
+      "url": "https://joinmastodon.org/"
+    },
+    {
+      "network": "deviantart",
+      "label": "DeviantArt",
+      "url": "https://www.deviantart.com/"
+    },
+    {
+      "network": "behance",
+      "label": "Behance",
+      "url": "https://www.behance.net/"
+    },
+    {
+      "network": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/"
     }
-  ],
-  "email": "hello@example.com"
+  ]
 }

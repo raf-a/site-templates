@@ -1,10 +1,8 @@
-<template sb:props="title:text, date:text?, text:text?, picture:media, link:url?" sb:scoped>
-  <article class="issue-card">
-    <a sb:bind:href="{link}">
-      <img sb:bind:src="{picture}" alt="">
-      <p sb:if="date" sb:text="{date}"></p>
-      <h3 sb:html="{title}"></h3>
-    </a>
-    <p sb:if="text" sb:text="{text}"></p>
-  </article>
+<template sb:props="title:text, date:date, day:text?, text:text?, url:url, image:media?, alt:text?" sb:scoped>
+  <li>
+    <figure class="wp-block-post-featured-image" sb:if="image"><img loading="lazy" sb:bind:src="{image}" sb:bind:alt="{alt | default: ''}"></figure>
+    <div class="date is-uppercase has-small-font-size"><time sb:if="day" sb:bind:datetime="{date | date:'iso'}" sb:text="{day}"></time><time sb:else sb:bind:datetime="{date | date:'iso'}" sb:text="{date | date:'short'}"></time></div>
+    <h2 class="wp-block-post-title has-large-font-size"><a sb:bind:href="{url}" sb:text="{title}"></a></h2>
+    <p sb:if="text" sb:html="{text}"></p>
+  </li>
 </template>

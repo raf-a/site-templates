@@ -1,7 +1,7 @@
 {
   "name": "Rainfall",
-  "category": "Museum & archive",
-  "description": "A magazine in issues: a loud orange cover, then stories in round frames.",
+  "category": "Magazine",
+  "description": "A magazine in issues: a loud orange cover, then stories in black and white.",
   "author": "Automattic",
   "license": "GPL-2.0-or-later",
   "source": "https://github.com/Automattic/themes/tree/trunk/rainfall"

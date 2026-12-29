@@ -1,0 +1,9 @@
+<template sb:props="author:text?" sb:scoped>
+  <div class="post-facts wp-block-group is-layout-flex is-stacked">
+    <hr>
+    <div class="facts wp-block-group is-layout-flex">
+      <div sb:if="author" sb:text="{author}"></div>
+      <slot></slot>
+    </div>
+  </div>
+</template>

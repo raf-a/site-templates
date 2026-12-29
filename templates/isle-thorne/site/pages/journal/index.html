@@ -1,11 +1,8 @@
 <base-layout title="Journal" description="Stories from the studio: the materials, inspirations and craftsmanship behind each of our pieces." header="white" section="/journal/">
   <h1 class="sr-only">Journal</h1>
-  <latest-story sb:for="story in journal(sort: -date, limit: 1)" sb:bind:link="{story.url}" sb:bind:title="{story.title}" sb:bind:date="{story.date}" sb:bind:date-label="{story.date_label}" sb:bind:cover="{story.cover}" sb:bind:cover-alt="{story.cover_alt}"></latest-story>
-  <section class="card mx-1 bg-paper pb-8" aria-labelledby="archive">
-    <!-- The years with stories, newest first. -->
-    <h2 id="archive" class="text-heading leading-none">2024</h2>
-    <ul class="grid-site mt-12 gap-y-3 lg:mt-16 lg:gap-y-20">
-      <story-card sb:for="story in journal(sort: -date)" sb:bind:link="{story.url}" sb:bind:title="{story.title}" sb:bind:cover="{story.cover}" sb:bind:cover-alt="{story.cover_alt}"></story-card>
-    </ul>
+  <latest-story sb:for="story in journal(sort: -date, limit: 1)" sb:bind:link="{story.url}" sb:bind:title="{story.title}" sb:bind:date="{story.date}" sb:bind:date-label="{story.year}, {story.month}" sb:bind:cover="{story.cover}" sb:bind:cover-alt="{story.cover_alt}"></latest-story>
+  <section id="archive" class="card mx-1 bg-paper pb-8">
+    <!-- A heading for each year with stories, newest first: every story is asked, and only the newest of its year shows them. -->
+    <stories-of-year sb:for="story in journal(sort: -date)" sb:bind:year="{story.year}" sb:bind:date="{story.date}" sb:bind:story="{story.slug}"></stories-of-year>
   </section>
 </base-layout>

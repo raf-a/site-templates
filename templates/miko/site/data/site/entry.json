@@ -1,29 +1,22 @@
 {
-  "title": "Miko",
-  "menu": [
-    { "label": "Home", "url": "/" },
-    {
-      "label": "Work",
-      "url": "/work/"
-    },
-    {
-      "label": "About",
-      "url": "/about/"
-    },
-    {
-      "label": "Contact",
-      "url": "/contact/"
-    }
-  ],
+  "title": "Miko Harada",
+  "menu": [],
   "social": [
     {
       "label": "Instagram",
-      "url": "https://www.instagram.com/"
+      "url": "#"
     },
     {
-      "label": "Behance",
-      "url": "https://www.behance.net/"
+      "label": "TikTok",
+      "url": "#"
+    },
+    {
+      "label": "X",
+      "url": "#"
     }
   ],
-  "email": "hello@example.com"
+  "picture": "/assets/img/portrait.jpg",
+  "picture_alt": "",
+  "style": "default",
+  "fonts": "default"
 }

@@ -6,9 +6,35 @@
       "type": "text",
       "label": "Site title"
     },
+    "tagline": {
+      "type": "text",
+      "label": "Tagline: the address in the header"
+    },
+    "introduction": {
+      "type": "text",
+      "label": "Introduction"
+    },
+    "contact_label": {
+      "type": "text",
+      "label": "Contact link, text"
+    },
+    "contact_link": {
+      "type": "url",
+      "label": "Contact link, address"
+    },
+    "style": {
+      "type": "select",
+      "label": "Style: colors",
+      "options": [
+        "default",
+        "mint",
+        "salmon",
+        "snow"
+      ]
+    },
     "menu": {
       "type": "list",
-      "label": "Menu",
+      "label": "Menu, more links after the pages",
       "fields": {
         "label": {
           "type": "text",
@@ -24,6 +50,17 @@
       "type": "list",
       "label": "Social links",
       "fields": {
+        "network": {
+          "type": "select",
+          "label": "Icon",
+          "options": [
+            "tumblr",
+            "mastodon",
+            "deviantart",
+            "behance",
+            "linkedin"
+          ]
+        },
         "label": {
           "type": "text",
           "label": "Label"
@@ -34,9 +71,9 @@
         }
       }
     },
-    "email": {
+    "footer_note": {
       "type": "text",
-      "label": "Email"
+      "label": "Footer, right"
     }
   }
 }

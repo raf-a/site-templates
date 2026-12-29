@@ -1,9 +1,5 @@
-<base-layout sb:page-for="w in works()" sb:bind:title="{w.title}" sb:bind:description="{w.summary}" sb:bind:image="{w.picture}">
-  <article class="work">
-    <header class="work-head"><h1 class="small-title" sb:html="{w.title}"></h1><p sb:text="{w.kind}, {w.year}"></p></header>
-    <div class="work-body">
-      <img sb:bind:src="{w.picture}" sb:bind:alt="{w.title}">
-      <div class="prose" sb:html="{w.body}"></div>
-    </div>
-  </article>
+<base-layout sb:page-for="w in works()" sb:bind:title="{w.title}">
+  <page-heading sb:bind:title="{w.title}"></page-heading>
+  <framed-picture sb:bind:picture="{w.picture}" sb:bind:alt="{w.picture_text}"></framed-picture>
+  <text-section><div class="wp-block-post-content is-layout-flow" sb:html="{w.body}"></div></text-section>
 </base-layout>

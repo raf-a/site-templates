@@ -1,9 +1,0 @@
-<template sb:props="title:text, image:media, alt:text?, layout:select(object-right|object-left)=object-right" sb:scoped>
-  <section class="object-hero" sb:bind:data-layout="{layout}">
-    <div class="words">
-      <h1 sb:html="{title}"></h1>
-      <div class="lead"><slot></slot></div>
-    </div>
-    <img sb:bind:src="{image}" sb:bind:alt="{alt | default:''}">
-  </section>
-</template>

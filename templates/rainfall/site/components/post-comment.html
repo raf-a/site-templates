@@ -1,0 +1,8 @@
+<template sb:props="name:text, date:date, text:text, slug:text, reply:boolean=true" sb:scoped>
+  <div class="post-comment is-layout-flow">
+    <div class="has-small-font-size" sb:text="{name}"></div>
+    <div class="date has-small-font-size"><time sb:bind:datetime="{date | date:'iso'}"><a sb:bind:href="#comment-{slug}" sb:text="{date | date:'long'}"></a></time></div>
+    <div><p sb:html="{text}"></p></div>
+    <div class="reply has-small-font-size" sb:if="reply"><a rel="nofollow" class="comment-reply-link" href="#respond" sb:bind:data-comment="{slug}" sb:bind:aria-label="Reply to {name}">Reply</a></div>
+  </div>
+</template>

@@ -4,8 +4,7 @@
   "fields": {
     "title": {
       "type": "text",
-      "label": "Title, shown in the viewer",
-      "required": true
+      "label": "Title, shown in the viewer"
     },
     "picture": {
       "type": "media",

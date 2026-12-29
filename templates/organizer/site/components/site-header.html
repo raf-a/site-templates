@@ -1,9 +1,25 @@
-<template>
-  <header class="site-header">
-    <a href="/" sb:text="{site.title}"></a>
-    <nav aria-label="Main">
-      <a sb:for="item in site.menu" sb:bind:href="{item.url}" sb:text="{item.label}"></a>
-    </nav>
-    <a sb:bind:href="mailto:{site.email}">Reach me</a>
+<template sb:scoped>
+  <header class="has-global-padding">
+    <div class="wp-block-columns alignwide">
+      <div class="names wp-block-column">
+        <div class="is-layout-flex is-nowrap">
+          <p class="title label"><a href="/" rel="home" sb:text="{site.title}"></a></p>
+          <div class="menu">
+            <nav aria-label="Main">
+              <ul>
+                <li sb:for="p in pages(sort:title)"><a sb:bind:href="{p.url}" sb:text="{p.title}"></a></li>
+                <li sb:for="item in site.menu"><a sb:bind:href="{item.url}" sb:text="{item.label}"></a></li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </div>
+      <div class="wp-block-column">
+        <div class="is-layout-flex is-nowrap">
+          <p class="tagline label" sb:text="{site.tagline}"></p>
+          <p class="contact label"><a sb:bind:href="{site.contact_link}" sb:text="{site.contact_label}"></a></p>
+        </div>
+      </div>
+    </div>
   </header>
 </template>

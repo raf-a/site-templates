@@ -9,6 +9,7 @@
   "phone-number": "+441234567890",
   "email": "hello@example.co.uk",
   "notice": "Private clinic concept",
+  "first-appointment": "sports-physiotherapy",
   "booking-times": [
     {
       "time": "09:00"

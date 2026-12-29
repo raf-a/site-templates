@@ -1,0 +1,4 @@
+:host { align-items: flex-start; flex-direction: column; flex-wrap: nowrap; gap: var(--wp--preset--spacing--20); margin-top: var(--wp--preset--spacing--70); }
+.link { box-sizing: border-box; line-height: 1; }
+a { text-decoration: none; }
+a:hover { text-decoration: underline; }

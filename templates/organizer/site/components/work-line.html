@@ -1,0 +1,8 @@
+<template sb:props="title:text, url:url, category:text?, category-url:url?" sb:scoped>
+  <li class="has-global-padding">
+    <div class="wp-block-columns alignwide">
+      <div class="wp-block-column"><h2 class="wp-block-post-title is-serif"><a sb:bind:href="{url}" sb:text="{title}"></a></h2></div>
+      <div class="wp-block-column"><div class="wp-block-post-terms" sb:if="category"><a rel="tag" sb:bind:href="{category-url}" sb:text="{category}"></a></div></div>
+    </div>
+  </li>
+</template>

@@ -3,13 +3,13 @@
     <div class="viewer-ground" data-viewer-ground></div>
     <div class="viewer-bar viewer-bar--top">
       <p class="viewer-caption" aria-live="polite" data-viewer-caption></p>
-      <button type="button" class="viewer-button" data-viewer-close>Close</button>
+      <button type="button" class="viewer-button" data-viewer-close sb:text="{words.close}"></button>
     </div>
     <div class="viewer-track" tabindex="-1" autofocus data-viewer-track></div>
     <div class="viewer-bar viewer-bar--bottom">
-      <button type="button" class="viewer-button" data-viewer-step="-1">Previous</button>
+      <button type="button" class="viewer-button" data-viewer-step="-1" sb:text="{words.previous}"></button>
       <span class="viewer-count" data-viewer-count></span>
-      <button type="button" class="viewer-button" data-viewer-step="1">Next</button>
+      <button type="button" class="viewer-button" data-viewer-step="1" sb:text="{words.next}"></button>
     </div>
   </dialog>
 </template>
