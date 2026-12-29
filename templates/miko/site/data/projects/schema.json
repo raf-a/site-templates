@@ -1,0 +1,36 @@
+{
+  "kind": "collection",
+  "label": "Projects",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "kind": {
+      "type": "text",
+      "label": "Role"
+    },
+    "year": {
+      "type": "text",
+      "label": "Year"
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture",
+      "required": true
+    },
+    "alt": {
+      "type": "text",
+      "label": "Picture description"
+    },
+    "summary": {
+      "type": "text",
+      "label": "Summary"
+    },
+    "body": {
+      "type": "html",
+      "label": "Text"
+    }
+  }
+}

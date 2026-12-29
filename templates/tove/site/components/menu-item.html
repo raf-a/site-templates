@@ -1,0 +1,3 @@
+<template sb:props="title:text, price:text?, text:text?" sb:scoped>
+  <article class="menu-item"><h3 sb:html="{title}"></h3><p class="price" sb:if="price" sb:text="{price}"></p><p class="text" sb:if="text" sb:text="{text}"></p></article>
+</template>

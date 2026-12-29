@@ -1,0 +1,5 @@
+:host { --picture-shape: 4 / 5; /* @label Picture shape @options Poster=4 / 5 | Square=1 / 1 | Wide=3 / 2 */ --picture-corners: 0px; /* @label Picture corners @range 0 40 4 */ }
+a { display: block; text-decoration: none; }
+img { width: 100%; margin-bottom: 0.75rem; aspect-ratio: var(--picture-shape); object-fit: cover; border-radius: var(--picture-corners); }
+p { font-size: 0.9rem; text-transform: uppercase; text-decoration: underline; }
+a:hover h2 { text-decoration: underline; }

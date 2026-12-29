@@ -1,0 +1,31 @@
+{
+  "kind": "collection",
+  "label": "Writings",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "author": {
+      "type": "text",
+      "label": "Author"
+    },
+    "date": {
+      "type": "date",
+      "label": "Date"
+    },
+    "summary": {
+      "type": "text",
+      "label": "Summary"
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture"
+    },
+    "body": {
+      "type": "html",
+      "label": "Text"
+    }
+  }
+}

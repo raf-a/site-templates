@@ -1,0 +1,54 @@
+{
+  "kind": "single",
+  "label": "Site",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Site title"
+    },
+    "menu": {
+      "type": "list",
+      "label": "Menu",
+      "fields": {
+        "label": {
+          "type": "text",
+          "label": "Label"
+        },
+        "url": {
+          "type": "url",
+          "label": "Link"
+        }
+      }
+    },
+    "social": {
+      "type": "list",
+      "label": "Social links",
+      "fields": {
+        "label": {
+          "type": "text",
+          "label": "Label"
+        },
+        "url": {
+          "type": "url",
+          "label": "Link"
+        }
+      }
+    },
+    "date": {
+      "type": "text",
+      "label": "Date"
+    },
+    "place": {
+      "type": "text",
+      "label": "Place"
+    },
+    "party": {
+      "type": "text",
+      "label": "After the ceremony"
+    },
+    "email": {
+      "type": "text",
+      "label": "Email"
+    }
+  }
+}

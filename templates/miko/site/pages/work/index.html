@@ -1,0 +1,7 @@
+<base-layout title="Work" description="Selected projects.">
+  <side-picture picture="/assets/img/tiles.webp" alt="Wall of white folded tiles"></side-picture>
+  <section class="words">
+    <h1>Work</h1>
+    <div><project-row sb:for="p in projects(order: 'nord hotel-paradis papier')" sb:bind:title="{p.title}" sb:bind:kind="{p.kind}" sb:bind:year="{p.year}" sb:bind:link="{p.url}"></project-row></div>
+  </section>
+</base-layout>

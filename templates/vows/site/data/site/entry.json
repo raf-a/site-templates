@@ -1,0 +1,26 @@
+{
+  "title": "Vows",
+  "menu": [
+    {
+      "label": "The invitation",
+      "url": "/"
+    },
+    {
+      "label": "The day",
+      "url": "/day/"
+    },
+    {
+      "label": "Getting there",
+      "url": "/travel/"
+    },
+    {
+      "label": "Gifts",
+      "url": "/gifts/"
+    }
+  ],
+  "social": [],
+  "date": "12 June, 16:00",
+  "place": "The lime tree farm, Oakfield",
+  "party": "Dinner and dancing afterwards",
+  "email": "alba.and.jonas@example.com"
+}

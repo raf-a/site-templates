@@ -1,0 +1,10 @@
+<template sb:props="title:text, picture:media, alt:text?" sb:scoped>
+  <section class="cafe-hero">
+    <img sb:bind:src="{picture}" sb:bind:alt="{alt}">
+    <div class="card">
+      <h2 sb:html="{title}"></h2>
+      <dl><div sb:for="h in site.hours"><dt sb:text="{h.day}"></dt><dd sb:text="{h.time}"></dd></div></dl>
+      <a class="button" sb:bind:href="tel:{site.phone}" sb:text="{site.phone}"></a>
+    </div>
+  </section>
+</template>

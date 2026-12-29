@@ -1,0 +1,129 @@
+{
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 694,
+      "sha256": "3ef39944c2e3d7cbec1ce4838dac735f49f19cafcc0f1bde137408c9c339cece"
+    },
+    {
+      "path": "assets/css/main.css",
+      "bytes": 6569,
+      "sha256": "f690dedd430c5b0626fc2e9cbf5bda3932b602dcf0bb09859d9f431b13ee079b"
+    },
+    {
+      "path": "assets/fonts/rubik-mono-one/OFL.txt",
+      "bytes": 4368,
+      "sha256": "d6174970d2dcef4a915eecd034fdd027d1744e19a993b85ea9bd60bc047c6c87"
+    },
+    {
+      "path": "assets/fonts/rubik-mono-one/rubik-mono-one-latin-400-normal.woff2",
+      "bytes": 12752,
+      "sha256": "4c1f9c2e5e3f867641f60becebfc11cd0e6ab02aa96bac88d750e37de8fce3c4"
+    },
+    {
+      "path": "assets/fonts/rubik-mono-one/rubik-mono-one-latin-ext-400-normal.woff2",
+      "bytes": 8156,
+      "sha256": "8738373057ad7269afceb5af45ff7f632eeaaef03712a8122d5491716d379fa9"
+    },
+    {
+      "path": "assets/fonts/urbanist/OFL.txt",
+      "bytes": 4493,
+      "sha256": "d8c6282d9c21c49ecf65ed1f98e4eaefff8d6cd32e9725bb3c7360fe47d32f47"
+    },
+    {
+      "path": "assets/fonts/urbanist/urbanist-latin-ext-wght-normal.woff2",
+      "bytes": 16604,
+      "sha256": "f71047c01398a570cabbd2810cb0893992b3dd2e34c966afa0e54b3f12b6f329"
+    },
+    {
+      "path": "assets/fonts/urbanist/urbanist-latin-wght-normal.woff2",
+      "bytes": 27752,
+      "sha256": "7981ef90c246352c7c217081b8d9337b9c95e9d17ae126bf56b0d3753d1e5ffb"
+    },
+    {
+      "path": "assets/img/table.webp",
+      "bytes": 243116,
+      "sha256": "5e798b0eab49d30196830489e28998e9e764453ca7ba6258763170c5e4c9951b"
+    },
+    {
+      "path": "components/base-layout.html",
+      "bytes": 682,
+      "sha256": "6c0c0f110822083be59ab22e83f5ff43cf8c627c657079850b0e539a8cfcf8fc"
+    },
+    {
+      "path": "components/menu-cover.css",
+      "bytes": 299,
+      "sha256": "c52e129910a77c36049864e2383764a05d53aa680bf7dc7b696cba208aefde84"
+    },
+    {
+      "path": "components/menu-cover.html",
+      "bytes": 195,
+      "sha256": "64a091223ec41472d994581d3685b1f5843c985c0dd62cb83e788d7ca3fe7d55"
+    },
+    {
+      "path": "components/menu-dish.css",
+      "bytes": 310,
+      "sha256": "c68a7f260e0a16f03e95c2c85cecb100e957b1c27db85648af7157c41bd0b44d"
+    },
+    {
+      "path": "components/menu-dish.html",
+      "bytes": 274,
+      "sha256": "12d2f9afa7557693fecb348bb4d064a755d4f021cabc432a61ac8670afcfe909"
+    },
+    {
+      "path": "components/menu-section.css",
+      "bytes": 340,
+      "sha256": "10be97a2d29b5e0fbd9ff9e9cf6f390e9bdb90d2fc9d63ec152537dfbcef554e"
+    },
+    {
+      "path": "components/menu-section.html",
+      "bytes": 257,
+      "sha256": "3f6eb9c48ab243df6feaeab69ecc85398e45244ee5e6d7ffd2979bbcad807520"
+    },
+    {
+      "path": "components/site-footer.html",
+      "bytes": 307,
+      "sha256": "6307c1fe8456fc3c75d0a5ad2a074a099c28c75de14e29b988bb4531243b1a27"
+    },
+    {
+      "path": "components/site-header.html",
+      "bytes": 279,
+      "sha256": "9b6594c10b2dd32de30bd7155dedcdee23bfc729a6aa59cb507f0d3e54c35a52"
+    },
+    {
+      "path": "components/two-tone-picture.css",
+      "bytes": 730,
+      "sha256": "c6c6e462bae30791769165174963d2f509b7dd6051a0cbbd166d79f38731833e"
+    },
+    {
+      "path": "components/two-tone-picture.html",
+      "bytes": 171,
+      "sha256": "4c1bd7b27d789f625a131f359fc309a8ec69eaac986bc3e630ad10072cec9366"
+    },
+    {
+      "path": "data/site/entry.json",
+      "bytes": 314,
+      "sha256": "5fa1325a24d36cc9384ed5151dbfc5408574cfe8d0cedd15616b0da7c471a5c4"
+    },
+    {
+      "path": "data/site/schema.json",
+      "bytes": 930,
+      "sha256": "850d502c0ce5dc62ce2a536f7298b15360a75b2ca05c33e8e5d24a04ed884f99"
+    },
+    {
+      "path": "pages/404.html",
+      "bytes": 211,
+      "sha256": "4b66fc5804fe94d87f64995055135e8392707fcf60f3e65fcf3cfc4ab6618196"
+    },
+    {
+      "path": "pages/index.html",
+      "bytes": 2741,
+      "sha256": "92796ba66b19c6566f9a139fb50533ac33b32b66e8c838ffbbe01624793edc22"
+    },
+    {
+      "path": "pages/visit.html",
+      "bytes": 477,
+      "sha256": "1de1f29c69da0c9732ba3df6d836e4707adad8257b0e0576179382deedf593d5"
+    }
+  ]
+}

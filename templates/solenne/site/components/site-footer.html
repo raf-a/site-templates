@@ -1,0 +1,7 @@
+<template>
+  <footer class="site-footer">
+    <div><a class="site-name" href="/" sb:text="{site.title}"></a><p sb:text="{site.address}"></p></div>
+    <nav aria-label="Footer"><a sb:for="item in site.menu" sb:bind:href="{item.url}" sb:text="{item.label}"></a></nav>
+    <p><a sb:bind:href="mailto:{site.email}" sb:text="{site.email}"></a></p>
+  </footer>
+</template>

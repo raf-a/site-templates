@@ -1,0 +1,45 @@
+{
+  "kind": "collection",
+  "label": "Projects",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "kind": {
+      "type": "select",
+      "label": "Kind",
+      "options": [
+        "Buildings",
+        "Interiors",
+        "Landscapes"
+      ]
+    },
+    "year": {
+      "type": "text",
+      "label": "Year"
+    },
+    "size": {
+      "type": "text",
+      "label": "Size"
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture",
+      "required": true
+    },
+    "alt": {
+      "type": "text",
+      "label": "Picture description"
+    },
+    "summary": {
+      "type": "text",
+      "label": "Summary"
+    },
+    "body": {
+      "type": "html",
+      "label": "Text"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+<base-layout title="Contact" description="How to reach the studio.">
+  <section class="intro">
+    <h1>Bring a site, a sketch or only a question.</h1>
+    <div><p sb:html="{site.address}"></p><div class="buttons"><a class="button" sb:bind:href="mailto:{site.email}">Write to us</a><a class="button line" sb:bind:href="tel:{site.phone}" sb:text="{site.phone}"></a></div></div>
+  </section>
+</base-layout>

@@ -1,0 +1,31 @@
+{
+  "title": "Vetro",
+  "menu": [
+    {
+      "label": "Work",
+      "url": "/"
+    },
+    {
+      "label": "Studio",
+      "url": "/about/"
+    },
+    {
+      "label": "Contact",
+      "url": "/contact/"
+    }
+  ],
+  "social": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/"
+    }
+  ],
+  "note": "We’re open for new collaborations.",
+  "email": "studio@example.com",
+  "phone": "555 0100",
+  "address": "12 Glassworks Lane, Hall 3"
+}

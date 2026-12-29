@@ -1,0 +1,36 @@
+{
+  "kind": "collection",
+  "label": "Issues",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "number": {
+      "type": "text",
+      "label": "Number"
+    },
+    "month": {
+      "type": "text",
+      "label": "Month"
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture",
+      "required": true
+    },
+    "alt": {
+      "type": "text",
+      "label": "Picture description"
+    },
+    "summary": {
+      "type": "text",
+      "label": "Summary"
+    },
+    "body": {
+      "type": "html",
+      "label": "Text"
+    }
+  }
+}

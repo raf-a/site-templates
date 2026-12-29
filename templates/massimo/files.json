@@ -1,0 +1,174 @@
+{
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 857,
+      "sha256": "618f680573442ded0ebdcdfdfdaa77122832617a02fcb83d60e6c0b0920187c8"
+    },
+    {
+      "path": "assets/css/main.css",
+      "bytes": 7129,
+      "sha256": "2bc706053f2a474d85de56678193ace6bd7b0d7d21f70cb053814dbb2cfd60d0"
+    },
+    {
+      "path": "assets/fonts/overused-grotesk/OFL.txt",
+      "bytes": 4510,
+      "sha256": "f6c2b5e343ee784912490670409cf377ea6b6df8aec0c7fc51d616b052732337"
+    },
+    {
+      "path": "assets/fonts/overused-grotesk/overused-grotesk-latin-400-normal.woff2",
+      "bytes": 38104,
+      "sha256": "59725e5bfecc72d290bdfa2559a49a2c28fd328fb76023161ee45c5451cfecc8"
+    },
+    {
+      "path": "assets/fonts/overused-grotesk/overused-grotesk-latin-500-normal.woff2",
+      "bytes": 38096,
+      "sha256": "579756b59bc3e4b9e135a84b46bad34119d18219f3d7dbb4035924d62692e1ea"
+    },
+    {
+      "path": "assets/fonts/overused-grotesk/overused-grotesk-latin-600-normal.woff2",
+      "bytes": 37816,
+      "sha256": "494e559e9dcfca82b8ec749a709992f0e931fd64acb15679082ab7e0a693954c"
+    },
+    {
+      "path": "assets/fonts/overused-grotesk/overused-grotesk-latin-700-normal.woff2",
+      "bytes": 37952,
+      "sha256": "c2cb0e0e2b239936d82f5d400f7aea3c7e28e9324f55698647d969e35b4093da"
+    },
+    {
+      "path": "assets/fonts/overused-grotesk/overused-grotesk-latin-800-normal.woff2",
+      "bytes": 37960,
+      "sha256": "592721596cd287ebf63ced100e96842fe57693e3c197b5a4e4d6ad3ad24c919e"
+    },
+    {
+      "path": "assets/fonts/overused-grotesk/overused-grotesk-latin-900-normal.woff2",
+      "bytes": 36516,
+      "sha256": "bff8657d7fdd6436c1327cabcd15b77d8cc0df87a789ff38a10826e4e3fcb2c0"
+    },
+    {
+      "path": "components/base-layout.html",
+      "bytes": 738,
+      "sha256": "b3eb9760bc1ec034885338d3a030abd170aea24cdfbc700c45f94437620f4876"
+    },
+    {
+      "path": "components/event-row.css",
+      "bytes": 869,
+      "sha256": "fa59f5242439003cdac3b239823939221c4f494804452bbc13d5cda3bb05da46"
+    },
+    {
+      "path": "components/event-row.html",
+      "bytes": 428,
+      "sha256": "0e169f53e1f5328bed4fe4872636cf7c4796afd8a2a1a00bb1df3545f3abe7f4"
+    },
+    {
+      "path": "components/price-row.css",
+      "bytes": 559,
+      "sha256": "f6e3332209711830f176b556458bb47838b68aa2a1d7e201afb89c539c367e4d"
+    },
+    {
+      "path": "components/price-row.html",
+      "bytes": 213,
+      "sha256": "b36c24c11d8517db211764db2b84f13565147a7effe7231a637539f624105700"
+    },
+    {
+      "path": "components/site-footer.html",
+      "bytes": 236,
+      "sha256": "030741a05b062629e2608ceaf269a96f3586a6e870f7851bc2852531e6cd73f9"
+    },
+    {
+      "path": "components/site-header.html",
+      "bytes": 257,
+      "sha256": "15d529cba95f063487742c357d99ca51d25d5b241421a1025975fc76d4d3b1eb"
+    },
+    {
+      "path": "data/events/erik-satie/body.html",
+      "bytes": 199,
+      "sha256": "d655daa480daac06a0d8fe4c48147a8fc5e04a1307efed58da2623e1b83d50b5"
+    },
+    {
+      "path": "data/events/erik-satie/entry.json",
+      "bytes": 262,
+      "sha256": "7827c53acbdc4de8d03096d52a8bde9a83684c672af821e1271c62e96364ed5f"
+    },
+    {
+      "path": "data/events/mother-courage/body.html",
+      "bytes": 151,
+      "sha256": "0b8499cd14317c9f2539b44aa8cd490945b6bef44156d821ffccb4c4551dcef0"
+    },
+    {
+      "path": "data/events/mother-courage/entry.json",
+      "bytes": 253,
+      "sha256": "ce14d8df4a417f8b39763d6a43ef8aa0af249cf84702d4f2e46de87f52b20d75"
+    },
+    {
+      "path": "data/events/richard-strauss/body.html",
+      "bytes": 354,
+      "sha256": "5b82fec52fe69f29ba7e2c9c0ace02fa64e1d1bdb13e493f8493179fad8a1bb4"
+    },
+    {
+      "path": "data/events/richard-strauss/entry.json",
+      "bytes": 301,
+      "sha256": "1076f16abb24bfd278cb5bf9482e81ab81b90a9e74c586962aeb2d3df0f4f27a"
+    },
+    {
+      "path": "data/events/schema.json",
+      "bytes": 656,
+      "sha256": "37b70d0ea8bfd29aa0168c852637f624be0cb3f7d08414d1baddac947e04c06d"
+    },
+    {
+      "path": "data/events/tchaikovsky/body.html",
+      "bytes": 203,
+      "sha256": "7ba8d589a643d633ed4be0426498f68d2de0ffe2959ff8415a5b844dfeaaed6b"
+    },
+    {
+      "path": "data/events/tchaikovsky/entry.json",
+      "bytes": 259,
+      "sha256": "2015e8860c20f91376e717a8fcd925cf77dc0c04c26f7d17d6903d05b993c1b6"
+    },
+    {
+      "path": "data/events/the-seagull/body.html",
+      "bytes": 228,
+      "sha256": "27d8870484b94700d70e0db8f11b7cdf25df93d4502c878d38b4eb7738cd8cb5"
+    },
+    {
+      "path": "data/events/the-seagull/entry.json",
+      "bytes": 263,
+      "sha256": "6c2d431004111fa080dc8c6d0c0204516c302ce21df1436c9bb645a206b977de"
+    },
+    {
+      "path": "data/site/entry.json",
+      "bytes": 482,
+      "sha256": "ab5d6991aea2bb3da3be51e7acd9d6345763f4d495935875002e1b121b7b6043"
+    },
+    {
+      "path": "data/site/schema.json",
+      "bytes": 719,
+      "sha256": "a628b91bf75c358e96e9577e6549c0b5565e61b9fc8983c6f11e929e7422e6a6"
+    },
+    {
+      "path": "pages/404.html",
+      "bytes": 211,
+      "sha256": "4b66fc5804fe94d87f64995055135e8392707fcf60f3e65fcf3cfc4ab6618196"
+    },
+    {
+      "path": "pages/events/[slug].html",
+      "bytes": 682,
+      "sha256": "581153481ae74cc24c5007c98679b9e2e70e3659f3b0a873da09b6efba78d708"
+    },
+    {
+      "path": "pages/index.html",
+      "bytes": 1142,
+      "sha256": "13e7aaf5cde4815b7231eea49b5d0b9fc9aae018bdc60365a3c0b57addbc8d11"
+    },
+    {
+      "path": "pages/theatre.html",
+      "bytes": 1266,
+      "sha256": "fc9837279882d2c32a13e75ccac45be2e14af70a4fcc0fd181adab9bbd145b8d"
+    },
+    {
+      "path": "pages/tickets.html",
+      "bytes": 989,
+      "sha256": "dc48e37f443fe8a482be48a1d8c2dc1948de6af6e23f18d22ee8cc89dae696d3"
+    }
+  ]
+}

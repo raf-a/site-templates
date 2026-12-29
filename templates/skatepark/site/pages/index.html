@@ -1,0 +1,12 @@
+<base-layout title="Skateboarding for everyone" description="Lessons, boards to borrow and a concrete bowl, for every age." image="/assets/img/bowl.webp">
+  <section class="opening"><h1>A bowl, a borrowed board and someone who shows you how</h1></section>
+  <wide-picture picture="/assets/img/bowl.webp" alt="Skater in a concrete bowl, palm trees behind"></wide-picture>
+  <section class="news"><h2 class="label">Latest</h2>
+    <ul><li sb:for="n in news(order: 'summer-camp new-ramp girls-night')"><news-card sb:bind:title="{n.title}" sb:bind:date="{n.day}" sb:bind:text="{n.summary}" sb:bind:link="{n.url}"></news-card></li></ul>
+  </section>
+  <framed-box picture="/assets/img/shoes.webp" alt="Feet on a skateboard" foot="Falling is part of it. We teach that first, with pads on, and it is the lesson people laugh about most.">
+    <div><h2 class="label">Learn to skate</h2><p>From six to seventy-six. Boards, helmets and pads are here, in every size, and cost nothing to borrow.</p></div>
+    <div><h2 class="label">Make new friends</h2><p>Nobody skates alone on a Wednesday. Come once and there will be someone who knows your name.</p></div>
+  </framed-box>
+  <section class="names"><div><h2 class="label">Coaches</h2></div><p class="list">Steph Harper. Buddy Sellers. Mehmet Farrow. Bob Lopez. Tye Barclay. Lily Rivera.</p><a class="button" href="/join/">Join in</a></section>
+</base-layout>

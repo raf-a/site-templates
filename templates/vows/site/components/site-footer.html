@@ -1,0 +1,8 @@
+<template>
+  <footer class="site-footer">
+    <nav aria-label="Main">
+      <a sb:for="item in site.menu" sb:bind:href="{item.url}" sb:text="{item.label}"></a>
+    </nav>
+    <a class="rsvp" sb:bind:href="mailto:{site.email}?subject=RSVP">RSVP</a>
+  </footer>
+</template>

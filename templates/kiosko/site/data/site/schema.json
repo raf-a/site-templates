@@ -1,0 +1,54 @@
+{
+  "kind": "single",
+  "label": "Site",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Site title"
+    },
+    "menu": {
+      "type": "list",
+      "label": "Menu",
+      "fields": {
+        "label": {
+          "type": "text",
+          "label": "Label"
+        },
+        "url": {
+          "type": "url",
+          "label": "Link"
+        }
+      }
+    },
+    "social": {
+      "type": "list",
+      "label": "Social links",
+      "fields": {
+        "label": {
+          "type": "text",
+          "label": "Label"
+        },
+        "url": {
+          "type": "url",
+          "label": "Link"
+        }
+      }
+    },
+    "notice": {
+      "type": "text",
+      "label": "Notice at the top"
+    },
+    "email": {
+      "type": "text",
+      "label": "Email"
+    },
+    "address": {
+      "type": "text",
+      "label": "Address"
+    },
+    "hours": {
+      "type": "text",
+      "label": "Hours"
+    }
+  }
+}

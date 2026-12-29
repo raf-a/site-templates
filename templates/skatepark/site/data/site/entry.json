@@ -1,0 +1,26 @@
+{
+  "title": "Skatepark",
+  "menu": [
+    {
+      "label": "Park",
+      "url": "/"
+    },
+    {
+      "label": "Join in",
+      "url": "/join/"
+    }
+  ],
+  "social": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/"
+    },
+    {
+      "label": "YouTube",
+      "url": "https://www.youtube.com/"
+    }
+  ],
+  "email": "hello@example.com",
+  "address": "Under the bridge, 40 Dock Road",
+  "hours": "Wednesday to Sunday, 14:00 until dark"
+}

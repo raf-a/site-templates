@@ -1,0 +1,214 @@
+{
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 759,
+      "sha256": "7d7eeb5d28b57ef052cc321a5317359695b6f34f69d4e2c6024f5d986f519657"
+    },
+    {
+      "path": "assets/css/main.css",
+      "bytes": 7613,
+      "sha256": "cc1a32b952163f21e1cdada7ea35a43d9a9cccbffc44573d2a1a275781e25b87"
+    },
+    {
+      "path": "assets/fonts/chivo/OFL.txt",
+      "bytes": 4488,
+      "sha256": "b558b20689aeea67c691024a28875a796757a444e392461a049c3cffa68f702d"
+    },
+    {
+      "path": "assets/fonts/chivo/chivo-latin-ext-wght-italic.woff2",
+      "bytes": 27112,
+      "sha256": "b88dd227a3069e7b6c53fd22fac003f78ccb0e630f2c4e9d4c409ed0d18f614e"
+    },
+    {
+      "path": "assets/fonts/chivo/chivo-latin-ext-wght-normal.woff2",
+      "bytes": 24768,
+      "sha256": "737fd7c57fc4dd52cf5738f1c0a6726a54c5860dfbc0560bce72299b8dda32e5"
+    },
+    {
+      "path": "assets/fonts/chivo/chivo-latin-wght-italic.woff2",
+      "bytes": 37976,
+      "sha256": "264b30b2fbf6c2e064b53c4daed9e341bbe66f23dcd1b7e9920d1fdc212186cb"
+    },
+    {
+      "path": "assets/fonts/chivo/chivo-latin-wght-normal.woff2",
+      "bytes": 33220,
+      "sha256": "499c79a165e69a65cd2e1823c1a1ae822d7d5a09d2b10b5a8b831fdb15f2ff45"
+    },
+    {
+      "path": "assets/img/governors-palace.webp",
+      "bytes": 295086,
+      "sha256": "b7173cf4136e95d59216fa1faed87e5d39e602a84aa10358d8a1eddae4b10a50"
+    },
+    {
+      "path": "assets/img/nunnery-quadrangle.webp",
+      "bytes": 283428,
+      "sha256": "a96fa77eed9a1631971ac5ddc4b71702f59bcd0f40de790e76c2cfdade5c964f"
+    },
+    {
+      "path": "assets/img/palace-circus.webp",
+      "bytes": 430724,
+      "sha256": "f06d486333f002aeed872c1c254891cb1eb6e89d1b02dee9115ff5619e9dc7e7"
+    },
+    {
+      "path": "assets/img/pyramid.webp",
+      "bytes": 353296,
+      "sha256": "a4075508e27a638d2330354740742922e40ad34f6ae9920d89d9678f096e641d"
+    },
+    {
+      "path": "assets/img/rain-deity.webp",
+      "bytes": 648270,
+      "sha256": "254867c68924a30e05abdf403ff4b4b9ec8c24e7443c57921dcb10553be80595"
+    },
+    {
+      "path": "assets/img/stone-face.webp",
+      "bytes": 254540,
+      "sha256": "d831930227adcc2055b741af60e69f4bdbee8d2ec240fb1e82611edea32d1c75"
+    },
+    {
+      "path": "assets/img/temple.webp",
+      "bytes": 91204,
+      "sha256": "4d64f085cb0d0144f48e9754f5e4a67fa8f58390086ab933b8e2d04ba424d252"
+    },
+    {
+      "path": "components/base-layout.html",
+      "bytes": 682,
+      "sha256": "6c0c0f110822083be59ab22e83f5ff43cf8c627c657079850b0e539a8cfcf8fc"
+    },
+    {
+      "path": "components/layered-place.css",
+      "bytes": 570,
+      "sha256": "2551eff6de8818ba93cb5b6314bbca1a07d7a792262c5f4f39613c87b5244397"
+    },
+    {
+      "path": "components/layered-place.html",
+      "bytes": 386,
+      "sha256": "1a3ce2205049944767b0079b96ecf5e78cf6e189ed58ff887cbf3636c754e3dc"
+    },
+    {
+      "path": "components/object-card.css",
+      "bytes": 279,
+      "sha256": "2ae5ede801b72fd28c786805f4ce2d964f631ac1f94e1544b1a940607a8e8ff3"
+    },
+    {
+      "path": "components/object-card.html",
+      "bytes": 289,
+      "sha256": "c4c648419aa25eb393f456129ece3f2fc972ed96dd893975e706cbc0c4773bb4"
+    },
+    {
+      "path": "components/object-hero.css",
+      "bytes": 621,
+      "sha256": "c0ef4e37c63121964676f332873798637cbf801b1bfa74abff06ec3d61d5f915"
+    },
+    {
+      "path": "components/object-hero.html",
+      "bytes": 387,
+      "sha256": "8773a03937e8ca3e62b9a48d84093d4a389c1d00d14b6e29e55db4cf9f298bdf"
+    },
+    {
+      "path": "components/picture-story.css",
+      "bytes": 666,
+      "sha256": "eb71f3943c8a207b1aa8dd6a4c3345831b3a1e91e07a9ea38c5e7728f0e7d2ef"
+    },
+    {
+      "path": "components/picture-story.html",
+      "bytes": 467,
+      "sha256": "7e3e3815bade7e7eda8a260d1379e53adfa885cc32cf21fe257fe03155c8e859"
+    },
+    {
+      "path": "components/site-footer.html",
+      "bytes": 237,
+      "sha256": "6278641b459fa39d5ef1b510663ec31cd939e7b4f4fe3dc219e8ec41306ca5c9"
+    },
+    {
+      "path": "components/site-header.html",
+      "bytes": 257,
+      "sha256": "15d529cba95f063487742c357d99ca51d25d5b241421a1025975fc76d4d3b1eb"
+    },
+    {
+      "path": "data/site/entry.json",
+      "bytes": 337,
+      "sha256": "841c0d236089dcb6817498508af743f7a30d310e9eceabe93688d305d17d6ae8"
+    },
+    {
+      "path": "data/site/schema.json",
+      "bytes": 520,
+      "sha256": "8823f84a7763187d9b0cf757889316523016724dd006a39e99a79143d9db776d"
+    },
+    {
+      "path": "data/writings/a-camera-in-the-forest/body.html",
+      "bytes": 225,
+      "sha256": "53dc7a01af1010ba067e8b049580f18514ac5c7e9c9c6c861a83c114861f26d9"
+    },
+    {
+      "path": "data/writings/a-camera-in-the-forest/entry.json",
+      "bytes": 189,
+      "sha256": "f62f6127977f4d7381ddd5b7ea8c2196182b7acd67af7bd73b1fce4c68c0cd9a"
+    },
+    {
+      "path": "data/writings/drawing-in-the-rooms/body.html",
+      "bytes": 118,
+      "sha256": "a3c8a205238c8f6e6afe88557c2d6a11deee42f041c98d7295c5f6c0a1eeee50"
+    },
+    {
+      "path": "data/writings/drawing-in-the-rooms/entry.json",
+      "bytes": 135,
+      "sha256": "4c81b817fea029abc357bbff7e6536832891545eb9860a1255156871c485ec8b"
+    },
+    {
+      "path": "data/writings/palace-of-the-circus/body.html",
+      "bytes": 390,
+      "sha256": "68e3dde74d639602b4c1dfce77e19bdf845dee74ef97615cc2f8efe4c4abdec6"
+    },
+    {
+      "path": "data/writings/palace-of-the-circus/entry.json",
+      "bytes": 217,
+      "sha256": "ecaa0f025f3414b8928a558c3a38045333a23f4557e9a3b0db453b5834ed1231"
+    },
+    {
+      "path": "data/writings/schema.json",
+      "bytes": 501,
+      "sha256": "950a65d7d9c27b56468d3408dea3451ad723a4a3fccd3593e815ebc9cfac79b1"
+    },
+    {
+      "path": "data/writings/who-is-chahk/body.html",
+      "bytes": 162,
+      "sha256": "f682322a0c1a6553cb93d75180516900437262bdcd9c6eb5cfa0502015fd8db8"
+    },
+    {
+      "path": "data/writings/who-is-chahk/entry.json",
+      "bytes": 180,
+      "sha256": "01d0bd384c01819be1d03e94e2afb96e202a790d322b2f769402abdf15136c85"
+    },
+    {
+      "path": "pages/404.html",
+      "bytes": 211,
+      "sha256": "4b66fc5804fe94d87f64995055135e8392707fcf60f3e65fcf3cfc4ab6618196"
+    },
+    {
+      "path": "pages/collection.html",
+      "bytes": 902,
+      "sha256": "0f7e128884fb80c07346d401f0b9ef492de941976a21cbfa0b8681439782637d"
+    },
+    {
+      "path": "pages/index.html",
+      "bytes": 1408,
+      "sha256": "906ff736f88f025f9f24b3e4e064dafb9d53dc54d5717b182142deb826aa0e24"
+    },
+    {
+      "path": "pages/visit.html",
+      "bytes": 864,
+      "sha256": "671d9c07cfab64cd63c09ee52b460daf65f5455fb1ee93b231178a9fd0732ff1"
+    },
+    {
+      "path": "pages/writings/[slug].html",
+      "bytes": 462,
+      "sha256": "240a00a732826e0a452bc0cd76ec3d5b42025a5115e42f0df1cd2cf28e19fe47"
+    },
+    {
+      "path": "pages/writings/index.html",
+      "bytes": 370,
+      "sha256": "9986f76af890be0e1fc0116e687c57c786afd7f6f20220842bfbc191a9a3211f"
+    }
+  ]
+}

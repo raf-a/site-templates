@@ -1,0 +1,8 @@
+{
+  "name": "Archeo",
+  "category": "Museum & archive",
+  "description": "A museum of large photographs and thin capitals, with room for one object at a time.",
+  "author": "Automattic",
+  "license": "GPL-2.0-or-later",
+  "source": "https://github.com/Automattic/themes/tree/trunk/archeo"
+}

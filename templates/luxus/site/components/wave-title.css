@@ -1,0 +1,2 @@
+:host { display: flex; justify-content: center; align-items: center; gap: 1rem; text-align: center; }
+svg { flex: 0 1 5.5rem; min-width: 2rem; color: var(--color-accent); }

@@ -1,0 +1,24 @@
+{
+  "title": "Rainfall",
+  "menu": [
+    {
+      "label": "Issues",
+      "url": "/"
+    },
+    {
+      "label": "About",
+      "url": "/about/"
+    }
+  ],
+  "social": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/"
+    },
+    {
+      "label": "Mastodon",
+      "url": "https://mastodon.social/"
+    }
+  ],
+  "email": "hello@example.com"
+}

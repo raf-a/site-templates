@@ -1,0 +1,5 @@
+:host { --band: 6px; /* @label Band under the picture @range 0 16 2 */ }
+img { width: 100%; aspect-ratio: 11 / 8; object-fit: cover; border-bottom: var(--band) solid var(--color-accent); }
+h2 { margin-block: 1.25rem 0.75rem; font-size: 1.9rem; }
+a { display: inline-block; margin-top: 1.25rem; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; text-decoration: none; color: var(--color-title); }
+a:hover { text-decoration: underline; }

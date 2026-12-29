@@ -1,0 +1,20 @@
+{
+  "title": "Solenne",
+  "menu": [
+    {
+      "label": "Candles",
+      "url": "/candles/"
+    },
+    {
+      "label": "Diffusers",
+      "url": "/diffusers/"
+    },
+    {
+      "label": "Studio",
+      "url": "/studio/"
+    }
+  ],
+  "social": [],
+  "email": "studio@example.com",
+  "address": "Workshop 4, 21 Mill Lane"
+}

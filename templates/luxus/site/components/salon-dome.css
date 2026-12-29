@@ -1,0 +1,3 @@
+:host { --dome-color: var(--color-accent); /* @label Dome colour */ --dome-text: var(--color-accent-text); /* @label Text colour */ position: relative; overflow: hidden; color: var(--dome-color); }
+.rays { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.6; }
+h1 { position: relative; display: grid; align-content: end; aspect-ratio: 2; padding: 0 12% 9%; border-radius: 1000px 1000px 0 0; background: var(--dome-color); color: var(--dome-text); font-size: clamp(2.5rem, 11vw, 5.75rem); line-height: 1; text-align: center; text-transform: uppercase; }

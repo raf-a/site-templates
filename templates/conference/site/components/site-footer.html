@@ -1,0 +1,6 @@
+<template>
+  <footer class="site-footer" data-colors="contrast">
+    <p>Organised by the people who came last year. Questions: <a sb:bind:href="mailto:{site.email}" sb:text="{site.email}"></a></p>
+    <nav aria-label="Social"><a sb:for="item in site.social" sb:bind:href="{item.url}" sb:text="{item.label}"></a></nav>
+  </footer>
+</template>

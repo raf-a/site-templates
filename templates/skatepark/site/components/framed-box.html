@@ -1,0 +1,7 @@
+<template sb:props="picture:media?, alt:text?, foot:text?" sb:scoped>
+  <section class="framed-box"><div class="box">
+    <div class="columns"><slot></slot></div>
+    <two-tone-picture sb:if="picture" sb:bind:picture="{picture}" sb:bind:alt="{alt}"></two-tone-picture>
+    <p class="foot" sb:if="foot" sb:html="{foot}"></p>
+  </div></section>
+</template>

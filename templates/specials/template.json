@@ -1,0 +1,8 @@
+{
+  "name": "Specials",
+  "category": "Food",
+  "description": "A menu ruled in burgundy on peach, in two languages.",
+  "author": "Automattic",
+  "license": "GPL-2.0-or-later",
+  "source": "https://github.com/Automattic/themes/tree/trunk/specials"
+}

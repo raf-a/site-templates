@@ -1,0 +1,17 @@
+<base-layout title="Programme" description="Concerts, opera and plays on two stages.">
+  <section class="masthead">
+    <h1><span class="red">Piccolo Teatro</span> <br><span sb:text="{site.title}"></span></h1>
+    <div class="two-columns large">
+      <p>Two stages under one roof, open every evening of the season. We play the great repertoire and the pieces written last year, and we keep a third of the seats at the price of a cinema ticket.</p>
+      <p>The box office opens at noon. On the day of a performance, the seats that are left are sold at the door from seven o’clock, one hour before the curtain.</p>
+    </div>
+    <div class="two-columns">
+      <h2><span class="red">coming next on</span> <br>both stages</h2>
+      <p class="large">Box office and subscriptions<br>6 Canyon Fort Street, Mainland</p>
+    </div>
+  </section>
+  <section class="programme" aria-label="Programme">
+    <event-row sb:for="e in events(sort:date)" sb:bind:title="{e.title}" sb:bind:date="{e.date}" sb:bind:summary="{e.summary}" sb:bind:link="{e.url}"></event-row>
+    <p sb:empty>The next season is announced soon.</p>
+  </section>
+</base-layout>

@@ -1,0 +1,18 @@
+{
+  "title": "Specials",
+  "menu": [
+    {
+      "label": "Menu",
+      "url": "/"
+    },
+    {
+      "label": "Visit",
+      "url": "/visit/"
+    }
+  ],
+  "social": [],
+  "motto": "The pot is never empty",
+  "phone": "555 0100",
+  "address": "785 Lantern Street",
+  "hours": "Tuesday to Sunday, 18:00 to 23:00"
+}

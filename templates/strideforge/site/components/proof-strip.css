@@ -1,0 +1,3 @@
+:host { --strip-space: 1.5rem; /* @label Height @range 0.5 4 0.25 */ }
+main > :host { padding-block: var(--strip-space); }
+.row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 3rem; }

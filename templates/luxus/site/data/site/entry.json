@@ -1,0 +1,35 @@
+{
+  "title": "Luxus",
+  "menu": [
+    {
+      "label": "Services",
+      "url": "/"
+    },
+    {
+      "label": "About",
+      "url": "/about/"
+    },
+    {
+      "label": "Contact",
+      "url": "/contact/"
+    }
+  ],
+  "social": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/"
+    },
+    {
+      "label": "WhatsApp",
+      "url": "https://wa.me/15550100"
+    }
+  ],
+  "phone": "555 0100",
+  "email": "hi@example.com",
+  "address": {
+    "html": "123 Albert Street<br>North Quarter"
+  },
+  "hours": {
+    "html": "Monday to Saturday<br>9.30 am to 6 pm"
+  }
+}

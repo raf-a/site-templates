@@ -1,0 +1,9 @@
+<base-layout sb:page-for="p in projects()" sb:bind:title="{p.title}" sb:bind:description="{p.summary}" sb:bind:image="{p.picture}">
+  <side-picture sb:bind:picture="{p.picture}" sb:bind:alt="{p.alt}"></side-picture>
+  <section class="words">
+    <h1 sb:html="{p.title}"></h1>
+    <div class="prose" sb:html="{p.body}"></div>
+    <dl class="facts"><dt>Role</dt><dd sb:text="{p.kind}"></dd><dt>Year</dt><dd sb:text="{p.year}"></dd></dl>
+    <p><a href="/work/">All work</a></p>
+  </section>
+</base-layout>

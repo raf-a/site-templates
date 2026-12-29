@@ -1,0 +1,7 @@
+:host {
+  --wall: var(--color-surface); /* @label Wall */
+  --print-size: 72%; /* @label Print size @range 50 100 2 */
+  --frame: 0px; /* @label Frame @range 0 12 1 */
+}
+:host { display: grid; place-items: center; aspect-ratio: 4 / 5; background: var(--wall); }
+img { width: var(--print-size); border: var(--frame) solid var(--color-text); box-shadow: 0 10px 24px -10px color-mix(in srgb, var(--color-text) 45%, transparent); }

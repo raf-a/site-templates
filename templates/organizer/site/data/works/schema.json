@@ -1,0 +1,38 @@
+{
+  "kind": "collection",
+  "label": "Works",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "kind": {
+      "type": "select",
+      "label": "Kind",
+      "options": [
+        "Posters",
+        "Book covers",
+        "Illustrations",
+        "Records"
+      ]
+    },
+    "year": {
+      "type": "text",
+      "label": "Year"
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture",
+      "required": true
+    },
+    "summary": {
+      "type": "text",
+      "label": "Summary"
+    },
+    "body": {
+      "type": "html",
+      "label": "Text"
+    }
+  }
+}

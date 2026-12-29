@@ -1,0 +1,14 @@
+<base-layout sb:page-for="b in books()" sb:bind:title="{b.title}" sb:bind:description="{b.summary}">
+  <section class="book-title"><h1 class="page-title" sb:html="{b.title}"></h1></section>
+  <section class="reading">
+    <div>
+      <p><strong sb:text="{b.kind} / {b.year}"></strong></p>
+      <div class="prose" sb:html="{b.body}"></div>
+    </div>
+    <aside>
+      <h2>The author</h2>
+      <p>Ernest Hemingway was an American novelist, short-story writer and journalist. <a href="/about/">Read more</a></p>
+      <img src="/assets/img/portrait.webp" alt="Portrait of Ernest Hemingway">
+    </aside>
+  </section>
+</base-layout>

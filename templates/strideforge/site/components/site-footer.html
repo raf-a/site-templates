@@ -1,0 +1,7 @@
+<template>
+  <footer class="site-footer">
+    <div><a class="site-name" href="/" sb:text="{site.title}"></a><p sb:text="{site.address}"></p></div>
+    <p sb:text="{site.hours}"></p>
+    <p><a sb:bind:href="tel:{site.phone}" sb:text="{site.phone}"></a><br><a sb:bind:href="mailto:{site.email}" sb:text="{site.email}"></a></p>
+  </footer>
+</template>

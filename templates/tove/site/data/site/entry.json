@@ -1,0 +1,40 @@
+{
+  "title": "Tove",
+  "menu": [
+    {
+      "label": "Café",
+      "url": "/"
+    },
+    {
+      "label": "Menu",
+      "url": "/menu/"
+    },
+    {
+      "label": "Say hi",
+      "url": "/hello/"
+    }
+  ],
+  "social": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/"
+    }
+  ],
+  "email": "hi@example.com",
+  "phone": "555 0100",
+  "address": "8 Baker’s Yard, next to the bicycle shop",
+  "hours": [
+    {
+      "day": "Monday to Friday",
+      "time": "7 – 18"
+    },
+    {
+      "day": "Saturday",
+      "time": "8 – 18"
+    },
+    {
+      "day": "Sunday",
+      "time": "9 – 16"
+    }
+  ]
+}

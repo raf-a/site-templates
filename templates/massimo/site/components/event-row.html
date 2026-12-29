@@ -1,0 +1,7 @@
+<template sb:props="title:text, date:date, summary:text?, link:url?" sb:scoped>
+  <article class="event">
+    <div class="line"></div>
+    <h3><a sb:bind:href="{link}"><span sb:html="{title}"></span> <time sb:bind:datetime="{date | date:'iso'}" sb:text="{date | date:'short'}"></time></a></h3>
+    <p><span sb:html="{summary}"></span> <a class="more" sb:if="link" sb:bind:href="{link}">more ›</a></p>
+  </article>
+</template>

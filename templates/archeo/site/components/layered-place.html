@@ -1,0 +1,8 @@
+<template sb:props="image:media, alt:text?, link:url?" sb:scoped>
+  <section class="layered-place">
+    <img class="behind" sb:bind:src="{image}" alt="">
+    <h2><slot></slot></h2>
+    <a sb:if="link" sb:bind:href="{link}"><img sb:bind:src="{image}" sb:bind:alt="{alt | default:''}"></a>
+    <img sb:else sb:bind:src="{image}" sb:bind:alt="{alt | default:''}">
+  </section>
+</template>

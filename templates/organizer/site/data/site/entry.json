@@ -1,0 +1,24 @@
+{
+  "title": "Organizer",
+  "menu": [
+    {
+      "label": "Work",
+      "url": "/"
+    },
+    {
+      "label": "Info",
+      "url": "/about/"
+    }
+  ],
+  "social": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/"
+    },
+    {
+      "label": "Mastodon",
+      "url": "https://mastodon.social/"
+    }
+  ],
+  "email": "hello@example.com"
+}

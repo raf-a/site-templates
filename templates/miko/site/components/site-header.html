@@ -1,0 +1,7 @@
+<template>
+  <header class="site-header">
+    <nav aria-label="Main">
+      <a sb:for="item in site.menu" sb:bind:href="{item.url}" sb:text="{item.label}"></a>
+    </nav>
+  </header>
+</template>

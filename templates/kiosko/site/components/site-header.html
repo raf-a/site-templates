@@ -1,0 +1,11 @@
+<template>
+  <div>
+    <p class="notice" sb:if="site.notice" sb:text="{site.notice}"></p>
+    <header class="site-header">
+      <div>
+        <a class="site-name" href="/" sb:text="{site.title}"></a>
+        <nav aria-label="Main"><a sb:for="item in site.menu" sb:bind:href="{item.url}" sb:text="{item.label}"></a></nav>
+      </div>
+    </header>
+  </div>
+</template>

@@ -1,0 +1,224 @@
+{
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 746,
+      "sha256": "b141ff25cf0269b39ed59ab2d2c527fcea89984debd017ad845aa361eca5b550"
+    },
+    {
+      "path": "assets/css/main.css",
+      "bytes": 7564,
+      "sha256": "aff7fc1c94da553f665e61ed4283b5962d8434ced07a7013c3c8cca6ae9006dc"
+    },
+    {
+      "path": "assets/fonts/golos-text/OFL.txt",
+      "bytes": 4392,
+      "sha256": "54dcae300688bccf111e43c818a6ee2261d10fc8d7eb5b9c9aa2a1e9b03189c9"
+    },
+    {
+      "path": "assets/fonts/golos-text/golos-text-latin-ext-wght-normal.woff2",
+      "bytes": 19180,
+      "sha256": "05befabe4813f41238ce6ea4f5ecd6b758591e9ef2f303a9932bff68ba66dc66"
+    },
+    {
+      "path": "assets/fonts/golos-text/golos-text-latin-wght-normal.woff2",
+      "bytes": 37916,
+      "sha256": "9a69d0aa4734c4022224c002a3d944a702e0204972a49d892789f5668b922c2a"
+    },
+    {
+      "path": "assets/fonts/libre-baskerville/OFL.txt",
+      "bytes": 4541,
+      "sha256": "8490e863633e537100d6d18755d994ea30b0b44741876a17809d28becf45ce11"
+    },
+    {
+      "path": "assets/fonts/libre-baskerville/libre-baskerville-latin-ext-wght-normal.woff2",
+      "bytes": 35468,
+      "sha256": "8f7537ce3a6c1c0d0e93a9530432df13953312d378713a059e9a6cf0d0cde8b9"
+    },
+    {
+      "path": "assets/fonts/libre-baskerville/libre-baskerville-latin-wght-normal.woff2",
+      "bytes": 33872,
+      "sha256": "22219fb90e3b9bd28debd1825fe8d9a0154a0e31f8b3fa601ac1a0a5aa5e6d1b"
+    },
+    {
+      "path": "assets/img/works/jazz-in-may.svg",
+      "bytes": 569,
+      "sha256": "9055976d0ea687e666885ee4bcbc100bd672ae29a63b1ecefb8abe6efdf5d1ef"
+    },
+    {
+      "path": "assets/img/works/last-to-leave.svg",
+      "bytes": 1837,
+      "sha256": "55a37edce69f2823b425ce40085f94aca39d34843e55411b7c39038571d59847"
+    },
+    {
+      "path": "assets/img/works/night-swim.svg",
+      "bytes": 801,
+      "sha256": "4f00d6e118d56239e8e37074f277151813eeb1e8452053282bb9c7952a3c78b8"
+    },
+    {
+      "path": "assets/img/works/paper-birds.svg",
+      "bytes": 871,
+      "sha256": "f35b2da019f43b0f9691d05a167135c325c81d10d31ce2f837a5453ac13dff1a"
+    },
+    {
+      "path": "assets/img/works/salt.svg",
+      "bytes": 528,
+      "sha256": "211d4e47d2a2cd4766c361dbb3c70e16bd7715ff425f513e79cc43bb3e2c56dd"
+    },
+    {
+      "path": "assets/img/works/slow-radio.svg",
+      "bytes": 871,
+      "sha256": "eb2f663b332e24af184df5d0d256dbd1985c5446e1f471c4c5b17379c9973ebe"
+    },
+    {
+      "path": "assets/img/works/tea-with-a-tiger.svg",
+      "bytes": 1016,
+      "sha256": "1ce6dce6c4cce625b0d89cf43a991655382e01b50872193251eaf05d81c31fe8"
+    },
+    {
+      "path": "assets/img/works/the-commuter.svg",
+      "bytes": 1184,
+      "sha256": "55f7e529529a54f389cbf7a82cca55a0291371346e45c2ab6b20b19172a73137"
+    },
+    {
+      "path": "components/base-layout.html",
+      "bytes": 682,
+      "sha256": "6c0c0f110822083be59ab22e83f5ff43cf8c627c657079850b0e539a8cfcf8fc"
+    },
+    {
+      "path": "components/site-footer.html",
+      "bytes": 237,
+      "sha256": "6278641b459fa39d5ef1b510663ec31cd939e7b4f4fe3dc219e8ec41306ca5c9"
+    },
+    {
+      "path": "components/site-header.html",
+      "bytes": 294,
+      "sha256": "bc84dbdd920fd8fc6dc270b0138f713c67b3bb90b2ec2b1b478c4771836e8624"
+    },
+    {
+      "path": "components/work-card.css",
+      "bytes": 485,
+      "sha256": "4fd142b74aeeaafea4e24793efa08868261b7c2ed662118e058923944d9c1151"
+    },
+    {
+      "path": "components/work-card.html",
+      "bytes": 316,
+      "sha256": "6e236215a4eb03b41dac615b1c33606db37165aa3320da3050eb62c69c3bf611"
+    },
+    {
+      "path": "data/site/entry.json",
+      "bytes": 368,
+      "sha256": "4f06055b15af1da25df437599394b033c14065f8112f2dc30f4e5c72a576c2bd"
+    },
+    {
+      "path": "data/site/schema.json",
+      "bytes": 715,
+      "sha256": "86929e1e044285ad0e6b77a0287196e64d7b57299798b2bf8e0da9f84456864c"
+    },
+    {
+      "path": "data/works/jazz-in-may/body.html",
+      "bytes": 103,
+      "sha256": "08450c20e5a013be873354c4a3621f85abd00d721d0bcd23913a4f9ef3f5d5fb"
+    },
+    {
+      "path": "data/works/jazz-in-may/entry.json",
+      "bytes": 172,
+      "sha256": "4264179ddf172f6e020281c11667884e1f2ce320699efb1599b88951ec80ce2e"
+    },
+    {
+      "path": "data/works/last-to-leave/body.html",
+      "bytes": 151,
+      "sha256": "786cfaf85756f0b4dc644c0a96fca494049f276bf2eb29827c9b40acb31cae1c"
+    },
+    {
+      "path": "data/works/last-to-leave/entry.json",
+      "bytes": 171,
+      "sha256": "4bcc31e13f51337ddb5dcdca51e32a7387e9c4f2a2d70fae7b7fb467af0ed0e4"
+    },
+    {
+      "path": "data/works/night-swim/body.html",
+      "bytes": 169,
+      "sha256": "b44843391f904004bf2e489dd0c987be889794d1625af5b8911a6ae97377d320"
+    },
+    {
+      "path": "data/works/night-swim/entry.json",
+      "bytes": 175,
+      "sha256": "6b3adc7cf4ba6de11adcd905189d1b390d93b4f8393508fa09d2f914c3d733ce"
+    },
+    {
+      "path": "data/works/paper-birds/body.html",
+      "bytes": 111,
+      "sha256": "420aa13171e2a3396206a7423b6d0f2dfb25f288201478956f2e69e6ff01bc0b"
+    },
+    {
+      "path": "data/works/paper-birds/entry.json",
+      "bytes": 187,
+      "sha256": "e04e31367cbf9900261a57cacbc2b2d5b24e121e15cd275abde1e9ae0b018bce"
+    },
+    {
+      "path": "data/works/salt/body.html",
+      "bytes": 116,
+      "sha256": "802b7c2bbf418cc43146d9121b8314edbe4398a7f1a0510f92c55cd50766f8ce"
+    },
+    {
+      "path": "data/works/salt/entry.json",
+      "bytes": 162,
+      "sha256": "e1c90c814395b6c39155745a0ff541250c684a04238a273b3820fc41ac3cc1ef"
+    },
+    {
+      "path": "data/works/schema.json",
+      "bytes": 633,
+      "sha256": "9bd9b5955ff277712f39437988762ba02b1ba523c1554ddf041802e6a742f312"
+    },
+    {
+      "path": "data/works/slow-radio/body.html",
+      "bytes": 73,
+      "sha256": "37d16251f3f1bf3140b7aeea78bf90e1c63aee6b6298ab916d415c1f6e2bee73"
+    },
+    {
+      "path": "data/works/slow-radio/entry.json",
+      "bytes": 166,
+      "sha256": "8ccddeaa97d7450c9ffe7a6a552f9690b6c693b68f206185dd4d4274e5902f9b"
+    },
+    {
+      "path": "data/works/tea-with-a-tiger/body.html",
+      "bytes": 115,
+      "sha256": "6cd1ab3ad72210df61870173b165c2e3363b935d1c082b05318a4eb8a9df0431"
+    },
+    {
+      "path": "data/works/tea-with-a-tiger/entry.json",
+      "bytes": 166,
+      "sha256": "f9cd3e9c5253bef3bd482cc8c8abe3d15017a35d88cae69286038e1fd7f278ed"
+    },
+    {
+      "path": "data/works/the-commuter/body.html",
+      "bytes": 104,
+      "sha256": "2fe8a2ebf0ca8c88e1fd1be6dbf56bcbb29a99da08ee8083e6b55e9afd7d8e7a"
+    },
+    {
+      "path": "data/works/the-commuter/entry.json",
+      "bytes": 183,
+      "sha256": "e2943111218d4b74ba232cbb2cf1a911d08d2f38587774170eeafae9385f7e64"
+    },
+    {
+      "path": "pages/404.html",
+      "bytes": 211,
+      "sha256": "4b66fc5804fe94d87f64995055135e8392707fcf60f3e65fcf3cfc4ab6618196"
+    },
+    {
+      "path": "pages/about.html",
+      "bytes": 792,
+      "sha256": "c82e58e4e388df82747ff2bff48640af089196e2169d0c91e0d824884883b589"
+    },
+    {
+      "path": "pages/index.html",
+      "bytes": 1133,
+      "sha256": "25dbc1bb3646392f6d4abdc6043acca15d587cc376cf03d22287a869f0934d18"
+    },
+    {
+      "path": "pages/work/[slug].html",
+      "bytes": 459,
+      "sha256": "1637ed93452dfe9cfb7f6c78eead21b0f73a665ac2506f2351455a894d9a173e"
+    }
+  ]
+}

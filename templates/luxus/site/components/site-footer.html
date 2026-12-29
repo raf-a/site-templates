@@ -1,0 +1,13 @@
+<template>
+  <footer class="site-footer">
+    <div class="places">
+      <section><h2>Location</h2><p sb:html="{site.address}"></p></section>
+      <section><h2>Open hours</h2><p sb:html="{site.hours}"></p></section>
+    </div>
+    <div>
+      <p><a sb:bind:href="tel:{site.phone}" sb:text="{site.phone}"></a></p>
+      <p><a sb:bind:href="mailto:{site.email}" sb:text="{site.email}"></a></p>
+      <p class="social"><a sb:for="item in site.social" sb:bind:href="{item.url}" sb:text="{item.label}"></a></p>
+    </div>
+  </footer>
+</template>

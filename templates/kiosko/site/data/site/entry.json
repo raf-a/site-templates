@@ -1,0 +1,23 @@
+{
+  "title": "Kiosko",
+  "menu": [
+    {
+      "label": "Prints",
+      "url": "/"
+    },
+    {
+      "label": "About",
+      "url": "/about/"
+    }
+  ],
+  "social": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/"
+    }
+  ],
+  "notice": "Free delivery for two prints or more",
+  "email": "shop@example.com",
+  "address": "12 Corner Street",
+  "hours": "Tuesday to Saturday, 10 to 18"
+}

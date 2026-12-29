@@ -1,0 +1,7 @@
+:host { --picture-corners: 50%; /* @label Picture frame @options Round=50% | Soft=1rem | Square=0px */ --picture-shape: 4 / 5; /* @label Picture shape @options Tall=4 / 5 | Circle=1 / 1 | Wide=3 / 2 */ }
+a { display: grid; gap: 0.75rem; text-decoration: none; }
+img { width: 100%; aspect-ratio: var(--picture-shape); object-fit: cover; border-radius: var(--picture-corners); filter: grayscale(1); }
+a p { text-transform: uppercase; }
+h3 { font-size: 1.75rem; line-height: 1.15; }
+a:hover h3 { text-decoration: underline; }
+:host > p { margin-top: 0.75rem; }

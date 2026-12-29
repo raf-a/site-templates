@@ -1,0 +1,124 @@
+{
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 726,
+      "sha256": "7dc82bf5939f344a447f7f7bbcdc7234c234a7d69140c2aad753d1b649af4438"
+    },
+    {
+      "path": "assets/css/main.css",
+      "bytes": 6698,
+      "sha256": "dc4f13f906c0d6b3403772788813c9291484d5a72396c320cc4d1dbd4b957e74"
+    },
+    {
+      "path": "assets/fonts/figtree/OFL.txt",
+      "bytes": 4498,
+      "sha256": "ee23e6c84000126692e112ff067b456470493349f993ceaa8b4d3766dd6fad5d"
+    },
+    {
+      "path": "assets/fonts/figtree/figtree-latin-ext-wght-normal.woff2",
+      "bytes": 10280,
+      "sha256": "bf7828e2c258cffcfa50a048ee388a36b95bc16b452e8d36fa797635dbe15965"
+    },
+    {
+      "path": "assets/fonts/figtree/figtree-latin-wght-normal.woff2",
+      "bytes": 20156,
+      "sha256": "4ba7d3d096695818fe0686be4f1e82c6b05134e18a22260336130335027462dd"
+    },
+    {
+      "path": "assets/fonts/playfair-display/OFL.txt",
+      "bytes": 4630,
+      "sha256": "c052aafd2a71e90bcee6e69f475029d430a10d548c08ffcae350171f0e9668b1"
+    },
+    {
+      "path": "assets/fonts/playfair-display/playfair-display-latin-ext-wght-normal.woff2",
+      "bytes": 21140,
+      "sha256": "42898ad49a6b23f32b109243e1df596edf831015ed685f429e4dafbb181d599d"
+    },
+    {
+      "path": "assets/fonts/playfair-display/playfair-display-latin-wght-normal.woff2",
+      "bytes": 38404,
+      "sha256": "e0c764a8e9e1cce92163c55bac4b2ad6cd4cf8c696ce2289ab5c41565e65b7e2"
+    },
+    {
+      "path": "assets/img/peonies.webp",
+      "bytes": 121466,
+      "sha256": "4ebc6f1b1d94ca6cfb0e781ae2c00ec3ced26979b751be69f50e2db74f507b83"
+    },
+    {
+      "path": "components/base-layout.html",
+      "bytes": 752,
+      "sha256": "7fb217ba59c58eef270f940a84d125d23c62b72aedbc0f48301c54da4c5b0027"
+    },
+    {
+      "path": "components/day-step.css",
+      "bytes": 287,
+      "sha256": "22da1ca8c2947d416a1545b3dc72c90c291646f49022d9072b1ca36f3998542b"
+    },
+    {
+      "path": "components/day-step.html",
+      "bytes": 242,
+      "sha256": "a59ea7d4e2695026db8097243443c9fc9cb220338dd3d2328d827de8cb105a74"
+    },
+    {
+      "path": "components/info-block.css",
+      "bytes": 196,
+      "sha256": "b8df93a8acbd6cd4e594b95899495738e84567173075ab800117090516488fed"
+    },
+    {
+      "path": "components/info-block.html",
+      "bytes": 161,
+      "sha256": "116d6ae2f75f4fd65e32d213b708d2827cfea0b2796cb6d8bdd804ada4e204f2"
+    },
+    {
+      "path": "components/site-footer.html",
+      "bytes": 272,
+      "sha256": "2fc2d81e623da8d9ba18665401035e76d93f0dcf8d93de3d74bfa64f91078b3c"
+    },
+    {
+      "path": "components/site-header.css",
+      "bytes": 617,
+      "sha256": "9f57cfc5b286865acbd1ea6031b12d287ed79d7053fd5a411f04b34f54baa739"
+    },
+    {
+      "path": "components/site-header.html",
+      "bytes": 388,
+      "sha256": "b5b293b7b309c4643ed02631a1a2644527a9a6bbc16b76954ca314b2552b9874"
+    },
+    {
+      "path": "data/site/entry.json",
+      "bytes": 462,
+      "sha256": "a3cb54800320d8a69e110f563ea0cb3b6708e54d26a2f19b87749d0ccd9d17ca"
+    },
+    {
+      "path": "data/site/schema.json",
+      "bytes": 927,
+      "sha256": "46a8e961d4237fc08379a57789cc154899a3f93a5fe912c85fbf472f54787ea3"
+    },
+    {
+      "path": "pages/404.html",
+      "bytes": 211,
+      "sha256": "4b66fc5804fe94d87f64995055135e8392707fcf60f3e65fcf3cfc4ab6618196"
+    },
+    {
+      "path": "pages/day.html",
+      "bytes": 622,
+      "sha256": "5d06ed70c993818b52ab7180fcbfcd71be78ac6fc500bdaf3cabd4c09943e820"
+    },
+    {
+      "path": "pages/gifts.html",
+      "bytes": 288,
+      "sha256": "c590b922339441fa6cebc390bdb0a304a9e7296212a4b8f3ab93c4f68ed46cd3"
+    },
+    {
+      "path": "pages/index.html",
+      "bytes": 389,
+      "sha256": "38c6af9d1675834816bdf8817e1933adb7b580eed2bc3a1d0be146454ced7e10"
+    },
+    {
+      "path": "pages/travel.html",
+      "bytes": 605,
+      "sha256": "0358597b386731815fa70a8efc61536398fa3cc7fa3ae774ed4195410ede16d7"
+    }
+  ]
+}

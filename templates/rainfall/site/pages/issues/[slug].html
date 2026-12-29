@@ -1,0 +1,7 @@
+<base-layout sb:page-for="i in issues()" sb:bind:title="{i.title}" sb:bind:description="{i.summary}" sb:bind:image="{i.picture}">
+  <article class="story">
+    <header class="story-head" data-colors="accent"><p sb:text="{i.number}, {i.month}"></p><h1 class="big" sb:html="{i.title}"></h1></header>
+    <img sb:bind:src="{i.picture}" sb:bind:alt="{i.alt}">
+    <div class="prose" sb:html="{i.body}"></div>
+  </article>
+</base-layout>

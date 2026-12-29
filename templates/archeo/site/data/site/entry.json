@@ -1,0 +1,23 @@
+{
+  "title": "Archeo",
+  "menu": [
+    {
+      "label": "Collection",
+      "url": "/collection/"
+    },
+    {
+      "label": "Writings",
+      "url": "/writings/"
+    },
+    {
+      "label": "Visit",
+      "url": "/visit/"
+    }
+  ],
+  "social": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/"
+    }
+  ]
+}

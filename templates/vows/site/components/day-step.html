@@ -1,0 +1,6 @@
+<template sb:props="time:text, title:text, text:text?" sb:scoped>
+  <article class="day-step">
+    <p class="time" sb:text="{time}"></p>
+    <div><h2 sb:html="{title}"></h2><p sb:if="text" sb:html="{text}"></p></div>
+  </article>
+</template>

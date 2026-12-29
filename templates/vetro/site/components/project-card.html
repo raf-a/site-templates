@@ -1,0 +1,9 @@
+<template sb:props="title:text, kind:text?, picture:media, alt:text?, link:url?" sb:scoped>
+  <article class="project-card">
+    <a sb:bind:href="{link}">
+      <two-tone-picture sb:bind:picture="{picture}" sb:bind:alt="{alt}"></two-tone-picture>
+      <h2 sb:html="{title}"></h2>
+      <p sb:if="kind" sb:text="{kind}"></p>
+    </a>
+  </article>
+</template>

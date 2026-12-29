@@ -1,0 +1,12 @@
+<base-layout sb:page-for="p in prints()" sb:bind:title="{p.title}" sb:bind:description="{p.alt}" sb:bind:image="{p.picture}">
+  <article class="print">
+    <framed-print sb:bind:picture="{p.picture}" sb:bind:alt="{p.alt}"></framed-print>
+    <div class="print-text">
+      <h1 sb:html="{p.title}"></h1>
+      <p class="price" sb:text="{p.price}"></p>
+      <div class="prose" sb:html="{p.body}"></div>
+      <a class="button" sb:bind:href="mailto:{site.email}?subject={p.title}">Order by email</a>
+      <dl class="facts"><dt>Size</dt><dd sb:text="{p.size}"></dd><dt>Paper</dt><dd>200 g, matt</dd><dt>Delivery</dt><dd>Rolled, within a week</dd></dl>
+    </div>
+  </article>
+</base-layout>

@@ -1,0 +1,3 @@
+:host { --height: 46vw; /* @label Height @options Low=30vw | Medium=46vw | High=62vw */ }
+main > :host { padding: 0; }
+:host > :first-child { --tone-dark: var(--color-text); --tone-light: var(--color-background); height: max(20rem, var(--height)); aspect-ratio: auto; }

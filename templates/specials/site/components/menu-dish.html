@@ -1,0 +1,6 @@
+<template sb:props="title:text, local:text?, price:text?" sb:scoped>
+  <article class="menu-dish">
+    <h3><span lang="zh-Hans" sb:if="local" sb:text="{local}"></span> <span sb:html="{title}"></span></h3>
+    <p sb:if="price" sb:text="{price}"></p>
+  </article>
+</template>

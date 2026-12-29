@@ -1,0 +1,10 @@
+<base-layout sb:page-for="a in writings()" sb:bind:title="{a.title}" sb:bind:description="{a.summary}" sb:bind:image="{a.picture}">
+  <article>
+    <header class="article-head">
+      <h1 sb:html="{a.title}"></h1>
+      <p class="note" sb:text="{a.author}, {a.date | date:'long'}"></p>
+    </header>
+    <img class="article-picture" sb:if="a.picture" sb:bind:src="{a.picture}" alt="">
+    <div class="prose" sb:html="{a.body}"></div>
+  </article>
+</base-layout>

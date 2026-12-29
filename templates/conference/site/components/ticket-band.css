@@ -1,0 +1,8 @@
+:host { --height: 28rem; /* @label Height @range 20 44 2 */ }
+main > :host { padding-block: 0; background: linear-gradient(var(--color-background) 40%, var(--site-text) 40%); }
+.frame { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr); align-items: center; gap: 2rem; min-height: var(--height); padding: 1.25rem; }
+.frame > :first-child { --tone-dark: var(--color-text); --tone-light: var(--color-accent); position: absolute; inset: 0; aspect-ratio: auto; }
+h2 { position: relative; font-size: clamp(2.25rem, 4.3vw, 3.5rem); line-height: 1.1; color: var(--color-background); }
+.card { position: relative; display: grid; justify-items: start; gap: 2.5rem; padding: 2rem; background: var(--color-background); }
+.card p { max-width: 38rem; font-size: 1.35rem; font-weight: 500; color: var(--color-title); }
+@media (max-width: 45rem) { .frame { grid-template-columns: minmax(0, 1fr); } }

@@ -1,0 +1,7 @@
+<template>
+  <footer class="site-footer" data-colors="contrast">
+    <div><h2 sb:text="{site.title}"></h2><p>A small shop for prints with few colours and many corners.</p></div>
+    <div><h2>Shop</h2><p sb:text="{site.address}"></p><p sb:text="{site.hours}"></p></div>
+    <div><h2>Contact</h2><p><a sb:bind:href="mailto:{site.email}" sb:text="{site.email}"></a></p><p sb:for="item in site.social"><a sb:bind:href="{item.url}" sb:text="{item.label}"></a></p></div>
+  </footer>
+</template>

@@ -1,0 +1,4 @@
+:host { --picture-corners: 0px; /* @label Picture corners @options Square=0px | Soft=1.5rem | Round=50% */ }
+img { width: 100%; margin-bottom: 0.9rem; border-radius: var(--picture-corners); }
+h3 { font-size: 1.2rem; }
+p { font-size: 1rem; }

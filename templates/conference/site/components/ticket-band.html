@@ -1,0 +1,9 @@
+<template sb:props="title:text, text:text?, button:text?, link:url?, picture:media" sb:scoped>
+  <section class="ticket-band">
+    <div class="frame">
+      <two-tone-picture sb:bind:picture="{picture}"></two-tone-picture>
+      <h2 data-over-picture sb:html="{title}"></h2>
+      <div class="card"><p sb:if="text" sb:html="{text}"></p><a class="button" sb:if="button" sb:bind:href="{link}" sb:text="{button}"></a></div>
+    </div>
+  </section>
+</template>

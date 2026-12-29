@@ -1,0 +1,6 @@
+<template sb:props="title:text, text:text?, link:url?, link-text:text?" sb:scoped>
+  <section class="call-band" data-colors="contrast">
+    <div><h2 sb:text="{title}"></h2><p sb:if="text" sb:text="{text}"></p></div>
+    <a class="button" sb:if="link" sb:bind:href="{link}" sb:text="{link-text}"></a>
+  </section>
+</template>

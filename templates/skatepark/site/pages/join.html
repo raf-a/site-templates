@@ -1,0 +1,8 @@
+<base-layout title="Join in" description="When we are open and how to start.">
+  <section class="opening"><h1>Come on a Wednesday. Bring water.</h1></section>
+  <framed-box picture="/assets/img/board.webp" alt="Skateboard on its side">
+    <div><h2 class="label">When</h2><p sb:text="{site.hours}"></p></div>
+    <div><h2 class="label">Where</h2><p sb:text="{site.address}"></p></div>
+    <div><h2 class="label">Questions</h2><p><a sb:bind:href="mailto:{site.email}" sb:text="{site.email}"></a></p></div>
+  </framed-box>
+</base-layout>

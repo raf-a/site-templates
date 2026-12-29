@@ -1,0 +1,6 @@
+<template sb:props="title:text, text:text?, button:text?, link:url?, picture:media, alt:text?" sb:scoped>
+  <section class="clinic-hero">
+    <div class="words"><h1 sb:html="{title}"></h1><p sb:if="text" sb:text="{text}"></p><a class="button" sb:if="button" sb:bind:href="{link}" sb:text="{button}"></a></div>
+    <img sb:bind:src="{picture}" sb:bind:alt="{alt}">
+  </section>
+</template>

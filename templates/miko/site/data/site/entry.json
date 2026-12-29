@@ -1,0 +1,29 @@
+{
+  "title": "Miko",
+  "menu": [
+    { "label": "Home", "url": "/" },
+    {
+      "label": "Work",
+      "url": "/work/"
+    },
+    {
+      "label": "About",
+      "url": "/about/"
+    },
+    {
+      "label": "Contact",
+      "url": "/contact/"
+    }
+  ],
+  "social": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/"
+    },
+    {
+      "label": "Behance",
+      "url": "https://www.behance.net/"
+    }
+  ],
+  "email": "hello@example.com"
+}

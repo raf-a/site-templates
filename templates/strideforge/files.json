@@ -1,0 +1,159 @@
+{
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 745,
+      "sha256": "c6fbfa62c380b908901fa0fc115166e1335c724acaadadc6679c4722b5610523"
+    },
+    {
+      "path": "assets/css/main.css",
+      "bytes": 6858,
+      "sha256": "e9cd6cfda31dfae2e09fa8e2829fc110bd5a5579e59a9bf6fc9731ff14e2c2c7"
+    },
+    {
+      "path": "assets/fonts/archivo/OFL.txt",
+      "bytes": 4503,
+      "sha256": "c3c8402eec0e31dc9a76851235b1c02a0bb821488b2db8e35bcc2ab60ca8fc2b"
+    },
+    {
+      "path": "assets/fonts/archivo/archivo-latin-ext-wght-normal.woff2",
+      "bytes": 32608,
+      "sha256": "ff4f17d21930e36d6d93baba663e624cb767afc3feebf7adaebd82242638de05"
+    },
+    {
+      "path": "assets/fonts/archivo/archivo-latin-wght-normal.woff2",
+      "bytes": 34928,
+      "sha256": "8f704806dbedeaaeca334b11ec348bc3ac3a439d6431544b3afb54f534ee4967"
+    },
+    {
+      "path": "assets/img/knee.webp",
+      "bytes": 107788,
+      "sha256": "33028ec22c4d1f42a3d678d4926ef9460c961ba2629988e233a3b10803b4318a"
+    },
+    {
+      "path": "assets/img/runner.webp",
+      "bytes": 39484,
+      "sha256": "80833f559491d34d5db356c65f94b973a26b7ba2658e1879e8e31ca924525a1d"
+    },
+    {
+      "path": "assets/img/weights.webp",
+      "bytes": 61872,
+      "sha256": "c6068aa805ab3a355ad720701aa8d006a61fdcd9f712a0e0e1bb5bd7051b637c"
+    },
+    {
+      "path": "components/base-layout.html",
+      "bytes": 682,
+      "sha256": "6c0c0f110822083be59ab22e83f5ff43cf8c627c657079850b0e539a8cfcf8fc"
+    },
+    {
+      "path": "components/call-box.css",
+      "bytes": 271,
+      "sha256": "19c667a8e0a8cf8d2a0956f6bf62689cf1376595fa404e163afd9baba52f1bcd"
+    },
+    {
+      "path": "components/call-box.html",
+      "bytes": 307,
+      "sha256": "3ee0c2f97b7c30c423f3079a3879d55a0b372b0eaf02a4d9bfb0dfd1ea3dde4b"
+    },
+    {
+      "path": "components/clinic-hero.css",
+      "bytes": 982,
+      "sha256": "7c811f5b3c939eecb4d66eb0c1573f025636fb35f046a069950f141a77b2502c"
+    },
+    {
+      "path": "components/clinic-hero.html",
+      "bytes": 389,
+      "sha256": "a349f5f5d2679dd47d4bc6d531314f19e8d5c876a458437a64cf4a2f5fd1962e"
+    },
+    {
+      "path": "components/open-question.css",
+      "bytes": 236,
+      "sha256": "a61c51331ebd61b1f79f2ef2ab92ba204552ba5d8c402be2e10c15df24d85f93"
+    },
+    {
+      "path": "components/open-question.html",
+      "bytes": 181,
+      "sha256": "a625b24abcc20f924b301a8dda93415c0905ddf052d310dc08bcbd36b0097194"
+    },
+    {
+      "path": "components/picture-text.css",
+      "bytes": 547,
+      "sha256": "7e1b0c3e56983058a8e6b924d7d78720a0faa2618852221eedf49a24c164ddda"
+    },
+    {
+      "path": "components/picture-text.html",
+      "bytes": 335,
+      "sha256": "5ae2be0d09383107066a6c518655abe86bfd2c87e5b47d41d6657c72322ac674"
+    },
+    {
+      "path": "components/proof-fact.css",
+      "bytes": 252,
+      "sha256": "cc792ac28a8f077ec960813c9f3bcb546f7a67c1843792f8b4e7dde6d0b11f8c"
+    },
+    {
+      "path": "components/proof-fact.html",
+      "bytes": 164,
+      "sha256": "60d97724a2f1d3ef0b096b85d1b1a81bdd49d6dfea56953f28c8085ce815d342"
+    },
+    {
+      "path": "components/proof-strip.css",
+      "bytes": 212,
+      "sha256": "37db49b8e1945cadfcf5f4d9dc4083caf90c80573029dd7302465523a18ebdeb"
+    },
+    {
+      "path": "components/proof-strip.html",
+      "bytes": 140,
+      "sha256": "6eadd13ee52f98c4881db60320e9678e8e38e5b81a6cfbc53126094d628a1357"
+    },
+    {
+      "path": "components/service-tile.css",
+      "bytes": 384,
+      "sha256": "32f5ce6dbdd2e4abe1a486389403941ce1fb018586874f058c8f970656e5a4a4"
+    },
+    {
+      "path": "components/service-tile.html",
+      "bytes": 240,
+      "sha256": "7fac61aacee33e175725b6d4d800757ea6b1b53219e536e7861f2702febabc51"
+    },
+    {
+      "path": "components/site-footer.html",
+      "bytes": 349,
+      "sha256": "1c36a0f9f5372edfa4944a5f01b8645a672b7ac6ef79c4ad9d66270498e17212"
+    },
+    {
+      "path": "components/site-header.html",
+      "bytes": 432,
+      "sha256": "8d37a74d952d86480067aae06018ec7da9a6269b10eb60e3a00490bc81714715"
+    },
+    {
+      "path": "data/site/entry.json",
+      "bytes": 416,
+      "sha256": "c8729f64522890cfac5779b670c110e3489c141132b5213e1cdfcce7809b75ea"
+    },
+    {
+      "path": "data/site/schema.json",
+      "bytes": 920,
+      "sha256": "8e09f9db9139c354a8afe7ced128c1e0f9483073d3d9963c8239a6312b67470a"
+    },
+    {
+      "path": "pages/404.html",
+      "bytes": 211,
+      "sha256": "4b66fc5804fe94d87f64995055135e8392707fcf60f3e65fcf3cfc4ab6618196"
+    },
+    {
+      "path": "pages/contact.html",
+      "bytes": 372,
+      "sha256": "f561ed356dfb8fcc618726586c0a51b3edc1a2f1e8376f4416fea70c177f35ed"
+    },
+    {
+      "path": "pages/index.html",
+      "bytes": 2516,
+      "sha256": "95737a09c80a29ce5d812baf8ee1185cda12bc14a2b2c4938dc644350e4dca3a"
+    },
+    {
+      "path": "pages/services.html",
+      "bytes": 1317,
+      "sha256": "af755b4e83d423680a1739ae61b3d977457f53ab790fc34eb4a0b95a815e00e2"
+    }
+  ]
+}

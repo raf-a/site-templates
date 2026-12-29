@@ -1,0 +1,3 @@
+:host { --value-size: 2rem; /* @label Number size @range 1.25 4 0.25 */ }
+p { font-size: 0.9rem; }
+.value { font-family: var(--font-headings); font-size: var(--value-size); line-height: 1.2; }

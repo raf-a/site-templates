@@ -1,0 +1,8 @@
+:host { --picture-shape: 1 / 1; /* @label Picture shape @options Square=1 / 1 | Wide=3 / 2 | Tall=4 / 5 */ }
+main > :host { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; gap: 2.5rem clamp(2rem, 5vw, 5rem); }
+:host[data-layout="picture-right"] img { order: 1; }
+img { width: 100%; aspect-ratio: var(--picture-shape); object-fit: cover; }
+h2 { margin-bottom: 1.5rem; font-size: clamp(2.25rem, 4.8vw, 4.25rem); }
+p { max-width: 32rem; font-size: 1.15rem; }
+.facts { display: flex; flex-wrap: wrap; gap: 1.5rem 3.5rem; margin-block: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--color-line); }
+@media (max-width: 45rem) { main > :host { grid-template-columns: minmax(0, 1fr); } :host[data-layout="picture-right"] img { order: 0; } }

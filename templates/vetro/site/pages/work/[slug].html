@@ -1,0 +1,10 @@
+<base-layout sb:page-for="p in projects()" sb:bind:title="{p.title}" sb:bind:description="{p.summary}" sb:bind:image="{p.picture}">
+  <article class="project">
+    <h1 sb:html="{p.title}"></h1>
+    <two-tone-picture sb:bind:picture="{p.picture}" sb:bind:alt="{p.alt}"></two-tone-picture>
+    <div class="project-text">
+      <dl class="facts"><div><dt>Kind</dt><dd sb:text="{p.kind}"></dd></div><div><dt>Year</dt><dd sb:text="{p.year}"></dd></div><div><dt>Size</dt><dd sb:text="{p.size}"></dd></div></dl>
+      <div class="prose" sb:html="{p.body}"></div>
+    </div>
+  </article>
+</base-layout>

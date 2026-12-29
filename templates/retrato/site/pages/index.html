@@ -1,0 +1,12 @@
+<base-layout title="Books" description="The novels, stories and reports of Ernest Hemingway." image="/assets/img/portrait.webp">
+  <portrait-cover name="Hemingway" picture="/assets/img/portrait.webp" alt="Ernest Hemingway in uniform, 1918">
+    <p>Ernest Hemingway was an American novelist, short-story writer and journalist.</p>
+  </portrait-cover>
+  <section class="books">
+    <ul>
+      <li sb:for="b in books(order: 'the-old-man-and-the-sea', sort:-year)">
+        <book-cell sb:bind:title="{b.title}" sb:bind:kind="{b.kind}" sb:bind:year="{b.year}" sb:bind:summary="{b.summary}" sb:bind:link="{b.url}"></book-cell>
+      </li>
+    </ul>
+  </section>
+</base-layout>

@@ -1,0 +1,6 @@
+<base-layout title="Prints" description="Geometric posters, printed to order." image="/assets/img/prints/quarter-turn.svg">
+  <section class="shop-title"><div><h1>Prints</h1><p>Eight posters, drawn with a ruler and a compass. Each one is printed when you order it, on heavy paper that stays flat.</p></div></section>
+  <section class="shop-grid"><ul>
+    <li sb:for="p in prints(order: 'quarter-turn three-suns orbit two-stairs pink-arch checkpoint off-beat fold')"><product-card sb:bind:title="{p.title}" sb:bind:price="{p.price}" sb:bind:picture="{p.picture}" sb:bind:alt="{p.alt}" sb:bind:link="{p.url}"></product-card></li>
+  </ul></section>
+</base-layout>

@@ -1,0 +1,28 @@
+{
+  "title": "Massimo",
+  "menu": [
+    {
+      "label": "Programme",
+      "url": "/"
+    },
+    {
+      "label": "The theatre",
+      "url": "/theatre/"
+    },
+    {
+      "label": "Tickets",
+      "url": "/tickets/"
+    }
+  ],
+  "social": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/"
+    },
+    {
+      "label": "Newsletter",
+      "url": "mailto:tickets@example.com?subject=Newsletter"
+    }
+  ],
+  "address": "6 Canyon Fort Street, Mainland"
+}

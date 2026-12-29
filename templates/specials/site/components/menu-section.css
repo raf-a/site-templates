@@ -1,0 +1,4 @@
+:host { --title-size: 2.5rem; /* @label Title size @range 1.5 4 0.25 */ }
+h2 { padding: 2rem 1.5rem 1rem; border-inline: 1px solid var(--color-line); font-size: var(--title-size); font-weight: 400; line-height: 1.2; text-transform: uppercase; }
+h2 span { display: block; }
+main > :host > div { border-bottom: 2px solid var(--color-line); }

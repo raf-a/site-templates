@@ -1,0 +1,4 @@
+:host { --tile: var(--color-surface); /* @label Ground */ --title-size: 1.5rem; /* @label Title size @range 1 2.5 0.125 */ }
+:host { display: grid; grid-template-rows: auto 1fr auto; gap: 1rem; height: 100%; padding: 1.75rem; border: 1px solid var(--color-line); background: var(--tile); }
+h2 { font-size: var(--title-size); }
+.price { color: var(--color-accent); font-weight: 700; }

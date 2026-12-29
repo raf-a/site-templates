@@ -1,0 +1,8 @@
+{
+  "name": "Luxus",
+  "category": "Business",
+  "description": "A nail salon under a green dome, with its price list, hours and address in one tall column.",
+  "author": "Automattic",
+  "license": "GPL-2.0-or-later",
+  "source": "https://github.com/Automattic/themes/tree/trunk/luxus"
+}

@@ -1,0 +1,10 @@
+<template sb:props="title:text, date:text?, text:text?, picture:media, link:url?" sb:scoped>
+  <article class="issue-card">
+    <a sb:bind:href="{link}">
+      <img sb:bind:src="{picture}" alt="">
+      <p sb:if="date" sb:text="{date}"></p>
+      <h3 sb:html="{title}"></h3>
+    </a>
+    <p sb:if="text" sb:text="{text}"></p>
+  </article>
+</template>

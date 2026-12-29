@@ -1,0 +1,10 @@
+<template>
+  <footer class="site-footer">
+    <div>
+      <p class="big-name" sb:text="{site.title}"></p>
+      <p sb:text="{site.address}"></p>
+      <p sb:text="{site.hours}"></p>
+      <a class="button" sb:bind:href="tel:{site.phone}" sb:text="Book: {site.phone}"></a>
+    </div>
+  </footer>
+</template>

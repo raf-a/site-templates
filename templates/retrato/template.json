@@ -1,0 +1,8 @@
+{
+  "name": "Retrato",
+  "category": "Portfolio",
+  "description": "A writer's portrait on a red cover, over a ruled grid of books.",
+  "author": "Automattic",
+  "license": "GPL-2.0-or-later",
+  "source": "https://github.com/Automattic/themes/tree/trunk/retrato"
+}

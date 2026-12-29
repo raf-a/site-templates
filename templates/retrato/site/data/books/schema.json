@@ -1,0 +1,32 @@
+{
+  "kind": "collection",
+  "label": "Books",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "kind": {
+      "type": "select",
+      "label": "Kind",
+      "options": [
+        "Novel",
+        "Short stories",
+        "Nonfiction"
+      ]
+    },
+    "year": {
+      "type": "text",
+      "label": "Year"
+    },
+    "summary": {
+      "type": "text",
+      "label": "Summary"
+    },
+    "body": {
+      "type": "html",
+      "label": "Text"
+    }
+  }
+}

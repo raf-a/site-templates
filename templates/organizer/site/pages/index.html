@@ -1,0 +1,15 @@
+<base-layout title="Illustration and graphic design" description="Posters, covers and pictures for the press." image="/assets/img/works/night-swim.svg">
+  <section class="intro">
+    <h1>Stella Sánchez is an illustrator and graphic designer based in Porto. She draws posters for theatres and festivals, covers for books that deserve a second look, and small pictures for newspapers that need them by six.</h1>
+  </section>
+  <section class="works">
+    <ul class="four">
+      <li sb:for="w in works(limit:4, order: 'last-to-leave night-swim tea-with-a-tiger the-commuter jazz-in-may salt paper-birds slow-radio')"><work-card sb:bind:title="{w.title}" sb:bind:kind="{w.kind}" sb:bind:picture="{w.picture}" sb:bind:link="{w.url}"></work-card></li>
+    </ul>
+  </section>
+  <section class="works">
+    <ul class="two">
+      <li sb:for="w in works(offset:4, order: 'last-to-leave night-swim tea-with-a-tiger the-commuter jazz-in-may salt paper-birds slow-radio')"><work-card sb:bind:title="{w.title}" sb:bind:kind="{w.kind}" sb:bind:picture="{w.picture}" sb:bind:link="{w.url}"></work-card></li>
+    </ul>
+  </section>
+</base-layout>

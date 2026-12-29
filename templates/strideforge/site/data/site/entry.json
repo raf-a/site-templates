@@ -1,0 +1,22 @@
+{
+  "title": "StrideForge",
+  "menu": [
+    {
+      "label": "Clinic",
+      "url": "/"
+    },
+    {
+      "label": "Services",
+      "url": "/services/"
+    },
+    {
+      "label": "Contact",
+      "url": "/contact/"
+    }
+  ],
+  "social": [],
+  "email": "clinic@example.com",
+  "phone": "555 0100",
+  "address": "14 Station Road, first floor",
+  "hours": "Monday to Friday 7:30 to 19:00, Saturday 9:00 to 13:00"
+}

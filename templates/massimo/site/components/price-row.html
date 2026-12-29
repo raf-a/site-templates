@@ -1,0 +1,7 @@
+<template sb:props="label:text, price:text" sb:scoped>
+  <div class="price">
+    <h2 sb:text="{label}"></h2>
+    <p class="amount" sb:text="{price}"></p>
+    <p class="note"><slot></slot></p>
+  </div>
+</template>

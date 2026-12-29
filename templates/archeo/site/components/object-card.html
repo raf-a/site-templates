@@ -1,0 +1,6 @@
+<template sb:props="title:text, image:media, place:text?" sb:scoped>
+  <figure class="object-card">
+    <img sb:bind:src="{image}" sb:bind:alt="{title}">
+    <figcaption><strong sb:html="{title}"></strong> <span sb:if="place" sb:html="{place}"></span></figcaption>
+  </figure>
+</template>

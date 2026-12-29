@@ -1,0 +1,6 @@
+<template sb:props="title:text, text:text?, picture:media" sb:scoped>
+  <section class="summit-hero" data-colors="contrast">
+    <two-tone-picture sb:bind:picture="{picture}"></two-tone-picture>
+    <div class="title"><h1 sb:html="{title}"></h1><p sb:if="text" sb:html="{text}"></p></div>
+  </section>
+</template>

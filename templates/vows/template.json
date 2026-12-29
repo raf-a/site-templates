@@ -1,0 +1,8 @@
+{
+  "name": "Vows",
+  "category": "Event",
+  "description": "A wedding invitation: flowers on one side, everything guests need on the other.",
+  "author": "Automattic",
+  "license": "GPL-2.0-or-later",
+  "source": "https://github.com/Automattic/themes/tree/trunk/vows"
+}

@@ -1,0 +1,10 @@
+<template sb:props="title:text, image:media, alt:text?, caption:text?, layout:select(picture-right|picture-left)=picture-right" sb:scoped>
+  <section class="picture-story" sb:bind:data-layout="{layout}">
+    <h2 sb:html="{title}"></h2>
+    <figure>
+      <img sb:bind:src="{image}" sb:bind:alt="{alt | default:''}">
+      <figcaption sb:if="caption" sb:html="{caption}"></figcaption>
+      <div class="text"><slot></slot></div>
+    </figure>
+  </section>
+</template>

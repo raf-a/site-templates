@@ -1,0 +1,13 @@
+:host {
+  --height: 88vh; /* @label Height @options Low=60vh | Medium=75vh | High=88vh | Full=100vh */
+  --words: center; /* @label Words @options Top=start | Middle=center | Bottom=end */
+  --words-color: #ffffff; /* @label Words colour */
+  --shade: 20%; /* @label Shade @range 0 70 5 */
+}
+main > :host { position: relative; display: grid; align-items: var(--words); min-height: var(--height); padding-block: 5rem; color: var(--words-color); }
+img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: brightness(calc(100% - var(--shade))); }
+.words { position: relative; display: grid; justify-items: start; gap: 1.5rem; }
+h1, h2 { max-width: 13ch; font-size: clamp(2.9rem, 7.2vw, 6.25rem); }
+p { max-width: 28rem; font-size: 1.15rem; }
+.button { border-color: var(--words-color); background: var(--words-color); color: var(--color-text); }
+.button:hover { background: transparent; color: var(--words-color); }

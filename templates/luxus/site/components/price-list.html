@@ -1,0 +1,7 @@
+<template sb:props="title:text, button:text?, link:url?" sb:scoped>
+  <section class="price-list">
+    <wave-title sb:bind:title="{title}"></wave-title>
+    <div sb:list><slot></slot></div>
+    <p sb:if="button"><a class="button" sb:bind:href="{link}" sb:text="{button}"></a></p>
+  </section>
+</template>

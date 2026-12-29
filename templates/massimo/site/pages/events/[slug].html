@@ -1,0 +1,14 @@
+<base-layout sb:page-for="e in events()" sb:bind:title="{e.title}" sb:bind:description="{e.summary}">
+  <article class="event-page">
+    <h1><span class="red" sb:html="{e.title}"></span> <br><span sb:text="{e.date | date:'short'}"></span></h1>
+    <div class="two-columns">
+      <dl class="facts">
+        <div><dt>When</dt><dd sb:text="{e.date | date:'long'}, {e.time}"></dd></div>
+        <div><dt>Where</dt><dd sb:text="{e.stage}"></dd></div>
+        <div><dt>Tickets</dt><dd sb:text="{e.price}"></dd></div>
+      </dl>
+      <div class="prose large" sb:html="{e.body}"></div>
+    </div>
+    <p><a class="button" href="/tickets/">Buy tickets</a></p>
+  </article>
+</base-layout>

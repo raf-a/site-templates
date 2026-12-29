@@ -1,0 +1,40 @@
+{
+  "kind": "collection",
+  "label": "Events",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "date": {
+      "type": "date",
+      "label": "Date",
+      "required": true
+    },
+    "time": {
+      "type": "text",
+      "label": "Time"
+    },
+    "stage": {
+      "type": "select",
+      "label": "Stage",
+      "options": [
+        "Main Stage",
+        "Little Stage"
+      ]
+    },
+    "price": {
+      "type": "text",
+      "label": "Price"
+    },
+    "summary": {
+      "type": "text",
+      "label": "Summary"
+    },
+    "body": {
+      "type": "html",
+      "label": "Text"
+    }
+  }
+}

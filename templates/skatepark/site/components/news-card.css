@@ -1,0 +1,4 @@
+:host { --title-size: 1.4rem; /* @label Title size @range 1 2.5 0.1 */ }
+:host { height: 100%; padding-top: 1.25rem; border-top: var(--border) solid var(--color-line); }
+h3 { margin-bottom: 0.75rem; font-size: var(--title-size); }
+.foot { display: flex; justify-content: space-between; margin-top: 1rem; font-weight: 700; }

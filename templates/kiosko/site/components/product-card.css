@@ -1,0 +1,4 @@
+:host { --title-size: 1.25rem; /* @label Title size @range 1 2 0.125 */ }
+a { display: block; text-decoration: none; }
+h2 { margin-top: 0.9rem; font-size: var(--title-size); }
+a:hover h2 { text-decoration: underline; }

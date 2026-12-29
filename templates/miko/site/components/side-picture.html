@@ -1,0 +1,6 @@
+<template sb:props="picture:media, alt:text?, title:text?" sb:scoped>
+  <figure class="side-picture">
+    <img sb:bind:src="{picture}" sb:bind:alt="{alt}">
+    <figcaption sb:if="title" data-over-picture sb:text="{title}"></figcaption>
+  </figure>
+</template>

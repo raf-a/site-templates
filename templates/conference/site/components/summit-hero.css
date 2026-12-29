@@ -1,0 +1,6 @@
+:host { --height: 36rem; /* @label Height @range 24 52 2 */ --title-width: 44rem; /* @label Title width @range 28 64 2 */ }
+main > :host { position: relative; padding-block: 0 1.25rem; padding-inline: 1.25rem; }
+main > :host > :first-child { --tone-light: color-mix(in oklab, var(--color-accent), var(--site-accent)); height: var(--height); aspect-ratio: auto; }
+.title { position: absolute; top: 0; left: max(var(--gutter), (100% - var(--width)) / 2); width: min(var(--title-width), 100% - 2 * var(--gutter)); padding: 1.5rem 2.5rem 3rem 0; background: var(--color-background); }
+h1 { font-size: clamp(2.5rem, 5.4vw, 4.4rem); line-height: 1.1; }
+p { margin-top: 2rem; font-size: 1.35rem; }

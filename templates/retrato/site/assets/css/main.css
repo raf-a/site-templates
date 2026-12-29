@@ -1,0 +1,180 @@
+@font-face {
+  font-family: "Libre Caslon Text";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/libre-caslon-text/libre-caslon-text-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Libre Caslon Text";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/libre-caslon-text/libre-caslon-text-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Libre Caslon Text";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/libre-caslon-text/libre-caslon-text-latin-ext-700-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Libre Caslon Text";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/libre-caslon-text/libre-caslon-text-latin-700-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Instrument Serif";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/instrument-serif/instrument-serif-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Instrument Serif";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/instrument-serif/instrument-serif-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Urbanist";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/assets/fonts/urbanist/urbanist-latin-ext-wght-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Urbanist";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/assets/fonts/urbanist/urbanist-latin-wght-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+:root {
+  /* @group Colours */
+  --color-background: #f4f6f3;
+  --color-text: #a8202a;
+  --color-accent: #a8202a; /* @text --color-accent-text */
+  --color-accent-text: #ffffff;
+  --color-surface: #f0ebe9; /* @text --color-text */
+  --color-line: #a8202a;
+  /* @group Fonts */
+  --font-headings: Urbanist, system-ui, sans-serif;
+  --font-text: Urbanist, system-ui, sans-serif;
+  /* @group Shape */
+  --corners: 4px; /* @options Square=0px | Soft=8px | Round=20px */
+  --space: 5rem; /* @label Spacing @range 2 10 0.5 */
+  --width: 75rem; /* @label Page width @range 50 100 5 */
+  --font-title: "Instrument Serif", Georgia, serif; /* @label Big title */
+  --font-reading: "Libre Caslon Text", Georgia, serif; /* @label Long texts */
+  --rule: 2px; /* @label Lines @range 1 6 1 */
+  --gutter: clamp(1.25rem, 4vw, 3rem); /* @hidden */
+  font-family: var(--font-text);
+  color: var(--color-text);
+  background: var(--color-background);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; line-height: 1.5; overflow-wrap: break-word; }
+h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
+h1, h2, h3 { font-family: var(--font-headings); font-weight: 600; line-height: 1.1; text-wrap: balance; }
+ul, ol { padding: 0; list-style: none; }
+/* Pictures get their width and height from the file. Without height: auto, one made narrower by CSS would look squashed. */
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-underline-offset: 0.2em; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
+/* Every section runs over the full width, and its content keeps to the page width. */
+.site-header, .site-footer, main > section, main > article { padding-inline: max(var(--gutter), (100% - var(--width)) / 2); }
+main > section, main > article { padding-block: var(--space); }
+
+.button { display: inline-block; padding: 0.6rem 1.2rem; border-radius: var(--corners); background: var(--color-accent); color: var(--color-accent-text); font-weight: 600; text-decoration: none; }
+.button:hover { text-decoration: underline; }
+
+.site-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.5rem 2rem; padding-block: 1.5rem; background: var(--color-accent); color: var(--color-accent-text); font-size: 1.25rem; font-weight: 600; }
+.site-name { text-decoration: none; }
+.site-header nav, .site-footer nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+.site-header nav a { text-decoration: none; }
+.site-header nav a:hover, .site-header nav a[aria-current="page"] { text-decoration: underline; }
+.site-footer { display: grid; grid-template-columns: 2fr 1fr; align-items: end; gap: 2rem; padding-block: var(--space); font-size: 1.25rem; }
+.site-footer .words { max-width: 40rem; font-size: clamp(1.5rem, 3vw, 2.1rem); font-weight: 600; line-height: 1.2; }
+@media (max-width: 45rem) { .site-footer { grid-template-columns: minmax(0, 1fr); } }
+
+/* Formatted text: the body of an entry. */
+.prose { max-width: 42rem; }
+.prose > * + * { margin-top: 1.25em; }
+.prose h2, .prose h3 { margin-top: 2em; }
+.prose ul { padding-left: 1.2em; list-style: disc; }
+.prose ol { padding-left: 1.4em; list-style: decimal; }
+
+/* The parts of this site. */
+body { font-size: 1.375rem; line-height: 1.2; }
+.page-title { font-family: var(--font-title); font-size: clamp(3.5rem, 11vw, 8rem); font-weight: 400; letter-spacing: -0.02em; line-height: 0.95; }
+h2 { font-size: clamp(1.75rem, 3.5vw, 2.4rem); }
+h3 { font-size: 1.4rem; }
+
+/* The books stand in a ruled grid. The first one is twice as wide. */
+.books > ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: var(--rule) solid var(--color-line); }
+.books li { border-bottom: var(--rule) solid var(--color-line); }
+.books li:first-child { grid-column: span 2; }
+@media (min-width: 56.01rem) { .books li:nth-child(3n), .books li:first-child { border-right: var(--rule) solid var(--color-line); } .books li:nth-child(3n+1):not(:first-child) { border-right: var(--rule) solid var(--color-line); } }
+@media (max-width: 56rem) { .books > ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } .books li:nth-child(even) { border-right: var(--rule) solid var(--color-line); } }
+@media (max-width: 36rem) { .books > ul { grid-template-columns: minmax(0, 1fr); } .books li:first-child { grid-column: auto; } .books li:nth-child(even) { border-right: 0; } }
+
+.reading { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 3rem 4rem; }
+.reading .prose { font-family: var(--font-reading); font-size: 1.25rem; line-height: 1.6; }
+.reading .prose h2 { font-family: var(--font-headings); font-size: 1.75rem; }
+.reading aside { display: grid; gap: 1.25rem; align-content: start; padding: 0 2rem 2rem 0; border: solid var(--color-line); border-width: 0 var(--rule) var(--rule) 0; }
+.reading aside p { font-family: var(--font-reading); font-size: 1.1rem; line-height: 1.6; }
+.reading aside img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+@media (max-width: 50rem) { .reading { grid-template-columns: minmax(0, 1fr); } }
+.years li { display: grid; grid-template-columns: 6rem 1fr; gap: 1rem; padding-block: 1rem; border-top: var(--rule) solid var(--color-line); }
+.years strong { font-weight: 600; }
+
+/* What the sections with other colours read to follow the site. */
+:root {
+  --site-background: var(--color-background);
+  --site-text: var(--color-text);
+  --site-accent: var(--color-accent);
+  --site-accent-text: var(--color-accent-text);
+  --site-surface: var(--color-surface);
+  --site-line: var(--color-line);
+}
+
+[data-colors=soft] {
+  --color-background: color-mix(in oklab, var(--site-background) 94%, var(--site-text));
+  --color-text: var(--site-text);
+  --color-accent: var(--site-accent);
+  --color-accent-text: var(--site-accent-text);
+  --color-surface: var(--site-background);
+  --color-line: color-mix(in oklab, var(--site-background) 80%, var(--site-text));
+}
+[data-colors=contrast] {
+  --color-background: var(--site-text);
+  --color-text: var(--site-background);
+  --color-accent: var(--site-background);
+  --color-accent-text: var(--site-text);
+  --color-surface: color-mix(in oklab, var(--site-text) 90%, var(--site-background));
+  --color-line: color-mix(in oklab, var(--site-text) 70%, var(--site-background));
+}
+[data-colors=accent] {
+  --color-background: var(--site-accent);
+  --color-text: var(--site-accent-text);
+  --color-accent: var(--site-accent-text);
+  --color-accent-text: var(--site-accent);
+  --color-surface: color-mix(in oklab, var(--site-accent) 90%, var(--site-accent-text));
+  --color-line: color-mix(in oklab, var(--site-accent) 65%, var(--site-accent-text));
+}
+[data-colors] { background-color: var(--color-background); color: var(--color-text); }

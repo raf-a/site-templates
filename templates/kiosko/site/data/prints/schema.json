@@ -1,0 +1,32 @@
+{
+  "kind": "collection",
+  "label": "Prints",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "price": {
+      "type": "text",
+      "label": "Price"
+    },
+    "size": {
+      "type": "text",
+      "label": "Size"
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture",
+      "required": true
+    },
+    "alt": {
+      "type": "text",
+      "label": "Picture description"
+    },
+    "body": {
+      "type": "html",
+      "label": "Text"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+<template sb:props="title:text, kind:text?, year:text?, summary:text?, link:url?" sb:scoped>
+  <article class="book-cell">
+    <h2><a sb:bind:href="{link}" sb:html="{title}"></a></h2>
+    <p class="summary" sb:if="summary" sb:html="{summary}"></p>
+    <p class="facts" sb:text="{kind} / {year}"></p>
+  </article>
+</template>

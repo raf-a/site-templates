@@ -1,0 +1,4 @@
+<base-layout title="Contact" description="How to reach the clinic.">
+  <section class="page-title"><h1>Come in</h1><p sb:text="{site.address}"></p><p sb:text="{site.hours}"></p></section>
+  <call-box title="Write or call" text="We answer the same day, usually between two patients." sb:bind:button="{site.phone}" sb:bind:link="tel:{site.phone}"></call-box>
+</base-layout>

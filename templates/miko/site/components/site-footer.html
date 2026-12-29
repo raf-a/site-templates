@@ -1,0 +1,8 @@
+<template>
+  <footer class="site-footer">
+    <nav aria-label="Social">
+      <a sb:for="item in site.social" sb:bind:href="{item.url}" sb:text="{item.label}"></a>
+    </nav>
+    <p sb:text="© {site.title}"></p>
+  </footer>
+</template>

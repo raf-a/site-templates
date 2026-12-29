@@ -1,0 +1,128 @@
+@font-face {
+  font-family: "Rubik Mono One";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/rubik-mono-one/rubik-mono-one-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Rubik Mono One";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/rubik-mono-one/rubik-mono-one-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Urbanist";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/assets/fonts/urbanist/urbanist-latin-ext-wght-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Urbanist";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/assets/fonts/urbanist/urbanist-latin-wght-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+:root {
+  /* @group Colours */
+  --color-background: #ffcab1;
+  --color-text: #621a29;
+  --color-accent: #621a29; /* @text --color-accent-text */
+  --color-accent-text: #ffcab1;
+  --color-surface: #f7c1aa; /* @text --color-text */
+  --color-line: #621a29;
+  /* @group Fonts */
+  --font-headings: Urbanist, system-ui, sans-serif;
+  --font-text: Urbanist, system-ui, sans-serif;
+  /* @group Shape */
+  --corners: 0px; /* @options Square=0px | Soft=8px | Round=20px */
+  --space: 1.75rem; /* @label Spacing @range 2 10 0.5 */
+  --width: 72rem; /* @label Page width @range 50 100 5 */
+  --font-title: "Rubik Mono One", system-ui, sans-serif; /* @label Name */
+  --gutter: clamp(1.25rem, 4vw, 3rem); /* @hidden */
+  font-family: var(--font-text);
+  color: var(--color-text);
+  background: var(--color-background);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; line-height: 1.5; overflow-wrap: break-word; }
+h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
+h1, h2, h3 { font-family: var(--font-headings); font-weight: 600; line-height: 1.1; text-wrap: balance; }
+ul, ol { padding: 0; list-style: none; }
+/* Pictures get their width and height from the file. Without height: auto, one made narrower by CSS would look squashed. */
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-underline-offset: 0.2em; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
+/* Every section runs over the full width, and its content keeps to the page width. */
+.site-header, .site-footer, main > section, main > article { padding-inline: max(var(--gutter), (100% - var(--width)) / 2); }
+main > section, main > article { padding-block: var(--space); }
+
+.button { display: inline-block; padding: 0.6rem 1.4rem; border-radius: var(--corners); background: var(--color-accent); color: var(--color-accent-text); text-decoration: none; }
+.button:hover { text-decoration: underline; }
+.site-header { background: var(--color-text); color: var(--color-background); }
+.site-header > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 2rem; padding: 0.75rem 1.5rem; border-inline: 1px solid; border-bottom: 1px solid; }
+.site-header a { text-decoration: none; text-transform: uppercase; }
+.site-header nav { display: contents; }
+.site-header nav a:hover, .site-header nav a[aria-current="page"] { text-decoration: underline; }
+.site-footer { padding-block: 3.5rem 4rem; }
+.site-footer > div { display: grid; justify-items: start; gap: 0.75rem; padding: 1.75rem; border: 1px solid var(--color-line); border-inline-width: 1px 8px; border-bottom-width: 4px; }
+.big-name { font-family: var(--font-title); font-size: clamp(2.25rem, 7vw, 4.5rem); line-height: 1; text-transform: uppercase; }
+
+/* Formatted text: the body of an entry. */
+.prose { max-width: 42rem; }
+.prose > * + * { margin-top: 1.25em; }
+.prose h2, .prose h3 { margin-top: 2em; }
+.prose ul { padding-left: 1.2em; list-style: disc; }
+.prose ol { padding-left: 1.4em; list-style: decimal; }
+
+/* The parts of this site. */
+body { font-size: 1.25rem; line-height: 1.35; }
+main > section { padding-block: 0; }
+.page-text > div { display: grid; gap: 1.5rem; padding: 3rem 1.5rem; border: 1px solid var(--color-line); border-top: 0; }
+.page-text h1 { font-size: clamp(2.5rem, 7vw, 4.5rem); font-weight: 400; line-height: 1.05; }
+.page-text p { max-width: 38rem; }
+
+/* What the sections with other colours read to follow the site. */
+:root {
+  --site-background: var(--color-background);
+  --site-text: var(--color-text);
+  --site-accent: var(--color-accent);
+  --site-accent-text: var(--color-accent-text);
+  --site-surface: var(--color-surface);
+  --site-line: var(--color-line);
+}
+
+[data-colors=soft] {
+  --color-background: color-mix(in oklab, var(--site-background) 94%, var(--site-text));
+  --color-text: var(--site-text);
+  --color-accent: var(--site-accent);
+  --color-accent-text: var(--site-accent-text);
+  --color-surface: var(--site-background);
+  --color-line: color-mix(in oklab, var(--site-background) 80%, var(--site-text));
+}
+[data-colors=contrast] {
+  --color-background: var(--site-text);
+  --color-text: var(--site-background);
+  --color-accent: var(--site-background);
+  --color-accent-text: var(--site-text);
+  --color-surface: color-mix(in oklab, var(--site-text) 90%, var(--site-background));
+  --color-line: color-mix(in oklab, var(--site-text) 70%, var(--site-background));
+}
+[data-colors=accent] {
+  --color-background: var(--site-accent);
+  --color-text: var(--site-accent-text);
+  --color-accent: var(--site-accent-text);
+  --color-accent-text: var(--site-accent);
+  --color-surface: color-mix(in oklab, var(--site-accent) 90%, var(--site-accent-text));
+  --color-line: color-mix(in oklab, var(--site-accent) 65%, var(--site-accent-text));
+}
+[data-colors] { background-color: var(--color-background); color: var(--color-text); }

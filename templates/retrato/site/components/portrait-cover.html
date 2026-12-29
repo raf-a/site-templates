@@ -1,0 +1,9 @@
+<template sb:props="name:text, picture:media, alt:text?, layout:select(portrait-right|portrait-left)=portrait-right" sb:scoped>
+  <section class="portrait-cover" sb:bind:data-layout="{layout}">
+    <div class="words">
+      <h1 class="page-title" sb:html="{name}"></h1>
+      <div class="intro"><slot></slot></div>
+    </div>
+    <img sb:bind:src="{picture}" sb:bind:alt="{alt | default:''}">
+  </section>
+</template>

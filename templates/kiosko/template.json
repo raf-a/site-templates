@@ -1,0 +1,8 @@
+{
+  "name": "Kiosko",
+  "category": "Shop",
+  "description": "A poster shop in black and white, so the prints bring the colour.",
+  "author": "Automattic",
+  "license": "GPL-2.0-or-later",
+  "source": "https://github.com/Automattic/themes/tree/trunk/kiosko"
+}
