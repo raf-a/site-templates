@@ -1,0 +1,21 @@
+{
+  "title": "Isle Thorne",
+  "menu": [
+    {
+      "label": "Shop",
+      "url": "/shop/"
+    },
+    {
+      "label": "About",
+      "url": "/about/"
+    }
+  ],
+  "social": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/"
+    }
+  ],
+  "email": "shop@example.com",
+  "address": "3 Harbor Works"
+}

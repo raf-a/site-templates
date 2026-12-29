@@ -1,4 +1,4 @@
-<base-layout title="Programme" description="Concerts, opera and plays on two stages.">
+<base-layout title="Program" description="Concerts, opera and plays on two stages.">
   <section class="masthead">
     <h1><span class="red">Piccolo Teatro</span> <br><span sb:text="{site.title}"></span></h1>
     <div class="two-columns large">
@@ -10,7 +10,7 @@
       <p class="large">Box office and subscriptions<br>6 Canyon Fort Street, Mainland</p>
     </div>
   </section>
-  <section class="programme" aria-label="Programme">
+  <section class="program" aria-label="Program">
     <event-row sb:for="e in events(sort:date)" sb:bind:title="{e.title}" sb:bind:date="{e.date}" sb:bind:summary="{e.summary}" sb:bind:link="{e.url}"></event-row>
     <p sb:empty>The next season is announced soon.</p>
   </section>

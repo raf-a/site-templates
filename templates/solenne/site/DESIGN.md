@@ -5,7 +5,7 @@ A showroom with the lights low. The photographs do the talking; the page around 
 
 ## Colors
 - `--color-background` white, `--color-text` and `--color-accent` nearly black.
-- `--color-quiet`: grey for the second sentence. `--color-line`: hairlines.
+- `--color-quiet`: gray for the second sentence. `--color-line`: hairlines.
 
 ## Typography
 `--font-headings`, tight and medium, very large. `--font-text` at normal size, seldom more than two sentences.

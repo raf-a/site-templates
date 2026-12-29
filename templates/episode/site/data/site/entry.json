@@ -1,0 +1,34 @@
+{
+  "title": "Episode",
+  "menu": [
+    {
+      "label": "Episodes",
+      "url": "/episodes/"
+    },
+    {
+      "label": "About",
+      "url": "/about/"
+    }
+  ],
+  "social": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/"
+    }
+  ],
+  "email": "hello@example.com",
+  "listen": [
+    {
+      "label": "Apple Podcasts",
+      "url": "https://podcasts.apple.com/"
+    },
+    {
+      "label": "Spotify",
+      "url": "https://open.spotify.com/"
+    },
+    {
+      "label": "RSS",
+      "url": "https://example.com/feed.xml"
+    }
+  ]
+}

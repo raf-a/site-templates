@@ -1,0 +1,334 @@
+{
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 744,
+      "sha256": "10c43a2a2a2be97154d987656739d5858e057fe960c5912bd08412c8fe5560bd"
+    },
+    {
+      "path": "assets/css/main.css",
+      "bytes": 6432,
+      "sha256": "44cc5f7b1e14ad3301200885a06993d46ed2709bcf7c6581776604fb16d5f9ff"
+    },
+    {
+      "path": "assets/fonts/overused-grotesk/OFL.txt",
+      "bytes": 4510,
+      "sha256": "f6c2b5e343ee784912490670409cf377ea6b6df8aec0c7fc51d616b052732337"
+    },
+    {
+      "path": "assets/fonts/overused-grotesk/overused-grotesk-latin-400-normal.woff2",
+      "bytes": 38104,
+      "sha256": "59725e5bfecc72d290bdfa2559a49a2c28fd328fb76023161ee45c5451cfecc8"
+    },
+    {
+      "path": "assets/fonts/overused-grotesk/overused-grotesk-latin-500-normal.woff2",
+      "bytes": 38096,
+      "sha256": "579756b59bc3e4b9e135a84b46bad34119d18219f3d7dbb4035924d62692e1ea"
+    },
+    {
+      "path": "assets/fonts/overused-grotesk/overused-grotesk-latin-600-normal.woff2",
+      "bytes": 37816,
+      "sha256": "494e559e9dcfca82b8ec749a709992f0e931fd64acb15679082ab7e0a693954c"
+    },
+    {
+      "path": "assets/fonts/overused-grotesk/overused-grotesk-latin-700-normal.woff2",
+      "bytes": 37952,
+      "sha256": "c2cb0e0e2b239936d82f5d400f7aea3c7e28e9324f55698647d969e35b4093da"
+    },
+    {
+      "path": "assets/fonts/overused-grotesk/overused-grotesk-latin-800-normal.woff2",
+      "bytes": 37960,
+      "sha256": "592721596cd287ebf63ced100e96842fe57693e3c197b5a4e4d6ad3ad24c919e"
+    },
+    {
+      "path": "assets/fonts/overused-grotesk/overused-grotesk-latin-900-normal.woff2",
+      "bytes": 36516,
+      "sha256": "bff8657d7fdd6436c1327cabcd15b77d8cc0df87a789ff38a10826e4e3fcb2c0"
+    },
+    {
+      "path": "assets/img/brick-peaks.webp",
+      "bytes": 115736,
+      "sha256": "e260a98052a1996cf520ad752039332e50b09858503a860ca60464d2e1e4574e"
+    },
+    {
+      "path": "assets/img/cocoon.webp",
+      "bytes": 84544,
+      "sha256": "745b5f4b5eac14e17161faf80be968e8cab6e35da7430935ee553893c63cdba9"
+    },
+    {
+      "path": "assets/img/curved-stairs.webp",
+      "bytes": 64368,
+      "sha256": "4dbd109ee87abd55641cda5d1a047709c172860f55387df3c12a068d1ce7c953"
+    },
+    {
+      "path": "assets/img/dark-waves.webp",
+      "bytes": 145694,
+      "sha256": "190d5e3db415a79527162a19a84778197cd561ca42758c29f877da458fae36e4"
+    },
+    {
+      "path": "assets/img/folded-balconies.webp",
+      "bytes": 23918,
+      "sha256": "95868da131b1764d62462ea20705ee2b2f53a9ac97312522998d0e4091c80425"
+    },
+    {
+      "path": "assets/img/four-silos.webp",
+      "bytes": 12420,
+      "sha256": "5f1c8ea64f17eaa841485e481fec52587161fae04f2717b116a5cfdc2fdcba31"
+    },
+    {
+      "path": "assets/img/glass-peaks.webp",
+      "bytes": 54244,
+      "sha256": "5f9787534533f2b46189bda978830ea630825768f1404ac9fbb4c836274dbb58"
+    },
+    {
+      "path": "assets/img/green-townhouse.webp",
+      "bytes": 69372,
+      "sha256": "3bf453d4d4cf418b0372906b88273c21e70b225c86de0ef23a1b5dd33b41399c"
+    },
+    {
+      "path": "assets/img/lighthouse.webp",
+      "bytes": 11938,
+      "sha256": "012921aefc500be95c4acde58fe729e6905948856956d7150c2d812aadf23a48"
+    },
+    {
+      "path": "assets/img/nyhavn.webp",
+      "bytes": 56506,
+      "sha256": "4cf320ea151830dd6f81875f46ba04a80c0192d33fc81b9fb0f85bb6a4eb6edf"
+    },
+    {
+      "path": "assets/img/philharmonie.webp",
+      "bytes": 59426,
+      "sha256": "fe0fae88167540032072bd657397b7d45a6695f7992b1a0a4d23e36773872a78"
+    },
+    {
+      "path": "assets/img/pink-boxes.webp",
+      "bytes": 37550,
+      "sha256": "8a010c5429dabec3da5a51f2cd8e8d2df3cb24131a00012d458223e1b164dbcf"
+    },
+    {
+      "path": "assets/img/pink-corner.webp",
+      "bytes": 85574,
+      "sha256": "1eb9d0e72166968c0cfe94f8f7daa89bb2361b6b90dd48b9d0387e85fe00c9fa"
+    },
+    {
+      "path": "assets/img/red-point.webp",
+      "bytes": 43766,
+      "sha256": "12fdf2f92ca533814e06b312b061f5470999572a4f722165c9e0271f5d7b86e8"
+    },
+    {
+      "path": "assets/img/round-tower.webp",
+      "bytes": 51540,
+      "sha256": "768dc63c9ca58002fc3fd69341e16e226f8903b971d2665c4a408ddf867088ee"
+    },
+    {
+      "path": "assets/img/spiral.webp",
+      "bytes": 21040,
+      "sha256": "ae226eadb6afb2b45cfadd32ee2acd4c17ee05c97a4c5859b40d0d677c7dd12b"
+    },
+    {
+      "path": "assets/img/stacked-timber.webp",
+      "bytes": 130342,
+      "sha256": "c9101362d99484e046f32c6443836563f5ee2941fa0b00cb68d882ea016015b9"
+    },
+    {
+      "path": "assets/img/terraces.webp",
+      "bytes": 52322,
+      "sha256": "9bc2f92c75279c59c254fd11f035ea1e0ab0b2ab62ae4869648d6ace491efa86"
+    },
+    {
+      "path": "assets/img/yellow-balconies.webp",
+      "bytes": 81680,
+      "sha256": "c2ab199fc8d7804319e0b111ee9efb66a5ed96f79879681dde5c6af4b0811f9c"
+    },
+    {
+      "path": "assets/img/yellow-tower.webp",
+      "bytes": 53114,
+      "sha256": "abd645e92cf3a4e0b934f7744377213aaddca38e98d674c70aea9ed0c6a98a91"
+    },
+    {
+      "path": "components/base-layout.html",
+      "bytes": 682,
+      "sha256": "6c0c0f110822083be59ab22e83f5ff43cf8c627c657079850b0e539a8cfcf8fc"
+    },
+    {
+      "path": "components/fact-list.css",
+      "bytes": 167,
+      "sha256": "3cba9e5ccd1463da49c23fb912950522726c03cc743cfed3705cb21d46c82901"
+    },
+    {
+      "path": "components/fact-list.html",
+      "bytes": 144,
+      "sha256": "424f30012e61c5f93ccc55eaab7cb06809f440cc0b4daea5bb965fb5060629a4"
+    },
+    {
+      "path": "components/photo-link.css",
+      "bytes": 274,
+      "sha256": "52eddc3a809b33d2228c36e337b747a7214ea6a6c3d04d554e02a5f30beb36bc"
+    },
+    {
+      "path": "components/photo-link.html",
+      "bytes": 216,
+      "sha256": "5baf0ead8a612f6ca50cbf918091b17a6069f3d2518c9ce2b104408a94e05c6c"
+    },
+    {
+      "path": "components/photo-wall.css",
+      "bytes": 435,
+      "sha256": "a34a5623c4c53448cadd57f6ccba716a7649726248710212a9b8b4d6bfbfdc7f"
+    },
+    {
+      "path": "components/photo-wall.html",
+      "bytes": 79,
+      "sha256": "7be29f2f458b14d0951cc0b259836d9629fac31d1fa2d938c80b0f7554c892f2"
+    },
+    {
+      "path": "components/site-footer.html",
+      "bytes": 237,
+      "sha256": "6278641b459fa39d5ef1b510663ec31cd939e7b4f4fe3dc219e8ec41306ca5c9"
+    },
+    {
+      "path": "components/site-header.html",
+      "bytes": 257,
+      "sha256": "15d529cba95f063487742c357d99ca51d25d5b241421a1025975fc76d4d3b1eb"
+    },
+    {
+      "path": "data/photos/brick-peaks/entry.json",
+      "bytes": 161,
+      "sha256": "19c5602712a3a4ed375a72fa5c9482a529971a2466ec4b6b5a4f5320bc40bc66"
+    },
+    {
+      "path": "data/photos/cocoon/entry.json",
+      "bytes": 161,
+      "sha256": "f1522538b97d432fd89580a9ec804dbf2b97865ef462965e497da5b08ff0da9e"
+    },
+    {
+      "path": "data/photos/curved-stairs/entry.json",
+      "bytes": 156,
+      "sha256": "ea44bcd6dd2338cb23d4ec3bb8544c6fc7bd853c0695bdf28c75167bc55e261f"
+    },
+    {
+      "path": "data/photos/dark-waves/entry.json",
+      "bytes": 141,
+      "sha256": "f5d43409db2d4bd2eb8f5b568013271ea32ec586ddcf80bfd3d600aee7710c77"
+    },
+    {
+      "path": "data/photos/folded-balconies/entry.json",
+      "bytes": 171,
+      "sha256": "e036989768b0222dd7ae1f6375cd438a9efe2f89cd1af4eb60d6093c59e2fb9b"
+    },
+    {
+      "path": "data/photos/four-silos/entry.json",
+      "bytes": 147,
+      "sha256": "1dadcd55bc3aeb53715eaba38a85640731ed9679c815b29df077c53ca084f22d"
+    },
+    {
+      "path": "data/photos/glass-peaks/entry.json",
+      "bytes": 152,
+      "sha256": "a6879fe44e77d74fe19ef15d7cf4918f547b6defc1ff9a45151bed07916b6800"
+    },
+    {
+      "path": "data/photos/green-townhouse/entry.json",
+      "bytes": 165,
+      "sha256": "f3e24fee2760f5f9de72166e7baf4502657ddb6350988403cecc07a1f80c3f9d"
+    },
+    {
+      "path": "data/photos/lighthouse/entry.json",
+      "bytes": 169,
+      "sha256": "2c5e28c0fa94988a76af7c007773deea5555bf15680b12006ae757180d5ac336"
+    },
+    {
+      "path": "data/photos/nyhavn/entry.json",
+      "bytes": 152,
+      "sha256": "baaf3a2706f0bb9a5a0ebb73cc4941fdcfcfca4da731823dd50b8c23b76dce08"
+    },
+    {
+      "path": "data/photos/philharmonie/entry.json",
+      "bytes": 176,
+      "sha256": "db62f0373c9199bc9b8a1a4a7aee7ab11b79c2a54340da80df53b4f90fd01d68"
+    },
+    {
+      "path": "data/photos/pink-boxes/entry.json",
+      "bytes": 165,
+      "sha256": "b861844a6b64a28977ee132dcc5a8c5af45d57f6893e5f1e1e447096517a92ed"
+    },
+    {
+      "path": "data/photos/pink-corner/entry.json",
+      "bytes": 160,
+      "sha256": "f13efe22c876fcb24b5c7eccbe5912a17c444568f8b33a990a8d4741d54624c9"
+    },
+    {
+      "path": "data/photos/red-point/entry.json",
+      "bytes": 152,
+      "sha256": "2b48e5a9898ae7917931c4e95b1429f4215c9851d18a0fa52f0aa086ad8bb59a"
+    },
+    {
+      "path": "data/photos/round-tower/entry.json",
+      "bytes": 158,
+      "sha256": "30d2071d82ef97ed0a345cf122fce0116aefc273156b907a13807ea8993f4f32"
+    },
+    {
+      "path": "data/photos/schema.json",
+      "bytes": 332,
+      "sha256": "2551c8dda171dd66e773d4f191b95b150315c66f29485e0de7991bd1365bd669"
+    },
+    {
+      "path": "data/photos/spiral/entry.json",
+      "bytes": 143,
+      "sha256": "4dea3cf55f98dc20e6c0819de1c3d347a7740a66fdb032cd0f4ed8d18ec75b17"
+    },
+    {
+      "path": "data/photos/stacked-timber/entry.json",
+      "bytes": 156,
+      "sha256": "9e552226e2a30c13eb138a8b378aa6f9c7fab4df11789fa0fda06c88cf0a2f8d"
+    },
+    {
+      "path": "data/photos/terraces/entry.json",
+      "bytes": 142,
+      "sha256": "418c6e919e55566d6135b00c289eaa5beb931e56c12ccde5d418da64d6126dc7"
+    },
+    {
+      "path": "data/photos/yellow-balconies/entry.json",
+      "bytes": 158,
+      "sha256": "84c6bb93e2fa208c0ea29e01fa5647e05abca35c8728c135363485573741c5a5"
+    },
+    {
+      "path": "data/photos/yellow-tower/entry.json",
+      "bytes": 148,
+      "sha256": "bf0ce7e5ace382efa92f1531e533d36b36f40948e9dbd11742f7f37e66c51a00"
+    },
+    {
+      "path": "data/site/entry.json",
+      "bytes": 372,
+      "sha256": "ae4a7f53207d618fa81cc88d3284212502548c4e8656ae6395633f0c60995ef3"
+    },
+    {
+      "path": "data/site/schema.json",
+      "bytes": 715,
+      "sha256": "86929e1e044285ad0e6b77a0287196e64d7b57299798b2bf8e0da9f84456864c"
+    },
+    {
+      "path": "pages/404.html",
+      "bytes": 211,
+      "sha256": "4b66fc5804fe94d87f64995055135e8392707fcf60f3e65fcf3cfc4ab6618196"
+    },
+    {
+      "path": "pages/about.html",
+      "bytes": 702,
+      "sha256": "25cffce5d128b2627c5bd011760397de290a3341b2b17673c59eaf2972615edf"
+    },
+    {
+      "path": "pages/contact.html",
+      "bytes": 374,
+      "sha256": "b34dbaeebb9ef1ed23ae803c3e667d1096654a531f5560a7cb09f5236962e32f"
+    },
+    {
+      "path": "pages/index.html",
+      "bytes": 621,
+      "sha256": "fb4aa475c8374593b7d91bf6fcf8edf2c2d42277768670b88a8698f35a83037c"
+    },
+    {
+      "path": "pages/photos/[slug].html",
+      "bytes": 320,
+      "sha256": "48dff7b4928f61ca07258e2e3311483f464f107a2350b8306ffc80e2bb3c2478"
+    }
+  ]
+}

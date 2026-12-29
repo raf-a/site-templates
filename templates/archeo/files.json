@@ -2,13 +2,13 @@
   "files": [
     {
       "path": "DESIGN.md",
-      "bytes": 759,
-      "sha256": "7d7eeb5d28b57ef052cc321a5317359695b6f34f69d4e2c6024f5d986f519657"
+      "bytes": 758,
+      "sha256": "e904d19dc2a6afcee5ed981594e755527984f7d8d6058f860dd6ed02902f1300"
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 7613,
-      "sha256": "cc1a32b952163f21e1cdada7ea35a43d9a9cccbffc44573d2a1a275781e25b87"
+      "bytes": 7611,
+      "sha256": "8e4dc6ca0766889020d4a754228e2bcfc861600407079e09995ef58551906bcd"
     },
     {
       "path": "assets/fonts/chivo/OFL.txt",
@@ -142,8 +142,8 @@
     },
     {
       "path": "data/writings/a-camera-in-the-forest/entry.json",
-      "bytes": 189,
-      "sha256": "f62f6127977f4d7381ddd5b7ea8c2196182b7acd67af7bd73b1fce4c68c0cd9a"
+      "bytes": 188,
+      "sha256": "b215180de267954482612f3ee71669afd50c1b43b75d20da7e33c37e32ab48ad"
     },
     {
       "path": "data/writings/drawing-in-the-rooms/body.html",
@@ -173,7 +173,7 @@
     {
       "path": "data/writings/who-is-chahk/body.html",
       "bytes": 162,
-      "sha256": "f682322a0c1a6553cb93d75180516900437262bdcd9c6eb5cfa0502015fd8db8"
+      "sha256": "0fdb2a1a6d1167d83a67bf5592f1a0a268034df601a43fa6347f35714baf0d5e"
     },
     {
       "path": "data/writings/who-is-chahk/entry.json",

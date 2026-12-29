@@ -7,8 +7,8 @@
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 7564,
-      "sha256": "aff7fc1c94da553f665e61ed4283b5962d8434ced07a7013c3c8cca6ae9006dc"
+      "bytes": 7562,
+      "sha256": "e6cfc95b3d1d9c661961ee40e2c65c4085e0e125a90e857ef6b3afa1ed0af7ac"
     },
     {
       "path": "assets/fonts/golos-text/OFL.txt",
@@ -117,8 +117,8 @@
     },
     {
       "path": "data/works/jazz-in-may/body.html",
-      "bytes": 103,
-      "sha256": "08450c20e5a013be873354c4a3621f85abd00d721d0bcd23913a4f9ef3f5d5fb"
+      "bytes": 102,
+      "sha256": "979c7848191d907ba23f82f86c509ba1d94e8783def6e2fd41a1822bbff31c02"
     },
     {
       "path": "data/works/jazz-in-may/entry.json",
@@ -127,8 +127,8 @@
     },
     {
       "path": "data/works/last-to-leave/body.html",
-      "bytes": 151,
-      "sha256": "786cfaf85756f0b4dc644c0a96fca494049f276bf2eb29827c9b40acb31cae1c"
+      "bytes": 150,
+      "sha256": "0ce1de35a4d3187105f6ddc70da589c7d548bca2ddeddf95562e462c2a0354ed"
     },
     {
       "path": "data/works/last-to-leave/entry.json",
@@ -138,7 +138,7 @@
     {
       "path": "data/works/night-swim/body.html",
       "bytes": 169,
-      "sha256": "b44843391f904004bf2e489dd0c987be889794d1625af5b8911a6ae97377d320"
+      "sha256": "f9524ad86815742facebf2c0329e33d31c36c217dc05d07e82988aaf6b86a13e"
     },
     {
       "path": "data/works/night-swim/entry.json",
@@ -208,12 +208,12 @@
     {
       "path": "pages/about.html",
       "bytes": 792,
-      "sha256": "c82e58e4e388df82747ff2bff48640af089196e2169d0c91e0d824884883b589"
+      "sha256": "36fc474f53d84a9d8d514b009ea56495de6752a9cefe05635b0eedca4dbc87fe"
     },
     {
       "path": "pages/index.html",
       "bytes": 1133,
-      "sha256": "25dbc1bb3646392f6d4abdc6043acca15d587cc376cf03d22287a869f0934d18"
+      "sha256": "89c56eaefbd194099533520cba77bd47ded8b1b8ab1a86c5ed24cc880610ef64"
     },
     {
       "path": "pages/work/[slug].html",

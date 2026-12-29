@@ -1,0 +1,2 @@
+:host { --quote-size: clamp(1.75rem, 3.6vw, 2.75rem); /* @label Quote size @options Medium=clamp(1.4rem, 2.6vw, 2rem) | Large=clamp(1.75rem, 3.6vw, 2.75rem) */ }
+blockquote { max-width: 24ch; margin-bottom: 1.5rem; max-width: 60rem; font-family: var(--font-italic); font-style: italic; font-size: var(--quote-size); line-height: 1.2; }

@@ -2,12 +2,12 @@
   "title": "Massimo",
   "menu": [
     {
-      "label": "Programme",
+      "label": "Program",
       "url": "/"
     },
     {
-      "label": "The theatre",
-      "url": "/theatre/"
+      "label": "The theater",
+      "url": "/theater/"
     },
     {
       "label": "Tickets",

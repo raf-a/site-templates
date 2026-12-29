@@ -15,7 +15,7 @@ One picture fills most of the screen, with a short text beside it. A dark band o
 
 ## Do's and Don'ts
 - Let the object stand free on the page, without a frame.
-- No colour accent, no rounded corners, no shadow.
+- No color accent, no rounded corners, no shadow.
 
 ## Directions
 - Built: thin capitals and old photographs, after the WordPress theme Archeo.

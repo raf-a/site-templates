@@ -15,7 +15,7 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 :root {
-  /* @group Colours */
+  /* @group Colors */
   --color-background: #ffffff;
   --color-text: #000000;
   --color-accent: #ff7d2f; /* @text --color-accent-text */
@@ -84,7 +84,7 @@ main > article.story { padding-top: 0; }
 .page-text { display: grid; gap: 2rem; }
 .page-text .prose { font-size: 1.2rem; }
 
-/* What the sections with other colours read to follow the site. */
+/* What the sections with other colors read to follow the site. */
 :root {
   --site-background: var(--color-background);
   --site-text: var(--color-text);

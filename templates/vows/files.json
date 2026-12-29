@@ -7,8 +7,8 @@
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 6698,
-      "sha256": "dc4f13f906c0d6b3403772788813c9291484d5a72396c320cc4d1dbd4b957e74"
+      "bytes": 6708,
+      "sha256": "3a56280b2caf701bb6a515fddbf24110463c5baa60f2c041476b35e8922e9a76"
     },
     {
       "path": "assets/fonts/figtree/OFL.txt",
@@ -77,8 +77,8 @@
     },
     {
       "path": "components/site-header.css",
-      "bytes": 617,
-      "sha256": "9f57cfc5b286865acbd1ea6031b12d287ed79d7053fd5a411f04b34f54baa739"
+      "bytes": 629,
+      "sha256": "92d1b2af710a27f43f435195f242319431128a2ce8b71ed1fa455a835fb5ecb5"
     },
     {
       "path": "components/site-header.html",
@@ -88,7 +88,7 @@
     {
       "path": "data/site/entry.json",
       "bytes": 462,
-      "sha256": "a3cb54800320d8a69e110f563ea0cb3b6708e54d26a2f19b87749d0ccd9d17ca"
+      "sha256": "3216037cc046167866dee4d875c4a7465742135965fadfdc229cc32de1e04c50"
     },
     {
       "path": "data/site/schema.json",

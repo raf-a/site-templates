@@ -1,0 +1,37 @@
+{
+  "kind": "collection",
+  "label": "Case studies",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "summary": {
+      "type": "text",
+      "label": "Summary"
+    },
+    "year": {
+      "type": "text",
+      "label": "Year"
+    },
+    "role": {
+      "type": "text",
+      "label": "Role"
+    },
+    "tint": {
+      "type": "select",
+      "label": "Color",
+      "options": ["green", "blue", "lime"]
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture",
+      "required": true
+    },
+    "body": {
+      "type": "html",
+      "label": "Text"
+    }
+  }
+}

@@ -7,8 +7,8 @@
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 6569,
-      "sha256": "f690dedd430c5b0626fc2e9cbf5bda3932b602dcf0bb09859d9f431b13ee079b"
+      "bytes": 6567,
+      "sha256": "72ed5254784245b701ca84f83a065b459589427682c0dafbf40aa6bc9c0b9e21"
     },
     {
       "path": "assets/fonts/rubik-mono-one/OFL.txt",
@@ -92,8 +92,8 @@
     },
     {
       "path": "components/two-tone-picture.css",
-      "bytes": 730,
-      "sha256": "c6c6e462bae30791769165174963d2f509b7dd6051a0cbbd166d79f38731833e"
+      "bytes": 728,
+      "sha256": "350a274aa19f475a85f69ae42541e2ed792822fb9f735c9433cf88084e6cbdc4"
     },
     {
       "path": "components/two-tone-picture.html",
@@ -118,7 +118,7 @@
     {
       "path": "pages/index.html",
       "bytes": 2741,
-      "sha256": "92796ba66b19c6566f9a139fb50533ac33b32b66e8c838ffbbe01624793edc22"
+      "sha256": "b9079228af4345691d52ffd9141ffd210fcac22811604e564ef8cb5dc50c0446"
     },
     {
       "path": "pages/visit.html",

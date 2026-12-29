@@ -1,0 +1,141 @@
+@font-face {
+  font-family: "Overused Grotesk";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/overused-grotesk/overused-grotesk-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Overused Grotesk";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/overused-grotesk/overused-grotesk-latin-500-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Overused Grotesk";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/overused-grotesk/overused-grotesk-latin-600-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Overused Grotesk";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/overused-grotesk/overused-grotesk-latin-700-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Overused Grotesk";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/assets/fonts/overused-grotesk/overused-grotesk-latin-800-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Overused Grotesk";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("/assets/fonts/overused-grotesk/overused-grotesk-latin-900-normal.woff2") format("woff2");
+}
+:root {
+  /* @group Colors */
+  --color-background: #fafaf9;
+  --color-text: #111111;
+  --color-accent: #111111; /* @text --color-accent-text */
+  --color-accent-text: #ffffff;
+  --color-surface: #eeeeed; /* @text --color-text */
+  --color-line: #cbcbcb;
+  /* @group Fonts */
+  --font-headings: "Overused Grotesk", system-ui, sans-serif;
+  --font-text: "Overused Grotesk", system-ui, sans-serif;
+  /* @group Shape */
+  --corners: 0px; /* @options Square=0px | Soft=8px | Round=20px */
+  --space: 4rem; /* @label Spacing @range 2 10 0.5 */
+  --width: 120rem; /* @label Page width @range 50 100 5 */
+  --gutter: clamp(0.75rem, 1.2vw, 1.25rem); /* @hidden */
+  font-family: var(--font-text);
+  color: var(--color-text);
+  background: var(--color-background);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; line-height: 1.5; overflow-wrap: break-word; }
+h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
+h1, h2, h3 { font-family: var(--font-headings); font-weight: 600; line-height: 1.1; text-wrap: balance; }
+ul, ol { padding: 0; list-style: none; }
+/* Pictures get their width and height from the file. Without height: auto, one made narrower by CSS would look squashed. */
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-underline-offset: 0.2em; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
+/* Every section runs over the full width, and its content keeps to the page width. */
+.site-header, .site-footer, main > section, main > article { padding-inline: max(var(--gutter), (100% - var(--width)) / 2); }
+main > section, main > article { padding-block: var(--space); }
+
+.button { display: inline-block; padding: 0.7rem 1.4rem; border-radius: var(--corners); background: var(--color-accent); color: var(--color-accent-text); text-decoration: none; }
+.button:hover { text-decoration: underline; }
+.site-header, .site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 2rem; padding-block: 0.9rem; font-size: 0.9rem; font-weight: 500; }
+.site-header nav, .site-footer nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+.site-header a, .site-footer a { text-decoration: none; }
+.site-header a:hover, .site-header nav a[aria-current="page"], .site-footer a:hover { text-decoration: underline; }
+
+/* Formatted text: the body of an entry. */
+.prose { max-width: 42rem; }
+.prose > * + * { margin-top: 1.25em; }
+.prose h2, .prose h3 { margin-top: 2em; }
+.prose ul { padding-left: 1.2em; list-style: disc; }
+.prose ol { padding-left: 1.4em; list-style: decimal; }
+
+/* The parts of this site. */
+h1, h2 { font-weight: 500; letter-spacing: -0.02em; }
+main > section.wall-section { padding-block: 0 2rem; }
+.unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.words { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 4fr); gap: 2.5rem clamp(2rem, 6vw, 6rem); align-items: start; }
+.words img { width: 100%; }
+.words .text { display: grid; gap: 1.5rem; max-width: 40rem; }
+.words h1 { font-size: clamp(1.75rem, 3.2vw, 2.75rem); }
+.words h2 { font-size: 1rem; }
+@media (max-width: 45rem) { .words { grid-template-columns: minmax(0, 1fr); } }
+main > article.photo { display: grid; justify-items: center; gap: 1rem; padding-block: 0.5rem 2rem; }
+.photo img { width: auto; max-height: min(100vh - 9rem, 52rem); object-fit: contain; }
+.photo-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 2rem; width: 100%; font-size: 0.9rem; font-weight: 500; }
+.photo h1 { font-size: 0.9rem; }
+
+/* What the sections with other colors read to follow the site. */
+:root {
+  --site-background: var(--color-background);
+  --site-text: var(--color-text);
+  --site-accent: var(--color-accent);
+  --site-accent-text: var(--color-accent-text);
+  --site-surface: var(--color-surface);
+  --site-line: var(--color-line);
+}
+
+[data-colors=soft] {
+  --color-background: color-mix(in oklab, var(--site-background) 94%, var(--site-text));
+  --color-text: var(--site-text);
+  --color-accent: var(--site-accent);
+  --color-accent-text: var(--site-accent-text);
+  --color-surface: var(--site-background);
+  --color-line: color-mix(in oklab, var(--site-background) 80%, var(--site-text));
+}
+[data-colors=contrast] {
+  --color-background: var(--site-text);
+  --color-text: var(--site-background);
+  --color-accent: var(--site-background);
+  --color-accent-text: var(--site-text);
+  --color-surface: color-mix(in oklab, var(--site-text) 90%, var(--site-background));
+  --color-line: color-mix(in oklab, var(--site-text) 70%, var(--site-background));
+}
+[data-colors=accent] {
+  --color-background: var(--site-accent);
+  --color-text: var(--site-accent-text);
+  --color-accent: var(--site-accent-text);
+  --color-accent-text: var(--site-accent);
+  --color-surface: color-mix(in oklab, var(--site-accent) 90%, var(--site-accent-text));
+  --color-line: color-mix(in oklab, var(--site-accent) 65%, var(--site-accent-text));
+}
+[data-colors] { background-color: var(--color-background); color: var(--color-text); }

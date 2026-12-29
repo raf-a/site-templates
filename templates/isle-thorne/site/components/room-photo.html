@@ -1,0 +1,6 @@
+<template sb:props="title:text, text:text?, picture:media, alt:text?, level:select(h1|h2)?" sb:scoped>
+  <section class="room-photo">
+    <img sb:bind:src="{picture}" sb:bind:alt="{alt}">
+    <div data-over-picture><h1 sb:if="level == 'h1'" sb:html="{title}"></h1><h2 sb:else sb:html="{title}"></h2><p sb:if="text" sb:text="{text}"></p></div>
+  </section>
+</template>

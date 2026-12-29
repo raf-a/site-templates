@@ -1,5 +1,5 @@
 :host {
-  --event-color: var(--color-accent); /* @label Text colour */
+  --event-color: var(--color-accent); /* @label Text color */
   --event-size: clamp(2rem, 5vw, 3.5rem); /* @label Title size @options Large=clamp(2rem, 5vw, 3.5rem) | Medium=clamp(1.6rem, 3.5vw, 2.5rem) */
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

@@ -14,7 +14,7 @@ One author, one portrait, all the books. For a writer, a translator or anyone wh
 A red cover with the portrait hanging below its edge, then a ruled grid of books. The first book is twice as wide.
 
 ## Do's and Don'ts
-- One ink only. No grey, no second colour.
+- One ink only. No gray, no second color.
 - Lines (`--rule`) separate things, never cards.
 
 ## Directions

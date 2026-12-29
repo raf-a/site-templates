@@ -1,0 +1,35 @@
+{
+  "kind": "collection",
+  "label": "Episodes",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "number": {
+      "type": "text",
+      "label": "Number"
+    },
+    "day": {
+      "type": "text",
+      "label": "Day"
+    },
+    "length": {
+      "type": "text",
+      "label": "Length"
+    },
+    "listen": {
+      "type": "url",
+      "label": "Link to listen"
+    },
+    "summary": {
+      "type": "text",
+      "label": "Summary"
+    },
+    "body": {
+      "type": "html",
+      "label": "Notes"
+    }
+  }
+}

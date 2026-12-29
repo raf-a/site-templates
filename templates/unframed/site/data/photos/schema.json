@@ -1,0 +1,20 @@
+{
+  "kind": "collection",
+  "label": "Photographs",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "picture": {
+      "type": "media",
+      "label": "Photograph",
+      "required": true
+    },
+    "alt": {
+      "type": "text",
+      "label": "Description"
+    }
+  }
+}

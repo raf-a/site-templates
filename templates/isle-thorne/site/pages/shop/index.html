@@ -1,0 +1,8 @@
+<base-layout title="Shop" description="Every piece we make.">
+  <section class="shop-list"><h1>All pieces</h1>
+    <h2>Lounge seats</h2><ul><li sb:for="p in pieces(where: p.line == 'Lounge seats')"><piece-tile sb:bind:title="{p.title}" sb:bind:price="{p.price}" sb:bind:picture="{p.picture}" sb:bind:alt="{p.alt}" sb:bind:link="{p.url}"></piece-tile></li></ul>
+    <h2>Lamps</h2><ul><li sb:for="p in pieces(where: p.line == 'Lamps')"><piece-tile sb:bind:title="{p.title}" sb:bind:price="{p.price}" sb:bind:picture="{p.picture}" sb:bind:alt="{p.alt}" sb:bind:link="{p.url}"></piece-tile></li></ul>
+    <h2>Coffee tables</h2><ul><li sb:for="p in pieces(where: p.line == 'Coffee tables')"><piece-tile sb:bind:title="{p.title}" sb:bind:price="{p.price}" sb:bind:picture="{p.picture}" sb:bind:alt="{p.alt}" sb:bind:link="{p.url}"></piece-tile></li></ul>
+    <h2>Armchairs</h2><ul><li sb:for="p in pieces(where: p.line == 'Armchairs')"><piece-tile sb:bind:title="{p.title}" sb:bind:price="{p.price}" sb:bind:picture="{p.picture}" sb:bind:alt="{p.alt}" sb:bind:link="{p.url}"></piece-tile></li></ul>
+  </section>
+</base-layout>

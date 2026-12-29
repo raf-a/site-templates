@@ -1,0 +1,4 @@
+<base-layout sb:page-for="e in episodes()" sb:bind:title="{e.title}" sb:bind:description="{e.summary}">
+  <article class="notes"><p class="when" sb:text="{e.number}, {e.day}, {e.length}"></p><h1 sb:html="{e.title}"></h1><a class="button" sb:if="e.listen" sb:bind:href="{e.listen}">Listen</a><div class="prose" sb:html="{e.body}"></div></article>
+  <listen-bar></listen-bar>
+</base-layout>

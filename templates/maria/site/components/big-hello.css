@@ -1,0 +1,7 @@
+:host { --title-size: clamp(2.75rem, 7.6vw, 6rem); /* @label Title size @options Medium=clamp(2.5rem, 5.5vw, 4.5rem) | Large=clamp(2.75rem, 7.6vw, 6rem) */ --dot: #16a34a; /* @label Dot */ }
+.note { display: inline-flex; align-items: center; gap: 0.6rem; margin-bottom: 1.75rem; padding: 0.4rem 1rem; border: 1px solid var(--color-line); border-radius: 100px; background: var(--color-surface); font-size: 0.95rem; }
+.note::before { content: ""; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--dot); }
+h1 { max-width: 13ch; font-size: var(--title-size); line-height: 1; }
+.below { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 2.5rem 4rem; margin-top: 2.25rem; }
+.text { max-width: 32rem; margin-bottom: 1.5rem; font-size: 1.2rem; }
+.facts-row { display: flex; flex-wrap: wrap; gap: 1.5rem 2.75rem; }

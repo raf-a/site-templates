@@ -1,7 +1,7 @@
 # Conference
 
 ## Overview
-A summit that looks like its printed programme: navy covers, bright green bands, blue titles.
+A summit that looks like its printed program: navy covers, bright green bands, blue titles.
 
 ## Colors
 - `--color-accent`: green, for buttons, bands and the light tone of pictures.
@@ -15,7 +15,7 @@ One sans, medium weight, large. Small bold capitals for labels.
 The cover title sits in a navy box over a two-tone picture. Then a long sentence, three cards, a tall picture beside the text, sponsors, tickets.
 
 ## Do's and Don'ts
-- Two-tone for wide pictures, full colour for small ones.
+- Two-tone for wide pictures, full color for small ones.
 - Sponsors are names set in type: replace them with logos you may use.
 
 ## Directions

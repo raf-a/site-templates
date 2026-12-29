@@ -3,12 +3,12 @@
     {
       "path": "DESIGN.md",
       "bytes": 684,
-      "sha256": "f6826d569b507764345d88c02ebe5cdda358e3ad69d08083eefde578d1c51c13"
+      "sha256": "1dfe6c948f55b7650c0daad171e03560bdb961300ecb83969c2a62d9f8ef79b7"
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 5744,
-      "sha256": "fec791c6b0ddddf13cad96aed4c0f93f755b33ffc5fecfe4de41235c7c7d95eb"
+      "bytes": 5754,
+      "sha256": "6f582ed9e4f532fde1eade3ea87e18490a660aef7c1e1aee72244922f96f1f34"
     },
     {
       "path": "assets/fonts/mona-sans/OFL.txt",
@@ -62,8 +62,8 @@
     },
     {
       "path": "components/side-picture.css",
-      "bytes": 774,
-      "sha256": "7121598a90942f9aa79f517635f330ae542d8de73011f1509d1f47ab9811871f"
+      "bytes": 784,
+      "sha256": "951b640f04cb039f561a9101b874b6daddc2bbda75020d4d194cdcc83fad4ce6"
     },
     {
       "path": "components/side-picture.html",

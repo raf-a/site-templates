@@ -1,0 +1,3 @@
+<template sb:props="title:text, number:text?, day:text?, length:text?, text:text?, link:url?" sb:scoped>
+  <article class="episode-row"><p class="meta"><span sb:if="number" sb:text="{number}"></span> <span sb:if="day" sb:text="{day}"></span> <span sb:if="length" sb:text="{length}"></span></p><h3><a sb:bind:href="{link}" sb:html="{title}"></a></h3><p sb:if="text" sb:text="{text}"></p></article>
+</template>

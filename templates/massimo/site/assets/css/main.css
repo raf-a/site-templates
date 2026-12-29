@@ -41,7 +41,7 @@
   src: url("/assets/fonts/overused-grotesk/overused-grotesk-latin-900-normal.woff2") format("woff2");
 }
 :root {
-  /* @group Colours */
+  /* @group Colors */
   --color-background: #fafafa;
   --color-text: #292724;
   --color-accent: #d9230f; /* @text --color-accent-text */
@@ -110,14 +110,14 @@ h3 { font-size: 1.5rem; letter-spacing: -0.02em; }
 .large { font-size: 1.25rem; line-height: 1.4; }
 .two-columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(20rem, 100%), 1fr)); gap: 1.5rem 3rem; }
 .masthead { display: grid; gap: 4rem; }
-.masthead, main > section.programme-title { padding-block: 1.5rem 3rem; }
-main > section.programme { padding: 0; }
+.masthead, main > section.program-title { padding-block: 1.5rem 3rem; }
+main > section.program { padding: 0; }
 .event-page { display: grid; gap: 3rem; }
 .event-page .facts { display: grid; gap: 1.5rem; font-size: 1.25rem; align-content: start; }
 .event-page .facts dt { font-weight: 600; color: var(--color-accent); }
 main > section.more { padding-top: 0; }
 
-/* What the sections with other colours read to follow the site. */
+/* What the sections with other colors read to follow the site. */
 :root {
   --site-background: var(--color-background);
   --site-text: var(--color-text);

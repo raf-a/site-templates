@@ -2,13 +2,13 @@
   "files": [
     {
       "path": "DESIGN.md",
-      "bytes": 640,
-      "sha256": "0d3b984d37c2cdfc324268b8c74a7f8c9f21ac1028a6c21fefe54b7a8e1da8af"
+      "bytes": 639,
+      "sha256": "788367c1c3d58ef2ef117a38995ae26a0b1b455700e6ab81b7a4f512a281777c"
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 6081,
-      "sha256": "6feaeb7ad0af5089107fb1f36814f08774ae560b395668fa38a5d6513c84dad0"
+      "bytes": 6079,
+      "sha256": "e52c561650966e5b95386807f591945bad50690a7cf083307ea4555d82fee6d9"
     },
     {
       "path": "assets/fonts/red-hat-display/OFL.txt",
@@ -77,8 +77,8 @@
     },
     {
       "path": "components/two-tone-picture.css",
-      "bytes": 730,
-      "sha256": "c6c6e462bae30791769165174963d2f509b7dd6051a0cbbd166d79f38731833e"
+      "bytes": 728,
+      "sha256": "350a274aa19f475a85f69ae42541e2ed792822fb9f735c9433cf88084e6cbdc4"
     },
     {
       "path": "components/two-tone-picture.html",
@@ -103,7 +103,7 @@
     {
       "path": "data/news/girls-night/entry.json",
       "bytes": 241,
-      "sha256": "b5e80c684dfd48edd66c1cce32776a80ff09f4d58b2d872b840e0d3104b33fe6"
+      "sha256": "79d6553eb463a75de63f87142444808faa9c3e72190758ee5e09a6d0c7eec532"
     },
     {
       "path": "data/news/new-ramp/body.html",
@@ -113,7 +113,7 @@
     {
       "path": "data/news/new-ramp/entry.json",
       "bytes": 243,
-      "sha256": "0fed14aec4083b8e0fcc01c1053d5b1f9dff10edeccde6ed71675b1bfac45edf"
+      "sha256": "ee54151842315593e25d6e4f71fb80ffd4909df6a1fcd01a868b5b0d5b547872"
     },
     {
       "path": "data/news/schema.json",
@@ -128,7 +128,7 @@
     {
       "path": "data/news/summer-camp/entry.json",
       "bytes": 270,
-      "sha256": "0b4b9924622e09f908866460c5e614671c4749cb304054b18f23b1ef24d163bb"
+      "sha256": "c088c2795da130b14ba28e329c7b8143275cd1cc07da42c7575136f052b9b9e3"
     },
     {
       "path": "data/site/entry.json",

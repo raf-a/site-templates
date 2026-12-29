@@ -31,7 +31,7 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 :root {
-  /* @group Colours */
+  /* @group Colors */
   --color-background: #ffffff;
   --color-text: #000000;
   --color-accent: #000000; /* @text --color-accent-text */
@@ -87,7 +87,7 @@ main > section, main > article { padding-block: var(--space); }
 .prose ol { padding-left: 1.4em; list-style: decimal; }
 
 /* The parts of this site. */
-body { display: flex; flex-direction: column; min-height: 100vh; }
+body { display: flex; flex-direction: column; min-height: min(100vh, 75rem); }
 main { flex: 1; }
 h1, h2, h3 { font-weight: 500; }
 .shop-title h1 { font-size: clamp(3rem, 6vw, 4.75rem); line-height: 1; text-transform: uppercase; }
@@ -103,7 +103,7 @@ main > section.shop-title { padding-bottom: 0; }
 .facts { display: grid; grid-template-columns: auto 1fr; gap: 0.4rem 1.5rem; width: 100%; padding-top: 1.5rem; border-top: 3px solid var(--color-line); }
 @media (max-width: 45rem) { .print { grid-template-columns: minmax(0, 1fr); } }
 
-/* What the sections with other colours read to follow the site. */
+/* What the sections with other colors read to follow the site. */
 :root {
   --site-background: var(--color-background);
   --site-text: var(--color-text);

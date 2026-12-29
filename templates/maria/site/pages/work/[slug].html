@@ -1,0 +1,5 @@
+<base-layout sb:page-for="c in cases()" sb:bind:title="{c.title}" sb:bind:description="{c.summary}" sb:bind:image="{c.picture}">
+  <article class="case"><h1 sb:text="{c.summary}"></h1><img sb:bind:src="{c.picture}" sb:bind:alt="Main screen of {c.title}">
+    <div class="case-text"><dl class="facts"><div><dt>Client</dt><dd sb:text="{c.title}"></dd></div><div><dt>Year</dt><dd sb:text="{c.year}"></dd></div><div><dt>Role</dt><dd sb:text="{c.role}"></dd></div></dl><div class="prose" sb:html="{c.body}"></div></div></article>
+  <last-word title="Something similar on your desk?" italic="Let’s talk."></last-word>
+</base-layout>

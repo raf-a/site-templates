@@ -1,0 +1,3 @@
+<template sb:props="title:text, text:text?, picture:media, tint:select(green|blue|lime)?, link:url?" sb:scoped>
+  <article class="case-card" sb:bind:data-tint="{tint}"><a sb:bind:href="{link}"><div class="frame"><img sb:bind:src="{picture}" alt=""></div><h2 sb:html="{title}"></h2><p class="quiet" sb:if="text" sb:text="{text}"></p></a></article>
+</template>

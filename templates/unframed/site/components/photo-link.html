@@ -1,0 +1,3 @@
+<template sb:props="title:text, picture:media, alt:text?, link:url?" sb:scoped>
+  <a class="photo-link" sb:bind:href="{link}" sb:bind:title="{title}"><img sb:bind:src="{picture}" sb:bind:alt="{alt}"></a>
+</template>

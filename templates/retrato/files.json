@@ -2,13 +2,13 @@
   "files": [
     {
       "path": "DESIGN.md",
-      "bytes": 800,
-      "sha256": "8bd578b4ca6071a35ab96134556e2e1032ece3c4d45db2de4dfc19448297c29b"
+      "bytes": 799,
+      "sha256": "817f62876bc22b0ca2f86e24e4226fbcd9ef4e2947165a870a0d6f93c17c5be0"
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 10151,
-      "sha256": "de40949178e35909cac371e925b0b799958826e459adb7deca78445ff5ffd07c"
+      "bytes": 10149,
+      "sha256": "4f56be0d2d175adf46935c10027c8847a58c0698cb9a5b99528415847108ec35"
     },
     {
       "path": "assets/fonts/instrument-serif/OFL.txt",
@@ -87,8 +87,8 @@
     },
     {
       "path": "components/portrait-cover.css",
-      "bytes": 882,
-      "sha256": "042c20b65bc9363572577e4961d9b2e7466e886772b20e6ee73fe9e369222c77"
+      "bytes": 880,
+      "sha256": "973a463959bc4e2371b88fe1efc3e185ee8acf3290cff9ddd10e08bd00a48ed6"
     },
     {
       "path": "components/portrait-cover.html",

@@ -15,7 +15,7 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 :root {
-  /* @group Colours */
+  /* @group Colors */
   --color-background: #063559;
   --color-text: #62ff88;
   --color-accent: #62ff88; /* @text --color-accent-text */
@@ -92,7 +92,7 @@ main > section.projects { padding-top: 0; }
 .columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr)); gap: 2.5rem; border-top: 1px solid var(--color-line); }
 .columns h2 { margin-bottom: 0.75rem; font-size: 1.5rem; }
 
-/* What the sections with other colours read to follow the site. */
+/* What the sections with other colors read to follow the site. */
 :root {
   --site-background: var(--color-background);
   --site-text: var(--color-text);

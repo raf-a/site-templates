@@ -7,7 +7,7 @@
     </div>
   </section>
   <section class="projects">
-    <ul class="two"><li sb:for="p in projects(limit:2, order: 'river-station stair-house hillside-gallery folded-wall harbour-terrace night-tower')"><project-card sb:bind:title="{p.title}" sb:bind:kind="{p.kind}" sb:bind:picture="{p.picture}" sb:bind:alt="{p.alt}" sb:bind:link="{p.url}"></project-card></li></ul>
-    <ul class="four"><li sb:for="p in projects(offset:2, order: 'river-station stair-house hillside-gallery folded-wall harbour-terrace night-tower')"><project-card sb:bind:title="{p.title}" sb:bind:kind="{p.kind}" sb:bind:picture="{p.picture}" sb:bind:alt="{p.alt}" sb:bind:link="{p.url}"></project-card></li></ul>
+    <ul class="two"><li sb:for="p in projects(limit:2, order: 'river-station stair-house hillside-gallery folded-wall harbor-terrace night-tower')"><project-card sb:bind:title="{p.title}" sb:bind:kind="{p.kind}" sb:bind:picture="{p.picture}" sb:bind:alt="{p.alt}" sb:bind:link="{p.url}"></project-card></li></ul>
+    <ul class="four"><li sb:for="p in projects(offset:2, order: 'river-station stair-house hillside-gallery folded-wall harbor-terrace night-tower')"><project-card sb:bind:title="{p.title}" sb:bind:kind="{p.kind}" sb:bind:picture="{p.picture}" sb:bind:alt="{p.alt}" sb:bind:link="{p.url}"></project-card></li></ul>
   </section>
 </base-layout>

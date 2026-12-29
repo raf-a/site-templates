@@ -1,0 +1,24 @@
+{
+  "title": "Maria",
+  "menu": [
+    {
+      "label": "Work",
+      "url": "/work/"
+    },
+    {
+      "label": "About",
+      "url": "/about/"
+    }
+  ],
+  "social": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/"
+    },
+    {
+      "label": "Dribbble",
+      "url": "https://dribbble.com/"
+    }
+  ],
+  "email": "hello@example.com"
+}

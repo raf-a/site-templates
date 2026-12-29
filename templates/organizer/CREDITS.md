@@ -4,7 +4,7 @@ Design: [Organizer](https://github.com/Automattic/themes/tree/trunk/organizer) b
 
 ## Pictures
 
-- `assets/img/works/`: drawn for this template, under its licence.
+- `assets/img/works/`: drawn for this template, under its license.
 
 ## Fonts
 

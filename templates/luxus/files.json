@@ -7,8 +7,8 @@
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 7480,
-      "sha256": "2159d4c38dae0d47bb6d482a62170767fc3d481480e213de0f746bbc352f2c7e"
+      "bytes": 7478,
+      "sha256": "3a063623f7de003e788bc988bf3718ab2cbe7298d11cdd5444c746ad15796b17"
     },
     {
       "path": "assets/fonts/hanken-grotesk/OFL.txt",
@@ -62,8 +62,8 @@
     },
     {
       "path": "components/salon-dome.css",
-      "bytes": 571,
-      "sha256": "462c81b544fff920ff6324cd092762775eaeb8442e9759bb6c5458bc9211f722"
+      "bytes": 569,
+      "sha256": "69dd0bc824d6821555dbed081d08f097fceb002293bbdc82a038e4b50c27f814"
     },
     {
       "path": "components/salon-dome.html",

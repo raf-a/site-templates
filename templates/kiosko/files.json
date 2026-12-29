@@ -2,13 +2,13 @@
   "files": [
     {
       "path": "DESIGN.md",
-      "bytes": 711,
-      "sha256": "c0db6133996a8b599c7e24a7ff64402bbd2749bdcf26d49067954532b812fa91"
+      "bytes": 709,
+      "sha256": "f3a3a54f2df2cb36288b8bd0df1a1a607fdc9011cc5840b3b07e29260253a31e"
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 7630,
-      "sha256": "8914c4e369e1fed3212f76df3a67fc62524f18c42a360217f4990633d9860b67"
+      "bytes": 7640,
+      "sha256": "6e0fc40c4e4f924d8e2c3c5ba8039c0f58356bb7abfcba6885001ae316252b7d"
     },
     {
       "path": "assets/fonts/oswald/OFL.txt",
@@ -107,8 +107,8 @@
     },
     {
       "path": "components/site-footer.html",
-      "bytes": 489,
-      "sha256": "880f524a8674c945b0c398d57ce0aec741cfc93586979f40bfcc958d352ca54e"
+      "bytes": 488,
+      "sha256": "e1c06f7af225d70da80298c5e81141b5eac475c3e5a428f11ce17148c4400237"
     },
     {
       "path": "components/site-header.html",
@@ -132,8 +132,8 @@
     },
     {
       "path": "data/prints/fold/entry.json",
-      "bytes": 164,
-      "sha256": "952797f73eda1f5c76991db5841a154c1ec7a9c2462e8c9b5c3260fc07ffe510"
+      "bytes": 163,
+      "sha256": "114d5e7f5031cc9cacd82b750380916dcee4864928a2a0eb458a2e01ce634520"
     },
     {
       "path": "data/prints/off-beat/body.html",
@@ -172,8 +172,8 @@
     },
     {
       "path": "data/prints/quarter-turn/entry.json",
-      "bytes": 178,
-      "sha256": "942763d75261163e3aa978f563c8834df2b5f964a9cad0e71f06d7625d1681a4"
+      "bytes": 177,
+      "sha256": "9edd812cf13ae409607146afd69060b3b31506f7044961ff488cf54471583777"
     },
     {
       "path": "data/prints/schema.json",

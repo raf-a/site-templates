@@ -4,7 +4,7 @@ Design: [Kiosko](https://github.com/Automattic/themes/tree/trunk/kiosko) by Auto
 
 ## Pictures
 
-- `assets/img/prints/`: drawn for this template, under its licence.
+- `assets/img/prints/`: drawn for this template, under its license.
 
 ## Fonts
 

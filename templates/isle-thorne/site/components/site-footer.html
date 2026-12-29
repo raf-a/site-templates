@@ -1,0 +1,6 @@
+<template>
+  <footer class="site-footer">
+    <div><p sb:text="{site.address}"></p><p><a sb:bind:href="mailto:{site.email}" sb:text="{site.email}"></a></p><p sb:for="item in site.social"><a sb:bind:href="{item.url}" sb:text="{item.label}"></a></p></div>
+    <p class="big-name" sb:text="{site.title}"></p>
+  </footer>
+</template>

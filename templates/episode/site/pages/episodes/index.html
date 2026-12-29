@@ -1,0 +1,3 @@
+<base-layout title="Episodes" description="All episodes.">
+  <section><h1 class="page-name">Episodes</h1><h2 class="section-title">The newest first</h2><div><episode-row sb:for="e in episodes(order: 'the-bell the-map the-bread the-wig the-bridge')" sb:bind:title="{e.title}" sb:bind:number="{e.number}" sb:bind:day="{e.day}" sb:bind:length="{e.length}" sb:bind:text="{e.summary}" sb:bind:link="{e.url}"></episode-row></div></section>
+</base-layout>

@@ -3,12 +3,12 @@
     {
       "path": "DESIGN.md",
       "bytes": 825,
-      "sha256": "15fbabe9d9528aa224b3363fc8640f181b0682f39f996611573cdf07beb2e76d"
+      "sha256": "5554cd7033d40129f1d2c77bfd5380efa255781097ed6a3815d48cf4156644e8"
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 7153,
-      "sha256": "7150e103b13ae6edf747251c0bdc0f3be4f1d742496710428417981e970f6d96"
+      "bytes": 7151,
+      "sha256": "c4079ab0566bba1a352d120b11b4717e1b5d4f5cd692fe384d52d939ebf91c1a"
     },
     {
       "path": "assets/fonts/inter-tight/OFL.txt",
@@ -127,8 +127,8 @@
     },
     {
       "path": "components/photo-cover.css",
-      "bytes": 946,
-      "sha256": "f96a5c3b996de539d4fbe38835eff43ab1a7e1207407d49c6890d4b1d8c78b45"
+      "bytes": 1005,
+      "sha256": "1ab655ce49c1ecf4f57dcff52a43e30ed3d784d4ed3ad0a6f037216901e63934"
     },
     {
       "path": "components/photo-cover.html",
@@ -147,8 +147,8 @@
     },
     {
       "path": "components/range-tile.css",
-      "bytes": 677,
-      "sha256": "e4438650f64552d356f9af0b6af8bfea15cdb7ace77f032f588f4a14847f5118"
+      "bytes": 676,
+      "sha256": "5313492111b4c4d8531f52f10370d1305e94b79b64746cc25eada019b3ad51cc"
     },
     {
       "path": "components/range-tile.html",

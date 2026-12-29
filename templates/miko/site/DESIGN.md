@@ -1,12 +1,12 @@
 # Miko
 
 ## Overview
-The screen is cut in two: words on a grey ground, and one picture over the whole height.
+The screen is cut in two: words on a gray ground, and one picture over the whole height.
 
 ## Colors
-- `--color-background`: warm dark grey.
+- `--color-background`: warm dark gray.
 - `--color-text` and `--color-accent`: white.
-Pictures are black and white, so the grey is the only tone.
+Pictures are black and white, so the gray is the only tone.
 
 ## Typography
 One family, `--font-headings` and `--font-text`: light for what is said, extra bold only for the name over the picture.

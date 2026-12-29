@@ -1,7 +1,7 @@
 # Massimo
 
 ## Overview
-A theatre programme set like a printed poster of the 1960s. For theatres, concert halls, festivals and anyone with dates to announce.
+A theater program set like a printed poster of the 1960s. For theaters, concert halls, festivals and anyone with dates to announce.
 
 ## Colors
 - `--color-background`: the white of the paper.
@@ -19,4 +19,4 @@ Thick bars (`--bar`) divide the page from edge to edge. Under each bar, two colu
 - No pictures, shadows or rounded boxes: the bars and the type do the work.
 
 ## Directions
-- Built: the Vignelli-style theatre poster, after the WordPress theme Massimo.
+- Built: the Vignelli-style theater poster, after the WordPress theme Massimo.

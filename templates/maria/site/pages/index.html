@@ -1,0 +1,11 @@
+<base-layout title="Product designer" description="Product design for teams with complicated problems." image="/assets/img/boardspeak.webp">
+  <big-hello note="Free for new projects from January" sb:bind:title="Hi, I’m {site.title}. I design digital products that" italic="actually make sense." text="Ten years of helping teams turn messy problems into things people can use without a manual."><one-number value="10" label="years in product design"></one-number><one-number value="40" label="products shipped"></one-number></big-hello>
+  <section><div class="head"><h2>Selected work</h2><a class="button line" href="/work/">All work</a></div><ul class="cases"><li sb:for="c in cases(order: 'town-hall next-page family-desk')"><case-card sb:bind:title="{c.title}" sb:bind:text="{c.summary}" sb:bind:picture="{c.picture}" sb:bind:tint="{c.tint}" sb:bind:link="{c.url}"></case-card></li></ul></section>
+  <section class="tiles"><div class="head"><h2>From a vague idea to a shipped product</h2></div><ul sb:list>
+    <li><skill-item title="Strategy" text="Finding the real problem, and deciding what not to build."></skill-item></li>
+    <li><skill-item title="Flows" text="Research and maps for work with a lot of steps."></skill-item></li>
+    <li><skill-item title="Systems" text="Components and words that stay the same while a product grows."></skill-item></li>
+    <li><skill-item title="Interfaces" text="Drawn, tried, and handed over with nothing left to guess."></skill-item></li></ul></section>
+  <kind-word quote="Every review left us with fewer screens and a clearer product." name="Daniel Brooks" role="Head of product, Next page"></kind-word>
+  <last-word title="Got something worth building?" italic="Let’s talk." text="I take on a few projects each quarter, from a short audit to a whole redesign."></last-word>
+</base-layout>

@@ -1,0 +1,11 @@
+<base-layout sb:page-for="p in pieces()" sb:bind:title="{p.title}" sb:bind:description="{p.alt}" sb:bind:image="{p.picture}">
+  <article class="piece">
+    <div class="piece-pictures"><img sb:bind:src="{p.picture}" sb:bind:alt="{p.alt}"><img sb:bind:src="{p.detail}" sb:bind:alt="{p.title}, detail"></div>
+    <div class="piece-text">
+      <h1 sb:html="{p.title}"></h1><p sb:text="{p.price}"></p>
+      <div class="prose" sb:html="{p.body}"></div>
+      <dl class="facts"><dt>Line</dt><dd sb:text="{p.line}"></dd><dt>Material</dt><dd sb:text="{p.material}"></dd><dt>Delivery</dt><dd>Six to eight weeks</dd></dl>
+      <a class="button" sb:bind:href="mailto:{site.email}?subject={p.title}">Ask about this piece</a>
+    </div>
+  </article>
+</base-layout>

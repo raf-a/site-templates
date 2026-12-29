@@ -2,13 +2,13 @@
   "files": [
     {
       "path": "DESIGN.md",
-      "bytes": 812,
-      "sha256": "91c008a75ad85959f53e78ca84b6cffd29388363a7c7d0ed865a59696064b38c"
+      "bytes": 809,
+      "sha256": "f5323cc9ea8f9e370b581b0660452660b33b279b12e0a308a84524c557716b96"
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 6116,
-      "sha256": "c361eb693ec22b94e531d55187159046e470e5f587849423dbe7c41acc9caa19"
+      "bytes": 6110,
+      "sha256": "f2b0478d99effb0791866bb08ac79bb4ee6ec7a07a6828d807603995e98aceb8"
     },
     {
       "path": "assets/fonts/inter/OFL.txt",
@@ -66,19 +66,19 @@
       "sha256": "3be1e14d6129a6f84bf03d71c6b314b4b7bcae0cea20d279762549771224a792"
     },
     {
-      "path": "components/programme-card.css",
+      "path": "components/program-card.css",
       "bytes": 450,
       "sha256": "bb554006feebe078b4f8a42379d1584e5629fd522b5132e5163b3e9dc5e35ade"
     },
     {
-      "path": "components/programme-card.html",
-      "bytes": 372,
-      "sha256": "212a0c873a3822bde4e2ed79536fb77ece13b0247f7b4961f2057d5b55661e20"
+      "path": "components/program-card.html",
+      "bytes": 370,
+      "sha256": "23b007ced7a896e2b2093725ed52d72a61b5a8825740b166f06a75141e918f48"
     },
     {
       "path": "components/site-footer.html",
       "bytes": 342,
-      "sha256": "653a17e62677e00638271f76356cd7906d102456cbc639341f3a3e03c74640fd"
+      "sha256": "bea273b36d2e5f0bd3d0c0ad741d49d9328a6008d133c2de78a4642bb2d80eee"
     },
     {
       "path": "components/site-header.html",
@@ -117,8 +117,8 @@
     },
     {
       "path": "components/two-tone-picture.css",
-      "bytes": 730,
-      "sha256": "c6c6e462bae30791769165174963d2f509b7dd6051a0cbbd166d79f38731833e"
+      "bytes": 728,
+      "sha256": "350a274aa19f475a85f69ae42541e2ed792822fb9f735c9433cf88084e6cbdc4"
     },
     {
       "path": "components/two-tone-picture.html",
@@ -127,8 +127,8 @@
     },
     {
       "path": "data/site/entry.json",
-      "bytes": 381,
-      "sha256": "08fbcbb247a05957ca58b34aee6314452a2e41ddc6c8336e482a971ca3efa280"
+      "bytes": 377,
+      "sha256": "f75e26e0770cf27dcfc0e1e4369d73e0eb599cf2c317bf0c48f5b76c3eb7b395"
     },
     {
       "path": "data/site/schema.json",
@@ -142,13 +142,13 @@
     },
     {
       "path": "pages/index.html",
-      "bytes": 2095,
-      "sha256": "b004732a7771c618d27b719a738191e5d9de82714c266b5f9562f39461c8dc05"
+      "bytes": 2069,
+      "sha256": "d4a46e8be4b67ec00617a62f5349b897305b97709b2536de44273540ad6312be"
     },
     {
-      "path": "pages/programme.html",
-      "bytes": 1136,
-      "sha256": "30e30bd6da7409b8f08eeea416e610a7a09b651e9568bf7c8b46c811c2b06c79"
+      "path": "pages/program.html",
+      "bytes": 1132,
+      "sha256": "c13131e8044bf2d3b7216d878727737506a80550268d16274ff9690d6b6e4002"
     }
   ]
 }

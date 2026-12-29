@@ -15,7 +15,7 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 :root {
-  /* @group Colours */
+  /* @group Colors */
   --color-background: #fbf4ef;
   --color-text: #374ac8;
   --color-accent: #ffc3cf; /* @text --color-accent-text */
@@ -81,7 +81,7 @@ main > section.menu-title { padding-bottom: 0; }
 .people ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; margin-top: 2rem; }
 @media (max-width: 34rem) { .people ul { gap: 0.75rem; } }
 
-/* What the sections with other colours read to follow the site. */
+/* What the sections with other colors read to follow the site. */
 :root {
   --site-tint-pink: var(--tint-pink);
   --site-tint-yellow: var(--tint-yellow);

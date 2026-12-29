@@ -1,0 +1,9 @@
+:host {
+  --columns: 4; /* @label Columns @range 2 8 1 */
+  --phone-columns: 2; /* @label Columns on a phone @range 1 4 1 */
+  --wall-gap: 0.9rem; /* @label Gap @range 0 3 0.1 */
+}
+:host { columns: var(--columns); column-gap: var(--wall-gap); }
+:host > * { break-inside: avoid; margin-bottom: var(--wall-gap); }
+@media (max-width: 64rem) { :host { columns: 3; } }
+@media (max-width: 40rem) { :host { columns: var(--phone-columns); } }

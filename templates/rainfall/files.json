@@ -7,8 +7,8 @@
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 6380,
-      "sha256": "81549d97d75a0c9b4cdc952df89395d8c26bb8f5701c110feef5ae19de104b2a"
+      "bytes": 6378,
+      "sha256": "ebed41a4362b29301591e4dbec2afafdd162e81cf684bee1bf9f42a04cb8a129"
     },
     {
       "path": "assets/fonts/inter/OFL.txt",
@@ -117,13 +117,13 @@
     },
     {
       "path": "data/issues/long-shadows/body.html",
-      "bytes": 142,
-      "sha256": "42bd858d0969cb736bbb65b6dc7be34c8141c59f51532691b4e5c7a46e2d54d7"
+      "bytes": 141,
+      "sha256": "3527fd5408e525087631b3949a55fa9b409dacc239ff7bf4fc657c832d0cd8be"
     },
     {
       "path": "data/issues/long-shadows/entry.json",
-      "bytes": 277,
-      "sha256": "f66b15a8ef45f9d3b6dccd29d383285ccbff3115f5ccc742f72d909277fb6ce9"
+      "bytes": 276,
+      "sha256": "8d90071f15c3ce25a4fef71852e80924088c97e211ce2f423947620343c6fe5a"
     },
     {
       "path": "data/issues/never-sleeps/body.html",

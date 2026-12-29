@@ -4,9 +4,9 @@ Design: [StrideForge](https://github.com/sukumarwp/free-business-website-templat
 
 ## Pictures
 
-- `assets/img/knee.webp`: from Pexels according to the original template, Pexels licence
-- `assets/img/runner.webp`: from Pexels according to the original template, Pexels licence
-- `assets/img/weights.webp`: from Pexels according to the original template, Pexels licence
+- `assets/img/knee.webp`: from Pexels according to the original template, Pexels license
+- `assets/img/runner.webp`: from Pexels according to the original template, Pexels license
+- `assets/img/weights.webp`: from Pexels according to the original template, Pexels license
 
 ## Fonts
 

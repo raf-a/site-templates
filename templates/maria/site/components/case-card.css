@@ -1,0 +1,9 @@
+:host { --frame-space: 8%; /* @label Space around @range 0 16 1 */ --frame-corners: 1.25rem; /* @label Corners @range 0 3 0.25 */ --case-tint: var(--color-surface); /* @hidden */ }
+:host[data-tint="green"] { --case-tint: var(--tint-green); }
+:host[data-tint="blue"] { --case-tint: var(--tint-blue); }
+:host[data-tint="lime"] { --case-tint: var(--tint-olive); }
+a { display: block; text-decoration: none; }
+.frame { margin-bottom: 1.25rem; padding: var(--frame-space) var(--frame-space) 0; border-radius: var(--frame-corners); overflow: hidden; background: var(--case-tint); }
+img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border-radius: 0.6rem 0.6rem 0 0; }
+h2 { margin-bottom: 0.4rem; font-size: 1.5rem; }
+a:hover h2 { text-decoration: underline; }

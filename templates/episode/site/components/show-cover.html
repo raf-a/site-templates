@@ -1,0 +1,3 @@
+<template sb:props="title:text, text:text?, picture:media, alt:text?" sb:scoped>
+  <section class="show-cover"><img sb:bind:src="{picture}" sb:bind:alt="{alt}"><div data-over-picture><h1 sb:html="{title}"></h1><p sb:if="text" sb:text="{text}"></p></div></section>
+</template>

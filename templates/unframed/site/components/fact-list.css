@@ -1,0 +1,3 @@
+:host { --list-space: 0.25rem; /* @label Line space @range 0 1 0.125 */ }
+h2 { margin-bottom: 0.5rem; font-size: 1rem; }
+ul { display: grid; gap: var(--list-space); }

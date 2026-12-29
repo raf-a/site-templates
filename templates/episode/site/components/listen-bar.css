@@ -1,0 +1,2 @@
+:host { --bar-space: 1.75rem; /* @label Height @range 0.5 4 0.25 */ }
+main > :host { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.75rem 2.5rem; padding-block: var(--bar-space); font-weight: 700; }

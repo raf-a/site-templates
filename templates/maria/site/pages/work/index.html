@@ -1,0 +1,3 @@
+<base-layout title="Work" description="Case studies.">
+  <section><div class="head"><h1>Work</h1><p class="quiet">Three projects where being clear was the whole job.</p></div><ul class="cases"><li sb:for="c in cases(order: 'town-hall next-page family-desk')"><case-card sb:bind:title="{c.title}" sb:bind:text="{c.summary}" sb:bind:picture="{c.picture}" sb:bind:tint="{c.tint}" sb:bind:link="{c.url}"></case-card></li></ul></section>
+</base-layout>

@@ -1,7 +1,7 @@
 :host {
-  --height: 88vh; /* @label Height @options Low=60vh | Medium=75vh | High=88vh | Full=100vh */
+  --height: min(88vh, 53rem); /* @label Height @options Low=min(60vh, 36rem) | Medium=min(75vh, 45rem) | High=min(88vh, 53rem) | Full=min(100vh, 60rem) */
   --words: center; /* @label Words @options Top=start | Middle=center | Bottom=end */
-  --words-color: #ffffff; /* @label Words colour */
+  --words-color: #ffffff; /* @label Words color */
   --shade: 20%; /* @label Shade @range 0 70 5 */
 }
 main > :host { position: relative; display: grid; align-items: var(--words); min-height: var(--height); padding-block: 5rem; color: var(--words-color); }

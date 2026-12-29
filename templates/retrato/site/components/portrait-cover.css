@@ -1,4 +1,4 @@
-:host { --cover-color: var(--color-accent); /* @label Cover colour */ --cover-text: var(--color-accent-text); /* @label Text colour */ --picture-drop: 5rem; /* @label Picture below the cover @range 0 12 1 */ display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 2rem 3rem; background: linear-gradient(var(--cover-color) calc(100% - var(--picture-drop)), transparent 0); color: var(--cover-text); }
+:host { --cover-color: var(--color-accent); /* @label Cover color */ --cover-text: var(--color-accent-text); /* @label Text color */ --picture-drop: 5rem; /* @label Picture below the cover @range 0 12 1 */ display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 2rem 3rem; background: linear-gradient(var(--cover-color) calc(100% - var(--picture-drop)), transparent 0); color: var(--cover-text); }
 main > :host { padding-block: 2rem 0; }
 .words { display: grid; gap: 3rem; align-content: space-between; padding-bottom: calc(var(--picture-drop) + 3.5rem); }
 .intro { max-width: 34rem; }

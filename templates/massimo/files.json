@@ -2,13 +2,13 @@
   "files": [
     {
       "path": "DESIGN.md",
-      "bytes": 857,
-      "sha256": "618f680573442ded0ebdcdfdfdaa77122832617a02fcb83d60e6c0b0920187c8"
+      "bytes": 855,
+      "sha256": "529738f8d59af885b84946e0b3f20ff32f4aefb93decf94330efc4791b914d99"
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 7129,
-      "sha256": "2bc706053f2a474d85de56678193ace6bd7b0d7d21f70cb053814dbb2cfd60d0"
+      "bytes": 7123,
+      "sha256": "4f632860486156af202f06cb6e0d11988d94b31fba36c64e6b5048c3688ac2c8"
     },
     {
       "path": "assets/fonts/overused-grotesk/OFL.txt",
@@ -52,8 +52,8 @@
     },
     {
       "path": "components/event-row.css",
-      "bytes": 869,
-      "sha256": "fa59f5242439003cdac3b239823939221c4f494804452bbc13d5cda3bb05da46"
+      "bytes": 868,
+      "sha256": "c885fa6c5d5dce26f48d3af63e0ce788f74c918f946fc1a5c1aeab303b83b995"
     },
     {
       "path": "components/event-row.html",
@@ -62,8 +62,8 @@
     },
     {
       "path": "components/price-row.css",
-      "bytes": 559,
-      "sha256": "f6e3332209711830f176b556458bb47838b68aa2a1d7e201afb89c539c367e4d"
+      "bytes": 558,
+      "sha256": "1e9a0294559d2b3a269fec92762cf6d362dd00a8d16e152b04e1a1803494ea1c"
     },
     {
       "path": "components/price-row.html",
@@ -137,8 +137,8 @@
     },
     {
       "path": "data/site/entry.json",
-      "bytes": 482,
-      "sha256": "ab5d6991aea2bb3da3be51e7acd9d6345763f4d495935875002e1b121b7b6043"
+      "bytes": 480,
+      "sha256": "ea7b2ad317c2a77727e27d264117e4270703a616a4dbaac859764ed30e78e3fb"
     },
     {
       "path": "data/site/schema.json",
@@ -157,13 +157,13 @@
     },
     {
       "path": "pages/index.html",
-      "bytes": 1142,
-      "sha256": "13e7aaf5cde4815b7231eea49b5d0b9fc9aae018bdc60365a3c0b57addbc8d11"
+      "bytes": 1136,
+      "sha256": "9365cb06255bc137b702ca4d4bc7b3ac274099542bc3f3d42d8d5da8ee380e10"
     },
     {
       "path": "pages/theatre.html",
       "bytes": 1266,
-      "sha256": "fc9837279882d2c32a13e75ccac45be2e14af70a4fcc0fd181adab9bbd145b8d"
+      "sha256": "89c909e1e0b09dd0428019de203151a5086fe76b77b5b2db250277728459bd3f"
     },
     {
       "path": "pages/tickets.html",

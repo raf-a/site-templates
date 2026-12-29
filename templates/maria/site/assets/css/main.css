@@ -1,0 +1,182 @@
+@font-face {
+  font-family: "Instrument Serif";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/instrument-serif/instrument-serif-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Instrument Serif";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/instrument-serif/instrument-serif-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Instrument Serif";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/instrument-serif/instrument-serif-latin-ext-400-italic.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Instrument Serif";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/instrument-serif/instrument-serif-latin-400-italic.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Hanken Grotesk";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/assets/fonts/hanken-grotesk/hanken-grotesk-latin-ext-wght-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Hanken Grotesk";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/assets/fonts/hanken-grotesk/hanken-grotesk-latin-wght-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+:root {
+  /* @group Colors */
+  --color-background: #fafaf9;
+  --color-text: #111111;
+  --color-accent: #111111; /* @text --color-accent-text */
+  --color-accent-text: #ffffff;
+  --color-surface: #ffffff; /* @text --color-text */
+  --color-line: #cbcbcb;
+  /* @group Fonts */
+  --font-headings: "Hanken Grotesk", system-ui, sans-serif;
+  --font-text: "Hanken Grotesk", system-ui, sans-serif;
+  /* @group Shape */
+  --corners: 100px; /* @options Square=0px | Soft=8px | Round=20px */
+  --space: 6rem; /* @label Spacing @range 2 10 0.5 */
+  --width: 72rem; /* @label Page width @range 50 100 5 */
+  --font-italic: "Instrument Serif", Georgia, serif; /* @label Italic */
+  --color-quiet: #57534e; /* @label Quiet text */
+  --tint-lime: #d7f94b; /* @label Lime */
+  --tint-green: #d3efe0; /* @label Pale green */
+  --tint-blue: #d5ebf2; /* @label Pale blue */
+  --tint-olive: #e8f0c4; /* @label Pale lime */
+  --gutter: clamp(1.25rem, 4vw, 3rem); /* @hidden */
+  font-family: var(--font-text);
+  color: var(--color-text);
+  background: var(--color-background);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; line-height: 1.5; overflow-wrap: break-word; }
+h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
+h1, h2, h3 { font-family: var(--font-headings); font-weight: 600; line-height: 1.1; text-wrap: balance; }
+ul, ol { padding: 0; list-style: none; }
+/* Pictures get their width and height from the file. Without height: auto, one made narrower by CSS would look squashed. */
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-underline-offset: 0.2em; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
+/* Every section runs over the full width, and its content keeps to the page width. */
+.site-header, .site-footer, main > section, main > article { padding-inline: max(var(--gutter), (100% - var(--width)) / 2); }
+main > section, main > article { padding-block: var(--space); }
+
+.button { display: inline-block; padding: 0.7rem 1.35rem; border: 1px solid var(--color-accent); border-radius: var(--corners); background: var(--color-accent); color: var(--color-accent-text); font-weight: 600; text-decoration: none; }
+.button.line { border-color: var(--color-line); background: transparent; color: var(--color-text); }
+.button:hover { text-decoration: underline; }
+.buttons { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.site-header, .site-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 2rem; padding-block: 1.25rem; }
+.site-name { display: flex; align-items: center; gap: 0.6rem; font-size: 1.15rem; font-weight: 600; text-decoration: none; }
+.site-name::before { content: ""; width: 1.6rem; height: 1.6rem; border: 0.45rem solid var(--site-text); border-radius: 0.45rem; background: var(--tint-lime); }
+.site-header nav, .site-footer nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.75rem; }
+.site-header nav a, .site-footer nav a { text-decoration: none; }
+.site-header nav a:hover, .site-header nav a[aria-current="page"], .site-footer nav a:hover { text-decoration: underline; }
+.site-footer { padding-block: 2.5rem; border-top: 1px solid var(--color-line); }
+
+/* Formatted text: the body of an entry. */
+.prose { max-width: 42rem; }
+.prose > * + * { margin-top: 1.25em; }
+.prose h2, .prose h3 { margin-top: 2em; }
+.prose ul { padding-left: 1.2em; list-style: disc; }
+.prose ol { padding-left: 1.4em; list-style: decimal; }
+
+/* The parts of this site. */
+h1, h2, h3 { font-weight: 500; letter-spacing: -0.03em; line-height: 1.05; }
+em { font-family: var(--font-italic); font-weight: 400; letter-spacing: -0.02em; }
+.quiet { color: var(--color-quiet); }
+.head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1.5rem 3rem; margin-bottom: 3rem; }
+.head h2, .head h1 { font-size: clamp(2.25rem, 5vw, 3.75rem); }
+.head p { max-width: 34rem; }
+.cases { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4rem 2rem; }
+.cases > li:first-child { grid-column: 1 / -1; }
+@media (max-width: 40rem) { .cases { grid-template-columns: minmax(0, 1fr); } }
+.tiles ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr)); gap: 2.5rem 2rem; }
+main > article.case { display: grid; gap: 3rem; padding-top: 3rem; }
+.case h1 { max-width: 16ch; font-size: clamp(2.5rem, 6vw, 4.75rem); }
+.case-text { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 2rem; }
+.case .prose { font-size: 1.25rem; }
+.facts { display: grid; gap: 1rem; align-content: start; }
+.facts dt { font-size: 0.9rem; color: var(--color-quiet); }
+@media (max-width: 45rem) { .case-text { grid-template-columns: minmax(0, 1fr); } }
+
+/* What the sections with other colors read to follow the site. */
+:root {
+  --site-quiet: var(--color-quiet);
+  --site-tint-lime: var(--tint-lime);
+  --site-tint-green: var(--tint-green);
+  --site-tint-blue: var(--tint-blue);
+  --site-tint-olive: var(--tint-olive);
+  --site-background: var(--color-background);
+  --site-text: var(--color-text);
+  --site-accent: var(--color-accent);
+  --site-accent-text: var(--color-accent-text);
+  --site-surface: var(--color-surface);
+  --site-line: var(--color-line);
+}
+
+[data-colors=soft] {
+  --tint-olive: var(--site-tint-olive);
+  --tint-blue: var(--site-tint-blue);
+  --tint-green: var(--site-tint-green);
+  --tint-lime: var(--site-tint-lime);
+  --color-quiet: var(--site-quiet);
+  --color-background: color-mix(in oklab, var(--site-background) 94%, var(--site-text));
+  --color-text: var(--site-text);
+  --color-accent: var(--site-accent);
+  --color-accent-text: var(--site-accent-text);
+  --color-surface: var(--site-background);
+  --color-line: color-mix(in oklab, var(--site-background) 80%, var(--site-text));
+}
+[data-colors=contrast] {
+  --tint-olive: var(--site-tint-olive);
+  --tint-blue: var(--site-tint-blue);
+  --tint-green: var(--site-tint-green);
+  --tint-lime: var(--site-tint-lime);
+  --color-quiet: var(--site-background);
+  --color-background: var(--site-text);
+  --color-text: var(--site-background);
+  --color-accent: var(--site-background);
+  --color-accent-text: var(--site-text);
+  --color-surface: color-mix(in oklab, var(--site-text) 90%, var(--site-background));
+  --color-line: color-mix(in oklab, var(--site-text) 70%, var(--site-background));
+}
+[data-colors=accent] {
+  --tint-olive: var(--site-tint-olive);
+  --tint-blue: var(--site-tint-blue);
+  --tint-green: var(--site-tint-green);
+  --tint-lime: var(--site-tint-lime);
+  --color-quiet: var(--site-accent-text);
+  --color-background: var(--site-accent);
+  --color-text: var(--site-accent-text);
+  --color-accent: var(--site-accent-text);
+  --color-accent-text: var(--site-accent);
+  --color-surface: color-mix(in oklab, var(--site-accent) 90%, var(--site-accent-text));
+  --color-line: color-mix(in oklab, var(--site-accent) 65%, var(--site-accent-text));
+}
+[data-colors] { background-color: var(--color-background); color: var(--color-text); }
