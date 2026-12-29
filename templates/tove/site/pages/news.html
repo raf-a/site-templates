@@ -1,0 +1,8 @@
+<base-layout title="News" layout="list">
+  <h1 class="has-text-align-center">News</h1>
+  <featured-post sb:bind:title="{p.title}" sb:bind:date="{p.date}" sb:bind:picture="{p.picture}" sb:bind:url="{p.url}" sb:bind:text="{p.excerpt}" sb:bind:start="{p.body | truncate:330}" label="Featured Post" sb:for="p in posts(where: p.featured, sort:-date, limit:1)"></featured-post>
+  <post-list>
+    <post-item sb:bind:title="{p.title}" sb:bind:date="{p.date}" sb:bind:picture="{p.picture}" sb:bind:url="{p.url}" sb:bind:text="{p.excerpt}" sb:bind:start="{p.body | truncate:330}" sb:for="p in posts(where: p.featured, sort:-date)"></post-item>
+    <post-item sb:bind:title="{p.title}" sb:bind:date="{p.date}" sb:bind:picture="{p.picture}" sb:bind:url="{p.url}" sb:bind:text="{p.excerpt}" sb:bind:start="{p.body | truncate:330}" sb:for="p in posts(where: not p.featured, sort:-date)"></post-item>
+  </post-list>
+</base-layout>

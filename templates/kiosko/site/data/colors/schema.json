@@ -1,0 +1,11 @@
+{
+  "kind": "collection",
+  "label": "Colors",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    }
+  }
+}

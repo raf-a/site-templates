@@ -1,0 +1,9 @@
+<template sb:props="product:text, one:text, many:text">
+  <!-- Filled from the reviews of the product. Without a review it stays away. -->
+  <div class="wc-block-components-product-rating wc-block-grid__product-rating" sb:bind:data-product="{product}" hidden>
+    <div class="wc-block-components-product-rating__container">
+      <div class="wc-block-components-product-rating__stars wc-block-grid__product-rating__stars" role="img" data-label="Rated % out of 5"><span>Rated <strong data-average></strong> out of 5 based on <span data-number></span> customer ratings</span></div>
+      <span class="wc-block-components-product-rating__reviews_count"><a class="woocommerce-review-link" href="#reviews" sb:bind:data-one="{one}" sb:bind:data-many="{many}"></a></span>
+    </div>
+  </div>
+</template>

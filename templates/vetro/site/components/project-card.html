@@ -1,9 +1,7 @@
-<template sb:props="title:text, kind:text?, picture:media, alt:text?, link:url?" sb:scoped>
-  <article class="project-card">
-    <a sb:bind:href="{link}">
-      <two-tone-picture sb:bind:picture="{picture}" sb:bind:alt="{alt}"></two-tone-picture>
-      <h2 sb:html="{title}"></h2>
-      <p sb:if="kind" sb:text="{kind}"></p>
-    </a>
-  </article>
+<template sb:props="title:text, url:url, image:media?, categories:list?, size:select(large|small)=small" sb:scoped>
+  <li>
+    <project-picture sb:if="image" sb:bind:image="{image}" sb:bind:alt="{title}" sb:bind:url="{url}" sb:bind:size="{size}"></project-picture>
+    <h2 class="wp-block-post-title"><a sb:bind:href="{url}" sb:text="{title}"></a></h2>
+    <div class="facts"><project-terms sb:bind:categories="{categories}"></project-terms></div>
+  </li>
 </template>

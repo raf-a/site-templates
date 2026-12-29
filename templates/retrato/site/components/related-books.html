@@ -1,0 +1,10 @@
+<template sb:props="heading:text" sb:scoped>
+  <section class="related-books is-layout-flex is-stacked">
+    <h3 sb:text="{heading}"></h3>
+    <!-- As in the theme: first the books with a wide cell on the home page, then the others of the three newest. -->
+    <ul>
+      <related-book sb:for="b in books(where: b.featured, sort:-date)" sb:bind:title="{b.title}" sb:bind:url="{b.url}" sb:bind:category="{b.category.title}" sb:bind:category-url="{b.category.url}" sb:bind:tag="{b.tag.title}" sb:bind:tag-url="{b.tag.url}"></related-book>
+      <related-book sb:for="b in books(sort:-date, limit:3)" sb:if="not b.featured" sb:bind:title="{b.title}" sb:bind:url="{b.url}" sb:bind:category="{b.category.title}" sb:bind:category-url="{b.category.url}" sb:bind:tag="{b.tag.title}" sb:bind:tag-url="{b.tag.url}"></related-book>
+    </ul>
+  </section>
+</template>

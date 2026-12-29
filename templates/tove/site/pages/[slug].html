@@ -1,0 +1,8 @@
+<base-layout sb:page-for="p in posts()" layout="post" sb:bind:title="{p.title}">
+  <post-heading sb:bind:title="{p.title}" sb:bind:date="{p.date}" sb:bind:picture="{p.picture}"></post-heading>
+  <post-text sb:bind:date="{p.date}" sb:bind:category="{p.category.title}" sb:bind:category-url="{p.category.url}" sb:bind:tag="{p.tag.title}" sb:bind:tag-url="{p.tag.url}">
+    <div class="wp-block-post-content is-layout-flow" sb:html="{p.body}"></div>
+  </post-text>
+  <post-comments sb:bind:post="{p.slug}" sb:bind:post-title="{p.title}" sb:bind:count="{p.comment_count}"></post-comments>
+  <post-neighbors sb:bind:date="{p.date}" sb:bind:slug="{p.slug}"></post-neighbors>
+</base-layout>

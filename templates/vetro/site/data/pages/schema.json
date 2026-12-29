@@ -1,0 +1,31 @@
+{
+  "kind": "collection",
+  "label": "Pages",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "date": {
+      "type": "date",
+      "label": "Date (for the order in the search)",
+      "required": true
+    },
+    "author": {
+      "type": "text",
+      "label": "Author (the search shows it)"
+    },
+    "start": {
+      "type": "select",
+      "label": "Begins with texts of Content > Site",
+      "options": [
+        "introduction"
+      ]
+    },
+    "body": {
+      "type": "html",
+      "label": "Text"
+    }
+  }
+}

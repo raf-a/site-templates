@@ -1,21 +1,23 @@
-# Kiosko
-
 ## Overview
-A poster shop that keeps out of the way. Black, white, thick lines; the prints bring the color.
+A poster shop in black and white: the frames, the bars and the type stay quiet, so the prints bring the color. A port of the block theme Kiosko by Automattic, with the shop pages of WooCommerce.
 
 ## Colors
-- `--color-background` white, `--color-text`, `--color-accent` and `--color-line` black.
-- `--color-surface`: the light gray wall behind a print.
+- `--wp--preset--color--base`: the white of the page, and the words on black.
+- `--wp--preset--color--contrast`: text and lines, a dark gray.
+- `--wp--preset--color--primary`: black, for titles, links, buttons, the notice and the footer.
+- `--wp--preset--color--tertiary`: a light gray, for the edges of the search and the dotted line.
 
 ## Typography
-`--font-headings`, tall and narrow, in capitals for titles. `--font-text` is plain, for facts and prices.
+Oswald for titles, narrow, with the name of the shop in capitals. Roboto for everything else, at about 15 px.
 
 ## Layout
-Thick lines divide the page. Prints hang in a grid, each on its own piece of wall.
+A black bar with the notice on top, a black footer with four columns below. Between them a page 1200 px wide: prints in three columns, with the filters at the left on the front page. Texts are 586 px wide.
 
 ## Do's and Don'ts
-- No color outside the prints.
-- A price is written once, next to the name.
+- Do let one print per tile carry the color.
+- Do keep prices small, below the title.
+- Don't add colored backgrounds, shadows or more fonts.
+- Don't crop a print in its frame: the pictures are square, with the frame and the wall around it.
 
 ## Directions
-- Built: the black and white shop, after the WordPress theme Kiosko. It has no cart: people order by email.
+- Built: the poster shop, as the theme has it.

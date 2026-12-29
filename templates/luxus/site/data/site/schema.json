@@ -22,17 +22,25 @@
       "type": "text",
       "label": "Heading of the address"
     },
-    "address": {
+    "address_street": {
       "type": "text",
-      "label": "Address"
+      "label": "Address, first line"
+    },
+    "address_city": {
+      "type": "text",
+      "label": "Address, second line"
     },
     "hours_title": {
       "type": "text",
       "label": "Heading of the open hours"
     },
-    "hours": {
+    "hours_days": {
       "type": "text",
-      "label": "Open hours"
+      "label": "Open hours, first line"
+    },
+    "hours_times": {
+      "type": "text",
+      "label": "Open hours, second line"
     },
     "phone": {
       "type": "text",
@@ -98,7 +106,7 @@
     },
     "footer_note": {
       "type": "text",
-      "label": "Last line of the footer"
+      "label": "Last line of the footer, before the site title"
     },
     "comments_address": {
       "type": "url",

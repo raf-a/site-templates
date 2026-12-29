@@ -1,0 +1,5 @@
+<base-layout layout="list" title="Work">
+  <project-index>
+    <project-row sb:for="p in projects(sort:-date)" sb:bind:title="{p.title}" sb:bind:url="{p.url}" sb:bind:image="{p.picture}" sb:bind:categories="{p.categories}" sb:bind:author="{p.author}" sb:bind:date="{p.date}"></project-row>
+  </project-index>
+</base-layout>

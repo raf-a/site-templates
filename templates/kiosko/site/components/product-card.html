@@ -1,9 +1,0 @@
-<template sb:props="title:text, price:text?, picture:media, alt:text?, link:url?" sb:scoped>
-  <article class="product-card">
-    <a sb:bind:href="{link}">
-      <framed-print sb:bind:picture="{picture}" sb:bind:alt="{alt}"></framed-print>
-      <h2 sb:html="{title}"></h2>
-      <p sb:if="price" sb:text="{price}"></p>
-    </a>
-  </article>
-</template>

@@ -1,0 +1,11 @@
+<template sb:props="title:text?, kind:text?, text:text?, category:text?, tag:text?, size:select(large|small)=large, align:select(left|center)=left" sb:scoped>
+  <div class="page-heading has-global-padding is-layout-constrained" sb:bind:data-size="{size}" sb:bind:data-align="{align}">
+    <div class="words wp-block-group alignwide is-layout-flex is-stacked">
+      <h1 sb:if="kind"><span sb:text="{kind}: "></span><span sb:text="{title}"></span></h1>
+      <h1 class="wp-block-post-title" sb:else sb:text="{title}"></h1>
+      <div class="wp-block-post-excerpt" sb:if="text"><p sb:text="{text}"></p></div>
+      <div class="wp-block-post-excerpt" sb:if="not text and category and tag"><p sb:text="{category} / {tag}"></p></div>
+      <div class="wp-block-post-excerpt" sb:if="not text and category and not tag"><p sb:text="{category}"></p></div>
+    </div>
+  </div>
+</template>

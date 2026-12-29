@@ -1,0 +1,8 @@
+<template sb:props="title:text, url:url, text:text, date:date, picture:media?, author:text?, author-url:url?">
+  <article class="found-row is-layout-flow">
+    <h2 class="wp-block-post-title"><a sb:bind:href="{url}" sb:text="{title}"></a></h2>
+    <figure class="wp-block-post-featured-image" sb:if="picture"><a sb:bind:href="{url}"><img sb:bind:src="{picture}" sb:bind:alt="{title}"></a></figure>
+    <div class="wp-block-post-excerpt"><p class="wp-block-post-excerpt__excerpt" sb:text="{text | truncate:307}"></p></div>
+    <div class="has-global-padding is-layout-constrained"><div class="is-layout-flex"><div class="wp-block-post-author-name" sb:if="author"><a sb:bind:href="{author-url}" class="wp-block-post-author-name__link" sb:text="{author}"></a></div><div class="wp-block-post-date has-small-font-size"><a sb:bind:href="{url}"><time sb:bind:datetime="{date}" sb:text="{date | date:'long'}"></time></a></div></div></div>
+  </article>
+</template>

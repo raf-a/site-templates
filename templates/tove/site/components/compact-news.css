@@ -1,0 +1,2 @@
+h2 { margin-bottom: var(--wp--preset--spacing--40); text-transform: uppercase; }
+h2 + ul { margin-top: 0; }

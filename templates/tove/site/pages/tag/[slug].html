@@ -1,0 +1,6 @@
+<base-layout sb:page-for="t in tags()" layout="list" sb:bind:title="{t.title}">
+  <list-heading kind="Tag" sb:bind:name="{t.title}"></list-heading>
+  <post-list look="rows">
+    <post-row sb:bind:title="{p.title}" sb:bind:date="{p.date}" sb:bind:picture="{p.picture}" sb:bind:url="{p.url}" sb:for="p in posts(where: p.tag.slug == t.slug, sort:-date)"></post-row>
+  </post-list>
+</base-layout>

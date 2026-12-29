@@ -1,0 +1,7 @@
+:host { --search-form-width: 400px; /* @label Width @range 280 800 20 */ display: block; }
+form { margin: 0; }
+.field { display: flex; margin: auto; max-width: 100%; width: var(--search-form-width); }
+input, button { background-color: var(--wp--preset--color--senary); border: 2px solid var(--wp--preset--color--foreground); font-size: var(--wp--preset--font-size--small); }
+input { appearance: none; flex-grow: 1; font-weight: inherit; line-height: inherit; min-width: 3rem; padding: 15px 18px; }
+button { align-items: center; color: inherit; cursor: pointer; display: flex; flex-shrink: 0; font-weight: 700; justify-content: center; line-height: 0; margin-left: 16px; min-width: 58px; padding: 0; }
+button svg { fill: currentColor; height: 40px; margin: auto; width: 40px; }

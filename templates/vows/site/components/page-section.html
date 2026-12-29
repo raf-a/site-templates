@@ -3,7 +3,7 @@
     <h1 class="names"><a href="/" rel="home" sb:text="{site.title}"></a></h1>
     <div class="sheet">
       <div class="top">
-        <h1 class="title" sb:if="topic"><span sb:text="{title}: "></span><span sb:text="{topic}"></span></h1>
+        <h1 class="title" sb:if="topic"><span sb:text="{title}"></span> <span sb:text="{topic}"></span></h1>
         <h1 class="title" sb:else sb:text="{title}"></h1>
         <slot name="under"></slot>
       </div>

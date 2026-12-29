@@ -1,0 +1,11 @@
+{
+  "kind": "collection",
+  "label": "Product tags",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    }
+  }
+}

@@ -3,6 +3,6 @@
   "category": "Shop",
   "description": "A poster shop in black and white, so the prints bring the color.",
   "author": "Automattic",
-  "license": "GPL-2.0-or-later",
+  "license": "GPL-3.0-or-later",
   "source": "https://github.com/Automattic/themes/tree/trunk/kiosko"
 }

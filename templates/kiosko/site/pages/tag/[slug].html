@@ -1,0 +1,5 @@
+<base-layout sb:page-for="t in tags()" sb:bind:title="{t.title}">
+  <post-list sb:bind:title="{t.title}">
+    <tagged-post sb:for="p in posts(sort:-date)" sb:bind:post="{p}" sb:bind:tag="{t.slug}"></tagged-post>
+  </post-list>
+</base-layout>

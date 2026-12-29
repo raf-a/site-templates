@@ -1,0 +1,19 @@
+{
+  "title": "Green Wall",
+  "date": "2022-10-06",
+  "picture": "/assets/img/green-wall.webp",
+  "picture_alt": "A bright green staircase wall with a wooden handrail",
+  "excerpt": "One color for the stairs, and a handrail in wood.",
+  "categories": [
+    {
+      "category": "interiors"
+    }
+  ],
+  "tags": [
+    {
+      "tag": "timber"
+    }
+  ],
+  "author": "United Architects Collab",
+  "comment_count": 0
+}

@@ -1,0 +1,9 @@
+<template sb:scoped>
+  <div class="site-logo is-layout-flex">
+    <div class="picture" sb:if="site.logo"><a href="/" rel="home"><img sb:bind:src="{site.logo}" sb:bind:alt="{site.title}"></a></div>
+    <p>
+      <a href="/" rel="home" sb:if="page.url == '/'" aria-current="page" sb:text="{site.title}"></a>
+      <a href="/" rel="home" sb:else sb:text="{site.title}"></a>
+    </p>
+  </div>
+</template>

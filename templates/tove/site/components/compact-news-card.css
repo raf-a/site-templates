@@ -1,0 +1,7 @@
+.has-gap > .wp-block-post-excerpt { margin-top: 0; }
+.card { border-radius: 16px; padding: var(--wp--preset--spacing--30); }
+.wp-block-columns { gap: var(--wp--preset--spacing--30); }
+.picture { flex-basis: 33.33%; flex-grow: 0; }
+.picture figure { margin: 0; }
+.picture img { height: 170px; }
+.date { font-weight: 700; }

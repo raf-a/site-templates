@@ -1,0 +1,6 @@
+<template sb:props="categories:list?, tags:list?, separator:select(times|comma)=times" sb:scoped>
+  <div class="project-terms">
+    <span class="term" sb:for="item in categories"><a rel="tag" sb:bind:href="{item.category.url}" sb:text="{item.category.title}"></a><span class="separator" sb:if="not $last and separator == 'times'"> × </span><span class="separator" sb:if="not $last and separator == 'comma'">, </span></span>
+    <span class="term" sb:for="item in tags"><a rel="tag" sb:bind:href="{item.tag.url}" sb:text="{item.tag.title}"></a><span class="separator" sb:if="not $last and separator == 'times'"> × </span><span class="separator" sb:if="not $last and separator == 'comma'">, </span></span>
+  </div>
+</template>

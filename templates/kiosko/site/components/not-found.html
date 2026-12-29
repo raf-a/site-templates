@@ -1,0 +1,13 @@
+<template sb:props="title:text, placeholder:text">
+  <div class="not-found has-global-padding is-layout-constrained">
+    <div class="wp-block-cover alignfull is-light">
+      <div class="wp-block-cover__inner-container is-layout-flow">
+        <div class="has-global-padding is-layout-constrained">
+          <h1 class="has-large-font-size" id="oops-that-page-can-t-be-found" sb:text="{title}"></h1>
+          <slot></slot>
+          <search-form for="posts" sb:bind:placeholder="{placeholder}"></search-form>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>

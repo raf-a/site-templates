@@ -1,0 +1,13 @@
+<base-layout title="Search Results" area="shop">
+  <search-results title="Search Results for “%”">
+    <shop-list title="Search results for: “%”" first="Relevance" breadcrumb="false">
+      <li sb:for="p in products(sort:-date)" sb:bind:data-date="{p.date}"><product-tile sb:bind:product="{p}"></product-tile><template data-full><p sb:text="{p.summary}"></p><div sb:html="{p.body}"></div></template></li>
+    </shop-list>
+    <template data-none>
+      <div class="wp-block-query-no-results">
+        <p>No products were found matching your selection.</p>
+        <search-form placeholder="Search products…"></search-form>
+      </div>
+    </template>
+  </search-results>
+</base-layout>

@@ -1,0 +1,28 @@
+{
+  "title": "Mezhi",
+  "date": "2024-03-15",
+  "price": "39.90",
+  "picture": "/assets/img/prints/mezhi.svg",
+  "picture_alt": "Framed poster with black and brown half circles on sand and pink fields",
+  "category": "geometric",
+  "tags": [
+    {
+      "tag": "circles"
+    }
+  ],
+  "colors": [
+    {
+      "color": "black"
+    },
+    {
+      "color": "brown"
+    }
+  ],
+  "sizes": [
+    {
+      "size": "size-21x30-cm"
+    }
+  ],
+  "sku": "KSK-006",
+  "summary": "Three half circles turn around the edges of a warm grid."
+}

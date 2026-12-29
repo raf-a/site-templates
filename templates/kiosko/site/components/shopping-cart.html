@@ -1,0 +1,23 @@
+<template sb:props="empty:text, news:text, totals:text, checkout:text">
+  <div class="wp-block-woocommerce-cart">
+    <coupon-notice></coupon-notice>
+    <div class="wp-block-woocommerce-empty-cart-block" data-empty>
+      <h2 class="has-text-align-center with-empty-cart-icon wc-block-cart__empty-cart__title" sb:text="{empty}"></h2>
+      <hr class="wp-block-separator is-style-dots">
+      <h2 class="has-text-align-center" sb:text="{news}"></h2>
+      <slot></slot>
+    </div>
+    <template data-filled>
+      <div class="cart-size">
+        <div class="wc-block-components-sidebar-layout wc-block-cart is-sized">
+          <div class="wc-block-components-main wc-block-cart__main"><cart-lines></cart-lines></div>
+          <div class="wc-block-components-sidebar wc-block-cart__sidebar">
+            <div><span class="wc-block-cart__totals-title" sb:text="{totals}"></span><cart-totals></cart-totals></div>
+            <div class="wc-block-cart__submit"><div class="wc-block-cart__submit-container"><a href="/checkout/" class="components-button wc-block-components-button wp-element-button wc-block-cart__submit-button contained"><span class="wc-block-components-button__text" sb:text="{checkout}"></span></a></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="wc-block-cart wc-block-cart__sticky" hidden><div class="wc-block-cart__submit-container wc-block-cart__submit-container--sticky"><a href="/checkout/" class="components-button wc-block-components-button wp-element-button wc-block-cart__submit-button contained"><span class="wc-block-components-button__text" sb:text="{checkout}"></span></a></div></div>
+    </template>
+  </div>
+</template>

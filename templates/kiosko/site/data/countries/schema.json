@@ -1,0 +1,70 @@
+{
+  "kind": "single",
+  "label": "Countries of the checkout",
+  "fields": {
+    "list": {
+      "type": "list",
+      "label": "Countries",
+      "fields": {
+        "code": {
+          "type": "text",
+          "label": "Code"
+        },
+        "name": {
+          "type": "text",
+          "label": "Name"
+        },
+        "state_label": {
+          "type": "text",
+          "label": "Name of the state field"
+        },
+        "state_optional": {
+          "type": "boolean",
+          "label": "State may be empty"
+        },
+        "no_state": {
+          "type": "boolean",
+          "label": "No state field"
+        },
+        "city_label": {
+          "type": "text",
+          "label": "Name of the city field"
+        },
+        "city_optional": {
+          "type": "boolean",
+          "label": "City may be empty"
+        },
+        "postcode_label": {
+          "type": "text",
+          "label": "Name of the postcode field"
+        },
+        "postcode_optional": {
+          "type": "boolean",
+          "label": "Postcode may be empty"
+        },
+        "no_postcode": {
+          "type": "boolean",
+          "label": "No postcode field"
+        },
+        "order": {
+          "type": "text",
+          "label": "Order of the fields, if not the usual one"
+        },
+        "states": {
+          "type": "list",
+          "label": "States",
+          "fields": {
+            "code": {
+              "type": "text",
+              "label": "Code"
+            },
+            "name": {
+              "type": "text",
+              "label": "Name"
+            }
+          }
+        }
+      }
+    }
+  }
+}

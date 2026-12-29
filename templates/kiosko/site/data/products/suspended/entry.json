@@ -1,0 +1,29 @@
+{
+  "title": "Suspended",
+  "date": "2024-03-16",
+  "price": "49.90",
+  "sale_price": "39.90",
+  "picture": "/assets/img/prints/suspended.svg",
+  "picture_alt": "Framed poster with a brown circle over a pink bowl and a black dome",
+  "category": "abstract",
+  "tags": [
+    {
+      "tag": "circles"
+    }
+  ],
+  "colors": [
+    {
+      "color": "brown"
+    },
+    {
+      "color": "white"
+    }
+  ],
+  "sizes": [
+    {
+      "size": "size-30x40-cm"
+    }
+  ],
+  "sku": "KSK-005",
+  "summary": "A circle, a bowl and a dome, each one balanced on the next."
+}

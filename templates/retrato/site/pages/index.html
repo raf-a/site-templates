@@ -1,12 +1,21 @@
-<base-layout title="Books" description="The novels, stories and reports of Ernest Hemingway." image="/assets/img/portrait.webp">
-  <portrait-cover name="Hemingway" picture="/assets/img/portrait.webp" alt="Ernest Hemingway in uniform, 1918">
-    <p>Ernest Hemingway was an American novelist, short-story writer and journalist.</p>
-  </portrait-cover>
-  <section class="books">
-    <ul>
-      <li sb:for="b in books(order: 'the-old-man-and-the-sea', sort:-year)">
-        <book-cell sb:bind:title="{b.title}" sb:bind:kind="{b.kind}" sb:bind:year="{b.year}" sb:bind:summary="{b.summary}" sb:bind:link="{b.url}"></book-cell>
-      </li>
-    </ul>
-  </section>
+<base-layout layout="home">
+  <!-- As in the theme: the two newest books marked for a wide cell, and the eight newest others, each in its place. -->
+  <book-shelf layout="wide-first">
+    <book-cell slot="first" size="large" sb:for="b in books(where: b.featured, sort:-date, limit:1)" sb:if="$index == 0" sb:bind:title="{b.title}" sb:bind:url="{b.url}" sb:bind:text="{b.excerpt}" sb:bind:category="{b.category.title}" sb:bind:tag="{b.tag.title}"></book-cell>
+    <book-cell slot="second" sb:for="b in books(where: not b.featured, sort:-date, limit:1)" sb:if="$index == 0" sb:bind:title="{b.title}" sb:bind:url="{b.url}" sb:bind:text="{b.excerpt}" sb:bind:category="{b.category.title}" sb:bind:tag="{b.tag.title}"></book-cell>
+  </book-shelf>
+  <book-shelf layout="thirds">
+    <book-cell slot="first" sb:for="b in books(where: not b.featured, sort:-date, limit:2)" sb:if="$index == 1" sb:bind:title="{b.title}" sb:bind:url="{b.url}" sb:bind:text="{b.excerpt}" sb:bind:category="{b.category.title}" sb:bind:tag="{b.tag.title}"></book-cell>
+    <book-cell slot="second" sb:for="b in books(where: not b.featured, sort:-date, limit:3)" sb:if="$index == 2" sb:bind:title="{b.title}" sb:bind:url="{b.url}" sb:bind:text="{b.excerpt}" sb:bind:category="{b.category.title}" sb:bind:tag="{b.tag.title}"></book-cell>
+    <book-cell slot="third" sb:for="b in books(where: not b.featured, sort:-date, limit:4)" sb:if="$index == 3" sb:bind:title="{b.title}" sb:bind:url="{b.url}" sb:bind:text="{b.excerpt}" sb:bind:category="{b.category.title}" sb:bind:tag="{b.tag.title}"></book-cell>
+  </book-shelf>
+  <book-shelf layout="wide-first">
+    <book-cell slot="first" size="large" sb:for="b in books(where: b.featured, sort:-date, limit:2)" sb:if="$index == 1" sb:bind:title="{b.title}" sb:bind:url="{b.url}" sb:bind:text="{b.excerpt}" sb:bind:category="{b.category.title}" sb:bind:tag="{b.tag.title}"></book-cell>
+    <book-cell slot="second" sb:for="b in books(where: not b.featured, sort:-date, limit:5)" sb:if="$index == 4" sb:bind:title="{b.title}" sb:bind:url="{b.url}" sb:bind:text="{b.excerpt}" sb:bind:category="{b.category.title}" sb:bind:tag="{b.tag.title}"></book-cell>
+  </book-shelf>
+  <book-shelf layout="thirds">
+    <book-cell slot="first" sb:for="b in books(where: not b.featured, sort:-date, limit:6)" sb:if="$index == 5" sb:bind:title="{b.title}" sb:bind:url="{b.url}" sb:bind:text="{b.excerpt}" sb:bind:category="{b.category.title}" sb:bind:tag="{b.tag.title}"></book-cell>
+    <book-cell slot="second" sb:for="b in books(where: not b.featured, sort:-date, limit:7)" sb:if="$index == 6" sb:bind:title="{b.title}" sb:bind:url="{b.url}" sb:bind:text="{b.excerpt}" sb:bind:category="{b.category.title}" sb:bind:tag="{b.tag.title}"></book-cell>
+    <book-cell slot="third" sb:for="b in books(where: not b.featured, sort:-date, limit:8)" sb:if="$index == 7" sb:bind:title="{b.title}" sb:bind:url="{b.url}" sb:bind:text="{b.excerpt}" sb:bind:category="{b.category.title}" sb:bind:tag="{b.tag.title}"></book-cell>
+  </book-shelf>
 </base-layout>

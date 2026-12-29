@@ -1,0 +1,22 @@
+{
+  "title": "Light Gallery",
+  "date": "2022-11-03",
+  "picture": "/assets/img/light-gallery.webp",
+  "picture_alt": "A museum hall with a curved ramp under a glass roof",
+  "excerpt": "A narrow hall that takes all of its light from above.",
+  "categories": [
+    {
+      "category": "interiors"
+    }
+  ],
+  "tags": [
+    {
+      "tag": "concrete"
+    },
+    {
+      "tag": "glass"
+    }
+  ],
+  "author": "United Architects Collab",
+  "comment_count": 0
+}

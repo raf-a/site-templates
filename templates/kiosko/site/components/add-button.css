@@ -1,0 +1,5 @@
+/* own */
+add-button { display: contents; }
+.product-tile[data-layout=related] .wc-block-components-product-button__button { margin-bottom: 1rem; }
+.wp-block-button.wc-block-components-product-button .wc-block-components-product-button__button span.is-leaving { animation: slideOut 0.1s linear 1 normal forwards; }
+.wp-block-button.wc-block-components-product-button .wc-block-components-product-button__button span.is-coming { animation: slideIn 0.1s linear 1 normal; }

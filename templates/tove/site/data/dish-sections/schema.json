@@ -1,0 +1,15 @@
+{
+  "kind": "collection",
+  "label": "Sections of the menu",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "order": {
+      "type": "number",
+      "label": "Place in the list"
+    }
+  }
+}

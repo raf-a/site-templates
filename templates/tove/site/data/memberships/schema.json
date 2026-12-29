@@ -1,0 +1,43 @@
+{
+  "kind": "collection",
+  "label": "Memberships",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Name",
+      "required": true
+    },
+    "price": {
+      "type": "text",
+      "label": "Price"
+    },
+    "color": {
+      "type": "select",
+      "label": "Color",
+      "options": [
+        "purple",
+        "pink",
+        "yellow",
+        "mint"
+      ]
+    },
+    "perks": {
+      "type": "list",
+      "label": "What it gives",
+      "fields": {
+        "text": {
+          "type": "text",
+          "label": "Text"
+        }
+      }
+    },
+    "url": {
+      "type": "url",
+      "label": "Address of the button (without it, an email to the site)"
+    },
+    "order": {
+      "type": "number",
+      "label": "Place in the list"
+    }
+  }
+}

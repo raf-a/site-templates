@@ -7,35 +7,56 @@
       "label": "Title",
       "required": true
     },
-    "kind": {
-      "type": "select",
-      "label": "Kind",
-      "options": [
-        "Buildings",
-        "Interiors",
-        "Landscapes"
-      ]
+    "date": {
+      "type": "date",
+      "label": "Date",
+      "required": true
     },
-    "year": {
-      "type": "text",
-      "label": "Year"
-    },
-    "size": {
-      "type": "text",
-      "label": "Size"
+    "featured": {
+      "type": "boolean",
+      "label": "Large at the top of the home page"
     },
     "picture": {
       "type": "media",
-      "label": "Picture",
-      "required": true
+      "label": "Picture"
     },
-    "alt": {
+    "picture_alt": {
       "type": "text",
-      "label": "Picture description"
+      "label": "What the picture shows, for people who can’t see it"
     },
-    "summary": {
+    "excerpt": {
       "type": "text",
-      "label": "Summary"
+      "label": "Sentence above the title"
+    },
+    "categories": {
+      "type": "list",
+      "label": "Categories",
+      "fields": {
+        "category": {
+          "type": "reference",
+          "label": "Categories",
+          "to": "categories"
+        }
+      }
+    },
+    "tags": {
+      "type": "list",
+      "label": "Tags",
+      "fields": {
+        "tag": {
+          "type": "reference",
+          "label": "Tags",
+          "to": "tags"
+        }
+      }
+    },
+    "author": {
+      "type": "text",
+      "label": "Author"
+    },
+    "comment_count": {
+      "type": "number",
+      "label": "Number in the heading of the comments (the comments show without it)"
     },
     "body": {
       "type": "html",

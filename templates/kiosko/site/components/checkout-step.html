@@ -1,0 +1,5 @@
+<template sb:props="title:text, text:text?, kind:select(contact|billing|payment)=contact">
+  <fieldset class="wc-block-checkout__contact-fields wc-block-components-checkout-step wc-block-components-checkout-step--with-step-number" sb:if="kind == 'contact'"><step-content sb:bind:title="{title}" sb:bind:text="{text}"><slot></slot></step-content></fieldset>
+  <fieldset class="wc-block-checkout__billing-fields wc-block-components-checkout-step wc-block-components-checkout-step--with-step-number" sb:if="kind == 'billing'"><step-content sb:bind:title="{title}" sb:bind:text="{text}"><slot></slot></step-content></fieldset>
+  <fieldset class="wc-block-checkout__payment-method wc-block-components-checkout-step wc-block-components-checkout-step--with-step-number" sb:if="kind == 'payment'"><step-content sb:bind:title="{title}" sb:bind:text="{text}"><slot></slot></step-content></fieldset>
+</template>

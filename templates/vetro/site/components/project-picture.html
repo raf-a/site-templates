@@ -1,0 +1,7 @@
+<template sb:props="image:media, alt:text?, url:url?, size:select(large|small|full)=small" sb:scoped>
+  <figure class="project-picture" sb:bind:data-size="{size}">
+    <a sb:if="size == 'large'" sb:bind:href="{url}"><img sb:bind:src="{image}" sb:bind:alt="{alt | default:''}" sizes="max(50vw, 84rem)"></a>
+    <a sb:if="size == 'small'" sb:bind:href="{url}"><img sb:bind:src="{image}" sb:bind:alt="{alt | default:''}" sizes="(max-width: 600px) max(100vw, 48rem), max(25vw, 48rem)"></a>
+    <img sb:if="size == 'full'" sb:bind:src="{image}" sb:bind:alt="{alt | default:''}" sizes="100vw">
+  </figure>
+</template>

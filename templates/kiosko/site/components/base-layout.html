@@ -1,17 +1,24 @@
 <!doctype html>
-<html sb:bind:lang="{page.lang}" sb:props="title:text, description:text?, image:media?">
+<html sb:bind:lang="{page.lang}" sb:props="title:text?, description:text?, area:select(shop|product|cart|checkout|account)?">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title sb:text="{title} · {site.title}"></title>
+    <title sb:if="title" sb:text="{title} – {site.title}"></title>
+    <title sb:else sb:text="{site.title} – {site.tagline}"></title>
     <meta name="description" sb:if="description" sb:bind:content="{description}">
-    <meta property="og:title" sb:bind:content="{title} · {site.title}">
-    <meta property="og:image" sb:if="image" sb:bind:content="{image}">
     <link rel="stylesheet" href="/assets/css/main.css">
+    <script src="/assets/js/shop.js" defer></script>
+    <script sb:if="area == 'product'" src="/assets/js/photoswipe.min.js" defer></script>
+    <script sb:if="area == 'product'" src="/assets/js/photoswipe-ui-default.min.js" defer></script>
   </head>
-  <body>
-    <site-header></site-header>
-    <main><slot></slot></main>
-    <site-footer></site-footer>
+  <body sb:bind:data-area="{area}">
+    <a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+    <div class="wp-site-blocks">
+      <site-header sb:if="area == 'cart' or area == 'checkout'" cart="false"></site-header>
+      <site-header sb:else></site-header>
+      <main id="content"><slot></slot></main>
+      <site-footer></site-footer>
+    </div>
+    <shop-data></shop-data>
   </body>
 </html>

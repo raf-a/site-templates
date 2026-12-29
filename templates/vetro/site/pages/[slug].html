@@ -1,0 +1,7 @@
+<base-layout sb:page-for="p in pages()" sb:bind:title="{p.title}">
+  <text-column right="wider" sb:bind:title="{p.title}" sb:bind:url="{p.url}">
+    <p sb:if="p.start == 'introduction'" sb:html="{site.statement}"></p>
+    <p sb:if="p.start == 'introduction'" sb:html="{site.about}"></p>
+    <div class="is-layout-flow" sb:if="p.body" sb:html="{p.body}"></div>
+  </text-column>
+</base-layout>

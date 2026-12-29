@@ -1,0 +1,12 @@
+<template sb:props="product:object, button:text">
+  <li class="wc-block-grid__product" sb:bind:data-product="{product.slug}">
+    <a sb:bind:href="{product.url}" class="wc-block-grid__product-link">
+      <div class="wc-block-grid__product-onsale" sb:if="product.sale_price"><span aria-hidden="true">Sale</span> <span class="screen-reader-text">Product on sale</span></div>
+      <div class="wc-block-grid__product-image"><img sb:bind:src="{product.picture}" sb:bind:alt="{product.picture_alt | default: ''}"></div>
+      <div class="wc-block-grid__product-title" sb:text="{product.title}"></div>
+    </a>
+    <div class="wc-block-grid__product-price price"><product-price sb:bind:price="{product.price}" sb:bind:sale="{product.sale_price}"></product-price></div>
+    <div class="wc-block-grid__product-rating" hidden><div class="star-rating" role="img" data-label="Rated % out of 5"><span>Rated <strong data-average></strong> out of 5 based on <span data-number></span> customer ratings</span></div></div>
+    <div class="wp-block-button wc-block-grid__product-add-to-cart"><button type="button" class="wp-block-button__link wp-element-button" sb:bind:aria-label="{button}: “{product.title}”" sb:text="{button}"></button></div>
+  </li>
+</template>

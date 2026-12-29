@@ -1,0 +1,29 @@
+{
+  "kind": "collection",
+  "label": "Dishes and drinks",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Name",
+      "required": true
+    },
+    "text": {
+      "type": "text",
+      "label": "What is in it"
+    },
+    "price": {
+      "type": "text",
+      "label": "Price"
+    },
+    "section": {
+      "type": "reference",
+      "label": "Section",
+      "to": "dish-sections",
+      "required": true
+    },
+    "order": {
+      "type": "number",
+      "label": "Place in the list"
+    }
+  }
+}

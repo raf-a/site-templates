@@ -1,0 +1,8 @@
+<template sb:props="title:text?, hide:boolean=false">
+  <div class="has-global-padding is-layout-constrained">
+    <div class="is-apart has-global-padding is-layout-constrained" data-results>
+      <div class="post-list-title has-global-padding is-layout-constrained"><h1 class="wp-block-query-title" sb:if="title and not hide" sb:text="{title}"></h1></div>
+      <ul class="wp-block-post-template is-layout-flow"><slot></slot></ul>
+    </div>
+  </div>
+</template>

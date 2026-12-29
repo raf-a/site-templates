@@ -1,0 +1,24 @@
+<template sb:props="place:select(home|page)=page" sb:scoped>
+  <div class="site-links is-layout-flex" sb:bind:data-place="{place}">
+    <nav aria-label="Main">
+      <ul class="is-layout-flex">
+        <li sb:for="p in pages(sort:title)">
+          <a sb:if="p.url == page.url" aria-current="page" sb:bind:href="{p.url}" sb:text="{p.title}"></a>
+          <a sb:else sb:bind:href="{p.url}" sb:text="{p.title}"></a>
+        </li>
+        <li sb:for="item in site.menu">
+          <a sb:if="item.url == page.url" aria-current="page" sb:bind:href="{item.url}" sb:text="{item.label}"></a>
+          <a sb:else sb:bind:href="{item.url}" sb:text="{item.label}"></a>
+        </li>
+      </ul>
+    </nav>
+    <p class="slash" sb:if="site.social">/</p>
+    <div class="social is-layout-flex">
+      <div class="network" sb:for="item in site.social">
+        <p class="slash" sb:if="not $first">/</p>
+        <p sb:if="item.url"><a sb:bind:href="{item.url}" sb:text="{item.label}"></a></p>
+        <p sb:else sb:text="{item.label}"></p>
+      </div>
+    </div>
+  </div>
+</template>

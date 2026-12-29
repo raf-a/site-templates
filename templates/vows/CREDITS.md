@@ -4,10 +4,10 @@ Design: [Vows](https://github.com/Automattic/themes/tree/trunk/vows) by Automatt
 
 ## Pictures
 
-Both are the files of the theme, unchanged, and released with it under GPL-2.0-or-later.
+Both are the files of the theme, unchanged, and the theme is released under GPL-2.0-or-later.
 
 - `assets/img/veil.jpg`: a veil with beads. **Made with AI**: the theme's readme says "All images used in the templates were generated with AI using Midjourney."
-- `assets/img/paper.png`: the grain of the paper (`groovepaper.png`). The readme names no other source for it.
+- `assets/img/paper.png`: the grain of the paper, "Groovepaper" by Isaac, from [Transparent Textures](https://www.transparenttextures.com/) (`groovepaper.png`), first published on [Subtle Patterns](https://www.toptal.com/designers/subtlepatterns/groovepaper/). The readme of Vows doesn't name it; the readme of Dark Academia, on which Vows is based, does: "Groovepaper made by Isaac, https://www.transparenttextures.com/". It is the same picture there, made half as strong in Vows. The page of the pattern states no license. Descriptions of the Subtle Patterns collection give Creative Commons Attribution-ShareAlike 3.0.
 
 ## Fonts
 

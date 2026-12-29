@@ -1,0 +1,7 @@
+:host > .wp-block-columns { margin-block: 2rem; }
+.picture { flex-basis: 150px; flex-grow: 0; }
+.picture figure { margin: 0; }
+.picture img { height: 150px; }
+h2 { margin-block: 0; }
+hr { margin-block: 0; }
+:host:not([data-with-picture]) .date { text-align: right; }

@@ -1,0 +1,24 @@
+{
+  "kind": "collection",
+  "label": "Quotes",
+  "fields": {
+    "name": {
+      "type": "text",
+      "label": "Name",
+      "required": true
+    },
+    "text": {
+      "type": "text",
+      "label": "Quote",
+      "required": true
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture"
+    },
+    "order": {
+      "type": "number",
+      "label": "Place in the list"
+    }
+  }
+}

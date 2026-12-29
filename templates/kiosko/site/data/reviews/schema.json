@@ -1,0 +1,30 @@
+{
+  "kind": "collection",
+  "label": "Reviews",
+  "fields": {
+    "name": {
+      "type": "text",
+      "label": "Name",
+      "required": true
+    },
+    "product": {
+      "type": "reference",
+      "label": "Product",
+      "to": "products"
+    },
+    "date": {
+      "type": "date",
+      "label": "Date",
+      "required": true
+    },
+    "stars": {
+      "type": "number",
+      "label": "Stars, 1 to 5",
+      "required": true
+    },
+    "text": {
+      "type": "text",
+      "label": "Review"
+    }
+  }
+}

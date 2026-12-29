@@ -1,5 +1,3 @@
-:host { --title-size: 1.5rem; /* @label Title size @range 1 2.5 0.125 */ }
-a { display: block; text-decoration: none; }
-h2 { margin-block: 0.9rem 0.4rem; font-size: var(--title-size); }
-p { font-size: 0.95rem; text-decoration: underline; }
-a:hover h2 { text-decoration: underline; }
+:host { padding-bottom: 40px; }
+h2 { line-height: 1; margin: 0; }
+.facts { align-items: flex-start; display: flex; flex-direction: column; margin: 20px 0; }

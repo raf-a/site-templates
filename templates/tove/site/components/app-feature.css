@@ -1,0 +1,6 @@
+:host { min-height: 430px; }
+.wide { margin-inline: auto; max-width: var(--wp--style--global--wide-size); }
+.words { flex-basis: 560px; flex-grow: 0; }
+h1 { font-weight: 500; }
+.words > p { font-size: var(--wp--preset--font-size--large); }
+img { display: block; height: auto; margin-inline: auto; max-width: 100%; }

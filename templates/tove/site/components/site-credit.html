@@ -1,0 +1,8 @@
+<template sb:props="look:select(line|name|normal)=line, align:select(left|center)=center" sb:scoped>
+  <div class="is-layout-flex" sb:bind:data-look="{look}" sb:bind:data-align="{align}">
+    <p><strong sb:text="{site.copyright}"></strong></p>
+    <site-title size="tiny" bold="true" sb:if="look != 'normal'"></site-title>
+    <site-title size="normal" bold="true" sb:else></site-title>
+    <p sb:if="look == 'line'">— <span sb:html="{site.credit}"></span></p>
+  </div>
+</template>

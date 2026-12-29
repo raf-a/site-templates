@@ -1,0 +1,13 @@
+<template sb:scoped>
+  <div class="even-columns alignwide">
+    <div class="wp-block-column has-senary-background-color" sb:for="q in quotes(sort:order)">
+      <div class="wp-block-group has-background is-layout-flow">
+        <img sb:if="q.picture" sb:bind:src="{q.picture}" alt="" width="100" height="100">
+        <blockquote class="has-text-align-center is-layout-flow">
+          <p sb:text="{q.text}"></p>
+          <cite sb:text="{q.name}"></cite>
+        </blockquote>
+      </div>
+    </div>
+  </div>
+</template>

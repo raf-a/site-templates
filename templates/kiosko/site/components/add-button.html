@@ -1,0 +1,6 @@
+<template sb:props="product:text, title:text, label:text, added:text, link:text">
+  <div class="wp-block-button wc-block-components-product-button">
+    <button type="button" class="wp-block-button__link wp-element-button wc-block-components-product-button__button has-small-font-size has-text-align-center" sb:bind:data-product="{product}" sb:bind:data-added="{added}" sb:bind:aria-label="{label}: “{title}”"><span sb:text="{label}"></span></button>
+    <span data-view hidden><a href="/cart/" class="added_to_cart" sb:bind:title="{link}" sb:text="{link}"></a></span>
+  </div>
+</template>

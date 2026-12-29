@@ -4,7 +4,15 @@
   "fields": {
     "title": {
       "type": "text",
-      "label": "Site title"
+      "label": "Name"
+    },
+    "tagline": {
+      "type": "text",
+      "label": "Tagline, in the title of the home page"
+    },
+    "logo": {
+      "type": "media",
+      "label": "Logo"
     },
     "menu": {
       "type": "list",
@@ -16,7 +24,37 @@
         },
         "url": {
           "type": "url",
-          "label": "Link"
+          "label": "Address"
+        }
+      }
+    },
+    "phone-number": {
+      "type": "text",
+      "label": "Phone number for links, without spaces"
+    },
+    "phone": {
+      "type": "text",
+      "label": "Phone"
+    },
+    "email": {
+      "type": "text",
+      "label": "Email"
+    },
+    "hours": {
+      "type": "list",
+      "label": "Opening hours",
+      "fields": {
+        "days": {
+          "type": "text",
+          "label": "Days"
+        },
+        "name": {
+          "type": "text",
+          "label": "Days, in the large boxes"
+        },
+        "time": {
+          "type": "text",
+          "label": "Time"
         }
       }
     },
@@ -24,41 +62,63 @@
       "type": "list",
       "label": "Social links",
       "fields": {
+        "service": {
+          "type": "select",
+          "label": "Icon",
+          "options": [
+            "facebook",
+            "instagram",
+            "twitter",
+            "x",
+            "threads",
+            "bluesky",
+            "tiktok",
+            "youtube",
+            "whatsapp",
+            "linkedin",
+            "mastodon",
+            "other"
+          ]
+        },
         "label": {
           "type": "text",
-          "label": "Label"
+          "label": "Name"
         },
         "url": {
           "type": "url",
-          "label": "Link"
+          "label": "Address"
         }
       }
     },
-    "email": {
+    "copyright": {
       "type": "text",
-      "label": "Email"
+      "label": "Copyright, in the footer"
     },
-    "phone": {
-      "type": "text",
-      "label": "Phone"
+    "credit": {
+      "type": "html",
+      "label": "Credit, in the footer"
     },
-    "address": {
-      "type": "text",
-      "label": "Address"
-    },
-    "hours": {
+    "search_pages": {
       "type": "list",
-      "label": "Hours",
+      "label": "Pages that the search finds",
       "fields": {
-        "day": {
+        "title": {
           "type": "text",
-          "label": "Day"
+          "label": "Title"
         },
-        "time": {
-          "type": "text",
-          "label": "Time"
+        "url": {
+          "type": "url",
+          "label": "Address"
+        },
+        "date": {
+          "type": "date",
+          "label": "Date"
         }
       }
+    },
+    "comments_address": {
+      "type": "url",
+      "label": "Address that receives the comments"
     }
   }
 }

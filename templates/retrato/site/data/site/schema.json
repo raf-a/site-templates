@@ -4,11 +4,49 @@
   "fields": {
     "title": {
       "type": "text",
-      "label": "Site title"
+      "label": "Name"
+    },
+    "title_beside_logo": {
+      "type": "boolean",
+      "label": "Show the name beside the logo too"
+    },
+    "tagline": {
+      "type": "text",
+      "label": "Tagline, in the browser tab of the home page"
+    },
+    "intro": {
+      "type": "text",
+      "label": "Introduction, home page"
+    },
+    "author_note": {
+      "type": "text",
+      "label": "The author, beside a book"
+    },
+    "portrait": {
+      "type": "media",
+      "label": "Portrait"
+    },
+    "portrait_alt": {
+      "type": "text",
+      "label": "Portrait, in words"
+    },
+    "logo": {
+      "type": "media",
+      "label": "Logo"
+    },
+    "style": {
+      "type": "select",
+      "label": "Style",
+      "options": [
+        "default",
+        "darkmoss",
+        "denim",
+        "plum"
+      ]
     },
     "menu": {
       "type": "list",
-      "label": "Menu",
+      "label": "Menu, more links after the pages",
       "fields": {
         "label": {
           "type": "text",
@@ -22,7 +60,7 @@
     },
     "social": {
       "type": "list",
-      "label": "Social links",
+      "label": "After the menu",
       "fields": {
         "label": {
           "type": "text",
@@ -34,9 +72,17 @@
         }
       }
     },
-    "words": {
+    "footer": {
+      "type": "html",
+      "label": "Footer, left"
+    },
+    "footer_note": {
       "type": "text",
-      "label": "Footer text"
+      "label": "Footer, right"
+    },
+    "comments_address": {
+      "type": "url",
+      "label": "Address that receives the comments"
     }
   }
 }

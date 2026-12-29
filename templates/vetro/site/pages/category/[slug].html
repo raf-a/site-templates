@@ -1,0 +1,9 @@
+<base-layout layout="list" sb:page-for="c in categories()" sb:bind:title="{c.title}">
+  <!-- The theme shows every project on these pages. Content > Site can limit them to their own. -->
+  <project-index sb:if="site.category_pages == 'own-projects'">
+    <matching-project sb:for="p in projects(sort:-date)" sb:bind:category="{c.slug}" sb:bind:title="{p.title}" sb:bind:url="{p.url}" sb:bind:image="{p.picture}" sb:bind:categories="{p.categories}" sb:bind:author="{p.author}" sb:bind:date="{p.date}" sb:bind:tags="{p.tags}"></matching-project>
+  </project-index>
+  <project-index sb:else>
+    <project-row sb:for="p in projects(sort:-date)" sb:bind:title="{p.title}" sb:bind:url="{p.url}" sb:bind:image="{p.picture}" sb:bind:categories="{p.categories}" sb:bind:author="{p.author}" sb:bind:date="{p.date}"></project-row>
+  </project-index>
+</base-layout>

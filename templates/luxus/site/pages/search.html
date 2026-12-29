@@ -10,7 +10,10 @@
       <div>
         <post-list>
           <post-row compact sb:for="post in posts(sort:-date)" sb:bind:title="{post.title}" sb:bind:text="{post.excerpt}" sb:bind:body="{post.body}" sb:bind:url="{post.url}" sb:bind:date="{post.date}"></post-row>
-          <post-row compact sb:for="p in pages(sort:-date)" sb:bind:title="{p.title}" sb:bind:text="{p.excerpt}" sb:bind:body="{p.body}" sb:bind:url="{p.url}" sb:bind:date="{p.date}"></post-row>
+          <post-row compact sb:for="p in pages(where: p.excerpt or not p.start, sort:-date)" sb:bind:title="{p.title}" sb:bind:text="{p.excerpt}" sb:bind:body="{p.body}" sb:bind:url="{p.url}" sb:bind:date="{p.date}"></post-row>
+          <!-- Pages that begin with facts of Content > Site show these facts. -->
+          <post-row compact sb:for="p in pages(where: p.start == 'about' and not p.excerpt, sort:-date)" sb:bind:title="{p.title}" sb:bind:body="{site.about}" sb:bind:url="{p.url}" sb:bind:date="{p.date}"></post-row>
+          <post-row compact sb:for="p in pages(where: p.start == 'contact' and not p.excerpt, sort:-date)" sb:bind:title="{p.title}" sb:bind:text="{site.address_title} {site.address_street} {site.address_city} {site.hours_title} {site.hours_days} {site.hours_times}" sb:bind:url="{p.url}" sb:bind:date="{p.date}"></post-row>
         </post-list>
         <div class="wp-block-spacer is-40" aria-hidden="true"></div>
       </div>

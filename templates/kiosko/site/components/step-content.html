@@ -1,0 +1,8 @@
+<template sb:props="title:text, text:text?">
+  <legend class="screen-reader-text" sb:text="{title}"></legend>
+  <div class="wc-block-components-checkout-step__heading"><h2 class="wc-block-components-title wc-block-components-checkout-step__title" aria-hidden="true" sb:text="{title}"></h2></div>
+  <div class="wc-block-components-checkout-step__container">
+    <p class="wc-block-components-checkout-step__description" sb:if="text" sb:text="{text}"></p>
+    <div class="wc-block-components-checkout-step__content"><slot></slot></div>
+  </div>
+</template>

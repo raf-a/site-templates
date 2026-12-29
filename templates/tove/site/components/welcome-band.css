@@ -1,0 +1,5 @@
+:host { padding-block: 0; }
+.wp-block-columns { gap: 0; }
+img { display: block; height: auto; margin-left: auto; max-width: 100%; width: 882px; }
+.side { flex-basis: 416px; flex-grow: 0; padding-block: var(--wp--preset--spacing--70); }
+.card > .call { margin-top: var(--wp--preset--spacing--80); }

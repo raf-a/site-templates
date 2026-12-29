@@ -1,0 +1,3 @@
+<template sb:props="post:object, tag:text">
+  <li sb:for="t in post.tags" sb:if="t.tag.slug == tag"><post-row sb:bind:post="{post}"></post-row></li>
+</template>

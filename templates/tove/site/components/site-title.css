@@ -1,0 +1,9 @@
+:host { box-sizing: border-box; font-weight: 500; }
+:host[data-size=large] { font-size: var(--wp--preset--font-size--large); }
+:host[data-size=tight] { font-size: var(--wp--preset--font-size--large); letter-spacing: var(--wp--custom--typography--letter-spacing--heading); line-height: 1.25; }
+:host[data-size=tiny] { font-size: var(--wp--preset--font-size--tiny); }
+:host[data-size=heading] { font-size: var(--wp--preset--font-size--heading-3); letter-spacing: var(--wp--custom--typography--letter-spacing--heading); line-height: 1.25; }
+:host[data-bold] { font-weight: 700; }
+:host[data-align=center] { text-align: center; }
+a { text-decoration: none; }
+a:hover { text-decoration: underline; }

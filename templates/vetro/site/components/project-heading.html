@@ -1,0 +1,14 @@
+<template sb:props="title:text, excerpt:text?, author:text?, date:date, categories:list?, tags:list?" sb:scoped>
+  <div class="project-heading alignwide">
+    <div class="excerpt" sb:if="excerpt"><p sb:html="{excerpt}"></p></div>
+    <div class="facts is-layout-flex">
+      <p sb:if="author">Written by</p>
+      <div class="wp-block-post-author" sb:if="author"><p sb:text="{author}"></p></div>
+      <p sb:if="author">—</p>
+      <div><time sb:bind:datetime="{date | date:'iso'}" sb:text="{date | date:'long'}"></time></div>
+      <p>×</p>
+      <project-terms separator="comma" sb:bind:categories="{categories}"></project-terms>
+      <project-terms separator="comma" sb:bind:tags="{tags}"></project-terms>
+    </div>
+  </div>
+</template>

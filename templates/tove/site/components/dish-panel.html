@@ -1,0 +1,12 @@
+<template sb:props="title:text, text:text, button:text, url:url, picture:media, alt:text?" sb:scoped>
+  <div class="wp-block-media-text alignwide has-secondary-background-color">
+    <figure class="wp-block-media-text__media"><img sb:bind:src="{picture}" sb:bind:alt="{alt | default:''}"></figure>
+    <div class="wp-block-media-text__content">
+      <div class="words is-layout-flow">
+        <h3 class="has-text-align-center" sb:text="{title}"></h3>
+        <p class="has-text-align-center has-large-font-size" sb:text="{text}"></p>
+        <div class="wp-block-buttons is-centered is-layout-flex"><link-button sb:bind:label="{button}" sb:bind:url="{url}"></link-button></div>
+      </div>
+    </div>
+  </div>
+</template>

@@ -1,40 +1,109 @@
 {
-  "title": "Tove",
+  "title": "Niofika Café",
+  "tagline": "Quality coffee and good coffee, always served with a smile.",
+  "logo": "/assets/img/logo.png",
   "menu": [
     {
-      "label": "Café",
-      "url": "/"
+      "label": "Info",
+      "url": "/info/"
     },
     {
       "label": "Menu",
       "url": "/menu/"
     },
     {
-      "label": "Say hi",
-      "url": "/hello/"
+      "label": "Say Hi",
+      "url": "/say-hi/"
+    }
+  ],
+  "phone": "08-121 468 83",
+  "phone-number": "0812146883",
+  "email": "hi@niofika.se",
+  "hours": [
+    {
+      "days": "Mon-Fri",
+      "name": "Weekdays",
+      "time": "07 – 18"
+    },
+    {
+      "days": "Saturday",
+      "name": "Saturday",
+      "time": "08 – 19"
+    },
+    {
+      "days": "Sunday",
+      "name": "Sunday",
+      "time": "07 – 18"
     }
   ],
   "social": [
     {
+      "service": "facebook",
+      "label": "Facebook",
+      "url": "https://facebook.com"
+    },
+    {
+      "service": "twitter",
+      "label": "Twitter",
+      "url": "https://twitter.com"
+    },
+    {
+      "service": "instagram",
       "label": "Instagram",
-      "url": "https://www.instagram.com/"
+      "url": "https://instagram.com"
     }
   ],
-  "email": "hi@example.com",
-  "phone": "555 0100",
-  "address": "8 Baker’s Yard, next to the bicycle shop",
-  "hours": [
+  "copyright": "© 2026",
+  "search_pages": [
     {
-      "day": "Monday to Friday",
-      "time": "7 – 18"
+      "title": "Home",
+      "url": "/",
+      "date": "2026-08-01"
     },
     {
-      "day": "Saturday",
-      "time": "8 – 18"
+      "title": "News",
+      "url": "/news/",
+      "date": "2026-08-01"
     },
     {
-      "day": "Sunday",
-      "time": "9 – 16"
+      "title": "Info",
+      "url": "/info/",
+      "date": "2026-08-01"
+    },
+    {
+      "title": "Menu",
+      "url": "/menu/",
+      "date": "2026-08-01"
+    },
+    {
+      "title": "Say Hi",
+      "url": "/say-hi/",
+      "date": "2026-08-01"
+    },
+    {
+      "title": "The Fall Menu",
+      "url": "/fall-menu/",
+      "date": "2026-08-01"
+    },
+    {
+      "title": "Our Coffee",
+      "url": "/our-coffee/",
+      "date": "2026-08-01"
+    },
+    {
+      "title": "The App",
+      "url": "/app/",
+      "date": "2026-08-01"
+    },
+    {
+      "title": "Membership",
+      "url": "/membership/",
+      "date": "2026-08-01"
+    },
+    {
+      "title": "Headers and Footers",
+      "url": "/headers-and-footers/",
+      "date": "2026-08-01"
     }
   ]
 }

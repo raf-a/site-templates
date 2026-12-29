@@ -1,7 +1,9 @@
 <template>
-  <h2 sb:text="{site.address_title}"></h2>
-  <p sb:html="{site.address}"></p>
-  <h2 sb:text="{site.hours_title}"></h2>
-  <p sb:html="{site.hours}"></p>
-  <p><span sb:text="{site.phone}"></span><br><a sb:bind:href="mailto:{site.email}" sb:text="{site.email}"></a></p>
+  <div class="salon-contact is-layout-flow">
+    <h2 sb:text="{site.address_title}"></h2>
+    <p><span sb:html="{site.address_street}"></span><br><span sb:html="{site.address_city}"></span></p>
+    <h2 sb:text="{site.hours_title}"></h2>
+    <p><span sb:html="{site.hours_days}"></span><br><span sb:html="{site.hours_times}"></span></p>
+    <p><span sb:text="{site.phone}"></span><br><a sb:bind:href="mailto:{site.email}" sb:text="{site.email}"></a></p>
+  </div>
 </template>

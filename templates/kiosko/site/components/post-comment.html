@@ -1,0 +1,13 @@
+<template sb:props="comment:object, reply:boolean=true">
+  <div class="comment-body is-layout-flow">
+    <div class="comment-head is-layout-flex">
+      <div class="wp-block-avatar"><img sb:bind:alt="{comment.name} Avatar" src="/assets/img/visitor.svg" height="40" width="40"></div>
+      <div class="is-layout-flow">
+        <div class="wp-block-comment-author-name" sb:text="{comment.name}"></div>
+        <div class="comment-when is-layout-flex"><div class="wp-block-comment-date"><time sb:bind:datetime="{comment.date}"><a sb:bind:href="#comment-{comment.slug}"><span sb:text="{comment.date | date:'long'}"></span><span sb:if="comment.time" sb:text=" at {comment.time}"></span></a></time></div></div>
+      </div>
+    </div>
+    <div class="wp-block-comment-content"><p sb:text="{comment.text}"></p></div>
+    <div class="wp-block-comment-reply-link" sb:if="reply"><a rel="nofollow" class="comment-reply-link" href="#respond" sb:bind:data-comment="{comment.slug}" sb:bind:aria-label="Reply to {comment.name}">Reply</a></div>
+  </div>
+</template>

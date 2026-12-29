@@ -1,0 +1,21 @@
+<template sb:scoped>
+  <header class="home-header has-base-color">
+    <div class="inside has-global-padding is-layout-constrained">
+      <div class="wp-block-columns alignwide is-layout-flex">
+        <div class="words wp-block-column is-layout-flow">
+          <div class="name wp-block-group is-layout-flex is-stacked">
+            <site-logo></site-logo>
+            <h1 sb:text="{site.title}"></h1>
+          </div>
+          <div class="intro wp-block-group is-layout-flex is-stacked">
+            <p sb:if="site.intro" sb:text="{site.intro}"></p>
+            <site-links place="home"></site-links>
+          </div>
+        </div>
+        <div class="picture wp-block-column is-layout-flow">
+          <img sb:if="site.portrait" sb:bind:src="{site.portrait}" sb:bind:alt="{site.portrait_alt | default:''}">
+        </div>
+      </div>
+    </div>
+  </header>
+</template>

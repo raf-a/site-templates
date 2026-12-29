@@ -1,7 +1,7 @@
 <base-layout sb:page-for="c in categories()" sb:bind:title="{c.title}">
   <page-column>
     <div class="wp-block-spacer" aria-hidden="true"></div>
-    <h1 class="wp-block-query-title has-text-align-center has-large-font-size">Category: <span sb:text="{c.title}"></span></h1>
+    <h1 class="wp-block-query-title has-text-align-center has-large-font-size"><span>Category:</span> <span sb:text="{c.title}"></span></h1>
     <p class="has-text-align-center" sb:if="c.description" sb:html="{c.description}"></p>
     <hr>
     <div class="wp-block-spacer" aria-hidden="true"></div>

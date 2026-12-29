@@ -1,9 +1,13 @@
-<template>
-  <header class="site-header">
-    <a class="site-name" href="/" sb:text="{site.title}"></a>
-    <p sb:if="site.note" sb:text="{site.note}"></p>
-    <nav aria-label="Main">
-      <a sb:for="item in site.menu" sb:bind:href="{item.url}" sb:text="{item.label}"></a>
-    </nav>
+<template sb:scoped>
+  <header>
+    <div class="bar has-global-padding is-layout-constrained">
+      <div class="row alignwide is-layout-flex">
+        <div class="names is-layout-flex">
+          <h1 class="title"><a sb:if="page.url == '/'" href="/" rel="home" aria-current="page" sb:text="{site.title}"></a><a sb:else href="/" rel="home" sb:text="{site.title}"></a></h1>
+          <p class="notice" sb:if="site.notice" sb:html="{site.notice}"></p>
+        </div>
+        <site-menu></site-menu>
+      </div>
+    </div>
   </header>
 </template>

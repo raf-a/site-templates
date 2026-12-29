@@ -1,0 +1,10 @@
+<template sb:props="title:text, url:url, date:date, image:media?, author:text?, categories:list?" sb:scoped>
+  <li sb:bind:data-date="{date | date:'iso'}">
+    <project-picture size="large" sb:if="image" sb:bind:image="{image}" sb:bind:alt="{title}" sb:bind:url="{url}"></project-picture>
+    <h2 class="wp-block-post-title"><a sb:bind:href="{url}" sb:text="{title}"></a></h2>
+    <div class="facts">
+      <project-terms sb:if="categories" sb:bind:categories="{categories}"></project-terms>
+      <div class="wp-block-post-author" sb:if="author"><p sb:text="{author}"></p></div>
+    </div>
+  </li>
+</template>

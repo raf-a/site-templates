@@ -1,0 +1,42 @@
+<template sb:props="product:text, title:text">
+  <div id="reviews" class="woocommerce-Reviews">
+    <div id="comments">
+      <h2 class="woocommerce-Reviews-title" sb:bind:data-product="{product}" sb:for="r in reviews(limit:1, where: r.product.slug == product)"><span data-heading data-one="1 review for" data-many="% reviews for">Reviews for</span> <span sb:text="{title}"></span></h2>
+      <h2 class="woocommerce-Reviews-title" sb:empty>Reviews</h2>
+      <ol class="commentlist">
+        <li class="review" sb:for="r in reviews(sort:date, where: r.product.slug == product)" sb:bind:id="review-{r.slug}">
+          <div class="comment_container">
+            <img alt="" src="/assets/img/visitor.svg" class="avatar" height="60" width="60">
+            <div class="comment-text">
+              <div class="star-rating" role="img" sb:bind:aria-label="Rated {r.stars} out of 5"><span sb:bind:style="--stars: {r.stars}">Rated <strong sb:text="{r.stars}"></strong> out of 5</span></div>
+              <p class="meta"><strong sb:text="{r.name}"></strong> <span>–</span> <time sb:bind:datetime="{r.date}" sb:text="{r.date | date:'long'}"></time></p>
+              <div class="description"><p sb:text="{r.text}"></p></div>
+            </div>
+          </div>
+        </li>
+        <li class="no-reviews" sb:empty><p class="woocommerce-noreviews">There are no reviews yet.</p></li>
+      </ol>
+    </div>
+    <div id="review_form_wrapper">
+      <div id="respond" class="comment-respond">
+        <span class="comment-reply-title" id="reply-title"><span sb:for="r in reviews(limit:1, where: r.product.slug == product)">Add a review</span><span sb:empty sb:text="Be the first to review “{title}”"></span></span>
+        <form method="post" sb:bind:action="{site.reviews_address}" class="comment-form">
+          <p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> <span>Required fields are marked <span class="required">*</span></span></p>
+          <div class="comment-form-rating"><label for="rating"><span>Your rating</span>&nbsp;<span class="required">*</span></label><template><p class="stars"> <span><a class="star-1" href="#">1</a> <a class="star-2" href="#">2</a> <a class="star-3" href="#">3</a> <a class="star-4" href="#">4</a> <a class="star-5" href="#">5</a></span></p></template><select name="rating" id="rating" required data-ask="Please select a rating">
+            <option value="">Rate…</option>
+            <option value="5">Perfect</option>
+            <option value="4">Good</option>
+            <option value="3">Average</option>
+            <option value="2">Not that bad</option>
+            <option value="1">Very poor</option>
+          </select></div>
+          <p class="comment-form-comment"><label for="comment"><span>Your review</span>&nbsp;<span class="required">*</span></label><textarea id="comment" name="comment" cols="45" rows="8" required></textarea></p>
+          <p class="comment-form-author"><label for="author"><span>Name</span>&nbsp;<span class="required">*</span></label><input id="author" name="author" type="text" size="30" autocomplete="name" required></p>
+          <p class="comment-form-email"><label for="email"><span>Email</span>&nbsp;<span class="required">*</span></label><input id="email" name="email" type="email" size="30" autocomplete="email" required></p>
+          <remember-author label="Save my name, email, and website in this browser for the next time I comment."></remember-author>
+          <p class="form-submit wp-block-button"><button type="submit" id="submit" class="submit wp-block-button__link wp-element-button">Submit</button><input type="hidden" name="product" sb:bind:value="{product}"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</template>

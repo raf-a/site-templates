@@ -1,0 +1,3 @@
+:host { gap: 4px; }
+:host[data-align=center] { justify-content: center; }
+:host[data-look=line] p, :host[data-look=name] p { font-size: var(--wp--preset--font-size--tiny); }

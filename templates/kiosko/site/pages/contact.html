@@ -1,0 +1,10 @@
+<base-layout title="Contact">
+  <text-page title="Contact">
+    <div class="wp-block-post-content has-global-padding is-layout-constrained">
+      <p sb:html="{site.address}"></p>
+      <p><span class="line" sb:for="h in site.hours" sb:text="{h}"></span></p>
+      <p sb:text="{site.phone}"></p>
+    </div>
+  </text-page>
+  <div class="is-apart"></div>
+</base-layout>

@@ -1,0 +1,12 @@
+<template sb:props="title:text, date:date, text:text?, start:text?, picture:media?, url:url" sb:scoped>
+  <li>
+    <div class="is-layout-flow has-gap has-gap-40">
+      <figure class="wp-block-post-featured-image" sb:if="picture"><a sb:bind:href="{url}"><img sb:bind:src="{picture}" sb:bind:alt="{title}"></a></figure>
+      <div class="is-layout-flow has-gap has-gap-30">
+        <div class="date wp-block-post-date has-heading-6-font-size"><time sb:bind:datetime="{date | date:'iso'}" sb:text="{date | date:'long'}"></time></div>
+        <h3 class="wp-block-post-title"><a sb:bind:href="{url}" sb:text="{title}"></a></h3>
+        <div class="wp-block-post-excerpt"><p sb:if="text" sb:text="{text}"></p><p sb:else sb:text="{start}"></p></div>
+      </div>
+    </div>
+  </li>
+</template>

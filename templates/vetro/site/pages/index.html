@@ -1,13 +1,15 @@
-<base-layout title="Architecture, interiors and landscapes" description="A studio for sustainable design, interiors and landscapes." image="/assets/img/station.webp">
-  <section class="intro">
-    <h1 sb:text="{site.title} is a studio focused on sustainable design, interiors and landscapes."></h1>
-    <div>
-      <p>We are fourteen architects who prefer to repair before we build. When we do build, we draw with the people who will lay the bricks and with those who will clean the windows.</p>
-      <div class="buttons"><a class="button" href="/contact/">Start a project</a><a class="button line" href="/about/">The studio</a></div>
-    </div>
-  </section>
-  <section class="projects">
-    <ul class="two"><li sb:for="p in projects(limit:2, order: 'river-station stair-house hillside-gallery folded-wall harbor-terrace night-tower')"><project-card sb:bind:title="{p.title}" sb:bind:kind="{p.kind}" sb:bind:picture="{p.picture}" sb:bind:alt="{p.alt}" sb:bind:link="{p.url}"></project-card></li></ul>
-    <ul class="four"><li sb:for="p in projects(offset:2, order: 'river-station stair-house hillside-gallery folded-wall harbor-terrace night-tower')"><project-card sb:bind:title="{p.title}" sb:bind:kind="{p.kind}" sb:bind:picture="{p.picture}" sb:bind:alt="{p.alt}" sb:bind:link="{p.url}"></project-card></li></ul>
-  </section>
+<base-layout layout="home">
+  <studio-intro sb:bind:headline="{site.statement}" sb:bind:text="{site.about}" button-label="Get started" second-label="Dismiss"></studio-intro>
+  <div class="alignwide">
+    <project-grid>
+      <project-card size="large" sb:for="p in projects(where: p.featured, sort:-date, limit:2)" sb:bind:title="{p.title}" sb:bind:url="{p.url}" sb:bind:image="{p.picture}" sb:bind:categories="{p.categories}"></project-card>
+    </project-grid>
+  </div>
+  <div class="alignwide">
+    <!-- As in the theme, the large projects come again, before the others. -->
+    <project-grid columns="four">
+      <project-card sb:for="p in projects(where: p.featured, sort:-date)" sb:bind:title="{p.title}" sb:bind:url="{p.url}" sb:bind:image="{p.picture}" sb:bind:categories="{p.categories}"></project-card>
+      <project-card sb:for="p in projects(where: not p.featured, sort:-date, limit:8)" sb:bind:title="{p.title}" sb:bind:url="{p.url}" sb:bind:image="{p.picture}" sb:bind:categories="{p.categories}"></project-card>
+    </project-grid>
+  </div>
 </base-layout>

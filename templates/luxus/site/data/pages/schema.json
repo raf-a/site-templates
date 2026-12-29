@@ -22,7 +22,7 @@
     },
     "excerpt": {
       "type": "text",
-      "label": "Text in the search"
+      "label": "Text in the search, in place of the beginning of the page"
     },
     "body": {
       "type": "html",

@@ -26,7 +26,8 @@ customElements.define(
         return results.querySelector("[data-no-results]").remove()
       }
       this.querySelector("input").value = words
-      document.title = document.title.replace(/^.*(?= – )/, () => `Search Results for “${words}”`)
+      // The words of the title come from the page, with "…" where the words looked for go.
+      document.title = document.title.replace(/^.*(?= – )/, () => this.querySelector("form").dataset.tabTitle.replace("…", () => words))
       const has = (found) => wanted.every((word) => found.text.includes(word))
       await Promise.all(
         rows.map(async (found) => {

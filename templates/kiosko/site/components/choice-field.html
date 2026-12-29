@@ -1,0 +1,4 @@
+<template sb:props="name:text, label:text, ask:text, layout:select(country|state)">
+  <div class="wc-block-components-country-input" sb:if="layout == 'country'"><choice-box sb:bind:name="{name}" sb:bind:label="{label}" sb:bind:ask="{ask}"></choice-box></div>
+  <div class="wc-block-components-state-input" sb:else><choice-box sb:bind:name="{name}" sb:bind:label="{label}" sb:bind:ask="{ask}"></choice-box></div>
+</template>

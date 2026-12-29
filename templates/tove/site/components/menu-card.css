@@ -1,4 +1,0 @@
-:host { --title-space: 0.6rem; /* @label Title height @range 0.25 1.5 0.05 */ --tint: var(--tint-yellow); /* @hidden */ }
-:host[data-tint="pink"] { --tint: var(--tint-pink); }
-:host[data-tint="purple"] { --tint: var(--tint-purple); }
-h2 { margin-bottom: 0.75rem; padding: var(--title-space) 1rem; background: var(--tint); color: var(--site-text); font-size: 1.35rem; }

@@ -1,0 +1,71 @@
+.woocommerce div.product .woocommerce-tabs,
+[data-area] div.product .woocommerce-tabs { clear: both; }
+.woocommerce div.product .woocommerce-tabs ul.tabs::after,
+.woocommerce div.product .woocommerce-tabs ul.tabs::before,
+[data-area] div.product .woocommerce-tabs ul.tabs::after,
+[data-area] div.product .woocommerce-tabs ul.tabs::before { content: " "; display: table; }
+.woocommerce div.product .woocommerce-tabs ul.tabs::after,
+[data-area] div.product .woocommerce-tabs ul.tabs::after { clear: both; }
+.woocommerce div.product .woocommerce-tabs ul.tabs li,
+[data-area] div.product .woocommerce-tabs ul.tabs li { display: inline-block; }
+.woocommerce div.product .woocommerce-tabs ul.tabs li.active::before { box-shadow: 2px 2px 0 var(--wp--preset--color--background,#fff); }
+.woocommerce div.product .woocommerce-tabs ul.tabs li.active::after { box-shadow: -2px 2px 0 var(--wp--preset--color--background,#fff); }
+.woocommerce-tabs { padding-top: var(--wp--style--block-gap); }
+ul.wc-tabs { padding: 0; border-bottom: 1px solid #eae9eb; }
+ul.wc-tabs li {
+  opacity: 0.5;
+  color: var(--wp--preset--color--contrast);
+  margin: 0;
+  padding: 0.5em 1em;
+  border-color: #eae9eb;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+  float: left;
+  border-style: solid;
+  border-width: 1px;
+  font-weight: 600;
+  font-size: var(--wp--preset--font-size--medium);
+}
+ul.wc-tabs li:first-child { border-left-color: #eae9eb; margin-left: 1em; }
+ul.wc-tabs li.active { background: var(--wp--preset--color--tertiary); color: var(--wp--preset--color--contrast); opacity: 1; }
+ul.wc-tabs li a { text-decoration: none; color: var(--wp--preset--color--contrast); }
+.woocommerce-Tabs-panel { padding-top: var(--wp--style--block-gap); font-size: var(--wp--preset--font-size--small); margin-left: 1em; }
+.woocommerce-Tabs-panel h2:first-of-type { display: none; }
+.woocommerce-Tabs-panel table.woocommerce-product-attributes tbody td,
+.woocommerce-Tabs-panel table.woocommerce-product-attributes tbody th { padding: 0.2rem 0.2rem 0.2rem 0; }
+.woocommerce-Tabs-panel table.woocommerce-product-attributes tbody td p { margin: 0; }
+.woocommerce-Tabs-panel table.woocommerce-product-attributes tbody th { text-align: left; padding-right: 1rem; }
+html body .wp-block-woocommerce-product-details.is-style-minimal ul.tabs.wc-tabs { border-bottom-color: inherit; border-bottom-width: 0; padding: 0; }
+html body .wp-block-woocommerce-product-details.is-style-minimal ul.tabs.wc-tabs::after,
+html body .wp-block-woocommerce-product-details.is-style-minimal ul.tabs.wc-tabs::before { display: none; }
+html body .wp-block-woocommerce-product-details.is-style-minimal ul.tabs.wc-tabs li {
+  background: none;
+  border-style: solid;
+  border-color: transparent;
+  border-radius: 0;
+  border-width: 0 0 2px;
+  color: inherit;
+  display: inline-block;
+  float: none;
+  font-weight: 700;
+  margin: 0;
+  opacity: 0.65;
+  padding: 0 1em;
+}
+html body .wp-block-woocommerce-product-details.is-style-minimal ul.tabs.wc-tabs li a { border: none; color: inherit; display: inline-block; padding: 0.5em 0; text-decoration: none; text-shadow: none; }
+html body .wp-block-woocommerce-product-details.is-style-minimal ul.tabs.wc-tabs li:hover { opacity: 1; }
+html body .wp-block-woocommerce-product-details.is-style-minimal ul.tabs.wc-tabs li:hover a { border: none; color: inherit; text-decoration: none; }
+html body .wp-block-woocommerce-product-details.is-style-minimal ul.tabs.wc-tabs li.active { background: inherit; border-color: inherit; color: inherit; opacity: 1; }
+html body .wp-block-woocommerce-product-details.is-style-minimal ul.tabs.wc-tabs li.active a { border: none; color: inherit; text-decoration: none; }
+@media only screen and (max-width: 768px) {
+  html body .wp-block-woocommerce-product-details.is-style-minimal ul.tabs.wc-tabs li { border-bottom-width: 0; border-left-width: 2px; display: block; }
+}
+html body .wp-block-woocommerce-product-details.is-style-minimal ul.tabs.wc-tabs li:first-child { margin-left: 0; }
+html body .wp-block-woocommerce-product-details.is-style-minimal ul.tabs.wc-tabs li::after,
+html body .wp-block-woocommerce-product-details.is-style-minimal ul.tabs.wc-tabs li::before { display: none; }
+/* own */
+.is-layout-constrained > product-details { display: block; max-width: var(--wp--style--global--wide-size); }
+.woocommerce-Tabs-panel[hidden] { display: none; }
+.product-text > :first-child { margin-top: 1em; }
+.product-text > * { margin-block: 1em; }
+.shop_attributes span + span::before { content: ", "; }

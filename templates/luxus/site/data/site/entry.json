@@ -3,13 +3,11 @@
   "tagline": "Your friendly local nail salon in North Sydney.",
   "booking_button": "Book now — (123) 456 – 789",
   "address_title": "Location",
-  "address": {
-    "html": "123 Albert Street,\u2028<br>2060 North Sydney, NSW"
-  },
+  "address_street": "123 Albert Street,",
+  "address_city": "2060 North Sydney, NSW",
   "hours_title": "Open Hours",
-  "hours": {
-    "html": "Monday – Saturday<br>\u20289:30am – 16:00pm"
-  },
+  "hours_days": "Monday – Saturday",
+  "hours_times": "9:30am – 16:00pm",
   "phone": "(123) 456-7890",
   "email": "hi@example.com",
   "about_title": "About Us",
@@ -46,5 +44,5 @@
       "url": "#"
     }
   ],
-  "footer_note": "© Luxus Nail Bar"
+  "footer_note": "©"
 }

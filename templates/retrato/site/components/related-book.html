@@ -1,0 +1,10 @@
+<template sb:props="title:text, url:url, category:text?, category-url:url?, tag:text?, tag-url:url?" sb:scoped>
+  <li class="related-book is-layout-flex is-stacked">
+    <h4 class="wp-block-post-title"><a sb:bind:href="{url}" sb:text="{title}"></a></h4>
+    <div class="terms is-layout-flex">
+      <a rel="tag" sb:if="category" sb:bind:href="{category-url}" sb:text="{category}"></a>
+      <p sb:if="category and tag">/</p>
+      <a rel="tag" sb:if="tag" sb:bind:href="{tag-url}" sb:text="{tag}"></a>
+    </div>
+  </li>
+</template>

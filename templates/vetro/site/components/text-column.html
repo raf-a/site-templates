@@ -1,0 +1,9 @@
+<template sb:props="title:text, url:url?, right:select(empty|wider)=empty" sb:scoped>
+  <div class="text-column wp-block-columns alignwide">
+    <div class="wide wp-block-column">
+      <h1 class="wp-block-post-title"><a sb:if="url" sb:bind:href="{url}" sb:text="{title}"></a><span sb:else sb:text="{title}"></span></h1>
+      <div class="wp-block-post-content is-layout-flow"><slot></slot></div>
+    </div>
+    <div class="empty wp-block-column" sb:bind:data-width="{right}"></div>
+  </div>
+</template>

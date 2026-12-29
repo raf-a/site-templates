@@ -1,0 +1,7 @@
+.product-columns.wp-block-columns { flex-wrap: nowrap; }
+@media (max-width: 781px) {
+  .product-columns.wp-block-columns { flex-wrap: wrap; }
+}
+@media (min-width: 782px) {
+  .product-columns.wp-block-columns > .wp-block-column.is-picture { flex-basis: 512px; flex-grow: 0; }
+}

@@ -1,0 +1,13 @@
+<template>
+  <!-- Prints every picture in two tones: --picture-dark for its dark parts, --picture-light for its light ones. -->
+  <svg class="picture-tones" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" aria-hidden="true"><defs>
+    <filter id="wp-duotone-default" color-interpolation-filters="sRGB">
+      <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .299 .587 .114 0 0" result="light-parts"></feColorMatrix>
+      <feFlood class="light" result="light"></feFlood>
+      <feComposite in="light" in2="light-parts" operator="in" result="light-print"></feComposite>
+      <feFlood class="dark" result="dark"></feFlood>
+      <feMerge result="print"><feMergeNode in="dark"></feMergeNode><feMergeNode in="light-print"></feMergeNode></feMerge>
+      <feComposite in="print" in2="SourceGraphic" operator="in"></feComposite>
+    </filter>
+  </defs></svg>
+</template>

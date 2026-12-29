@@ -1,0 +1,6 @@
+<template sb:props="size:select(large|tight|tiny|normal|heading)=large, bold:boolean=false, align:select(left|center)=left" sb:scoped>
+  <p class="wp-block-site-title" sb:bind:data-size="{size}" sb:bind:data-align="{align}" sb:bind:data-bold="{bold}">
+    <a href="/" rel="home" sb:if="page.url == '/'" aria-current="page" sb:text="{site.title}"></a>
+    <a href="/" rel="home" sb:else sb:text="{site.title}"></a>
+  </p>
+</template>

@@ -1,0 +1,3 @@
+:host { box-sizing: border-box; font-size: 0; line-height: 1; }
+.term { font-size: var(--wp--preset--font-size--small); }
+.separator { white-space: pre-wrap; }

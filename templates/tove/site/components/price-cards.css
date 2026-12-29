@@ -1,0 +1,9 @@
+:host { --columns-gap: var(--wp--preset--spacing--60); --most: 4; }
+[data-color=purple] { --tint: var(--wp--preset--color--tertiary); }
+[data-color=pink] { --tint: var(--wp--preset--color--primary); }
+[data-color=yellow] { --tint: var(--wp--preset--color--secondary); }
+[data-color=mint] { --tint: var(--wp--preset--color--quaternary); }
+.top { background-color: var(--tint, var(--wp--preset--color--primary)); }
+.top h3 { margin-block: 0; }
+.bottom { padding-top: 0; }
+.bottom a { background-color: var(--tint, var(--wp--preset--color--primary)); font-size: clamp(0.875em, 0.875rem + ((1vw - 0.2em) * 0.125), 1em); }

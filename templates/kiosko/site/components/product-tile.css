@@ -1,0 +1,43 @@
+.wc-block-components-product-image { display: block; position: relative; text-decoration: none; }
+.wc-block-components-product-image a { border: 0; border-radius: inherit; box-shadow: none; outline: 0; text-decoration: none; }
+.wc-block-components-product-image img { border-radius: inherit; height: auto; vertical-align: middle; width: 100%; }
+.wc-block-components-product-image { margin: 0 0 12px; }
+:where(.products-block-post-template .wp-block-post) > * { margin-bottom: 0.75rem; margin-top: 0; }
+.wp-block-button.wc-block-components-product-button {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  justify-content: center;
+  white-space: normal;
+  word-break: break-word;
+}
+.wp-block-button.wc-block-components-product-button .wp-block-button__link { display: inline-flex; font-size: 1em; justify-content: center; text-align: center; white-space: normal; word-break: break-word; }
+.wp-block-button.wc-block-components-product-button .wc-block-components-product-button__button {
+  align-items: center;
+  border-style: none;
+  display: inline-flex;
+  justify-content: center;
+  line-height: inherit;
+  overflow: hidden;
+  white-space: normal;
+  word-break: break-word;
+}
+@keyframes slideOut { 
+  0% { transform: translateY(0px); }
+  100% { transform: translateY(-100%); }
+}
+@keyframes slideIn { 
+  0% { opacity: 0; transform: translateY(90%); }
+  100% { opacity: 1; transform: translate(0px); }
+}
+/* own */
+.wc-block-components-product-image img { max-width: none; object-fit: cover; }
+.product-tile[data-layout=list] .wp-block-post-title { font-size: var(--wp--preset--font-size--small); margin: 0; }
+.product-tile[data-layout=list] .wc-block-components-product-price { padding-bottom: var(--wp--preset--spacing--40); }
+.product-tile:not([data-layout=list]) .wp-block-post-title { font-size: var(--wp--preset--font-size--medium); text-align: center; }
+.product-tile:not([data-layout=list]) .wc-block-components-product-price { font-size: var(--wp--preset--font-size--small); text-align: center; }
+.product-tile[data-layout=shop] > * { margin-block: 0 0.75rem; }
+.product-tile[data-layout=shop] .wc-block-components-product-image { margin-bottom: 12px; }
+.product-tile[data-layout=shop] .wc-block-components-product-button { margin-bottom: 0.75rem; }
+.product-tile[data-layout=related] .wc-block-components-product-price { margin-bottom: 1rem; }

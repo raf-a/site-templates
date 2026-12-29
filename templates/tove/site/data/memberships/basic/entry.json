@@ -1,0 +1,17 @@
+{
+  "title": "Basic",
+  "price": "499 SEK / year",
+  "color": "purple",
+  "perks": [
+    {
+      "text": "5 percent discount on everything"
+    },
+    {
+      "text": "Free shipping in the online store"
+    },
+    {
+      "text": "Invitations to special events"
+    }
+  ],
+  "order": 1
+}

@@ -1,24 +1,19 @@
 {
-  "title": "Retrato",
-  "menu": [
-    {
-      "label": "Books",
-      "url": "/"
-    },
-    {
-      "label": "About",
-      "url": "/about/"
-    }
-  ],
+  "title": "Hemingway",
+  "title_beside_logo": false,
+  "tagline": "American novelist, short-story writer, journalist, and sportsman",
+  "intro": "Ernest Hemingway was an American novelist, short-story writer, journalist, and sportsman.",
+  "author_note": "Ernest M. Hemingway was an American novelist, short-story writer, journalist, and sportsman.",
+  "portrait": "/assets/img/portrait.jpg",
+  "portrait_alt": "Ernest Hemingway portrait",
+  "logo": "/assets/img/logo.png",
+  "style": "default",
   "social": [
     {
-      "label": "Tumblr",
-      "url": "https://www.tumblr.com/"
+      "label": "Tumblr"
     },
     {
-      "label": "LinkedIn",
-      "url": "https://www.linkedin.com/"
+      "label": "Linkedin"
     }
-  ],
-  "words": "He wrote most of his work between the mid-1920s and the mid-1950s, and received the 1954 Nobel Prize in Literature."
+  ]
 }

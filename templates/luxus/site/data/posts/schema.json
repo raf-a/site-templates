@@ -27,7 +27,7 @@
     },
     "excerpt": {
       "type": "text",
-      "label": "Text in lists"
+      "label": "Text in lists, in place of the beginning of the text"
     },
     "body": {
       "type": "html",

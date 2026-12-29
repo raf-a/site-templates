@@ -1,0 +1,3 @@
+.picture-tones { visibility: hidden; position: absolute; left: -9999px; overflow: hidden; }
+.picture-tones .light { flood-color: var(--picture-light); }
+.picture-tones .dark { flood-color: var(--picture-dark); }

@@ -1,0 +1,6 @@
+<base-layout sb:page-for="p in products()" sb:bind:title="{p.title}" sb:bind:description="{p.summary}" area="product">
+  <product-page sb:bind:product="{p}">
+    <product-details slot="details" description="Description" information="Additional information" reviews="Reviews" sb:bind:product="{p}"></product-details>
+    <related-products slot="related" sb:bind:product="{p}" title="Related products"></related-products>
+  </product-page>
+</base-layout>

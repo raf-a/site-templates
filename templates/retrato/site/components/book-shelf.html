@@ -1,0 +1,7 @@
+<template sb:props="layout:select(wide-first|thirds)=thirds" sb:scoped>
+  <div class="book-shelf wp-block-columns alignwide is-layout-flex" sb:bind:data-layout="{layout}">
+    <div class="first wp-block-column"><slot name="first"></slot></div>
+    <div class="second wp-block-column"><slot name="second"></slot></div>
+    <div class="third wp-block-column" sb:if="layout == 'thirds'"><slot name="third"></slot></div>
+  </div>
+</template>

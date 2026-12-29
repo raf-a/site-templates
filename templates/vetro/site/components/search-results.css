@@ -1,0 +1,6 @@
+:host { box-sizing: border-box; padding-right: 40%; }
+search-form { --search-form-line: var(--wp--preset--color--background); --search-form-button-line: var(--wp--preset--color--background); }
+h1 { box-sizing: border-box; font-size: var(--wp--custom--typography--font-size--gigantic); font-weight: 300; line-height: 1.2; margin: 40px 0 0; }
+.nothing { margin-top: var(--wp--style--block-gap); }
+.nothing p { margin: 0; }
+ul { box-sizing: border-box; list-style: none; margin: var(--wp--style--block-gap) 0 0; max-width: 100%; padding: 0; }

@@ -1,0 +1,26 @@
+{
+  "title": "Angled Roof",
+  "date": "2022-11-24",
+  "featured": true,
+  "picture": "/assets/img/angled-roof.webp",
+  "picture_alt": "A wide timber roof on concrete columns above a staircase",
+  "excerpt": "One long roof covers the entrance, the stairs and the square in front of them.",
+  "categories": [
+    {
+      "category": "architecture"
+    },
+    {
+      "category": "landscapes"
+    }
+  ],
+  "tags": [
+    {
+      "tag": "concrete"
+    },
+    {
+      "tag": "timber"
+    }
+  ],
+  "author": "United Architects Collab",
+  "comment_count": 2
+}

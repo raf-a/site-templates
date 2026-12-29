@@ -1,0 +1,17 @@
+<template sb:props="headline:text, text:text?, button-label:text?, button-url:url?, second-label:text?, second-url:url?" sb:scoped>
+  <div class="studio-intro alignwide is-layout-constrained">
+    <h1 class="alignwide" sb:html="{headline}"></h1>
+    <div class="wp-block-columns alignwide">
+      <div class="wp-block-column">
+        <div class="is-layout-constrained">
+          <p class="text" sb:if="text" sb:html="{text}"></p>
+          <div class="buttons is-layout-flex" sb:if="button-label or second-label">
+            <div class="button" sb:if="button-label"><a class="wp-element-button" sb:bind:href="{button-url}" sb:text="{button-label}"></a></div>
+            <div class="button" sb:if="second-label"><a class="wp-element-button is-outline" sb:bind:href="{second-url}" sb:text="{second-label}"></a></div>
+          </div>
+        </div>
+      </div>
+      <div class="wp-block-column"></div>
+    </div>
+  </div>
+</template>

@@ -1,0 +1,9 @@
+<template sb:props="title:text, picture:media?, alt:text?">
+  <div class="is-apart is-layout-flow">
+    <div class="has-global-padding is-layout-constrained">
+      <h2 class="wp-block-post-title" sb:text="{title}"></h2>
+      <figure class="wp-block-post-featured-image" sb:if="picture"><img sb:bind:src="{picture}" sb:bind:alt="{alt | default: ''}"></figure>
+    </div>
+    <slot></slot>
+  </div>
+</template>

@@ -1,0 +1,5 @@
+<base-layout title="Shop" area="shop">
+  <shop-list title="Shop" first="Default sorting">
+    <li sb:for="p in products(sort:title)"><product-tile sb:bind:product="{p}"></product-tile></li>
+  </shop-list>
+</base-layout>

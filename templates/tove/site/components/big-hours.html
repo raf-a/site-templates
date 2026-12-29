@@ -1,0 +1,15 @@
+<template sb:props="title:text" sb:scoped>
+  <div class="alignwide is-layout-flow">
+    <h2 class="has-text-align-center" sb:text="{title}"></h2>
+    <div class="even-columns">
+      <div class="wp-block-column has-senary-background-color" sb:for="item in site.hours">
+        <div class="wp-block-group has-background is-layout-flow">
+          <h3 class="has-text-align-center" sb:if="item.name" sb:text="{item.name}"></h3>
+          <h3 class="has-text-align-center" sb:else sb:text="{item.days}"></h3>
+          <hr class="wp-block-separator">
+          <h3 class="has-text-align-center" sb:text="{item.time}"></h3>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>

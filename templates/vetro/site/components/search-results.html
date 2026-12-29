@@ -1,0 +1,8 @@
+<template sb:props="title:text, title-with-words:text, nothing:text" sb:scoped>
+  <div class="search-results alignwide">
+    <search-form></search-form>
+    <h1 sb:bind:data-with-words="{title-with-words}" sb:text="{title}"></h1>
+    <div class="nothing" hidden><p sb:html="{nothing}"></p></div>
+    <ul class="is-layout-flow"><slot></slot></ul>
+  </div>
+</template>

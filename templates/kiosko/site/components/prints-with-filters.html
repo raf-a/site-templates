@@ -1,0 +1,10 @@
+<template>
+  <div class="prints-with-filters wp-block-columns alignwide is-layout-flex">
+    <div class="wp-block-column"><slot name="filters"></slot></div>
+    <div class="wp-block-column">
+      <ul class="wp-block-post-template is-flex-container columns-3 has-small-font-size" data-products>
+        <li sb:for="p in products(sort:-date)"><product-tile sb:bind:product="{p}" layout="list"></product-tile></li>
+      </ul>
+    </div>
+  </div>
+</template>

@@ -1,0 +1,39 @@
+<template>
+  <table class="wc-block-cart-items" tabindex="-1">
+    <thead>
+      <tr class="wc-block-cart-items__header">
+        <th class="wc-block-cart-items__header-image"><span>Product</span></th>
+        <th class="wc-block-cart-items__header-product"><span>Details</span></th>
+        <th class="wc-block-cart-items__header-total"><span>Total</span></th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+  <p class="screen-reader-text" role="status" data-more="Quantity increased to %." data-less="Quantity reduced to %." data-gone="% has been removed from your cart."></p>
+  <template>
+    <tr sb:for="p in products()" class="wc-block-cart-items__row" tabindex="-1" sb:bind:data-line="{p.slug}">
+      <td class="wc-block-cart-item__image"><a sb:bind:href="{p.url}" tabindex="-1"><img sb:bind:src="{p.picture}" sb:bind:alt="{p.picture_alt | default: ''}"></a></td>
+      <td class="wc-block-cart-item__product">
+        <div class="wc-block-cart-item__wrap">
+          <a class="wc-block-components-product-name" sb:bind:href="{p.url}" sb:text="{p.title}"></a>
+          <div class="wc-block-cart-item__prices">
+            <span class="price wc-block-components-product-price" sb:if="p.sale_price"><span class="screen-reader-text">Previous price:</span><del class="wc-block-components-product-price__regular" sb:text="{site.currency}{p.price}"></del><span class="screen-reader-text">Discounted price:</span><ins class="wc-block-components-product-price__value is-discounted" sb:text="{site.currency}{p.sale_price}"></ins></span>
+            <span class="price wc-block-components-product-price" sb:else><span class="wc-block-components-product-price__value" sb:text="{site.currency}{p.price}"></span></span>
+          </div>
+          <div class="wc-block-components-product-badge wc-block-components-sale-badge" sb:if="p.sale_price"><span>Save</span> <span data-save></span></div>
+          <div class="wc-block-components-product-metadata"><div class="wc-block-components-product-metadata__description"><p sb:text="{p.summary}"></p></div></div>
+          <div class="wc-block-cart-item__quantity">
+            <div class="wc-block-components-quantity-selector"><input class="wc-block-components-quantity-selector__input" type="number" step="1" min="1" max="9999" sb:bind:aria-label="Quantity of {p.title} in your cart." value="1"><button type="button" sb:bind:aria-label="Reduce quantity of {p.title}" class="wc-block-components-quantity-selector__button wc-block-components-quantity-selector__button--minus">－</button><button type="button" sb:bind:aria-label="Increase quantity of {p.title}" class="wc-block-components-quantity-selector__button wc-block-components-quantity-selector__button--plus">＋</button></div>
+            <button type="button" class="wc-block-cart-item__remove-link" sb:bind:aria-label="Remove {p.title} from cart">Remove item</button>
+          </div>
+        </div>
+      </td>
+      <td class="wc-block-cart-item__total">
+        <div class="wc-block-cart-item__total-price-and-sale-badge-wrapper">
+          <span class="price wc-block-components-product-price"><span class="wc-block-components-product-price__value" data-total></span></span>
+          <div class="wc-block-components-product-badge wc-block-components-sale-badge" sb:if="p.sale_price" data-more hidden><span>Save</span> <span data-save-all></span></div>
+        </div>
+      </td>
+    </tr>
+  </template>
+</template>

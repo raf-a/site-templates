@@ -1,0 +1,5 @@
+<base-layout sb:page-for="t in product-tags()" sb:bind:title="{t.title}" area="shop">
+  <shop-list first="Default sorting" sb:bind:title="{t.title}" sb:bind:path="Products tagged “{t.title}”">
+    <tagged-tile sb:for="p in products(sort:title)" sb:bind:product="{p}" sb:bind:tag="{t.slug}"></tagged-tile>
+  </shop-list>
+</base-layout>

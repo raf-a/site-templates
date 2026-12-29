@@ -1,0 +1,3 @@
+.wc-block-components-product-sku { display: block; font-size: 0.875em; overflow-wrap: break-word; text-transform: uppercase; }
+/* own */
+.product-facts { flex-wrap: nowrap; }

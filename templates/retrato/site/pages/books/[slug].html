@@ -1,14 +1,12 @@
-<base-layout sb:page-for="b in books()" sb:bind:title="{b.title}" sb:bind:description="{b.summary}">
-  <section class="book-title"><h1 class="page-title" sb:html="{b.title}"></h1></section>
-  <section class="reading">
-    <div>
-      <p><strong sb:text="{b.kind} / {b.year}"></strong></p>
-      <div class="prose" sb:html="{b.body}"></div>
+<base-layout sb:page-for="b in books()" sb:bind:title="{b.title}">
+  <page-heading slot="heading" size="small" sb:bind:title="{b.title}" sb:bind:text="{b.excerpt}" sb:bind:category="{b.category.title}" sb:bind:tag="{b.tag.title}"></page-heading>
+  <with-sidebar>
+    <div class="post is-layout-flex is-stacked">
+      <div class="wp-block-post-date"><a sb:bind:href="{b.url}"><time sb:bind:datetime="{b.date | date:'iso'}" sb:text="{b.date | date:'long'}"></time></a></div>
+      <div class="wp-block-post-content is-layout-constrained" sb:html="{b.body}"></div>
     </div>
-    <aside>
-      <h2>The author</h2>
-      <p>Ernest Hemingway was an American novelist, short-story writer and journalist. <a href="/about/">Read more</a></p>
-      <img src="/assets/img/portrait.webp" alt="Portrait of Ernest Hemingway">
-    </aside>
-  </section>
+    <book-comments sb:bind:book="{b.slug}" sb:bind:count="{b.comment_count}"></book-comments>
+    <author-card slot="side" heading="The author"></author-card>
+    <related-books slot="side" heading="Related posts"></related-books>
+  </with-sidebar>
 </base-layout>

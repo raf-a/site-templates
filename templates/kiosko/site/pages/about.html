@@ -1,3 +1,9 @@
-<base-layout title="About" description="Who draws the prints.">
-  <section class="shop-title"><div><h1>About</h1><p>The shop has one printer, two people and a very large table. We draw the posters ourselves and change them until nothing can be taken away.</p><p>Come and see them on the wall before you choose. The kettle is usually on.</p></div></section>
+<base-layout title="About">
+  <text-page title="About">
+    <div class="wp-block-post-content has-global-padding is-layout-constrained">
+      <p sb:html="{site.about}"></p>
+      <p sb:if="site.about_more" sb:html="{site.about_more}"></p>
+    </div>
+  </text-page>
+  <div class="is-apart"></div>
 </base-layout>

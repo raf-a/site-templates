@@ -1,0 +1,10 @@
+<base-layout title="Search Results" layout="list">
+  <h1 class="has-text-align-center">Search Results</h1>
+  <search-form label="Search…" hint="Search for..." found="Search results for"></search-form>
+  <div class="alignwide" data-search-results>
+    <post-list look="rows">
+      <post-row sb:bind:title="{p.title}" sb:bind:date="{p.date}" sb:bind:picture="{p.picture}" sb:bind:url="{p.url}" with-picture="true" sb:for="p in posts(sort:-date)"></post-row>
+      <post-row with-picture="true" sb:for="item in site.search_pages" sb:bind:title="{item.title}" sb:bind:date="{item.date}" sb:bind:url="{item.url}"></post-row>
+    </post-list>
+  </div>
+</base-layout>

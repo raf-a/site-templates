@@ -1,0 +1,17 @@
+<template sb:props="title:text, text:text, link:text" sb:scoped>
+  <div class="wp-block-group alignfull has-secondary-background-color has-background is-layout-flow">
+    <div class="alignfull has-global-padding is-layout-constrained">
+      <div class="wp-block-columns alignwide are-vertically-aligned-bottom is-layout-flex">
+        <div class="wp-block-column is-vertically-aligned-bottom is-layout-flow"><h1 sb:text="{title}"></h1></div>
+        <div class="wp-block-column is-vertically-aligned-bottom is-layout-flow"><h5><strong><span sb:text="{text}"></span> <a sb:bind:href="mailto:{site.email}" sb:text="{link}"></a>!</strong></h5></div>
+      </div>
+      <div class="alignwide is-layout-flow" sb:for="q in questions(sort:order)">
+        <hr class="wp-block-separator">
+        <div class="wp-block-columns is-layout-flex">
+          <div class="wp-block-column is-layout-flow"><h5 sb:text="{q.title}"></h5></div>
+          <div class="wp-block-column is-layout-flow" sb:html="{q.answer}"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>

@@ -1,0 +1,5 @@
+<base-layout sb:page-for="a in authors()" sb:bind:title="{a.title}">
+  <post-list sb:bind:title="{a.title}">
+    <li sb:for="p in posts(sort:-date, where: p.author.slug == a.slug)"><post-row sb:bind:post="{p}"></post-row></li>
+  </post-list>
+</base-layout>

@@ -1,0 +1,5 @@
+<template sb:props="price:text, sale:text?">
+  <del aria-hidden="true" sb:if="sale"><bdi><span sb:text="{site.currency}"></span><span sb:text="{price}"></span></bdi></del>
+  <ins sb:if="sale"><bdi><span sb:text="{site.currency}"></span><span sb:text="{sale}"></span></bdi></ins>
+  <bdi sb:if="not sale"><span sb:text="{site.currency}"></span><span sb:text="{price}"></span></bdi>
+</template>

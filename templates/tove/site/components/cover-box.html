@@ -1,0 +1,13 @@
+<template sb:props="title:text, text:text, picture:media" sb:scoped>
+  <div class="wp-block-cover alignfull">
+    <img class="wp-block-cover__background" sb:bind:src="{picture}" alt="">
+    <div class="wp-block-cover__inner-container">
+      <div class="box wp-block-group has-senary-background-color has-background is-layout-flow">
+        <h1 class="has-text-align-center" sb:text="{title}"></h1>
+        <hr class="wp-block-separator">
+        <p class="has-text-align-center has-large-font-size" sb:text="{text}"></p>
+        <div class="wp-block-buttons is-centered is-layout-flex"><slot></slot></div>
+      </div>
+    </div>
+  </div>
+</template>

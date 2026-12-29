@@ -1,0 +1,3 @@
+<template sb:props="product:object, tags:list">
+  <tag-match sb:for="t in tags" sb:bind:product="{product}" sb:bind:tag="{t.tag.slug}"></tag-match>
+</template>

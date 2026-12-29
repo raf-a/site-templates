@@ -1,0 +1,19 @@
+{
+  "kind": "collection",
+  "label": "Questions",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Question",
+      "required": true
+    },
+    "answer": {
+      "type": "html",
+      "label": "Answer"
+    },
+    "order": {
+      "type": "number",
+      "label": "Place in the list"
+    }
+  }
+}

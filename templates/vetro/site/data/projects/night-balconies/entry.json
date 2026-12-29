@@ -1,0 +1,19 @@
+{
+  "title": "Night Balconies",
+  "date": "2022-10-20",
+  "picture": "/assets/img/night-balconies.webp",
+  "picture_alt": "Rows of balconies on a tall building at night",
+  "excerpt": "A tower with the same balcony on every floor.",
+  "categories": [
+    {
+      "category": "architecture"
+    }
+  ],
+  "tags": [
+    {
+      "tag": "concrete"
+    }
+  ],
+  "author": "United Architects Collab",
+  "comment_count": 0
+}

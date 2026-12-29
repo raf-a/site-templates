@@ -1,0 +1,2 @@
+:host { --cover-box-height: 66vh; /* @label Height of the picture @options Low=50vh | Medium=66vh | High=90vh */ min-height: min(var(--cover-box-height), 60rem); }
+.box { margin-inline: auto; max-width: 900px; }

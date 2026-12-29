@@ -1,0 +1,5 @@
+.wp-block-column.wide { flex: 0 1 80%; }
+.wp-block-column.empty { flex: 0 1 20%; }
+.wp-block-column.empty[data-width=wider] { flex-basis: 25%; }
+h1 { line-height: 1.15; margin: 0; }
+.wp-block-post-content { margin-top: 78px; }

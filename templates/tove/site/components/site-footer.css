@@ -1,0 +1,15 @@
+.locations { --most: 2; }
+.wp-block-column > p { margin-block: 0; }
+.is-layout-flow > p { margin-block: var(--wp--style--block-gap) 0; }
+.is-layout-flow > p:first-child { margin-block-start: 0; }
+.wide-credit > div { gap: var(--wp--style--block-gap); }
+.is-layout-flow > .under-name { margin-top: calc(12px + var(--wp--style--block-gap)); }
+h6 { margin-bottom: var(--wp--preset--spacing--30); }
+h6 + nav, .is-layout-flow > .no-gap { margin-block: 0; }
+.name { padding-bottom: 1px; }
+.last { margin-top: calc(32px + var(--wp--style--block-gap)); }
+:host[data-layout=two-by-two] .last { margin-top: calc(16px + var(--wp--style--block-gap)); }
+@media (min-width: 701px) { .under-line { margin-top: calc(1px + var(--wp--style--block-gap)); } }
+.tall-name > p { line-height: 2; }
+.location h5 { line-height: 2; margin-bottom: 0; }
+.tall-headings h6 { line-height: 2; margin-bottom: 0; }

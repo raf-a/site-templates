@@ -1,0 +1,11 @@
+<template sb:props="label:text, title:text, text:text, button:text, url:url, picture:media, alt:text?" sb:scoped>
+  <div class="wp-block-media-text alignwide is-image-fill has-senary-background-color">
+    <figure class="wp-block-media-text__media"><img sb:bind:src="{picture}" sb:bind:alt="{alt | default:''}"></figure>
+    <div class="wp-block-media-text__content">
+      <h6 class="has-background has-secondary-background-color" sb:text="{label}"></h6>
+      <h1 sb:text="{title}"></h1>
+      <p class="has-large-font-size" sb:text="{text}"></p>
+      <div class="wp-block-buttons is-layout-flex"><link-button sb:bind:label="{button}" sb:bind:url="{url}"></link-button></div>
+    </div>
+  </div>
+</template>

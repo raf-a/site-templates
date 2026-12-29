@@ -1,0 +1,15 @@
+<template sb:props="label:text, title:text, picture:media, alt:text?" sb:scoped>
+  <div class="wp-block-cover alignfull has-secondary-background-color">
+    <div class="wp-block-cover__inner-container">
+      <div class="wide wp-block-columns is-layout-flex">
+        <div class="words wp-block-column is-layout-flow">
+          <h6 class="has-background has-senary-background-color" sb:text="{label}"></h6>
+          <h1 sb:text="{title}"></h1>
+          <slot></slot>
+          <div class="wp-block-buttons is-layout-flex"><slot name="buttons"></slot></div>
+        </div>
+        <div class="wp-block-column is-vertically-aligned-center"><img sb:bind:src="{picture}" sb:bind:alt="{alt | default:''}" width="256" height="308"></div>
+      </div>
+    </div>
+  </div>
+</template>

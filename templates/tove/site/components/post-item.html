@@ -1,0 +1,10 @@
+<template sb:props="title:text, date:date, text:text?, start:text?, picture:media?, url:url" sb:scoped>
+  <li>
+    <div class="is-layout-constrained">
+      <figure class="wp-block-post-featured-image" sb:if="picture"><a sb:bind:href="{url}"><img sb:bind:src="{picture}" sb:bind:alt="{title}"></a></figure>
+      <h2 class="wp-block-post-title"><a sb:bind:href="{url}" sb:text="{title}"></a></h2>
+      <div class="wp-block-post-excerpt"><p sb:if="text" sb:text="{text}"></p><p sb:else sb:text="{start}"></p></div>
+      <div class="date wp-block-post-date has-small-font-size"><a sb:bind:href="{url}"><time sb:bind:datetime="{date | date:'iso'}" sb:text="{date | date:'long'}"></time></a></div>
+    </div>
+  </li>
+</template>

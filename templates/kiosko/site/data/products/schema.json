@@ -1,0 +1,84 @@
+{
+  "kind": "collection",
+  "label": "Products",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "date": {
+      "type": "date",
+      "label": "Date",
+      "required": true
+    },
+    "price": {
+      "type": "text",
+      "label": "Price, with two decimals (49.90)",
+      "required": true
+    },
+    "sale_price": {
+      "type": "text",
+      "label": "Price in the sale (empty: no sale)"
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture",
+      "required": true
+    },
+    "picture_alt": {
+      "type": "text",
+      "label": "What the picture shows"
+    },
+    "category": {
+      "type": "reference",
+      "label": "Category",
+      "to": "product-categories"
+    },
+    "tags": {
+      "type": "list",
+      "label": "Tags",
+      "fields": {
+        "tag": {
+          "type": "reference",
+          "label": "Tag",
+          "to": "product-tags"
+        }
+      }
+    },
+    "colors": {
+      "type": "list",
+      "label": "Colors",
+      "fields": {
+        "color": {
+          "type": "reference",
+          "label": "Color",
+          "to": "colors"
+        }
+      }
+    },
+    "sizes": {
+      "type": "list",
+      "label": "Sizes",
+      "fields": {
+        "size": {
+          "type": "reference",
+          "label": "Size",
+          "to": "sizes"
+        }
+      }
+    },
+    "sku": {
+      "type": "text",
+      "label": "Article number"
+    },
+    "summary": {
+      "type": "text",
+      "label": "Short description"
+    },
+    "body": {
+      "type": "html",
+      "label": "Description"
+    }
+  }
+}

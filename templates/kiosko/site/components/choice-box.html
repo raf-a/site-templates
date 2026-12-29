@@ -1,0 +1,10 @@
+<template sb:props="name:text, label:text, ask:text">
+  <div class="wc-block-components-combobox" sb:bind:data-choice="{name}" sb:bind:data-ask="{ask}">
+    <div class="wc-block-components-combobox-control components-combobox-control"><div class="components-base-control__field">
+      <label class="components-base-control__label" sb:bind:for="choice-{name}" sb:text="{label}"></label>
+      <div class="components-combobox-control__suggestions-container" tabindex="-1"><input sb:bind:id="choice-{name}" type="text" class="components-combobox-control__input" autocomplete="off" role="combobox" aria-expanded="false" aria-autocomplete="list" sb:bind:aria-controls="list-{name}" placeholder=" "><ul class="components-form-token-field__suggestions-list" sb:bind:id="list-{name}" role="listbox" hidden></ul></div>
+    </div></div>
+    <div class="wc-block-components-validation-error" role="alert" hidden><p></p></div>
+    <input type="hidden" sb:bind:name="{name}">
+  </div>
+</template>

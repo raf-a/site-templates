@@ -1,0 +1,17 @@
+{
+  "title": "Premium",
+  "price": "999 SEK / year",
+  "color": "pink",
+  "perks": [
+    {
+      "text": "Everything in basic, plus:"
+    },
+    {
+      "text": "10 percent discount on everything"
+    },
+    {
+      "text": "Invitation to our annual barista class"
+    }
+  ],
+  "order": 2
+}

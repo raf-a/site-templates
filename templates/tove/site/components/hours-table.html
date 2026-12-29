@@ -1,0 +1,9 @@
+<template sb:props="size:select(small|large)=small" sb:scoped>
+  <figure class="wp-block-table is-style-tove-vertical-borders" sb:bind:data-size="{size}">
+    <table class="has-border-color has-fixed-layout">
+      <tbody>
+        <tr sb:for="item in site.hours"><td><strong sb:text="{item.days}"></strong></td><td class="has-text-align-right" sb:text="{item.time}"></td></tr>
+      </tbody>
+    </table>
+  </figure>
+</template>

@@ -1,0 +1,14 @@
+<template sb:props="label:text, picture:media, alt:text?" sb:scoped>
+  <div class="band wp-block-group alignfull has-secondary-background-color has-global-padding is-layout-constrained">
+    <div class="wp-block-columns alignwide is-layout-flex">
+      <div class="wp-block-column"><img sb:bind:src="{picture}" sb:bind:alt="{alt | default:''}"></div>
+      <div class="side wp-block-column">
+        <div class="card wp-block-group is-style-tove-shaded has-background has-background-background-color is-layout-flow has-gap has-gap-40">
+          <h6 sb:text="{label}"></h6>
+          <hours-table size="large"></hours-table>
+          <div class="call wp-block-buttons is-layout-flex"><div class="wp-block-button is-wide"><a class="wp-block-button__link" sb:bind:href="tel:{site.phone-number}">🤙 <span sb:text="{site.phone}"></span></a></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>

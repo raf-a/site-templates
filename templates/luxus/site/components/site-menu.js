@@ -13,7 +13,7 @@ customElements.define(
         document.documentElement.classList.add("has-modal-open")
         dialog.setAttribute("role", "dialog")
         dialog.setAttribute("aria-modal", "true")
-        dialog.setAttribute("aria-label", "Menu")
+        dialog.setAttribute("aria-label", this.querySelector("nav").getAttribute("aria-label"))
         dialog.querySelector(".items a[href]")?.focus()
       })
       const close = () => {

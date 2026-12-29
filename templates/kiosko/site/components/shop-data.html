@@ -1,0 +1,13 @@
+<!-- What the scripts of the shop read: every product, its options and stars, and the coupons. See assets/js/shop.js. -->
+<template>
+  <template id="shop-data" sb:bind:data-currency="{site.currency}">
+    <ul>
+      <li sb:for="p in products()" sb:bind:data-product="{p.slug}" sb:bind:data-title="{p.title}" sb:bind:data-date="{p.date}" sb:bind:data-price="{p.price}" sb:bind:data-sale="{p.sale_price}">
+        <data sb:for="c in p.colors" data-kind="color" sb:bind:value="{c.color.slug}"></data>
+        <data sb:for="s in p.sizes" data-kind="size" sb:bind:value="{s.size.slug}"></data>
+        <data sb:for="r in reviews(where: r.product.slug == p.slug)" data-kind="stars" sb:bind:value="{r.stars}"></data>
+      </li>
+    </ul>
+    <data sb:for="c in site.coupons" sb:bind:data-coupon="{c.code}" sb:bind:value="{c.percent}"></data>
+  </template>
+</template>

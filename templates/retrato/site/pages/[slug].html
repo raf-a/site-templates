@@ -1,0 +1,6 @@
+<base-layout sb:page-for="p in pages()" sb:bind:title="{p.title}">
+  <page-heading slot="heading" sb:bind:title="{p.title}"></page-heading>
+  <div class="post alignwide is-layout-flex is-stacked">
+    <div class="wp-block-post-content is-layout-constrained" sb:html="{p.body}"></div>
+  </div>
+</base-layout>

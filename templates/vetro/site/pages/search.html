@@ -1,0 +1,6 @@
+<base-layout layout="list" title="Search Results">
+  <search-results title="Search results" title-with-words="Search results for: “…”" nothing="Sorry, but nothing matched your search terms. Please try again with some different keywords.">
+    <search-result sb:for="p in projects(sort:-date)" sb:bind:title="{p.title}" sb:bind:url="{p.url}" sb:bind:image="{p.picture}" sb:bind:categories="{p.categories}" sb:bind:author="{p.author}" sb:bind:date="{p.date}"></search-result>
+    <search-result sb:for="p in pages(sort:-date)" sb:bind:title="{p.title}" sb:bind:url="{p.url}" sb:bind:author="{p.author}" sb:bind:date="{p.date}"></search-result>
+  </search-results>
+</base-layout>

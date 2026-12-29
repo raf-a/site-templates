@@ -1,0 +1,15 @@
+<template sb:props="first:text, all:text, one:text">
+  <div class="woocommerce wc-block-product-results-count"><p class="woocommerce-result-count" sb:bind:data-all="{all}" sb:bind:data-one="{one}"></p></div>
+  <div class="woocommerce wc-block-catalog-sorting has-small-font-size">
+    <form class="woocommerce-ordering" method="get">
+      <select name="orderby" class="orderby" aria-label="Shop order">
+        <option value="" sb:text="{first}"></option>
+        <option value="popularity">Sort by popularity</option>
+        <option value="rating">Sort by average rating</option>
+        <option value="date">Sort by latest</option>
+        <option value="price">Sort by price: low to high</option>
+        <option value="price-desc">Sort by price: high to low</option>
+      </select>
+    </form>
+  </div>
+</template>

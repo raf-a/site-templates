@@ -1,0 +1,32 @@
+{
+  "title": "Pathways",
+  "date": "2024-03-17",
+  "price": "49.90",
+  "sale_price": "39.90",
+  "picture": "/assets/img/prints/pathways.svg",
+  "picture_alt": "Framed poster with a rose and a navy circle beside diagonal bands",
+  "category": "geometric",
+  "tags": [
+    {
+      "tag": "circles"
+    },
+    {
+      "tag": "triangles"
+    }
+  ],
+  "colors": [
+    {
+      "color": "black"
+    },
+    {
+      "color": "brown"
+    }
+  ],
+  "sizes": [
+    {
+      "size": "size-40x50-cm"
+    }
+  ],
+  "sku": "KSK-004",
+  "summary": "Diagonal roads run past a rose and a navy circle."
+}

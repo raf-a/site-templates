@@ -1,0 +1,9 @@
+/* The heading comes from the page. */
+:host {
+  --cover-headline-height: 75vh; /* @label Height of the picture @options Low=50vh | Medium=75vh | High=90vh */
+  --cover-headline-color: var(--wp--preset--color--background); /* @label Headline */
+  min-height: min(var(--cover-headline-height), 60rem);
+}
+.words { margin-inline: auto; max-width: var(--wp--style--global--wide-size); }
+.headline > h1 { color: var(--cover-headline-color); font-size: var(--wp--preset--font-size--gigantic); letter-spacing: var(--wp--custom--typography--letter-spacing--gigantic); line-height: 1.05; margin-block: 0; }
+.wp-block-buttons a { font-size: clamp(0.875em, 0.875rem + ((1vw - 0.2em) * 0.125), 1em); padding: 0.9em 2em; }

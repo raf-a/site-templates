@@ -1,0 +1,36 @@
+{
+  "kind": "collection",
+  "label": "Comments",
+  "fields": {
+    "name": {
+      "type": "text",
+      "label": "Name",
+      "required": true
+    },
+    "date": {
+      "type": "date",
+      "label": "Date",
+      "required": true
+    },
+    "time": {
+      "type": "text",
+      "label": "Time, such as 9:20 am"
+    },
+    "book": {
+      "type": "reference",
+      "label": "Book",
+      "to": "books",
+      "required": true
+    },
+    "reply_to": {
+      "type": "reference",
+      "label": "Reply to (up to five levels)",
+      "to": "comments"
+    },
+    "text": {
+      "type": "text",
+      "label": "Comment",
+      "required": true
+    }
+  }
+}

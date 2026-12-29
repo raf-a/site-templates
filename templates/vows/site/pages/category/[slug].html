@@ -1,5 +1,5 @@
 <base-layout sb:page-for="c in categories()" sb:bind:title="{c.title}">
-  <page-section look="archive" title="Category" sb:bind:topic="{c.title}">
+  <page-section look="archive" title="Category:" sb:bind:topic="{c.title}">
     <post-list>
       <post-row sb:for="p in posts(where: p.category.slug == c.slug, sort:-date)" sb:bind:title="{p.title}" sb:bind:date="{p.date}" sb:bind:text="{p.excerpt}" sb:bind:url="{p.url}" sb:bind:image="{p.image}"></post-row>
     </post-list>

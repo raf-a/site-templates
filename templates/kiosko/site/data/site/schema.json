@@ -4,7 +4,36 @@
   "fields": {
     "title": {
       "type": "text",
-      "label": "Site title"
+      "label": "Name of the shop"
+    },
+    "tagline": {
+      "type": "text",
+      "label": "Tagline"
+    },
+    "notice": {
+      "type": "text",
+      "label": "Notice at the top"
+    },
+    "about": {
+      "type": "text",
+      "label": "About the shop"
+    },
+    "about_more": {
+      "type": "text",
+      "label": "About the shop, second paragraph (page About)"
+    },
+    "address": {
+      "type": "text",
+      "label": "Address"
+    },
+    "hours": {
+      "type": "list",
+      "label": "Opening hours",
+      "of": "text"
+    },
+    "phone": {
+      "type": "text",
+      "label": "Phone"
     },
     "menu": {
       "type": "list",
@@ -20,9 +49,9 @@
         }
       }
     },
-    "social": {
+    "shop_menu": {
       "type": "list",
-      "label": "Social links",
+      "label": "Footer, Shop",
       "fields": {
         "label": {
           "type": "text",
@@ -34,21 +63,93 @@
         }
       }
     },
-    "notice": {
-      "type": "text",
-      "label": "Notice at the top"
+    "info_menu": {
+      "type": "list",
+      "label": "Footer, Info",
+      "fields": {
+        "label": {
+          "type": "text",
+          "label": "Label"
+        },
+        "url": {
+          "type": "url",
+          "label": "Link"
+        }
+      }
     },
-    "email": {
-      "type": "text",
-      "label": "Email"
+    "social": {
+      "type": "list",
+      "label": "Social media",
+      "fields": {
+        "name": {
+          "type": "select",
+          "label": "Name",
+          "options": [
+            "WordPress",
+            "Tumblr",
+            "Instagram",
+            "Facebook"
+          ]
+        },
+        "url": {
+          "type": "url",
+          "label": "Link"
+        }
+      }
     },
-    "address": {
+    "copyright": {
       "type": "text",
-      "label": "Address"
+      "label": "Footer, copyright"
     },
-    "hours": {
+    "footer_note": {
       "type": "text",
-      "label": "Hours"
+      "label": "Footer, last words"
+    },
+    "currency": {
+      "type": "text",
+      "label": "Currency sign"
+    },
+    "coupons": {
+      "type": "list",
+      "label": "Coupons",
+      "fields": {
+        "code": {
+          "type": "text",
+          "label": "Code"
+        },
+        "percent": {
+          "type": "number",
+          "label": "Discount in percent"
+        }
+      }
+    },
+    "payment": {
+      "type": "text",
+      "label": "Way to pay"
+    },
+    "payment_text": {
+      "type": "text",
+      "label": "How to pay"
+    },
+    "orders_address": {
+      "type": "url",
+      "label": "Address that receives the orders"
+    },
+    "login_address": {
+      "type": "url",
+      "label": "Address that receives the login"
+    },
+    "password_address": {
+      "type": "url",
+      "label": "Address that sends a new password"
+    },
+    "comments_address": {
+      "type": "url",
+      "label": "Address that receives the comments"
+    },
+    "reviews_address": {
+      "type": "url",
+      "label": "Address that receives the reviews"
     }
   }
 }

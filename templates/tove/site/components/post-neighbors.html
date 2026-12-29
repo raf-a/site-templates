@@ -1,0 +1,15 @@
+<template sb:props="date:date, slug:text" sb:scoped>
+  <div class="has-global-padding is-layout-constrained">
+    <nav class="alignwide is-layout-flex" aria-label="Posts">
+      <!-- Same order as the lists: the newest day first, and posts of one day by their address, from A to Z. -->
+      <div class="previous">
+        <a rel="prev" sb:for="p in posts(where: p.date == date and p.slug > slug, sort:slug, limit:1)" sb:bind:href="{p.url}" sb:text="{p.title}"></a>
+        <span sb:empty><a rel="prev" sb:for="p in posts(where: p.date < date, sort:-date, limit:1)" sb:bind:href="{p.url}" sb:text="{p.title}"></a></span>
+      </div>
+      <div class="next">
+        <a rel="next" sb:for="p in posts(where: p.date == date and p.slug < slug, sort:-slug, limit:1)" sb:bind:href="{p.url}" sb:text="{p.title}"></a>
+        <span sb:empty><span sb:for="day in posts(where: day.date > date, sort:date, limit:1)"><a rel="next" sb:for="p in posts(where: p.date == day.date, sort:-slug, limit:1)" sb:bind:href="{p.url}" sb:text="{p.title}"></a></span></span>
+      </div>
+    </nav>
+  </div>
+</template>

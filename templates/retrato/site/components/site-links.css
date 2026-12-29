@@ -1,0 +1,10 @@
+:host { font-weight: 600; gap: 1rem; justify-content: flex-end; line-height: 1; }
+ul { justify-content: flex-end; list-style: none; margin: 0; padding: 0; }
+.social { flex-wrap: nowrap; gap: 0.5rem; }
+.network { display: contents; }
+.network p { margin: 0; }
+.slash { font-weight: 400; }
+a { text-decoration: none; }
+a:hover { text-decoration: underline; }
+:host[data-place=home] { flex-wrap: nowrap; gap: 0.5rem; justify-content: flex-start; }
+:host[data-place=home] .slash { font-weight: 600; }

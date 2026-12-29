@@ -1,0 +1,11 @@
+<template sb:props="product:object, title:text">
+  <div class="wp-block-query is-layout-flow">
+    <h2 sb:text="{title}"></h2>
+    <ul class="wp-block-post-template is-layout-grid is-small-grid">
+      <li sb:for="p in products(sort:-date, where: p.slug != product.slug)">
+        <product-tile sb:if="p.category.slug == product.category.slug" sb:bind:product="{p}" layout="related"></product-tile>
+        <related-by-tag sb:else sb:bind:product="{p}" sb:bind:tags="{product.tags}"></related-by-tag>
+      </li>
+    </ul>
+  </div>
+</template>

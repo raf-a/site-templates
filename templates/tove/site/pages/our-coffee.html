@@ -1,0 +1,6 @@
+<base-layout title="Our Coffee">
+  <displaced-hero title="Ethical Coffee Tastes Better" text="We take pride in having full insight in the journey our coffee beans make. From the farm, to the processing station, to the roastery, to your cup. By working directly with the farmers, we ensure that they are well compensated and that the beans are grown in a sustainable fashion. Ethical coffee tastes better."></displaced-hero>
+  <compact-news title="Latest News">
+    <compact-news-card sb:bind:title="{p.title}" sb:bind:date="{p.date}" sb:bind:picture="{p.picture}" sb:bind:url="{p.url}" sb:bind:text="{p.excerpt}" sb:bind:start="{p.body | truncate:330}" sb:for="p in posts(where: not p.featured, sort:-date, limit:3)"></compact-news-card>
+  </compact-news>
+</base-layout>

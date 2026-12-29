@@ -1,0 +1,46 @@
+.woocommerce span.onsale { background-color: var(--wp--preset--color--foreground,#b3af54); color: var(--wp--preset--color--background,#fff); }
+.woocommerce div.product div.woocommerce-product-gallery { position: relative; }
+.woocommerce div.product div.woocommerce-product-gallery a.woocommerce-product-gallery__trigger {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 1;
+  text-decoration: none;
+  border-radius: 1rem;
+  border-style: solid;
+  line-height: 1.5rem;
+  padding: 0;
+  font-size: 0.6rem;
+  background: var(--wp--preset--color--base);
+  border-color: var(--wp--preset--color--base);
+  height: 1.5rem;
+  width: 1.5rem;
+  overflow: hidden;
+}
+.woocommerce div.product div.woocommerce-product-gallery a.woocommerce-product-gallery__trigger::before {
+  content: url("data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" role=\"img\" focusable=\"false\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\"><path d=\"M13.5 6C10.5 6 8 8.5 8 11.5c0 1.1.3 2.1.9 3l-3.4 3 1 1.1 3.4-2.9c1 .9 2.2 1.4 3.6 1.4 3 0 5.5-2.5 5.5-5.5C19 8.5 16.5 6 13.5 6zm0 9.5c-2.2 0-4-1.8-4-4s1.8-4 4-4 4 1.8 4 4-1.8 4-4 4z\" /></svg>");
+  display: block;
+  transform: rotateY(180deg);
+  margin-left: 1.55rem;
+}
+.woocommerce div.product div.woocommerce-product-gallery div.woocommerce-product-gallery__wrapper { margin: 0; }
+.woocommerce span.onsale {
+  top: -1rem;
+  right: -1rem;
+  position: absolute;
+  background: var(--wp--preset--color--tertiary);
+  color: var(--wp--preset--color--contrast);
+  border-radius: 2rem;
+  line-height: 2.6rem;
+  font-size: 0.8rem;
+  padding: 0 0.5rem;
+}
+.woocommerce .wp-block-woocommerce-product-image-gallery { clear: both; max-width: 512px; position: relative; }
+.woocommerce .wp-block-woocommerce-product-image-gallery::after { clear: both; content: ""; display: table; }
+.woocommerce .wp-block-woocommerce-product-image-gallery .woocommerce-product-gallery.images { width: 100%; }
+.woocommerce .wp-block-woocommerce-product-image-gallery span.onsale { left: -1rem; right: unset; z-index: 1; }
+/* own */
+product-gallery { display: block; }
+.woocommerce-product-gallery__image { overflow: hidden; position: relative; }
+.woocommerce-product-gallery__image img { height: auto; max-width: 100%; }
+.woocommerce-product-gallery__image img.zoomImg { border: none; left: 0; max-height: none; max-width: none; opacity: 0; position: absolute; top: 0; }

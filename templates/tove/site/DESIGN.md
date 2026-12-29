@@ -1,21 +1,25 @@
-# Tove
-
 ## Overview
-A café drawn with one blue pen and filled in with pastels.
+A friendly café drawn with one pen: blue ink on warm paper, pastel boxes and a cup that smiles. For a café, a bakery, a small shop or a studio. A port of the WordPress theme Tove by Anders Norén.
 
 ## Colors
-- `--color-text` and `--color-line`: the blue of the pen. `--color-background`: cream.
-- `--tint-pink`, `--tint-yellow`, `--tint-purple`: fills behind titles and pictures. `--color-accent` (pink) is the button.
+- `--wp--preset--color--foreground`: the blue ink. Text, lines, shadows and drawings all have it.
+- `--wp--preset--color--background`: the paper, a warm white. `--wp--preset--color--senary`: white, for cards and fields.
+- `--wp--preset--color--primary`: pink, for buttons. `--wp--preset--color--secondary`: yellow, for bands and labels.
+- `--wp--preset--color--tertiary` and `--wp--preset--color--quaternary`: purple and mint, for a third and fourth card.
+- `data-colors="ink"` on a section turns it to paper on ink.
 
 ## Typography
-One round sans, bold for titles. Nothing in capitals.
+DM Sans for everything: bold headings with tight letters, medium text, small bold capitals for labels, dates and names. DM Mono only for the words beside the logo.
 
 ## Layout
-A short sentence, the cup on a yellow band with the opening hours in a card, then the menu in three columns.
+Boxes across the whole page, one under the other, with the same small distance between them. Inside a box two or three columns. A box is a plain color, or white with a 2 px line and a hard shadow. Texts to read keep to 640 px.
 
 ## Do's and Don'ts
-- Text is always blue, also on pastel.
-- Cards and buttons have a hard shadow (`--shadow`), never a soft one.
+- Do draw new pictures in the ink with flat pastel fills, or put a drawing on one of the pastel grounds.
+- Do keep words short and kind, as a barista says them.
+- Don't add gradients, soft shadows, photographs with dark tones or a second accent color.
+- Don't round the corners of boxes, except on the cards of the news.
 
 ## Directions
-- Built: blue pen and pastels, after the WordPress theme Tove and its illustrations.
+- Built: the café, with a menu, news, a membership and an app.
+- Headers and footers: `/headers-and-footers/` shows all of them. Choose one in `base-layout` with the prop `layout`.

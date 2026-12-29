@@ -1,0 +1,12 @@
+<template sb:props="label:text?, button:text, url:url, picture:media" sb:scoped>
+  <div class="wp-block-cover alignfull">
+    <img class="wp-block-cover__background" sb:bind:src="{picture}" alt="">
+    <div class="wp-block-cover__inner-container">
+      <div class="words is-layout-flow">
+        <h6 class="has-background has-primary-background-color" sb:if="label" sb:text="{label}"></h6>
+        <div class="headline"><slot></slot></div>
+        <div class="wp-block-buttons is-layout-flex"><link-button sb:bind:label="{button}" sb:bind:url="{url}"></link-button></div>
+      </div>
+    </div>
+  </div>
+</template>

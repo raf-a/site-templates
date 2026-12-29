@@ -1,0 +1,9 @@
+<template sb:props="title:text, date:date, picture:media?, alt:text?" sb:scoped>
+  <div class="has-global-padding is-layout-constrained has-gap has-gap-70">
+    <div class="alignwide is-layout-flow">
+      <h1 class="wp-block-post-title has-text-align-center" sb:text="{title}"></h1>
+      <div class="has-text-align-center"><time sb:bind:datetime="{date | date:'iso'}" sb:text="{date | date:'long'}"></time></div>
+    </div>
+    <figure class="alignwide wp-block-post-featured-image" sb:if="picture"><img sb:bind:src="{picture}" sb:bind:alt="{alt | default:''}"></figure>
+  </div>
+</template>

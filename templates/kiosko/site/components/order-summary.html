@@ -1,0 +1,21 @@
+<template sb:props="title:text">
+  <div class="wc-block-components-totals-wrapper">
+    <div class="wc-block-components-order-summary wc-block-components-panel">
+      <div><button type="button" aria-expanded="true" class="wc-block-components-panel__button"><svg data-up viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="24" height="24" aria-hidden="true" class="wc-block-components-panel__button-icon" focusable="false"><path d="M6.5 12.4L12 8l5.5 4.4-.9 1.2L12 10l-4.5 3.6-1-1.2z"></path></svg><svg data-down viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="24" height="24" aria-hidden="true" class="wc-block-components-panel__button-icon" focusable="false"><path d="M17.5 11.6L12 16l-5.5-4.4.9-1.2L12 14l4.5-3.6 1 1.2z"></path></svg><span class="wc-block-components-order-summary__button-text" sb:text="{title}"></span></button></div>
+      <div class="wc-block-components-panel__content"><div class="wc-block-components-order-summary__content"></div></div>
+    </div>
+    <template>
+      <div class="wc-block-components-order-summary-item" sb:for="p in products()" sb:bind:data-line="{p.slug}">
+        <div class="wc-block-components-order-summary-item__image"><div class="wc-block-components-order-summary-item__quantity"><span aria-hidden="true" data-quantity></span><span class="screen-reader-text" data-items data-one="1 item" data-many="% items"></span></div><img sb:bind:src="{p.picture}" sb:bind:alt="{p.picture_alt | default: ''}"></div>
+        <div class="wc-block-components-order-summary-item__description">
+          <span class="wc-block-components-product-name" sb:text="{p.title}"></span>
+          <span class="wc-block-components-order-summary-item__individual-prices price wc-block-components-product-price" sb:if="p.sale_price"><span class="screen-reader-text">Previous price:</span><del class="wc-block-components-product-price__regular" sb:text="{site.currency}{p.price}"></del><span class="screen-reader-text">Discounted price:</span><ins class="wc-block-components-product-price__value is-discounted" sb:text="{site.currency}{p.sale_price}"></ins></span>
+          <span class="wc-block-components-order-summary-item__individual-prices price wc-block-components-product-price" sb:else><span class="wc-block-components-product-price__value" sb:text="{site.currency}{p.price}"></span></span>
+          <div class="wc-block-components-product-metadata"><div class="wc-block-components-product-metadata__description"><p sb:text="{p.summary}"></p></div></div>
+        </div>
+        <span class="screen-reader-text" data-spoken sb:bind:data-one="Total price for 1 {p.title} item: %" sb:bind:data-many="Total price for # {p.title} items: %"></span>
+        <div class="wc-block-components-order-summary-item__total-price" aria-hidden="true"><span class="price wc-block-components-product-price"><span class="wc-block-components-product-price__value" data-total></span></span></div>
+      </div>
+    </template>
+  </div>
+</template>

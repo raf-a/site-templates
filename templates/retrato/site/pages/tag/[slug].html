@@ -1,0 +1,6 @@
+<base-layout sb:page-for="t in tags()" layout="list" sb:bind:title="{t.title}">
+  <page-heading slot="heading" kind="Tag" sb:bind:title="{t.title}"></page-heading>
+  <book-list>
+    <book-entry sb:for="b in books(where: b.tag.slug == t.slug, sort:-date)" sb:bind:title="{b.title}" sb:bind:url="{b.url}" sb:bind:date="{b.date}" sb:bind:text="{b.excerpt}" sb:bind:category="{b.category.title}" sb:bind:tag="{b.tag.title}"></book-entry>
+  </book-list>
+</base-layout>

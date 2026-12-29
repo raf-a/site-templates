@@ -1,0 +1,14 @@
+<template sb:props="name:text, date:date, text:text, picture:media?, slug:text, reply:boolean=true" sb:scoped>
+  <div class="post-comment">
+    <div class="wp-block-columns are-vertically-aligned-center is-not-stacked-on-mobile is-layout-flex">
+      <div class="picture wp-block-column is-vertically-aligned-center" sb:if="picture"><img sb:bind:src="{picture}" alt="" width="58" height="58"></div>
+      <div class="wp-block-column is-vertically-aligned-center">
+        <div class="name" sb:text="{name}"></div>
+        <div class="date has-small-font-size"><time sb:bind:datetime="{date | date:'iso'}"><a sb:bind:href="#comment-{slug}" sb:text="{date | date:'long'}"></a></time></div>
+      </div>
+    </div>
+    <p sb:text="{text}"></p>
+    <div class="reply has-small-font-size" sb:if="reply"><a rel="nofollow" class="comment-reply-link" href="#respond" sb:bind:data-comment="{slug}" sb:bind:aria-label="Reply to {name}">Reply</a></div>
+    <hr class="wp-block-separator">
+  </div>
+</template>

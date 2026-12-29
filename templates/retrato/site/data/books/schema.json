@@ -7,22 +7,32 @@
       "label": "Title",
       "required": true
     },
-    "kind": {
-      "type": "select",
-      "label": "Kind",
-      "options": [
-        "Novel",
-        "Short stories",
-        "Nonfiction"
-      ]
+    "date": {
+      "type": "date",
+      "label": "Date of the post",
+      "required": true
     },
-    "year": {
-      "type": "text",
-      "label": "Year"
+    "category": {
+      "type": "reference",
+      "label": "Category",
+      "to": "categories"
     },
-    "summary": {
+    "tag": {
+      "type": "reference",
+      "label": "Tag, such as the year",
+      "to": "tags"
+    },
+    "excerpt": {
       "type": "text",
-      "label": "Summary"
+      "label": "Text under the title (empty: category / tag)"
+    },
+    "featured": {
+      "type": "boolean",
+      "label": "In a wide cell of the home page (the two newest)"
+    },
+    "comment_count": {
+      "type": "number",
+      "label": "Number in the heading of the comments (the comments show without it)"
     },
     "body": {
       "type": "html",

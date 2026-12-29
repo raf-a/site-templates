@@ -1,5 +1,5 @@
-<template sb:scoped>
-  <nav class="wp-block-navigation has-medium-font-size is-layout-flex" aria-label="Menu">
+<template sb:props="label:text=Menu" sb:scoped>
+  <nav class="wp-block-navigation has-medium-font-size is-layout-flex" sb:bind:aria-label="{label}">
     <button class="open" type="button" aria-haspopup="dialog" aria-label="Open menu"><svg width="24" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7.5h16v1.5H4z"></path><path d="M4 15h16v1.5H4z"></path></svg></button>
     <div class="wp-block-navigation__responsive-container hidden-by-default" tabindex="-1">
       <div class="frame" tabindex="-1">

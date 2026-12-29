@@ -1,0 +1,2 @@
+:host { --text-hero-width: 710px; /* @label Width of the words @range 480 1200 10 */ }
+.words { margin-inline: auto; max-width: var(--text-hero-width); }

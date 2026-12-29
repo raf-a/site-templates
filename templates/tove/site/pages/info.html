@@ -1,0 +1,12 @@
+<base-layout title="Info">
+  <cover-box title="Have Coffee with a Smile at our Friendly Cafés" sb:bind:text="{site.tagline}" picture="/assets/img/smile-square.png">
+    <link-button label="Learn More" url="/our-coffee/"></link-button>
+    <link-button label="Booking" url="/say-hi/"></link-button>
+  </cover-box>
+  <location-panel sb:for="l in locations(sort:order, limit:1)" sb:bind:street="{l.title}" sb:bind:city="{l.city}" sb:bind:email="{l.email}" picture="/assets/img/cup-illustration-square.png">
+    <link-button label="About" url="/our-coffee/"></link-button>
+    <link-button label="Directions" sb:bind:url="{l.directions}"></link-button>
+  </location-panel>
+  <big-hours title="Our Opening Hours"></big-hours>
+  <question-list title="FAQ" text="Can’t find your question?" link="Email us"></question-list>
+</base-layout>

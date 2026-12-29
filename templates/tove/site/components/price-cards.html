@@ -1,0 +1,17 @@
+<template sb:props="button:text" sb:scoped>
+  <div class="even-columns alignwide">
+    <div class="wp-block-column has-senary-background-color" sb:for="m in memberships(sort:order)" sb:bind:data-color="{m.color}">
+      <div class="top wp-block-group has-background is-layout-flow">
+        <h3 class="has-text-align-center" sb:text="{m.title}"></h3>
+        <hr class="wp-block-separator">
+        <p class="has-text-align-center" sb:text="{m.price}"></p>
+      </div>
+      <div class="wp-block-group has-background is-layout-flow">
+        <ul><li sb:for="perk in m.perks" sb:text="{perk.text}"></li></ul>
+      </div>
+      <div class="bottom wp-block-group has-background">
+        <div class="wp-block-button is-wide"><a class="wp-block-button__link" sb:if="m.url" sb:bind:href="{m.url}" sb:bind:aria-label="{button}: {m.title}" sb:text="{button}"></a><a class="wp-block-button__link" sb:else sb:bind:href="mailto:{site.email}" sb:bind:aria-label="{button}: {m.title}" sb:text="{button}"></a></div>
+      </div>
+    </div>
+  </div>
+</template>

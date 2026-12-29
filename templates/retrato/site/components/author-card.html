@@ -1,0 +1,7 @@
+<template sb:props="heading:text" sb:scoped>
+  <section class="author-card wp-block-group is-layout-flex is-stacked">
+    <h3 sb:text="{heading}"></h3>
+    <p sb:if="site.author_note"><a href="/" sb:text="{site.author_note}"></a></p>
+    <img sb:if="site.portrait" sb:bind:src="{site.portrait}" sb:bind:alt="{site.portrait_alt | default:''}">
+  </section>
+</template>

@@ -1,0 +1,12 @@
+.woocommerce .woocommerce-result-count,
+[data-area] .woocommerce-result-count { float: left; }
+.woocommerce .woocommerce-ordering,
+[data-area] .woocommerce-ordering { float: right; }
+.woocommerce .woocommerce-result-count { margin-top: 0; }
+.woocommerce select.orderby { font-size: var(--wp--preset--font-size--medium); }
+.woocommerce.wc-block-product-results-count .woocommerce-result-count { float: none; font-size: inherit; margin: auto; }
+.woocommerce.wc-block-catalog-sorting form { float: none; }
+.woocommerce.wc-block-catalog-sorting select.orderby { font-size: inherit; }
+.woocommerce.wc-block-catalog-sorting .woocommerce-ordering { margin: auto; }
+/* own */
+catalog-bar { display: contents; }

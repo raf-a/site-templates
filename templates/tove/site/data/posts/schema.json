@@ -1,0 +1,46 @@
+{
+  "kind": "collection",
+  "label": "Posts",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "date": {
+      "type": "date",
+      "label": "Date",
+      "required": true
+    },
+    "featured": {
+      "type": "boolean",
+      "label": "Featured: large on the news page, and first in its list"
+    },
+    "category": {
+      "type": "reference",
+      "label": "Category",
+      "to": "categories"
+    },
+    "tag": {
+      "type": "reference",
+      "label": "Tag",
+      "to": "tags"
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture"
+    },
+    "excerpt": {
+      "type": "text",
+      "label": "Excerpt (without it, lists show the beginning of the text)"
+    },
+    "comment_count": {
+      "type": "number",
+      "label": "Number in the heading of the comments (the comments show without it)"
+    },
+    "body": {
+      "type": "html",
+      "label": "Text"
+    }
+  }
+}

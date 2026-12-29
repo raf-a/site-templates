@@ -1,0 +1,7 @@
+<template sb:props="product:object">
+  <div class="product-facts is-layout-flex">
+    <div class="wc-block-components-product-sku product_meta" sb:if="product.sku"><span>SKU:</span> <strong sb:text="{product.sku}"></strong></div>
+    <div class="wp-block-post-terms" sb:if="product.category"><span class="wp-block-post-terms__prefix">Category: </span><a sb:bind:href="{product.category.url}" sb:text="{product.category.title}"></a></div>
+    <div class="wp-block-post-terms" sb:if="product.tags"><span class="wp-block-post-terms__prefix">Tags: </span><span sb:for="t in product.tags"><a sb:bind:href="{t.tag.url}" sb:text="{t.tag.title}"></a><span class="wp-block-post-terms__separator" sb:if="not $last">, </span></span></div>
+  </div>
+</template>

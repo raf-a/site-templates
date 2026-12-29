@@ -1,0 +1,5 @@
+<template sb:props="look:select(plain|pills)=plain, align:select(left|center|right)=left" sb:scoped>
+  <ul class="is-layout-flex" sb:bind:data-look="{look}" sb:bind:data-align="{align}">
+    <li sb:for="item in site.social"><a sb:bind:href="{item.url}"><social-icon sb:bind:service="{item.service}"></social-icon><span class="screen-reader-text" sb:text="{item.label}"></span></a></li>
+  </ul>
+</template>

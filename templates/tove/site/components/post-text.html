@@ -1,0 +1,10 @@
+<template sb:props="date:date, category:text?, category-url:url?, tag:text?, tag-url:url?" sb:scoped>
+  <div class="has-global-padding is-layout-constrained has-gap has-gap-60">
+    <slot></slot>
+    <div class="is-layout-flow has-gap has-gap-10">
+      <div><time sb:bind:datetime="{date | date:'iso'}" sb:text="{date | date:'long'}"></time></div>
+      <div sb:if="category"><a rel="tag" sb:bind:href="{category-url}" sb:text="{category}"></a></div>
+      <div sb:if="tag"><a rel="tag" sb:bind:href="{tag-url}" sb:text="{tag}"></a></div>
+    </div>
+  </div>
+</template>

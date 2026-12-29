@@ -1,0 +1,11 @@
+{
+  "kind": "collection",
+  "label": "Post tags",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    }
+  }
+}

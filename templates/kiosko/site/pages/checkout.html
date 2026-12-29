@@ -1,0 +1,11 @@
+<base-layout title="Checkout" area="checkout">
+  <div class="has-global-padding is-layout-constrained">
+    <h1 class="alignwide wp-block-post-title">Checkout</h1>
+    <div class="wp-block-post-content alignwide is-layout-flow">
+      <checkout-form country="US" state="CA" contact="Contact information" contact-text="We'll use this email to send you details and updates about your order." address="Billing address" address-text="Enter the billing address that matches your payment method." payment="Payment options" note="Add a note to your order" note-hint="Notes about your order." terms="By proceeding with your purchase you agree to our Terms and Conditions and Privacy Policy" back="Return to Cart" order="Place Order" closed="This shop does not take orders on its website yet. Please contact us.">
+        <order-summary title="Order summary"></order-summary>
+        <cart-totals></cart-totals>
+      </checkout-form>
+    </div>
+  </div>
+</base-layout>

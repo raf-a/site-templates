@@ -1,0 +1,46 @@
+<template sb:props="country:text, state:text, contact:text, contact-text:text, address:text, address-text:text, payment:text, note:text, note-hint:text, terms:text, back:text, order:text, closed:text">
+  <div class="wp-block-woocommerce-checkout wc-block-checkout" sb:bind:data-country="{country}" sb:bind:data-state="{state}">
+    <coupon-notice></coupon-notice>
+    <div class="checkout-size">
+      <div class="wc-block-components-sidebar-layout wc-block-checkout is-sized">
+        <div class="wc-block-components-main wc-block-checkout__main">
+          <div class="checkout-size">
+            <form class="wc-block-components-form wc-block-checkout__form is-sized" method="post" sb:bind:action="{site.orders_address}" novalidate>
+              <checkout-step sb:bind:title="{contact}" sb:bind:text="{contact-text}">
+                <div class="wc-block-components-address-form"><text-field name="email" label="Email address" fill="email" capitals="none" required="true"></text-field></div>
+              </checkout-step>
+              <checkout-step sb:bind:title="{address}" sb:bind:text="{address-text}" kind="billing">
+                <div class="wc-block-components-address-form">
+                  <text-field name="first_name" label="First name" fill="given-name" required="true"></text-field>
+                  <text-field name="last_name" label="Last name" fill="family-name" required="true"></text-field>
+                  <text-field name="address_1" label="Address" fill="address-line1" required="true"></text-field>
+                  <text-field name="address_2" label="Apartment, suite, etc. (optional)" fill="address-line2"></text-field>
+                  <choice-field name="country" label="Country/Region" ask="Please select a country" layout="country"></choice-field>
+                  <text-field name="city" label="City" fill="address-level2" required="true"></text-field>
+                  <choice-field name="state" label="State" ask="Please select a state" layout="state"></choice-field>
+                  <text-field name="state_text" label="State" fill="address-level1"></text-field>
+                  <text-field name="postcode" label="Postal code" fill="postal-code" capitals="characters" required="true"></text-field>
+                  <text-field name="phone" label="Phone (optional)" fill="tel" capitals="characters" type="tel"></text-field>
+                </div>
+              </checkout-step>
+              <checkout-step sb:bind:title="{payment}" kind="payment">
+                <div class="wc-block-components-radio-control disable-radio-control"><div class="wc-block-components-radio-control-accordion-option">
+                  <div class="wc-block-components-radio-control__option wc-block-components-radio-control__option-checked"><div class="wc-block-components-radio-control__option-layout"><div class="wc-block-components-radio-control__label-group"><span class="wc-block-components-radio-control__label"><span class="wc-block-components-payment-method-label" sb:text="{site.payment}"></span></span></div></div></div>
+                  <div class="wc-block-components-radio-control-accordion-content"><div sb:html="{site.payment_text}"></div></div>
+                </div></div>
+              </checkout-step>
+              <div class="wc-block-checkout__order-notes wc-block-components-checkout-step"><div class="wc-block-components-checkout-step__container"><div class="wc-block-components-checkout-step__content"><div class="wc-block-checkout__add-note"><check-option sb:bind:label="{note}" value="yes" kind="with_note"></check-option><template data-note><textarea class="wc-block-components-textarea" name="note" sb:bind:placeholder="{note-hint}" sb:bind:aria-label="{note}" rows="2"></textarea></template></div></div></div></div>
+              <div class="wc-block-checkout__terms"><span sb:html="{terms}"></span></div>
+              <div class="wc-block-checkout__actions">
+                <template data-closed><div class="wc-block-components-notices"><div class="wc-block-components-notice-banner is-error" role="alert"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M12 3.2c-4.8 0-8.8 3.9-8.8 8.8 0 4.8 3.9 8.8 8.8 8.8 4.8 0 8.8-3.9 8.8-8.8 0-4.8-4-8.8-8.8-8.8zm0 16c-4 0-7.2-3.3-7.2-7.2C4.8 8 8 4.8 12 4.8s7.2 3.3 7.2 7.2c0 4-3.2 7.2-7.2 7.2zM11 17h2v-6h-2v6zm0-8h2V7h-2v2z"></path></svg><div class="wc-block-components-notice-banner__content" sb:text="{closed}"></div></div></div></template>
+                <div class="wc-block-checkout__actions_row"><a href="/cart/" class="wc-block-components-checkout-return-to-cart-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M20 11.2H6.8l3.7-3.7-1-1L3.9 12l5.6 5.5 1-1-3.7-3.7H20z"></path></svg><span sb:text="{back}"></span></a><button type="submit" class="components-button wc-block-components-button wp-element-button wc-block-components-checkout-place-order-button contained"><span class="wc-block-components-button__text" sb:text="{order}"></span></button></div>
+              </div>
+              <template data-countries><ul><li sb:for="c in countries.list" sb:bind:data-code="{c.code}" sb:bind:data-name="{c.name}" sb:bind:data-state="{c.state_label}" sb:bind:data-state-optional="{c.state_optional}" sb:bind:data-no-state="{c.no_state}" sb:bind:data-city="{c.city_label}" sb:bind:data-city-optional="{c.city_optional}" sb:bind:data-postcode="{c.postcode_label}" sb:bind:data-postcode-optional="{c.postcode_optional}" sb:bind:data-no-postcode="{c.no_postcode}" sb:bind:data-order="{c.order}"><data sb:for="s in c.states" sb:bind:value="{s.code}" sb:text="{s.name}"></data></li></ul></template>
+            </form>
+          </div>
+        </div>
+        <div class="wc-block-components-sidebar wc-block-checkout__sidebar"><div><slot></slot></div></div>
+      </div>
+    </div>
+  </div>
+</template>

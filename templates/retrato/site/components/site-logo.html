@@ -1,0 +1,6 @@
+<template sb:scoped>
+  <div class="site-logo is-layout-flex">
+    <a class="logo" sb:if="site.logo" href="/" rel="home"><img sb:bind:src="{site.logo}" sb:bind:alt="{site.title}" width="40" height="40"></a>
+    <p class="title" sb:if="site.title_beside_logo"><a href="/" rel="home" sb:text="{site.title}"></a></p>
+  </div>
+</template>

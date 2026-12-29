@@ -1,0 +1,13 @@
+<template sb:props="product:object, layout:select(list|shop|related)=shop">
+  <div class="product-tile wp-block-post" sb:bind:data-layout="{layout}" sb:bind:data-product="{product.slug}">
+    <div class="wc-block-components-product-image">
+      <a sb:bind:href="{product.url}">
+        <sale-badge sb:if="product.sale_price"></sale-badge>
+        <img sb:bind:src="{product.picture}" sb:bind:alt="{product.title}">
+      </a>
+    </div>
+    <h3 class="wp-block-post-title"><a sb:bind:href="{product.url}" sb:text="{product.title}"></a></h3>
+    <div class="wc-block-components-product-price"><product-price sb:bind:price="{product.price}" sb:bind:sale="{product.sale_price}"></product-price></div>
+    <add-button sb:if="layout != 'list'" sb:bind:product="{product.slug}" sb:bind:title="{product.title}" label="Add to cart" added="% in cart" link="View cart"></add-button>
+  </div>
+</template>

@@ -1,4 +1,0 @@
-:host { --row-space: 0.7rem; /* @label Row height @range 0.25 1.5 0.05 */ }
-:host { display: grid; grid-template-columns: 1fr auto; gap: 0 1rem; padding: var(--row-space) 1rem; border-bottom: 2px solid var(--color-line); }
-h3 { font-size: 1.2rem; }
-.text { grid-column: 1 / -1; font-size: 1rem; }

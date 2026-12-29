@@ -1,0 +1,3 @@
+<template sb:props="product:object, tag:text">
+  <product-tile sb:for="t in product.tags" sb:if="t.tag.slug == tag" sb:bind:product="{product}" layout="related"></product-tile>
+</template>

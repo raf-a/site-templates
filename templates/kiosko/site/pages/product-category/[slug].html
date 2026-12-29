@@ -1,0 +1,5 @@
+<base-layout sb:page-for="c in product-categories()" sb:bind:title="{c.title}" area="shop">
+  <shop-list first="Default sorting" sb:bind:title="{c.title}">
+    <li sb:for="p in products(sort:title, where: p.category.slug == c.slug)"><product-tile sb:bind:product="{p}"></product-tile></li>
+  </shop-list>
+</base-layout>

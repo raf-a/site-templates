@@ -1,0 +1,46 @@
+<template sb:props="price:text, color:text, size:text">
+  <div class="product-filters" data-page="/">
+    <div class="wc-block-active-filters" hidden>
+      <ul class="wc-block-active-filters__list"></ul>
+      <template data-clear><button class="wc-block-active-filters__clear-all" type="button"><span aria-hidden="true">Clear All</span><span class="screen-reader-text">Clear All Filters</span></button></template>
+      <template data-group><li><span class="wc-block-active-filters__list-item-type"></span><ul></ul></li></template>
+      <template data-item><li class="wc-block-active-filters__list-item"><span class="wc-block-active-filters__list-item-name"><button class="wc-block-active-filters__list-item-remove" type="button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" class="wc-block-components-chip__remove-icon" aria-hidden="true" focusable="false"><path d="M12 13.06l3.712 3.713 1.061-1.06L13.061 12l3.712-3.712-1.06-1.06L12 10.938 8.288 7.227l-1.061 1.06L10.939 12l-3.712 3.712 1.06 1.061L12 13.061z"></path></svg><span class="screen-reader-text" data-remove="Remove % filter"></span></button><span></span></span></li></template>
+      <template data-between>Between % and %</template><template data-from>From %</template><template data-up-to>Up to %</template>
+    </div>
+    <div class="filter-part">
+      <h3 class="has-large-font-size" sb:text="{price}"></h3>
+      <div class="wc-block-components-price-slider wc-block-components-price-slider--is-input-inline">
+        <div class="wc-block-components-price-slider__range-input-wrapper">
+          <div aria-hidden="true">
+            <div class="wc-block-components-price-slider__range-input-progress"></div>
+            <input type="range" class="wc-block-components-price-slider__range-input wc-block-components-price-slider__range-input--min" aria-label="Filter products by minimum price" step="1" min="0" max="100" value="0" tabindex="-1">
+            <input type="range" class="wc-block-components-price-slider__range-input wc-block-components-price-slider__range-input--max" aria-label="Filter products by maximum price" step="1" min="0" max="100" value="100" tabindex="-1">
+          </div>
+        </div>
+        <div class="wc-block-components-price-slider__controls">
+          <input class="wc-block-components-price-slider__amount wc-block-components-price-slider__amount--min" aria-label="Filter products by minimum price" type="text" inputmode="numeric">
+          <input class="wc-block-components-price-slider__amount wc-block-components-price-slider__amount--max" aria-label="Filter products by maximum price" type="text" inputmode="numeric">
+        </div>
+        <div class="wc-block-components-price-slider__actions"><template><button class="wc-block-components-filter-reset-button" type="button"><span aria-hidden="true">Reset</span><span class="screen-reader-text">Reset price filter</span></button></template></div>
+      </div>
+    </div>
+    <div class="filter-part" data-filter="color">
+      <h3 class="has-large-font-size" sb:text="{color}"></h3>
+      <div class="wc-block-attribute-filter">
+        <ul class="wc-block-components-checkbox-list wc-block-attribute-filter-list">
+          <li sb:for="c in colors(sort:title)" sb:bind:data-option="{c.slug}"><check-option sb:bind:label="{c.title}" sb:bind:value="{c.slug}" kind="color" one="% product" many="% products"></check-option></li>
+        </ul>
+      </div>
+      <div class="wc-block-attribute-filter__actions"><template><button class="wc-block-components-filter-reset-button" type="button"><span aria-hidden="true">Reset</span><span class="screen-reader-text">Reset attribute filter</span></button></template></div>
+    </div>
+    <div class="filter-part" data-filter="size">
+      <h3 class="has-large-font-size" sb:text="{size}"></h3>
+      <div class="wc-block-attribute-filter">
+        <ul class="wc-block-components-checkbox-list wc-block-attribute-filter-list">
+          <li sb:for="s in sizes(sort:title)" sb:bind:data-option="{s.slug}"><check-option sb:bind:label="{s.title}" sb:bind:value="{s.slug}" kind="size" one="% product" many="% products"></check-option></li>
+        </ul>
+      </div>
+      <div class="wc-block-attribute-filter__actions"><template><button class="wc-block-components-filter-reset-button" type="button"><span aria-hidden="true">Reset</span><span class="screen-reader-text">Reset attribute filter</span></button></template></div>
+    </div>
+  </div>
+</template>

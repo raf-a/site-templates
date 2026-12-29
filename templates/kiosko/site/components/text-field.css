@@ -1,0 +1,4 @@
+/* own */
+@container (min-width: 401px) {
+  .is-sized .wc-block-checkout__billing-fields .wc-block-components-address-form [data-name^=address] { flex: 0 0 100%; }
+}

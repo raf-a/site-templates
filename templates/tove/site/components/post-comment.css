@@ -1,0 +1,8 @@
+:host { margin-top: 32px; }
+.wp-block-columns { gap: 21px; }
+.picture { flex: 0 0 58px; line-height: 0; }
+.picture img { border-radius: 100px; box-sizing: border-box; }
+.name, .reply { font-weight: 700; }
+.date a, .reply a { text-decoration: none; }
+.date a:hover, .reply a:hover { text-decoration: underline; }
+hr { color: var(--wp--preset--color--foreground); margin-block: 32px 0; }

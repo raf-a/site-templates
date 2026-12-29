@@ -1,0 +1,11 @@
+<base-layout layout="list" title="Search Results">
+  <div slot="heading" class="search-heading has-global-padding is-layout-constrained">
+    <div class="alignwide"><search-form width="half" tab-title="Search Results for"></search-form></div>
+  </div>
+  <div class="alignwide" data-search-results>
+    <book-list layout="lines">
+      <book-entry layout="line" sb:for="b in books(sort:-date)" sb:bind:title="{b.title}" sb:bind:url="{b.url}" sb:bind:date="{b.date}" sb:bind:text="{b.excerpt}" sb:bind:category="{b.category.title}" sb:bind:tag="{b.tag.title}"></book-entry>
+      <book-entry layout="line" sb:for="p in pages(sort:-date)" sb:bind:title="{p.title}" sb:bind:url="{p.url}" sb:bind:date="{p.date}" sb:bind:text="{p.body | truncate:282}"></book-entry>
+    </book-list>
+  </div>
+</base-layout>

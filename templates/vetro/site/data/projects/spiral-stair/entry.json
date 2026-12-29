@@ -1,0 +1,20 @@
+{
+  "title": "Spiral Stair",
+  "date": "2022-11-17",
+  "featured": true,
+  "picture": "/assets/img/spiral-stair.webp",
+  "picture_alt": "A person walks down a spiral staircase with timber sides, seen from above",
+  "excerpt": "A staircase wide enough to stop on, between two floors of a gallery.",
+  "categories": [
+    {
+      "category": "interiors"
+    }
+  ],
+  "tags": [
+    {
+      "tag": "timber"
+    }
+  ],
+  "author": "United Architects Collab",
+  "comment_count": 0
+}

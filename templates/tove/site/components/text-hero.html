@@ -1,0 +1,10 @@
+<template sb:props="label:text?, title:text, text:text" sb:scoped>
+  <div class="alignwide">
+    <div class="words is-layout-flow">
+      <h6 class="has-text-align-center has-background has-primary-background-color" sb:if="label" sb:text="{label}"></h6>
+      <h1 class="has-text-align-center" sb:text="{title}"></h1>
+      <p class="has-text-align-center has-large-font-size" sb:text="{text}"></p>
+      <div class="wp-block-buttons is-centered is-layout-flex"><slot></slot></div>
+    </div>
+  </div>
+</template>

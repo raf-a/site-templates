@@ -1,0 +1,17 @@
+<template sb:scoped>
+  <div class="even-columns alignwide">
+    <div class="wp-block-column is-layout-flow" sb:for="s in dish-sections(sort:order)">
+      <h6 class="has-background has-secondary-background-color" sb:text="{s.title}"></h6>
+      <figure class="wp-block-table is-style-tove-vertical-borders">
+        <table>
+          <tbody>
+            <tr sb:for="d in dishes(where: d.section.slug == s.slug, sort:order)">
+              <td><strong sb:text="{d.title}"></strong><br sb:if="d.text"><span sb:if="d.text" sb:text="{d.text}"></span></td>
+              <td class="has-text-align-right" sb:text="{d.price}"></td>
+            </tr>
+          </tbody>
+        </table>
+      </figure>
+    </div>
+  </div>
+</template>

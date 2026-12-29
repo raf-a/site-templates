@@ -1,8 +1,8 @@
-<template>
-  <footer class="site-footer">
-    <p class="words" sb:html="{site.words}"></p>
-    <nav aria-label="Social">
-      <a sb:for="item in site.social" sb:bind:href="{item.url}" sb:text="{item.label}"></a>
-    </nav>
+<template sb:scoped>
+  <footer class="site-footer has-global-padding is-layout-constrained">
+    <div class="wp-block-columns alignwide is-layout-flex">
+      <div class="words wp-block-column is-layout-flow" sb:html="{site.footer}"></div>
+      <div class="note wp-block-column"><p sb:if="site.footer_note" sb:html="{site.footer_note}"></p></div>
+    </div>
   </footer>
 </template>

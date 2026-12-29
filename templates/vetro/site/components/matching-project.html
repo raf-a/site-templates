@@ -1,0 +1,5 @@
+<template sb:props="category:text?, tag:text?, title:text, url:url, image:media?, author:text?, date:date, categories:list?, tags:list?">
+  <!-- The row of a project, if it has this category or this tag. -->
+  <project-row sb:for="item in categories" sb:if="category and item.category.slug == category" sb:bind:title="{title}" sb:bind:url="{url}" sb:bind:image="{image}" sb:bind:author="{author}" sb:bind:date="{date}" sb:bind:categories="{categories}"></project-row>
+  <project-row sb:for="item in tags" sb:if="tag and item.tag.slug == tag" sb:bind:title="{title}" sb:bind:url="{url}" sb:bind:image="{image}" sb:bind:author="{author}" sb:bind:date="{date}" sb:bind:categories="{categories}"></project-row>
+</template>

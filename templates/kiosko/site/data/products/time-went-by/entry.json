@@ -1,0 +1,34 @@
+{
+  "title": "Time Went by",
+  "date": "2024-03-19",
+  "price": "39.90",
+  "picture": "/assets/img/prints/time-went-by.svg",
+  "picture_alt": "Framed poster with a teal and a mustard block, a red circle and a dark half circle on a black line",
+  "category": "abstract",
+  "tags": [
+    {
+      "tag": "circles"
+    },
+    {
+      "tag": "lines"
+    }
+  ],
+  "colors": [
+    {
+      "color": "brown"
+    },
+    {
+      "color": "teal"
+    },
+    {
+      "color": "white"
+    }
+  ],
+  "sizes": [
+    {
+      "size": "size-30x40-cm"
+    }
+  ],
+  "sku": "KSK-002",
+  "summary": "Two blocks lean on a single line, with a red sun above them."
+}

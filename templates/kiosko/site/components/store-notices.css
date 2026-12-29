@@ -1,0 +1,19 @@
+.woocommerce.wc-block-store-notices.alignwide { max-width: var(--wp--style--global--wide-size); }
+.wc-block-components-notice-banner > .wc-block-components-notice-banner__content:last-child { padding-right: 0; }
+.wc-block-components-notice-banner > .wc-block-components-notice-banner__content .wc-forward {
+  appearance: none;
+  border: 0;
+  float: right;
+  margin: 0;
+  opacity: 0.6;
+  text-decoration-line: underline;
+  text-underline-position: under;
+  background: none !important;
+  color: #2f2f2f !important;
+  padding: 0 !important;
+}
+.wc-block-components-notice-banner > .wc-block-components-notice-banner__content .wc-forward:active,
+.wc-block-components-notice-banner > .wc-block-components-notice-banner__content .wc-forward:focus,
+.wc-block-components-notice-banner > .wc-block-components-notice-banner__content .wc-forward:hover { opacity: 1; }
+.wc-block-components-notice-banner.is-success { background-color: #f4fff7; border-color: #4ab866; }
+.wc-block-components-notice-banner.is-success > svg { background-color: #4ab866; }

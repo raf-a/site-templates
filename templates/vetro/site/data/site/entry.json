@@ -1,31 +1,21 @@
 {
   "title": "Vetro",
+  "tagline": "Sustainable design, interiors and landscapes",
+  "notice": {
+    "html": "We're open for new collaborations.<br>News to be updated weekly."
+  },
+  "statement": "United Architects Collab is a studio focused on sustainable design, interiors and landscapes.",
+  "about": "Working as a full-service firm, UA — C delivers contemporary projects, from our client-oriented creative process to the latest building methodologies and construction techniques applied to building sites. And we are proud to achieve that through close collaboration within team members, consultants, contractors and trades.",
+  "style": "default",
+  "category_pages": "all-projects",
   "menu": [
     {
       "label": "Work",
-      "url": "/"
+      "url": "/work/"
     },
     {
-      "label": "Studio",
-      "url": "/about/"
-    },
-    {
-      "label": "Contact",
-      "url": "/contact/"
+      "label": "Info",
+      "url": "/info/"
     }
-  ],
-  "social": [
-    {
-      "label": "Instagram",
-      "url": "https://www.instagram.com/"
-    },
-    {
-      "label": "LinkedIn",
-      "url": "https://www.linkedin.com/"
-    }
-  ],
-  "note": "We’re open for new collaborations.",
-  "email": "studio@example.com",
-  "phone": "555 0100",
-  "address": "12 Glassworks Lane, Hall 3"
+  ]
 }

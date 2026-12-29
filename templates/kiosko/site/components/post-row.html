@@ -1,0 +1,8 @@
+<template sb:props="post:object">
+  <article class="post-row is-layout-flow">
+    <h2 class="wp-block-post-title"><a sb:bind:href="{post.url}" sb:text="{post.title}"></a></h2>
+    <figure class="wp-block-post-featured-image" sb:if="post.picture"><a sb:bind:href="{post.url}"><img sb:bind:src="{post.picture}" sb:bind:alt="{post.title}"></a></figure>
+    <div class="wp-block-post-excerpt"><p class="wp-block-post-excerpt__excerpt" sb:text="{post.body | truncate:285}"></p></div>
+    <post-facts sb:bind:post="{post}"></post-facts>
+  </article>
+</template>

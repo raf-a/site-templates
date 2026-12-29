@@ -1,0 +1,10 @@
+<base-layout title="Cart" area="cart">
+  <div class="has-global-padding is-layout-constrained">
+    <h1 class="alignwide wp-block-post-title">Cart</h1>
+    <div class="wp-block-post-content alignwide is-layout-flow">
+      <shopping-cart empty="Your cart is currently empty!" news="New in store" totals="Cart totals" checkout="Proceed to Checkout">
+        <new-products><new-product sb:for="p in products(sort:-date, limit:4)" sb:bind:product="{p}" button="Add to cart"></new-product></new-products>
+      </shopping-cart>
+    </div>
+  </div>
+</base-layout>

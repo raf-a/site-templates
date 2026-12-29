@@ -1,0 +1,7 @@
+<base-layout sb:page-for="p in posts()" sb:bind:title="{p.title}">
+  <text-page sb:bind:title="{p.title}" sb:bind:picture="{p.picture}" sb:bind:alt="{p.picture_alt}">
+    <div class="wp-block-post-content has-global-padding is-layout-constrained" sb:html="{p.body}"></div>
+    <post-facts sb:bind:post="{p}"></post-facts>
+  </text-page>
+  <post-comments sb:bind:post="{p}"></post-comments>
+</base-layout>

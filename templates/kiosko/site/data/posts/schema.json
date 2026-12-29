@@ -1,0 +1,49 @@
+{
+  "kind": "collection",
+  "label": "Posts",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "date": {
+      "type": "date",
+      "label": "Date",
+      "required": true
+    },
+    "author": {
+      "type": "reference",
+      "label": "Author",
+      "to": "authors"
+    },
+    "category": {
+      "type": "reference",
+      "label": "Category",
+      "to": "categories"
+    },
+    "tags": {
+      "type": "list",
+      "label": "Tags",
+      "fields": {
+        "tag": {
+          "type": "reference",
+          "label": "Tag",
+          "to": "tags"
+        }
+      }
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture"
+    },
+    "picture_alt": {
+      "type": "text",
+      "label": "What the picture shows"
+    },
+    "body": {
+      "type": "html",
+      "label": "Text"
+    }
+  }
+}

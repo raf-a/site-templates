@@ -1,23 +1,95 @@
 {
   "title": "Kiosko",
+  "tagline": "Carefully created and unique art prints",
+  "notice": "Free shipping on all orders over $50 ・ Use cods15 at checkout to get 15% off",
+  "about": "We are a poster shop bringing you carefully created and unique art prints. We are a curious and creative team based in Tokyo, Japan, and we believe in diversity, value and quality.",
+  "about_more": "We take pride in the quality of our products and use only the highest quality materials to ensure that each poster is durable and long-lasting.",
+  "address": "12-3 Udagawacho, Shibuya City, Tokyo 123-4567",
+  "hours": [
+    "Mon – Fri 10 am – 7 pm",
+    "Sat – Sun 12 am – 5 pm"
+  ],
+  "phone": "0123 456 7890",
   "menu": [
     {
-      "label": "Prints",
+      "label": "Home",
       "url": "/"
+    },
+    {
+      "label": "Blog",
+      "url": "/blog/"
     },
     {
       "label": "About",
       "url": "/about/"
+    },
+    {
+      "label": "Contact",
+      "url": "/contact/"
+    }
+  ],
+  "shop_menu": [
+    {
+      "label": "Prints",
+      "url": "/shop/"
+    },
+    {
+      "label": "Abstract",
+      "url": "/product-category/abstract/"
+    },
+    {
+      "label": "Geometric",
+      "url": "/product-category/geometric/"
+    },
+    {
+      "label": "Cart",
+      "url": "/cart/"
+    }
+  ],
+  "info_menu": [
+    {
+      "label": "About",
+      "url": "/about/"
+    },
+    {
+      "label": "Contact",
+      "url": "/contact/"
+    },
+    {
+      "label": "Blog",
+      "url": "/blog/"
+    },
+    {
+      "label": "My account",
+      "url": "/my-account/"
     }
   ],
   "social": [
     {
-      "label": "Instagram",
-      "url": "https://www.instagram.com/"
+      "name": "WordPress",
+      "url": "#"
+    },
+    {
+      "name": "Tumblr",
+      "url": "#"
+    },
+    {
+      "name": "Instagram",
+      "url": "#"
+    },
+    {
+      "name": "Facebook",
+      "url": "#"
     }
   ],
-  "notice": "Free delivery for two prints or more",
-  "email": "shop@example.com",
-  "address": "12 Corner Street",
-  "hours": "Tuesday to Saturday, 10 to 18"
+  "copyright": "© 2026",
+  "currency": "$",
+  "coupons": [
+    {
+      "code": "cods15",
+      "percent": 15
+    }
+  ],
+  "payment": "Direct bank transfer",
+  "payment_text": "Make your payment directly into our bank account. Please use your Order ID as the payment reference. Your order will not be shipped until the funds have cleared in our account."
 }

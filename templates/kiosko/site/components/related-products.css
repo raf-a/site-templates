@@ -1,0 +1,6 @@
+.is-layout-constrained > related-products { display: block; max-width: var(--wp--style--global--wide-size); }
+related-products[hidden] { display: none; }
+related-products h2 { margin-block: 1rem; }
+related-products li:not(:has(.product-tile)),
+related-products li:nth-child(n + 6 of :has(.product-tile)),
+related-products .product-tile ~ .product-tile { display: none; }

@@ -3,7 +3,7 @@
     <div class="row wp-block-group is-layout-flex" sb:bind:data-compact="{compact}">
       <h2 class="wp-block-post-title has-medium-font-size" sb:if="compact"><a sb:bind:href="{url}" sb:text="{title}"></a></h2>
       <h2 class="wp-block-post-title no-underline has-large-font-size" sb:else><a sb:bind:href="{url}" sb:text="{title}"></a></h2>
-      <p class="has-small-font-size"><span sb:if="text" sb:text="{text}"></span><span sb:else sb:text="{body | truncate:100}"></span> <a class="more" sb:bind:href="{url}">Read more</a></p>
+      <p class="has-small-font-size"><span sb:if="text" sb:text="{text}"></span><span sb:else sb:text="{body | truncate:94}"></span> <a class="more" sb:bind:href="{url}">Read more</a></p>
     </div>
   </li>
 </template>

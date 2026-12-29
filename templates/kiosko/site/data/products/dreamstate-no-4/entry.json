@@ -1,0 +1,34 @@
+{
+  "title": "Dreamstate No.4",
+  "date": "2024-03-18",
+  "price": "49.90",
+  "picture": "/assets/img/prints/dreamstate-no-4.svg",
+  "picture_alt": "Framed poster with a teal and an orange half circle above three dark bars",
+  "category": "abstract",
+  "tags": [
+    {
+      "tag": "circles"
+    },
+    {
+      "tag": "lines"
+    }
+  ],
+  "colors": [
+    {
+      "color": "black"
+    },
+    {
+      "color": "teal"
+    },
+    {
+      "color": "white"
+    }
+  ],
+  "sizes": [
+    {
+      "size": "size-40x50-cm"
+    }
+  ],
+  "sku": "KSK-003",
+  "summary": "Two half circles slide past each other over three dark bars."
+}

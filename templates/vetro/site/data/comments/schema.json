@@ -1,0 +1,36 @@
+{
+  "kind": "collection",
+  "label": "Comments",
+  "fields": {
+    "name": {
+      "type": "text",
+      "label": "Name",
+      "required": true
+    },
+    "date": {
+      "type": "date",
+      "label": "Date",
+      "required": true
+    },
+    "day": {
+      "type": "text",
+      "label": "Date as the page shows it"
+    },
+    "project": {
+      "type": "reference",
+      "label": "Project",
+      "to": "projects",
+      "required": true
+    },
+    "reply_to": {
+      "type": "reference",
+      "label": "Reply to (up to five levels)",
+      "to": "comments"
+    },
+    "text": {
+      "type": "text",
+      "label": "Comment",
+      "required": true
+    }
+  }
+}

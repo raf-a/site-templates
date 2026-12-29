@@ -1,7 +1,8 @@
-<template sb:props="title:text, kind:text?, year:text?, summary:text?, link:url?" sb:scoped>
-  <article class="book-cell">
-    <h2><a sb:bind:href="{link}" sb:html="{title}"></a></h2>
-    <p class="summary" sb:if="summary" sb:html="{summary}"></p>
-    <p class="facts" sb:text="{kind} / {year}"></p>
+<template sb:props="title:text, url:url, text:text?, category:text?, tag:text?, size:select(normal|large)=normal" sb:scoped>
+  <article class="book-cell wp-block-group is-layout-flex is-stacked" sb:bind:data-size="{size}">
+    <h2 class="wp-block-post-title"><a sb:bind:href="{url}" sb:text="{title}"></a></h2>
+    <div class="wp-block-post-excerpt" sb:if="text"><p sb:text="{text | truncate:240}"></p></div>
+    <div class="wp-block-post-excerpt" sb:if="not text and category and tag"><p sb:text="{category} / {tag}"></p></div>
+    <div class="wp-block-post-excerpt" sb:if="not text and category and not tag"><p sb:text="{category}"></p></div>
   </article>
 </template>

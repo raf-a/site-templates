@@ -1,0 +1,22 @@
+<template sb:props="product:object, description:text, information:text, reviews:text">
+  <div class="wp-block-woocommerce-product-details is-style-minimal">
+    <div class="woocommerce-tabs">
+      <ul class="tabs wc-tabs" role="tablist">
+        <li role="presentation" class="active" sb:if="product.body"><a href="#tab-description" role="tab" sb:text="{description}"></a></li>
+        <li role="presentation" sb:if="product.colors or product.sizes"><a href="#tab-information" role="tab" sb:text="{information}"></a></li>
+        <li role="presentation"><a href="#tab-reviews" role="tab"><span sb:text="{reviews}"></span><span data-count sb:bind:data-product="{product.slug}"></span></a></li>
+      </ul>
+      <div class="woocommerce-Tabs-panel entry-content" id="tab-description" role="tabpanel" sb:if="product.body"><h2 sb:text="{description}"></h2><div class="product-text" sb:html="{product.body}"></div></div>
+      <div class="woocommerce-Tabs-panel entry-content" id="tab-information" role="tabpanel" sb:if="product.colors or product.sizes">
+        <h2 sb:text="{information}"></h2>
+        <table class="woocommerce-product-attributes shop_attributes">
+          <tbody>
+            <tr sb:if="product.colors"><th>Color</th><td><p><span sb:for="c in product.colors" sb:text="{c.color.title}"></span></p></td></tr>
+            <tr sb:if="product.sizes"><th>Size</th><td><p><span sb:for="s in product.sizes" sb:text="{s.size.title}"></span></p></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="woocommerce-Tabs-panel entry-content" id="tab-reviews" role="tabpanel"><product-reviews sb:bind:product="{product.slug}" sb:bind:title="{product.title}"></product-reviews></div>
+    </div>
+  </div>
+</template>

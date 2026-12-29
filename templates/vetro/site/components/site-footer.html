@@ -1,8 +1,13 @@
-<template>
-  <footer class="site-footer">
-    <p sb:text="© {site.title}"></p>
-    <nav aria-label="Social">
-      <a sb:for="item in site.social" sb:bind:href="{item.url}" sb:text="{item.label}"></a>
-    </nav>
+<template sb:scoped>
+  <footer>
+    <div class="bar">
+      <div class="row is-layout-flex">
+        <div class="names is-layout-flex">
+          <p>©</p>
+          <h1><a href="/" rel="home" sb:text="{site.title}"></a></h1>
+        </div>
+        <p sb:if="site.footer_note" sb:html="{site.footer_note}"></p>
+      </div>
+    </div>
   </footer>
 </template>

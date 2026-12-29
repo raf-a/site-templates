@@ -1,0 +1,19 @@
+<template sb:props="label:text, title:text, date:date, text:text?, start:text?, picture:media?, url:url" sb:scoped>
+  <div class="alignwide is-layout-flow">
+    <h2 class="has-tiny-font-size" sb:text="{label}"></h2>
+    <div class="card wp-block-group has-senary-background-color has-background">
+      <div class="wp-block-columns is-layout-flex">
+        <div class="wp-block-column" sb:if="picture"><figure class="wp-block-post-featured-image"><a sb:bind:href="{url}"><img sb:bind:src="{picture}" sb:bind:alt="{title}"></a></figure></div>
+        <div class="wp-block-column is-layout-flow">
+          <div class="date wp-block-post-date has-heading-6-font-size"><time sb:bind:datetime="{date | date:'iso'}" sb:text="{date | date:'long'}"></time></div>
+          <h3 class="wp-block-post-title"><a sb:bind:href="{url}" sb:text="{title}"></a></h3>
+          <div class="excerpt wp-block-post-excerpt">
+            <p sb:if="text" sb:text="{text}"></p>
+            <p sb:else sb:text="{start}"></p>
+            <p><a class="wp-block-post-excerpt__more-link" sb:bind:href="{url}">Read More →</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>

@@ -3,11 +3,11 @@
     <div class="facts wp-block-columns">
       <div class="wp-block-column is-vertically-aligned-center is-layout-flow">
         <h3 class="has-text-align-center" sb:text="{site.address_title}"></h3>
-        <p class="has-text-align-center" sb:html="{site.address}"></p>
+        <p class="has-text-align-center"><span sb:html="{site.address_street}"></span>&#8232;<br><span sb:html="{site.address_city}"></span></p>
       </div>
       <div class="wp-block-column is-vertically-aligned-center is-layout-flow">
         <h3 class="has-text-align-center" sb:text="{site.hours_title}"></h3>
-        <p class="has-text-align-center" sb:html="{site.hours}"></p>
+        <p class="has-text-align-center"><span sb:html="{site.hours_days}"></span><br>&#8232;<span sb:html="{site.hours_times}"></span></p>
       </div>
     </div>
     <div class="ways wp-block-columns">
@@ -15,6 +15,6 @@
       <div class="wp-block-column is-vertically-aligned-center"><p class="has-text-align-center"><a sb:bind:href="mailto:{site.email}"><strong sb:text="{site.email}"></strong></a></p></div>
       <div class="wp-block-column is-vertically-aligned-center"><social-links></social-links></div>
     </div>
-    <div class="note wp-block-group" sb:if="site.footer_note"><p class="has-text-align-center" sb:html="{site.footer_note}"></p></div>
+    <div class="note wp-block-group" sb:if="site.footer_note"><p class="has-text-align-center"><span sb:html="{site.footer_note}"></span> <span sb:text="{site.title}"></span></p></div>
   </footer>
 </template>

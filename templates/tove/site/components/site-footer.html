@@ -1,8 +1,116 @@
-<template>
-  <footer class="site-footer">
-    <p sb:text="© {site.title}"></p>
-    <nav aria-label="Social">
-      <a sb:for="item in site.social" sb:bind:href="{item.url}" sb:text="{item.label}"></a>
-    </nav>
-  </footer>
+<template sb:props="layout:select(line|social|centered|columns|two-by-two|locations|two-menus)=line" sb:scoped>
+  <div class="wp-block-group alignwide has-global-padding is-layout-constrained" sb:bind:data-layout="{layout}">
+    <site-credit sb:if="layout == 'line'"></site-credit>
+    <div class="wp-block-columns alignwide is-not-stacked-on-mobile is-layout-flex" sb:if="layout == 'social'">
+      <div class="wide-credit wp-block-column is-vertically-aligned-center"><site-credit look="name" align="left"></site-credit></div>
+      <div class="wp-block-column hide-tablet-portrait"><p class="has-text-align-center" sb:html="{site.credit}"></p></div>
+      <div class="wp-block-column is-vertically-aligned-center"><social-links align="right"></social-links></div>
+    </div>
+    <div class="alignwide is-layout-flow" sb:if="layout == 'centered'">
+      <div class="wide-credit"><site-credit look="normal"></site-credit></div>
+      <p class="under-name has-text-align-center has-tiny-font-size" sb:html="{site.credit}"></p>
+      <hr class="wp-block-separator">
+      <social-links align="center"></social-links>
+    </div>
+    <div class="alignwide is-layout-flow" sb:if="layout == 'columns'">
+      <hr class="wp-block-separator">
+      <div class="under-line wp-block-columns is-layout-flex">
+        <div class="name wp-block-column"><site-title></site-title></div>
+        <div class="wp-block-column is-layout-flow">
+          <h6>Navigation</h6>
+          <plain-menu direction="column"></plain-menu>
+        </div>
+        <div class="wp-block-column is-layout-flow">
+          <h6>Our Hours</h6>
+          <div class="no-gap wp-block-columns is-not-stacked-on-mobile is-layout-flex">
+            <div class="wp-block-column"><p class="lines"><span sb:for="item in site.hours" sb:text="{item.days}"></span></p></div>
+            <div class="wp-block-column"><p class="lines"><span sb:for="item in site.hours" sb:text="{item.time}"></span></p></div>
+          </div>
+        </div>
+        <div class="wp-block-column is-layout-flow">
+          <h6>Contact</h6>
+          <p class="no-gap lines"><span sb:text="{site.email}"></span><span sb:text="{site.phone}"></span></p>
+        </div>
+      </div>
+      <div class="last"><site-credit></site-credit></div>
+    </div>
+    <div class="alignwide is-layout-flow" sb:if="layout == 'two-by-two'">
+      <hr class="wp-block-separator">
+      <div class="under-line wp-block-columns is-layout-flex">
+        <div class="name wp-block-column"><site-title></site-title></div>
+        <div class="wp-block-column is-layout-flow">
+          <div class="wp-block-columns is-layout-flex">
+            <div class="wp-block-column is-layout-flow">
+              <h6>Navigation</h6>
+              <plain-menu direction="column"></plain-menu>
+            </div>
+            <div class="wp-block-column is-layout-flow">
+              <h6>Our Hours</h6>
+              <div class="no-gap wp-block-columns is-not-stacked-on-mobile is-layout-flex">
+                <div class="wp-block-column"><p class="lines"><span sb:for="item in site.hours" sb:text="{item.days}"></span></p></div>
+                <div class="wp-block-column"><p class="lines"><span sb:for="item in site.hours" sb:text="{item.time}"></span></p></div>
+              </div>
+            </div>
+          </div>
+          <div class="under-line wp-block-columns is-layout-flex">
+            <div class="wp-block-column is-layout-flow">
+              <h6>Contact</h6>
+              <p class="no-gap lines"><span sb:text="{site.email}"></span><span sb:text="{site.phone}"></span></p>
+            </div>
+            <div class="wp-block-column is-layout-flow">
+              <h6>Follow Us</h6>
+              <div class="no-gap"><social-links></social-links></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="last wp-block-columns is-not-stacked-on-mobile is-layout-flex">
+        <div class="wp-block-column"><site-credit look="name" align="left"></site-credit></div>
+        <div class="wp-block-column hide-mobile"><p class="has-text-align-right has-tiny-font-size" sb:html="{site.credit}"></p></div>
+      </div>
+    </div>
+    <div class="alignwide is-layout-flow" sb:if="layout == 'locations'">
+      <hr class="wp-block-separator">
+      <div class="wp-block-columns is-layout-flex">
+        <div class="tall-name wp-block-column"><site-title size="tight" bold="true"></site-title></div>
+        <div class="wp-block-column">
+          <div class="locations even-columns">
+            <div class="location wp-block-column is-layout-flow" sb:for="item in locations(sort:order)">
+              <h5 sb:text="{item.title}"></h5>
+              <p sb:if="item.map"><a sb:bind:href="{item.map}">Show On Map →</a></p>
+              <p class="lines"><span sb:if="item.email" sb:text="{item.email}"></span><span sb:text="{site.phone}"></span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <hr class="wp-block-separator">
+      <div class="wp-block-columns is-layout-flex">
+        <div class="wp-block-column"><plain-menu></plain-menu></div>
+        <div class="wp-block-column"><social-links></social-links></div>
+      </div>
+    </div>
+    <div class="alignwide is-layout-flow" sb:if="layout == 'two-menus'">
+      <hr class="wp-block-separator">
+      <div class="wp-block-columns is-layout-flex">
+        <div class="wp-block-column"><site-title bold="true"></site-title></div>
+        <div class="wp-block-column is-layout-flow">
+          <p class="lines has-small-font-size" sb:for="item in locations(sort:order, limit:1)"><span sb:text="{item.title}"></span><span sb:if="item.city" sb:text="{item.city}"></span></p>
+          <p class="lines has-small-font-size"><span sb:text="{site.email}"></span><span sb:text="{site.phone}"></span></p>
+        </div>
+        <div class="tall-headings wp-block-column is-layout-flow">
+          <h6>Info</h6>
+          <plain-menu direction="column"></plain-menu>
+        </div>
+        <div class="tall-headings wp-block-column is-layout-flow">
+          <h6>Follow us</h6>
+          <plain-menu items="social" direction="column" small="true" label="Follow us"></plain-menu>
+        </div>
+      </div>
+      <hr class="wp-block-separator">
+      <div class="wp-block-columns is-layout-flex">
+        <div class="wide-credit wp-block-column"><site-credit look="name" align="left"></site-credit></div>
+        <div class="wp-block-column"><p class="has-text-align-right has-small-font-size" sb:html="{site.credit}"></p></div>
+      </div>
+    </div>
+  </div>
 </template>

@@ -1,0 +1,8 @@
+.prints-with-filters { gap: 1.25em; margin-block: var(--wp--preset--spacing--70) !important; }
+@media (min-width: 782px) {
+  .prints-with-filters.wp-block-columns > .wp-block-column { flex-basis: 25%; flex-grow: 0; }
+  .prints-with-filters.wp-block-columns > .wp-block-column + .wp-block-column { flex-basis: 75%; }
+}
+.prints-with-filters .wp-block-search { margin-bottom: 28px; }
+.prints-with-filters > .wp-block-column:last-child { padding-bottom: var(--wp--style--block-gap); }
+.prints-with-filters .wp-block-post-template { padding-bottom: 1px; }

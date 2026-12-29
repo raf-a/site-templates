@@ -1,0 +1,5 @@
+<template sb:props="label:text, value:text, kind:text?, many:text?, one:text?">
+  <div class="wc-block-components-checkbox">
+    <label><input class="wc-block-components-checkbox__input" type="checkbox" sb:bind:value="{value}" sb:bind:name="{kind}"><svg class="wc-block-components-checkbox__mark" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 20"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"></path></svg><span class="wc-block-components-checkbox__label"><span data-name sb:text="{label}"></span><span class="wc-filter-element-label-list-count" sb:if="many" sb:bind:data-one="{one}" sb:bind:data-many="{many}" hidden><span aria-hidden="true"></span><span class="screen-reader-text"></span></span></span></label>
+  </div>
+</template>

@@ -1,0 +1,9 @@
+:host { background: none; box-sizing: border-box; font-size: 24px; list-style: none; margin-inline: 0; padding-inline: 0; }
+:host[data-align=center] { justify-content: center; }
+:host[data-align=right] { justify-content: flex-end; }
+li { border-radius: 9999px; display: inline-block; }
+@media not (prefers-reduced-motion) { li { transition: transform .1s; } }
+li:hover { transform: scale(1.1); }
+a { align-items: center; display: flex; line-height: 0; text-decoration: none; }
+:host[data-look=pills] li { background-color: var(--wp--preset--color--primary); }
+:host[data-look=pills] a { padding: 0.25em 0.666667em; }

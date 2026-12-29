@@ -1,0 +1,9 @@
+p { margin-block: 0; }
+.call, .social, .invitation, .large-call { flex-grow: 0; }
+.call { flex-basis: 163px; }
+.social { flex-basis: 300px; }
+.invitation { flex-basis: 80px; }
+.large-call { flex-basis: 177px; }
+.call a, .small-call a { padding: 10px 16px; }
+.small-call a { font-size: var(--wp--preset--font-size--tiny); }
+.large-call a { padding: 14px 21px; }

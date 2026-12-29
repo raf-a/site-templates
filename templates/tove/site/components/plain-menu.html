@@ -1,0 +1,11 @@
+<template sb:props="items:select(menu|social)=menu, direction:select(row|column)=row, small:boolean=false, label:text=Footer" sb:scoped>
+  <nav sb:bind:aria-label="{label}" sb:bind:data-direction="{direction}" sb:bind:data-small="{small}">
+    <ul>
+      <li sb:for="item in site.menu" sb:if="items == 'menu'">
+        <a sb:if="item.url == page.url" aria-current="page" sb:bind:href="{item.url}" sb:text="{item.label}"></a>
+        <a sb:else sb:bind:href="{item.url}" sb:text="{item.label}"></a>
+      </li>
+      <li sb:for="item in site.social" sb:if="items == 'social'"><a sb:bind:href="{item.url}" sb:text="{item.label}"></a></li>
+    </ul>
+  </nav>
+</template>

@@ -1,0 +1,24 @@
+<template sb:props="product:object">
+  <div class="woocommerce" data-area="product">
+    <div class="product is-layout-flow">
+      <div class="is-apart has-global-padding is-layout-constrained">
+        <shop-breadcrumb><span sb:if="product.category"><a sb:bind:href="{product.category.url}" sb:text="{product.category.title}"></a>&nbsp;/&nbsp;</span><span sb:text="{product.title}"></span></shop-breadcrumb>
+        <store-notices link="View cart"></store-notices>
+        <div class="product-columns wp-block-columns alignwide is-layout-flex">
+          <div class="wp-block-column is-layout-flow is-picture"><product-gallery sb:bind:picture="{product.picture}" sb:bind:alt="{product.picture_alt}" sb:bind:title="{product.title}" sb:bind:sale="{product.sale_price}"></product-gallery></div>
+          <div class="wp-block-column is-layout-flow">
+            <h1 class="wp-block-post-title" sb:text="{product.title}"></h1>
+            <star-rating sb:bind:product="{product.slug}" one="(% customer review)" many="(% customer reviews)"></star-rating>
+            <div class="wc-block-components-product-price has-large-font-size"><product-price sb:bind:price="{product.price}" sb:bind:sale="{product.sale_price}"></product-price></div>
+            <div class="wp-block-post-excerpt"><p class="wp-block-post-excerpt__excerpt" sb:text="{product.summary}"></p></div>
+            <add-to-cart sb:bind:product="{product.slug}" sb:bind:title="{product.title}" button="Add to cart"></add-to-cart>
+            <product-facts sb:bind:product="{product}"></product-facts>
+          </div>
+        </div>
+        <slot name="details"></slot>
+        <slot name="related"></slot>
+      </div>
+    </div>
+  </div>
+  <image-lightbox></image-lightbox>
+</template>

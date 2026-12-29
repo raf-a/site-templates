@@ -1,0 +1,31 @@
+{
+  "kind": "collection",
+  "label": "Locations",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Street",
+      "required": true
+    },
+    "city": {
+      "type": "text",
+      "label": "City"
+    },
+    "email": {
+      "type": "text",
+      "label": "Email"
+    },
+    "map": {
+      "type": "url",
+      "label": "Address of the page with the map"
+    },
+    "directions": {
+      "type": "url",
+      "label": "Address of the directions"
+    },
+    "order": {
+      "type": "number",
+      "label": "Place in the list"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+<template sb:props="look:select(list|rows|grid)=list" sb:scoped>
+  <div class="alignwide" sb:bind:data-look="{look}">
+    <ul class="wp-block-post-template is-layout-flow" sb:if="look != 'grid'"><slot></slot></ul>
+    <ul class="wp-block-post-template is-flex-container columns-2" sb:else><slot></slot></ul>
+  </div>
+</template>

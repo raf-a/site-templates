@@ -1,0 +1,17 @@
+{
+  "title": "Deluxe",
+  "price": "1 999 SEK / year",
+  "color": "yellow",
+  "perks": [
+    {
+      "text": "Everything in basic and premium, plus:"
+    },
+    {
+      "text": "One free cup of pour over per day"
+    },
+    {
+      "text": "One bag of coffee per month"
+    }
+  ],
+  "order": 3
+}

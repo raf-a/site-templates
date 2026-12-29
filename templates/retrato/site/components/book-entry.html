@@ -1,0 +1,13 @@
+<template sb:props="title:text, url:url, date:date, text:text?, category:text?, tag:text?, layout:select(cell|line)=cell" sb:scoped>
+  <li sb:bind:data-layout="{layout}">
+    <article class="wp-block-group">
+      <div class="words is-layout-flex is-stacked">
+        <h2 class="wp-block-post-title"><a sb:bind:href="{url}" sb:text="{title}"></a></h2>
+        <div class="facts is-layout-flex is-stacked">
+          <div class="wp-block-post-date"><a sb:bind:href="{url}"><time sb:bind:datetime="{date | date:'iso'}" sb:text="{date | date:'long'}"></time></a></div>
+          <div class="wp-block-post-excerpt"><p><span class="text" sb:if="text" sb:text="{text | truncate:330}"></span><span class="text" sb:if="not text and category and tag" sb:text="{category} / {tag}"></span><span class="text" sb:if="not text and category and not tag" sb:text="{category}"></span> <a sb:bind:href="{url}" sb:bind:aria-label="{title}">→</a></p></div>
+        </div>
+      </div>
+    </article>
+  </li>
+</template>

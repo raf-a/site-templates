@@ -1,0 +1,2 @@
+.wp-block-post-featured-image img { object-fit: cover; }
+.wp-block-post-content + .is-layout-constrained { margin-block-start: var(--wp--style--block-gap); }

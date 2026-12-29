@@ -1,0 +1,4 @@
+.woocommerce[data-area=shop] .woocommerce-breadcrumb { display: none; }
+.woocommerce .woocommerce-breadcrumb { margin-bottom: 1rem; }
+.woocommerce.wc-block-breadcrumbs { font-size: inherit; }
+.woocommerce[data-area=shop] .wc-block-breadcrumbs .woocommerce-breadcrumb { display: block; margin: auto; }

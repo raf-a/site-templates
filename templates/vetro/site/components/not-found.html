@@ -1,0 +1,9 @@
+<template sb:props="title:text" sb:scoped>
+  <div class="not-found alignwide">
+    <h2 sb:html="{title}"></h2>
+    <div class="help">
+      <slot></slot>
+      <search-form></search-form>
+    </div>
+  </div>
+</template>

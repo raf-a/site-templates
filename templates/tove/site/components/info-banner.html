@@ -1,0 +1,8 @@
+<template sb:props="text:text, label:text, url:url" sb:scoped>
+  <div class="wp-block-group alignwide has-senary-background-color has-background">
+    <div class="wp-block-columns is-layout-flex">
+      <div class="wp-block-column"><p sb:text="{text}"></p></div>
+      <div class="more wp-block-column"><p class="has-text-align-right"><a sb:bind:href="{url}" sb:text="{label}"></a></p></div>
+    </div>
+  </div>
+</template>
