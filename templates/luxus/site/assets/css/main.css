@@ -134,7 +134,7 @@ h6 { font-size: var(--wp--preset--font-size--small); }
 blockquote { text-wrap: balance; }
 p { text-wrap: pretty; }
 .wp-block-post-title { box-sizing: border-box; overflow-wrap: anywhere; word-break: normal; }
-.wp-block-post-title :where(a) { font: inherit; letter-spacing: inherit; text-decoration: inherit; }
+.wp-block-post-title :where(a) { font: inherit; letter-spacing: inherit; }
 :root :where(.wp-block-site-title) { font-size: var(--wp--preset--font-size--xx-large); font-style: normal; font-weight: var(--weight-title); text-transform: var(--title-case); }
 .wp-block-site-title { box-sizing: border-box; }
 .wp-block-site-title :where(a) { color: inherit; font: inherit; letter-spacing: inherit; text-decoration: none; }

@@ -1,0 +1,584 @@
+{
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 1230,
+      "sha256": "ef13b46f9f9a686a773ccf0c885c6b9078dc4ef98a3f493319a3c089a8421ba6"
+    },
+    {
+      "path": "assets/css/main.css",
+      "bytes": 12499,
+      "sha256": "c6ccefdc6f97e5814ce1e1141c505e8bbb6866574a685dfd6a07c35ff052caa3"
+    },
+    {
+      "path": "assets/fonts/OFL.txt",
+      "bytes": 4367,
+      "sha256": "135357cfd4773b830670fe5c4d47bece5560d57a684d0a2261203806f2a2f6c6"
+    },
+    {
+      "path": "assets/fonts/instrument-serif/instrument-serif_italic_400.ttf",
+      "bytes": 70868,
+      "sha256": "a3edbfddd920b3f79b6a4b63288f375e9ff38e17b13d3a395ff0d602910bd372"
+    },
+    {
+      "path": "assets/fonts/instrument-serif/instrument-serif_normal_400.ttf",
+      "bytes": 69312,
+      "sha256": "3f3f7e5b35df7986803b7608f92bc2e72b35649cf1031a6107285fd5beb2f652"
+    },
+    {
+      "path": "assets/fonts/libre-caslon-text/libre-caslon-text_italic_400.ttf",
+      "bytes": 100380,
+      "sha256": "a32b7d8314e5f7e6dd919d1df2334ecc7b92e54173c8cc421ef8e9e4bae97061"
+    },
+    {
+      "path": "assets/fonts/libre-caslon-text/libre-caslon-text_normal_400.ttf",
+      "bytes": 91316,
+      "sha256": "912cda295d683d283f65944563ef2204413ef85bf49748482a5e263c4d56afd4"
+    },
+    {
+      "path": "assets/fonts/libre-caslon-text/libre-caslon-text_normal_700.ttf",
+      "bytes": 91136,
+      "sha256": "ddff46045846dfc35f20db138117a2bf249bb75b9336c4ee823b162d22ac82e6"
+    },
+    {
+      "path": "assets/fonts/urbanist/urbanist_italic_400.ttf",
+      "bytes": 42988,
+      "sha256": "9b3ea84cce2d77e6deeef30315d667b79766f5785b1633d667965074ef36af93"
+    },
+    {
+      "path": "assets/fonts/urbanist/urbanist_italic_600.ttf",
+      "bytes": 43100,
+      "sha256": "ccc3491428a8566d965a5025a86d411aab15006d9c8448f76de375972430c622"
+    },
+    {
+      "path": "assets/fonts/urbanist/urbanist_normal_400.ttf",
+      "bytes": 42028,
+      "sha256": "111ef7b377df41664e7fcb2e1b57d174a22508976700953f48288eb7f56736ec"
+    },
+    {
+      "path": "assets/fonts/urbanist/urbanist_normal_600.ttf",
+      "bytes": 42068,
+      "sha256": "b11c53edc1812129768b3383e70482768a4887227635a02d8d7fa9bcfc1cfc25"
+    },
+    {
+      "path": "assets/img/logo.png",
+      "bytes": 2312,
+      "sha256": "0d7284dd3237cdc765bfe4327a9b7d53836e2c8fac2f8015418a073728bc8938"
+    },
+    {
+      "path": "assets/img/portrait.jpg",
+      "bytes": 145999,
+      "sha256": "530412f933202655f1bac3c7e7759eb3e58fa922fa7f7d21c98d1d01b8857b8e"
+    },
+    {
+      "path": "assets/img/visitor.svg",
+      "bytes": 240,
+      "sha256": "bce48500424444e02a5e7199f10b5221c91bd75ccb7fee94e95a6716b69ca9df"
+    },
+    {
+      "path": "components/author-card.css",
+      "bytes": 301,
+      "sha256": "90cf46ffedac18f2b8b82693e6341e0fb97b1895614fdce7581b45d0aa4fa1c4"
+    },
+    {
+      "path": "components/author-card.html",
+      "bytes": 368,
+      "sha256": "1ab78624ea54aa765d73cbbebcd77ffed945163d7922e0d4f5ed2f272fc40725"
+    },
+    {
+      "path": "components/base-layout.html",
+      "bytes": 1012,
+      "sha256": "bf7f28a676fa61698725c02752923609fb2139268da6cf64828f77f655c5a1d1"
+    },
+    {
+      "path": "components/book-cell.css",
+      "bytes": 236,
+      "sha256": "c5fce7f1cea3d0c9f282ce4853d7a983f6e20c5fb154f000b015ae5c39d4e279"
+    },
+    {
+      "path": "components/book-cell.html",
+      "bytes": 810,
+      "sha256": "02a52ef3faefbea8fbb56d1a1f1e4c4eb8a4f8aeca095bbf8436f8037b99b0ae"
+    },
+    {
+      "path": "components/book-comment.css",
+      "bytes": 334,
+      "sha256": "eb8a4307983752c18b3a66aff4f5c666bb2a37b0eddadc6e3d50cbcb1c23cb9f"
+    },
+    {
+      "path": "components/book-comment.html",
+      "bytes": 853,
+      "sha256": "eeceb01dc83d1937e4d7985bfeb19b6bf797e111657357813d2f15033b05c84e"
+    },
+    {
+      "path": "components/book-comments.css",
+      "bytes": 1280,
+      "sha256": "6f1d5f696e8735e90a3cc3edd3e99b9d09a117b26b47cc0d1ebb09b1c53f9103"
+    },
+    {
+      "path": "components/book-comments.html",
+      "bytes": 4459,
+      "sha256": "ca97dc730c9bc24a6534524af2e0d2f552db184d2ac27df6b8a5adbd8a6c91ef"
+    },
+    {
+      "path": "components/book-comments.js",
+      "bytes": 2226,
+      "sha256": "7d7c0f2ae3aa2ffac41780c8c93dcc5fba5fe21352d9ccc35ac2a25de8260b6a"
+    },
+    {
+      "path": "components/book-entry.css",
+      "bytes": 356,
+      "sha256": "b1ec3c1768b4f9cf672b06dfea3ce5a4460b5a4d7e9bb84d982693acd71ce1f4"
+    },
+    {
+      "path": "components/book-entry.html",
+      "bytes": 1115,
+      "sha256": "d98cd60b8173ddc8c4022c2fda64300dac76ab91a665a9be8def75981e9520ad"
+    },
+    {
+      "path": "components/book-list.css",
+      "bytes": 276,
+      "sha256": "cb8c334b50cdd6943d029cf27956ca6cd6845ea3b812286900146be43ac72ada"
+    },
+    {
+      "path": "components/book-list.html",
+      "bytes": 159,
+      "sha256": "2292c9f400769a8c53eabe7b700804a5b492294e06f113cb8a4df5d1927f80d1"
+    },
+    {
+      "path": "components/book-shelf.css",
+      "bytes": 412,
+      "sha256": "2e18822ce76a0cc7e1943b770f0e2f461be6eb9e88b12f1038a052474ae39da7"
+    },
+    {
+      "path": "components/book-shelf.html",
+      "bytes": 438,
+      "sha256": "6a8eb584909aac67db0a35fb3204d9f764de3c79191a5189ee0459e3d9f141cc"
+    },
+    {
+      "path": "components/home-header.css",
+      "bytes": 990,
+      "sha256": "3cead7c7d3bffa9158904b6019313c07776bc619ea428d51bf63626477210dc8"
+    },
+    {
+      "path": "components/home-header.html",
+      "bytes": 877,
+      "sha256": "91a53c2b48965f26903c7cfdc9c4334fb2db3d8f47208e74b942f562dcb3bc3e"
+    },
+    {
+      "path": "components/not-found.css",
+      "bytes": 163,
+      "sha256": "c02c7bbc16a5a66cb8386982f1c807bc96c8a3b0a80903d57e406f73246739f0"
+    },
+    {
+      "path": "components/not-found.html",
+      "bytes": 266,
+      "sha256": "2fc3431de70254b348027834035e38ed12793798e187105fee74bd29f8f87ecd"
+    },
+    {
+      "path": "components/page-header.css",
+      "bytes": 157,
+      "sha256": "2a3f32381f598aea890b7bf8673f46a489c68e38b30b8449ef8d41e793871988"
+    },
+    {
+      "path": "components/page-header.html",
+      "bytes": 307,
+      "sha256": "5e53087587dae11cb64ed4f4198a1694d7e487bae8da137132c40643d375c455"
+    },
+    {
+      "path": "components/page-heading.css",
+      "bytes": 474,
+      "sha256": "170a751304953a72484b6108b257a472c91f139a478c237f6c47b82d0a42004c"
+    },
+    {
+      "path": "components/page-heading.html",
+      "bytes": 1079,
+      "sha256": "74e021c4bdcd44ba89d2759310af9fd33bc8e821bb2c54ad9b79318e265d44d4"
+    },
+    {
+      "path": "components/related-book.css",
+      "bytes": 395,
+      "sha256": "bed2639e3cbabfa27f2d741826c47c288b9cd0edc0a247f4133cd4b6fecaf797"
+    },
+    {
+      "path": "components/related-book.html",
+      "bytes": 533,
+      "sha256": "7469ab47ea5ef763627dd10299e260d50102345ac07602ce7e1d9fc475d72c82"
+    },
+    {
+      "path": "components/related-books.css",
+      "bytes": 114,
+      "sha256": "e51929d1889f7973fc5b131fcf2b54356fed1ff45e60412e1d3b8232fbb76763"
+    },
+    {
+      "path": "components/related-books.html",
+      "bytes": 856,
+      "sha256": "bdc109cf6ec053bac175f3a8c5e63bd7f492480decf3109a6688c0655dee37d4"
+    },
+    {
+      "path": "components/search-form.css",
+      "bytes": 936,
+      "sha256": "4fc13ee353791fb3cada17156a813173fdcb40f3ef42fef8a18935d463515e1a"
+    },
+    {
+      "path": "components/search-form.html",
+      "bytes": 790,
+      "sha256": "9840c3634549cf6da1c7bd3ef3bfd864558850fe9f02cd32891c066d106194d5"
+    },
+    {
+      "path": "components/search-form.js",
+      "bytes": 2474,
+      "sha256": "e4fa663d879b0bab5a79ec4ea4607445bd738e6843ef5627a58e20ae0a4f3714"
+    },
+    {
+      "path": "components/site-footer.css",
+      "bytes": 423,
+      "sha256": "e525f2d2386000178a9e3695d7b934149d012a1bc0c10baedfa6bb39c9057ba0"
+    },
+    {
+      "path": "components/site-footer.html",
+      "bytes": 383,
+      "sha256": "70b4554019f334415b28b63ee0858e17d883dc6cef2aaaf4dbd9375e67427856"
+    },
+    {
+      "path": "components/site-links.css",
+      "bytes": 497,
+      "sha256": "76278f6fc71cad36fb2e36775faf48aa4dce504695c726c87ee4b8c1fcdd8b0b"
+    },
+    {
+      "path": "components/site-links.html",
+      "bytes": 1072,
+      "sha256": "4c47d5a1261adcd4a9379f2b8d20ccf4245ad33f869058476fbe83f160874571"
+    },
+    {
+      "path": "components/site-logo.css",
+      "bytes": 266,
+      "sha256": "d9a57c5fe2145f527d2ce737fbcf106f65e02cb3c7f746c77812b748b602d7a3"
+    },
+    {
+      "path": "components/site-logo.html",
+      "bytes": 334,
+      "sha256": "2d880e85d61408a39edd92fa8b25a8393a5a16562c95aab2a48aeb4ad7b5ac67"
+    },
+    {
+      "path": "components/with-sidebar.css",
+      "bytes": 157,
+      "sha256": "22ee3f58c067f0c2be6952e89e0a353174607b4e23e46780c77ad9b1387e27aa"
+    },
+    {
+      "path": "components/with-sidebar.html",
+      "bytes": 284,
+      "sha256": "8c5e8178997c220c1dc1e1e0bab8cbfe99584d9c974509c0e2e9c1a12171abf5"
+    },
+    {
+      "path": "data/books/a-farewell-to-arms/body.html",
+      "bytes": 227,
+      "sha256": "d648a7ff0b010a638c23447fe772d8fe0b9cfafecc2df60041fa6942b72053dc"
+    },
+    {
+      "path": "data/books/a-farewell-to-arms/entry.json",
+      "bytes": 101,
+      "sha256": "c9523cec9c42d815fd466eaccd1fbd5a3faa24be049739841df869cc47b534d7"
+    },
+    {
+      "path": "data/books/a-moveable-feast/body.html",
+      "bytes": 221,
+      "sha256": "51e8c2c4474e9fde533331412b23f9fac3d75c9e073a5bd08c041b91ab889268"
+    },
+    {
+      "path": "data/books/a-moveable-feast/entry.json",
+      "bytes": 120,
+      "sha256": "a5cfe9c537339949b5f6682359d31550246a6f46ce949f8667eb1a025008ea35"
+    },
+    {
+      "path": "data/books/across-the-river-into-the-trees/body.html",
+      "bytes": 189,
+      "sha256": "95bdbbd43342a5d877468fcf6564b468c9ca9930060280a4086e9c813bf0e590"
+    },
+    {
+      "path": "data/books/across-the-river-into-the-trees/entry.json",
+      "bytes": 114,
+      "sha256": "588a087a0357694fce7379192d6ada30aa6098edee401ffe962868ab5faf9b0f"
+    },
+    {
+      "path": "data/books/death-in-the-afternoon/body.html",
+      "bytes": 100,
+      "sha256": "ea511e990676630cb539fccd269ff7277c3e9366a6df0bb5cc3e53e87980159d"
+    },
+    {
+      "path": "data/books/death-in-the-afternoon/entry.json",
+      "bytes": 110,
+      "sha256": "447678930e4b0d85c5f8fa1daeac209577f87a890a52078fa2de1bf0f0622647"
+    },
+    {
+      "path": "data/books/for-whom-the-bell-tolls/body.html",
+      "bytes": 203,
+      "sha256": "bb59490587860547c1d07f326509267aec1af175d69150ae81c966d783e32e17"
+    },
+    {
+      "path": "data/books/for-whom-the-bell-tolls/entry.json",
+      "bytes": 106,
+      "sha256": "711914dd81dadc06d88d75a13011560de8c86623bf7c978e8b4528a9b1942ba3"
+    },
+    {
+      "path": "data/books/islands-in-the-screen/body.html",
+      "bytes": 164,
+      "sha256": "6a4fad6e4a2d06976cbe7300c445d844634bfa626bfaf99b0dde6949beeb97cb"
+    },
+    {
+      "path": "data/books/islands-in-the-screen/entry.json",
+      "bytes": 104,
+      "sha256": "1c75cc243d07b027e1d70428a2d33228a5ad29c7691d21a48d8ea383a55c1256"
+    },
+    {
+      "path": "data/books/men-without-women/body.html",
+      "bytes": 98,
+      "sha256": "b5a677a2ebfa944237a7ea00cf1df1ef7e2431385ff0f030e89369d543662f03"
+    },
+    {
+      "path": "data/books/men-without-women/entry.json",
+      "bytes": 102,
+      "sha256": "659a56272a5eb14b348c0cfd09d32298e78c1c1ef84a1c344e51ef1ea3fff838"
+    },
+    {
+      "path": "data/books/schema.json",
+      "bytes": 801,
+      "sha256": "1754033a76b2e977dcf9f9dd12146dd8edea5c4c5ebd7513b6a079b0b9a17279"
+    },
+    {
+      "path": "data/books/the-garden-of-eden/body.html",
+      "bytes": 240,
+      "sha256": "ca25417f7e67ceeefe706d98d9414a09635bc4e37ffa2a50a1395568972dfaf9"
+    },
+    {
+      "path": "data/books/the-garden-of-eden/entry.json",
+      "bytes": 101,
+      "sha256": "e2e53565a3d54d0f722c96b3c560c84b3a50c43a91d86684ff5ade42b37edb4b"
+    },
+    {
+      "path": "data/books/the-old-man-and-the-sea/body.html",
+      "bytes": 338,
+      "sha256": "558c78ddcb1a994c89b02d308ae837e0b01fc2f11db60cee7fa47f59def901b0"
+    },
+    {
+      "path": "data/books/the-old-man-and-the-sea/entry.json",
+      "bytes": 126,
+      "sha256": "aa58899c7197cbc980717c4583a99291cb8309dd917aab41e441bfefa3a5bade"
+    },
+    {
+      "path": "data/books/the-sun-also-rises/body.html",
+      "bytes": 177,
+      "sha256": "e3a635f5e1fc338bdec2bca3ab53633fb331a9bdef315fb4f5eaee2d591da256"
+    },
+    {
+      "path": "data/books/the-sun-also-rises/entry.json",
+      "bytes": 101,
+      "sha256": "15dc896aa8aaac9cdb5e2c1f130d274307c7b832364fa856726222229dfdc115"
+    },
+    {
+      "path": "data/books/to-have-and-have-not/body.html",
+      "bytes": 178,
+      "sha256": "d90b2b09c038b810c1d6b5d78b672aa83a5076cfef0e02c8516377b5e711cc95"
+    },
+    {
+      "path": "data/books/to-have-and-have-not/entry.json",
+      "bytes": 103,
+      "sha256": "a17667e9ef736a90715adcf6eb849ad265703ae4d4b0566c2304cb959e6310d0"
+    },
+    {
+      "path": "data/books/true-at-first-light/body.html",
+      "bytes": 225,
+      "sha256": "e9675c26d28b02add09224f5b9139b30e700d6ae2b79e0c55cba0c8c3a30b3af"
+    },
+    {
+      "path": "data/books/true-at-first-light/entry.json",
+      "bytes": 113,
+      "sha256": "a556aab0ef94b692a3b63ea758b7bcd6adf68091861b5621e1bf61621f257122"
+    },
+    {
+      "path": "data/categories/fictional-memoir/entry.json",
+      "bytes": 34,
+      "sha256": "3e508240a98e71536da48caf305a86884394ca514a59ceaf7164d0108a39e3be"
+    },
+    {
+      "path": "data/categories/memoir/entry.json",
+      "bytes": 24,
+      "sha256": "c0ea525c534fce0ff3da8e0f8312485a2b3fdfd7efab9df174bd8c0e2e2268b6"
+    },
+    {
+      "path": "data/categories/nonfiction/entry.json",
+      "bytes": 28,
+      "sha256": "9eb9ce659186a1a9c19133368dc230f284c435d93ed49cd9ea6fae95f3a70e5e"
+    },
+    {
+      "path": "data/categories/novel/entry.json",
+      "bytes": 23,
+      "sha256": "4508edb26965a269db64c56ffb53050eef219d6059a3e82d404a833b10929ead"
+    },
+    {
+      "path": "data/categories/schema.json",
+      "bytes": 160,
+      "sha256": "893c01b1879e13637b8f9c5ec7b6eb19edd624716097f72941088a2b32aa3632"
+    },
+    {
+      "path": "data/categories/stories/entry.json",
+      "bytes": 25,
+      "sha256": "57d6b1d5e37c7978aa52c826aa526e1875cdf3ae87be26c859bde505c1e0ac00"
+    },
+    {
+      "path": "data/comments/anna/entry.json",
+      "bytes": 103,
+      "sha256": "c51d0b255471466e4baffa9ca6fe9252188cc893960a91179e3ad0d37efe6fb0"
+    },
+    {
+      "path": "data/comments/anna/text.html",
+      "bytes": 41,
+      "sha256": "3da58c35d541bd64aeae6163f076dd2162e8558e757d11a4aa4d796e2df73d67"
+    },
+    {
+      "path": "data/comments/reply-to-anna/entry.json",
+      "bytes": 133,
+      "sha256": "fd34cfb32243853780003835be637cb3d4cdc5e88d0e1a2899ee8d0d77a2b1b7"
+    },
+    {
+      "path": "data/comments/reply-to-anna/text.html",
+      "bytes": 51,
+      "sha256": "ccb698a876699e191eb035a6336ffe278c31ad3a83b1ccc8a64710b0d3484cd3"
+    },
+    {
+      "path": "data/comments/schema.json",
+      "bytes": 657,
+      "sha256": "86bd488d10da0d092c2e51a25963def3a9423ef795d7fc3b383f66f8a1174055"
+    },
+    {
+      "path": "data/pages/about/body.html",
+      "bytes": 363,
+      "sha256": "b87fa047bca9ea453039659c763cd04b051438c40e6ad0d11931c8bb40faf8b3"
+    },
+    {
+      "path": "data/pages/about/entry.json",
+      "bytes": 47,
+      "sha256": "a706aade62ee8adfdc7c4ed6fb9c2dd75aaac6745c4c68a6e2bbfa476958c9bb"
+    },
+    {
+      "path": "data/pages/schema.json",
+      "bytes": 331,
+      "sha256": "c2ce850bbb229b5736e01bd1b63b7e1f5383e2da64b6871ce70f6a0889e1d689"
+    },
+    {
+      "path": "data/site/entry.json",
+      "bytes": 594,
+      "sha256": "0fe23238322f71b73add407de527e410b4bcbc96e766b897f14192eab698b149"
+    },
+    {
+      "path": "data/site/footer.html",
+      "bytes": 235,
+      "sha256": "bc5284c73ced45bc196e202c6c497f6aba88b411dac49b3d19768c4d87a82779"
+    },
+    {
+      "path": "data/site/schema.json",
+      "bytes": 1725,
+      "sha256": "47cd7547ac08f1949140487d5cb70b7cd16b8be960609d63a992567fe2bd3895"
+    },
+    {
+      "path": "data/tags/schema.json",
+      "bytes": 154,
+      "sha256": "53b023ff65c734d85cdbed21a15877067f85e31f13b8ce0f58a9335941fdf370"
+    },
+    {
+      "path": "data/tags/y1926/entry.json",
+      "bytes": 22,
+      "sha256": "219d9a0001774fd2164a8a6b515309f960de09c4d3af6844310d76acbb27aa75"
+    },
+    {
+      "path": "data/tags/y1927/entry.json",
+      "bytes": 22,
+      "sha256": "9e7c83b18603b4ac2a87b4b1b333b4c4b8e14007f443c099dc9a5d4440b6628c"
+    },
+    {
+      "path": "data/tags/y1929/entry.json",
+      "bytes": 22,
+      "sha256": "fedbf2801df9d8001637ee48563433bcf594c8154148a790933b4784c1fce308"
+    },
+    {
+      "path": "data/tags/y1932/entry.json",
+      "bytes": 22,
+      "sha256": "49eaff02f09ee52a359765d5b1d0cbeffdd300bd2a808a75a9204b5e70ef0644"
+    },
+    {
+      "path": "data/tags/y1937/entry.json",
+      "bytes": 22,
+      "sha256": "2af9d5aba85f807d417025c8b0565ec84a0b13732c95d47bd8df619ad26409bb"
+    },
+    {
+      "path": "data/tags/y1940/entry.json",
+      "bytes": 22,
+      "sha256": "adc4758b9f39e37c701d247833289a8a903f6d57b521a6920dfaac4c5b03f7ce"
+    },
+    {
+      "path": "data/tags/y1950/entry.json",
+      "bytes": 22,
+      "sha256": "caa7e44496db71cbdbf5f061e6e7c66b13fd71b46d232be462b12eb0cc6dcc75"
+    },
+    {
+      "path": "data/tags/y1952/entry.json",
+      "bytes": 22,
+      "sha256": "21f6bf1e9e337ff2a873c4dc38ac985e2d4af1ab5f202a2e53209b4da20cfb70"
+    },
+    {
+      "path": "data/tags/y1964/entry.json",
+      "bytes": 22,
+      "sha256": "c6dd5f30d8d6f58e23fae43c471c1f9807a8306927d733d7a077eb1bc5e79024"
+    },
+    {
+      "path": "data/tags/y1970/entry.json",
+      "bytes": 22,
+      "sha256": "33a633e8082a749f6095a24ec5ec777401ec353ea52bc26838acece3821a9990"
+    },
+    {
+      "path": "data/tags/y1986/entry.json",
+      "bytes": 22,
+      "sha256": "baf8301f1246b837a37aea8890b914b54f25346aadd5de337319ffeed93ee821"
+    },
+    {
+      "path": "data/tags/y1999/entry.json",
+      "bytes": 22,
+      "sha256": "3ffb75728aecc90db2ea890cabe88dfbb1270cd1797e8b5e55aebd8dcf80591e"
+    },
+    {
+      "path": "pages/404.html",
+      "bytes": 337,
+      "sha256": "8dea307f63c40536e44380cb27e7d9fe4ddb8e6a20a244a1977e55962563df49"
+    },
+    {
+      "path": "pages/[slug].html",
+      "bytes": 308,
+      "sha256": "5072a8e9a98c248032e244201b6f2d16a67a3b6bd85faf4ddc60e4135b41b29e"
+    },
+    {
+      "path": "pages/books/[slug].html",
+      "bytes": 828,
+      "sha256": "449dce175d976d8d4373ffd7ce92c4b06036fc10bedca165653f0a154d3260ef"
+    },
+    {
+      "path": "pages/category/[slug].html",
+      "bytes": 504,
+      "sha256": "f95c01fa1568fdaf4488d68c0ed90f35e5928c5ea3bd122bad0a3ea9495ceaff"
+    },
+    {
+      "path": "pages/index.html",
+      "bytes": 3282,
+      "sha256": "a4c01cb1e22bfc5274b4b5a91f6722f7a57af1bc0393334e849e2cac1cd1e4c7"
+    },
+    {
+      "path": "pages/search.html",
+      "bytes": 826,
+      "sha256": "b7fda668aeac47416743d4e9b9d5cfe06690034506adda77fca6b6aac4d19a9c"
+    },
+    {
+      "path": "pages/tag/[slug].html",
+      "bytes": 488,
+      "sha256": "507a26107d729ec63a9b7ba9c8466cc70814767832875f71fca89129064bffb0"
+    }
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 1352,
+      "sha256": "26cc880b2117ecb183aa3c6856eb69c6705ae2dd409b4380a51add10e58ee96a"
+    },
+    {
+      "path": "assets/css/main.css",
+      "bytes": 13258,
+      "sha256": "046dbe8ab9ca7080ccdc785514924104b047f367ffb424f77a92463b5eaf9335"
+    },
+    {
+      "path": "assets/fonts/OFL.txt",
+      "bytes": 4424,
+      "sha256": "e8b466973ffeed04a6644265aca16baa06de92913dbba3df6b8c84f089df30d4"
+    },
+    {
+      "path": "assets/fonts/cinzel-decorative/cinzel-decorative_normal_400.ttf",
+      "bytes": 58828,
+      "sha256": "f4adcf85e403dd67a32091167a011d48c0f3811259242b6dfa4556213a27d452"
+    },
+    {
+      "path": "assets/fonts/cinzel-decorative/cinzel-decorative_normal_700.ttf",
+      "bytes": 60700,
+      "sha256": "d95da68eec44f40a871d93bb596b59aea318e81593d9c8b21b25ecc28af6d128"
+    },
+    {
+      "path": "assets/fonts/hanken-grotesk/HankenGrotesk-Italic-VariableFont_wght.ttf",
+      "bytes": 138676,
+      "sha256": "4b8c44a33547f8cc10e872420cf09b720281f78c1541c2485e51b4cd9983293c"
+    },
+    {
+      "path": "assets/fonts/hanken-grotesk/HankenGrotesk-VariableFont_wght.ttf",
+      "bytes": 129508,
+      "sha256": "9a376c70501bb7ee4b63ade9e649cdde496641523ae79a899f2a8ecc83410b11"
+    },
+    {
+      "path": "assets/fonts/montserrat-alternates/montserrat-alternates_normal_200.ttf",
+      "bytes": 199152,
+      "sha256": "ef88774350713a17640f3642b4e9bc90406db7050f6150496a513a6825dbf29f"
+    },
+    {
+      "path": "assets/fonts/montserrat-alternates/montserrat-alternates_normal_300.ttf",
+      "bytes": 198744,
+      "sha256": "f5bb3fb86febd66e77e6bcd9e3527d6fceefd46408461c1455a171573123f4df"
+    },
+    {
+      "path": "assets/fonts/montserrat-alternates/montserrat-alternates_normal_400.ttf",
+      "bytes": 201976,
+      "sha256": "720187e6f1fec0d3510a9407bfdf8b952dc61bd990edebaa477fbd72f66775c5"
+    },
+    {
+      "path": "assets/fonts/montserrat-alternates/montserrat-alternates_normal_500.ttf",
+      "bytes": 199912,
+      "sha256": "02cf88921629eebfb25fbbcf5d46d0ef5bb307bb0d8af482f47a65bb6620b088"
+    },
+    {
+      "path": "assets/fonts/montserrat-alternates/montserrat-alternates_normal_700.ttf",
+      "bytes": 201148,
+      "sha256": "4a204f20f82129d09196fa3f16f2340b9cbbe2fc5e27038e0e57f76e03d96e38"
+    },
+    {
+      "path": "assets/fonts/ojuju/ojuju-extralight_normal_200-800.ttf",
+      "bytes": 223952,
+      "sha256": "0c27b07e82cffa8837ee9dadf79f78f60d52607900c6cc0303daca26356c10bd"
+    },
+    {
+      "path": "assets/img/nail-salon.jpeg",
+      "bytes": 250742,
+      "sha256": "0f302ce970f1cc8e8037bf6e58adbf01874c19e6c6f6942758d507d1581f6499"
+    },
+    {
+      "path": "assets/img/rays.svg",
+      "bytes": 7195,
+      "sha256": "f0401078c4325d214ef3607467cabbe33f3bc566dbc871f1be25717f480d3198"
+    },
+    {
+      "path": "assets/img/visitor.svg",
+      "bytes": 239,
+      "sha256": "b76df08a18fba588ff9918a1c33d679e0570dd74ce81c6a851f75d60aa4ce739"
+    },
+    {
+      "path": "components/base-layout.html",
+      "bytes": 851,
+      "sha256": "ef181b65ce1f05b22e8378ccec5cec88d663dc3157be28aabfc72b84bb4e9b30"
+    },
+    {
+      "path": "components/page-column.css",
+      "bytes": 485,
+      "sha256": "683008557661714f21a9a85fce481bff97ecae65049d70cb0713dbd38a3a0c25"
+    },
+    {
+      "path": "components/page-column.html",
+      "bytes": 215,
+      "sha256": "a0e7ed94eb6ad33b7b7cfc121e518c0654eda973e4ab89b7e3660595a8694459"
+    },
+    {
+      "path": "components/post-comment.css",
+      "bytes": 485,
+      "sha256": "2f7eb3fef88127b1d6a07efa6f369829ab910f0b1e89370574066ae4ec3d23ac"
+    },
+    {
+      "path": "components/post-comment.html",
+      "bytes": 789,
+      "sha256": "4ec818d1ffcd199c068a10adbb28042ac04c152f2e1e106bfbfb5379b52edfd4"
+    },
+    {
+      "path": "components/post-comments.css",
+      "bytes": 1082,
+      "sha256": "22cf1379ee0f1b25a349e3d3e1f1d7905f9eecde63b0039cb7ec3002ff297742"
+    },
+    {
+      "path": "components/post-comments.html",
+      "bytes": 4192,
+      "sha256": "78c1f2a9cac92c807965027b8fcba0b879d3068ef6f8b05d7baa86fcfa9b7708"
+    },
+    {
+      "path": "components/post-comments.js",
+      "bytes": 2095,
+      "sha256": "aa307a46a841586f6730177fade131a929892f2d6cc7e71dd58039ab6cf16f3f"
+    },
+    {
+      "path": "components/post-list.css",
+      "bytes": 114,
+      "sha256": "cf55e95033e944e7309d84652a5badfad568166100e8e9d74cb45ef1c74b93ef"
+    },
+    {
+      "path": "components/post-list.html",
+      "bytes": 87,
+      "sha256": "a7aec343f80e320010a104a7f6cf6e763b7af15f52df8807eae4ac6d6f4b707a"
+    },
+    {
+      "path": "components/post-picture.css",
+      "bytes": 440,
+      "sha256": "fdc81b6ea2b1788fc9eec569650aefb51f362d24c696c4c898d25b4438330dfc"
+    },
+    {
+      "path": "components/post-picture.html",
+      "bytes": 168,
+      "sha256": "7c857e3edf8745b560b44eff915cb1de6ae5982af912ca914fe8ed8eaeacab99"
+    },
+    {
+      "path": "components/post-row.css",
+      "bytes": 527,
+      "sha256": "e035ad1ebbb3cafa3dcd3f1f5ca301bf9ec8bb52a5e38262b4ba6eb9ac4ade23"
+    },
+    {
+      "path": "components/post-row.html",
+      "bytes": 720,
+      "sha256": "c29b2c39edcb29133f9fbb299d22abcb5b5253abf241b0d6b163ca5fe91de11a"
+    },
+    {
+      "path": "components/salon-contact.html",
+      "bytes": 485,
+      "sha256": "bf22381e9a1e1e3e222e9a9835db6c1bd99e5d8223ecc0f8fb8c25df28d43550"
+    },
+    {
+      "path": "components/salon-dome.css",
+      "bytes": 1062,
+      "sha256": "eccda691b3a3b20d7dfbbb2eae795b2a2406f5baa914a5f862f7f1ea8ae04ec0"
+    },
+    {
+      "path": "components/salon-dome.html",
+      "bytes": 292,
+      "sha256": "b18a4ad46f41ac07aa5fd347c797a980d7669ab6dcf3d43ce1f3c939d96110fb"
+    },
+    {
+      "path": "components/search-form.css",
+      "bytes": 904,
+      "sha256": "eb1f8205abc0d9cfece8c46738aa60d6012c53b25b4c3eb9afc69b8fab374584"
+    },
+    {
+      "path": "components/search-form.html",
+      "bytes": 803,
+      "sha256": "25f2fd73f1440989f38078808bd7c908683e2ab963a5347eb9206a2e1c2cc204"
+    },
+    {
+      "path": "components/search-form.js",
+      "bytes": 2694,
+      "sha256": "6915843d0d137f8bf33a223feda083c64496be61fcef5df3ed4500822eef789d"
+    },
+    {
+      "path": "components/service-list.css",
+      "bytes": 416,
+      "sha256": "235a66ab8dcd2ea30f27e404363998a9c0122dd907898b9e96b0489b856684ce"
+    },
+    {
+      "path": "components/service-list.html",
+      "bytes": 742,
+      "sha256": "ad611f65393229fcc4636d330f5ac7c344cd15d2be9d863acdfc3cc75f80384b"
+    },
+    {
+      "path": "components/service-row.css",
+      "bytes": 354,
+      "sha256": "4a50195bd5d1407979352eb4c61224d4a55f8000fa3173dfd20e7441fbc8fd35"
+    },
+    {
+      "path": "components/service-row.html",
+      "bytes": 400,
+      "sha256": "43ab48b66c023dd93c901e9a335ab1de0092afd09546c55266251bcf781e4d06"
+    },
+    {
+      "path": "components/site-footer.css",
+      "bytes": 908,
+      "sha256": "1b1f7f8ebe15dec0bad5e36ccd58a4d81a4be5f06ad447fe0e5d20124b07e136"
+    },
+    {
+      "path": "components/site-footer.html",
+      "bytes": 1481,
+      "sha256": "f9f4656b17a280c362e7f0248edee5ed12fc44f984ba5177c43788ee254741e7"
+    },
+    {
+      "path": "components/site-header.css",
+      "bytes": 488,
+      "sha256": "e7fc9d6832af692b3c8e3d5a06a477d5906cb66e582d26e1c2e765db945c8f23"
+    },
+    {
+      "path": "components/site-header.html",
+      "bytes": 751,
+      "sha256": "9883843a7f2afa36720daa7abaaf2276b5242f6735cbb2b79d898f46a545dfff"
+    },
+    {
+      "path": "components/site-menu.css",
+      "bytes": 2094,
+      "sha256": "8865c313435287d77c1af7bed99666d5331b6a32e1e7b19439f28dd8438dd057"
+    },
+    {
+      "path": "components/site-menu.html",
+      "bytes": 1315,
+      "sha256": "593683abf293c48d3872040d2992742a2a52ee69fdaaacf533e45cd148263610"
+    },
+    {
+      "path": "components/site-menu.js",
+      "bytes": 2008,
+      "sha256": "fd537d8f721304bd6e0af92af451d592765ba290384b0818b29276504d1d89b8"
+    },
+    {
+      "path": "components/social-links.css",
+      "bytes": 598,
+      "sha256": "31e561907ab9fb1baf705e9e6d0d98175463492c0bc998cee9122c575a19fc09"
+    },
+    {
+      "path": "components/social-links.html",
+      "bytes": 5296,
+      "sha256": "36d897af65fe9c21d6c8514eac0c6b1d6f7eaeeda04722b5f40b29a89460651f"
+    },
+    {
+      "path": "components/text-section.css",
+      "bytes": 210,
+      "sha256": "7d9d5c8a2f3cf3b218feac17177626108e7cfc68a91a646b18294c60bb255a2b"
+    },
+    {
+      "path": "components/text-section.html",
+      "bytes": 316,
+      "sha256": "96d3dbbbcd1041d9b1da9632fdabc03c86a31d2f5daa3fadf0eca0408fb9a06d"
+    },
+    {
+      "path": "data/categories/news/entry.json",
+      "bytes": 68,
+      "sha256": "288a9e5ae426d07a1f4261668c5f35ff3e67965691559426c89910b9d154d708"
+    },
+    {
+      "path": "data/categories/schema.json",
+      "bytes": 239,
+      "sha256": "e805dd221f3006552c7753678b74900d2980b4555b3b6dd710198f06c58f97e1"
+    },
+    {
+      "path": "data/comments/anna/entry.json",
+      "bytes": 82,
+      "sha256": "938a382131f74095fbd3ed55478bcaa16066e6b6d9010239629300a6ce39cc34"
+    },
+    {
+      "path": "data/comments/anna/text.html",
+      "bytes": 29,
+      "sha256": "65f33b2390b5f537611d903a8d6e12c118b6cc4dbb7432800d6d4e27c0d03012"
+    },
+    {
+      "path": "data/comments/reply-to-anna/entry.json",
+      "bytes": 114,
+      "sha256": "9bfecff0a54d6df5e8e27c72834eadbed6737142ba7379dd376b31d9368b08f3"
+    },
+    {
+      "path": "data/comments/reply-to-anna/text.html",
+      "bytes": 58,
+      "sha256": "89a19a72f59fcb9a96b812c5c7703733cef58713ee9ad4748ad308d9c691ced5"
+    },
+    {
+      "path": "data/comments/schema.json",
+      "bytes": 555,
+      "sha256": "453e54a5b29df07207156122e6de8aebed5bcc9926f11ac5e45eb0d90cb0dfbd"
+    },
+    {
+      "path": "data/pages/about-us/entry.json",
+      "bytes": 70,
+      "sha256": "15f54a36880a0f1d47bb61e8e3afe3fcfefec429b4b1603c3e7feca196a99b29"
+    },
+    {
+      "path": "data/pages/contact/entry.json",
+      "bytes": 71,
+      "sha256": "562dc0b5572637a74fd5f681cd2b98ef43492b456aa1405284ac821f33592101"
+    },
+    {
+      "path": "data/pages/schema.json",
+      "bytes": 593,
+      "sha256": "8bb40229cf1d5402019051ac690dc719ee0596787a1aca5bf7dd976e618bfd94"
+    },
+    {
+      "path": "data/posts/a-look-inside-the-salon/body.html",
+      "bytes": 396,
+      "sha256": "65462203d4e28dfb4a00111a088a2518c2e59f57a57967838e46e6175c2b83b3"
+    },
+    {
+      "path": "data/posts/a-look-inside-the-salon/entry.json",
+      "bytes": 131,
+      "sha256": "b49d5e4d01540f6cf14504097a73d977f88e0621f2d816a30ce2a1e1bcfb5c00"
+    },
+    {
+      "path": "data/posts/classic-or-deluxe/body.html",
+      "bytes": 257,
+      "sha256": "2f1405c3d9175845091d3f47c4a30dfb27e8ea1893651ad9c3138048a2ce50f6"
+    },
+    {
+      "path": "data/posts/classic-or-deluxe/entry.json",
+      "bytes": 82,
+      "sha256": "1076befb28e0d3a3dc23d0fcf9ec859624a06427c38aa9d29cc683b6487ee9d2"
+    },
+    {
+      "path": "data/posts/schema.json",
+      "bytes": 692,
+      "sha256": "e888b5b74c36923924eb61a39e27a900c9c4477a6e7a4da1fcc69483bc755970"
+    },
+    {
+      "path": "data/posts/spa-services-for-tired-feet/body.html",
+      "bytes": 205,
+      "sha256": "beacd1006268ed75b55e048724d2e185a5066162d26409de6006ba471122facd"
+    },
+    {
+      "path": "data/posts/spa-services-for-tired-feet/entry.json",
+      "bytes": 91,
+      "sha256": "8035e72b184e1fbbbe39bc30b25c26bce0ee0b3d4fd2b800116a172aae8a61f4"
+    },
+    {
+      "path": "data/service-groups/nail-services/entry.json",
+      "bytes": 55,
+      "sha256": "2b336f18ab6ef4d2c189a90375c020cec8dcc5c0e3cf833a962bc0e9552afd96"
+    },
+    {
+      "path": "data/service-groups/schema.json",
+      "bytes": 247,
+      "sha256": "d16e9f7305c481cd55135a7d0de5314aaf3724857b73e2832f503608f26026c8"
+    },
+    {
+      "path": "data/service-groups/spa-services/entry.json",
+      "bytes": 54,
+      "sha256": "9de7ecc887215f46b9a2ef33d30fbe78c4ea8065e86c12eacb32572cf2cb7271"
+    },
+    {
+      "path": "data/services/aromatherapy-hand-massage/entry.json",
+      "bytes": 167,
+      "sha256": "aa08d5e87d9ca4e16207c4751e3e4cfd6db7923e4ae2cbc50aa667c06a7ce2d0"
+    },
+    {
+      "path": "data/services/classic-manicure/entry.json",
+      "bytes": 158,
+      "sha256": "f48e021daefc0fe15ad9577bedf0d9223c702dd09e22a1f44d4370c5ce226b8e"
+    },
+    {
+      "path": "data/services/classic-pedicure/entry.json",
+      "bytes": 169,
+      "sha256": "072e3053c2f0350dc08e5d8f213b1ba7507fc59bb097a3a1924e7678a14cf756"
+    },
+    {
+      "path": "data/services/deluxe-spa-manicure/entry.json",
+      "bytes": 160,
+      "sha256": "635949a8b9770e5b5e61f9d5498d1143b3db70fc0f02ddb9ce4e2b3d75013c02"
+    },
+    {
+      "path": "data/services/deluxe-spa-pedicure/entry.json",
+      "bytes": 165,
+      "sha256": "61fde6eec704fb096988cd7c7eea7ffbcb30a992c105ae49e4f6ea902cc6ed67"
+    },
+    {
+      "path": "data/services/hydrating-hand-treatment/entry.json",
+      "bytes": 163,
+      "sha256": "c08f80b3562022388aea5336472268c7ba02211b7fdd091dce8c618cb93a44cd"
+    },
+    {
+      "path": "data/services/reflexology-foot-massage/entry.json",
+      "bytes": 165,
+      "sha256": "2cbfb1842a743303bf993b2131c66a5d36dbaf771d338993c76e75c3fe9a04d4"
+    },
+    {
+      "path": "data/services/relaxing-foot-massage/entry.json",
+      "bytes": 169,
+      "sha256": "23abea19cf0f9c32654965556d3bc2cfa0b85cb33741709ea9077e34fe85ffbf"
+    },
+    {
+      "path": "data/services/schema.json",
+      "bytes": 414,
+      "sha256": "dc5e20d83acc8a341a21f1c856eb53f7798b3968a4e16c33b6ab6a21ab1eee19"
+    },
+    {
+      "path": "data/site/entry.json",
+      "bytes": 1337,
+      "sha256": "7fa922f18f2ec91ab32960aa100b1cdb6bf7bbc20ec44f6b4570b89781502c79"
+    },
+    {
+      "path": "data/site/schema.json",
+      "bytes": 2376,
+      "sha256": "ea725018bd2a1dabf0113186584541dd93cb990c7bbc7e394600fbd4675e7c33"
+    },
+    {
+      "path": "pages/404.html",
+      "bytes": 484,
+      "sha256": "a1440ce5c0e4adb2633a151b0bcca389edeb1a98b4d87ab7c7d760718bf90839"
+    },
+    {
+      "path": "pages/[slug].html",
+      "bytes": 668,
+      "sha256": "a5c4b6cff6054f9522312a0c232f4d19661d4d9f46dadde224315344bb3b2064"
+    },
+    {
+      "path": "pages/category/[slug].html",
+      "bytes": 909,
+      "sha256": "3d0f900af67fb7f353d0a77fd1cc80a9fa403ff27a6eb832f6fd274f375d17f4"
+    },
+    {
+      "path": "pages/index.html",
+      "bytes": 861,
+      "sha256": "b5de11962bbffa72fb3dbfd10f9513c444a54f843c8d30d273824a76fc1d9c21"
+    },
+    {
+      "path": "pages/news/[slug].html",
+      "bytes": 783,
+      "sha256": "1e61d46f6859327775a623869f4ef581c11799fb9bf944f9990dddef22803f90"
+    },
+    {
+      "path": "pages/search.html",
+      "bytes": 1843,
+      "sha256": "6623f3671836b8e59022376e4855804eb6b4402e58d90700a18201b9b06dddf5"
+    },
+    {
+      "path": "sb.json",
+      "bytes": 20,
+      "sha256": "b8b12029a96a701b23283f9bd1078261d725e4cae7f1709a4e35851e6bdf9fe7"
+    }
+  ]
+}

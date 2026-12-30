@@ -102,10 +102,9 @@ body .is-layout-flex { display: flex; }
 .is-layout-flex > :is(*, div) { margin: 0; }
 .is-stacked { flex-direction: column; align-items: stretch; }
 .wp-block-group { box-sizing: border-box; }
-:where(.wp-block-group.is-layout-constrained) { position: relative; }
 
 .wp-block-columns { box-sizing: border-box; display: flex; flex-wrap: wrap !important; align-items: normal !important; }
-.wp-block-column { flex-grow: 1; min-width: 0; overflow-wrap: break-word; word-break: normal; }
+.wp-block-column { flex-grow: 1; min-width: 0; overflow-wrap: break-word; word-break: break-word; }
 @media (max-width: 781px) {
   .wp-block-columns > .wp-block-column { flex-basis: 100% !important; }
 }
@@ -134,21 +133,21 @@ h3 { font-size: var(--size-heading); font-weight: 600; line-height: 1; }
 h4 { font-size: clamp(1.25rem, 1.25rem + ((1vw - 0.2rem) * 1.364), 2rem); font-weight: 600; line-height: 1.1; }
 h5 { font-size: var(--wp--preset--font-size--medium); }
 h6 { font-size: var(--wp--preset--font-size--small); }
-.wp-block-post-title { box-sizing: border-box; overflow-wrap: anywhere; word-break: normal; }
+.wp-block-post-title { box-sizing: border-box; word-break: break-word; }
+.wp-block-post-title a { display: inline-block; }
 :root :where(.wp-block-post-title) { font-size: var(--size-heading); letter-spacing: -0.02rem; line-height: 1; margin: 0; padding: 0; }
 :root :where(.wp-block-post-title a) { text-decoration: none; }
 :root :where(.wp-block-post-title a:hover) { text-decoration: underline; }
 .wp-block-post-date { box-sizing: border-box; line-height: 1; }
 .wp-block-post-date a { text-decoration: none; }
 .wp-block-post-date a:hover { text-decoration: underline; }
-.wp-block-post-excerpt { box-sizing: border-box; line-height: 1.4; }
+.wp-block-post-excerpt { line-height: 1.4; }
 .wp-block-post-excerpt p { margin: 0; }
 .wp-block-post-excerpt a { display: inline-block; }
 .has-base-color, .has-base-color a { color: var(--wp--preset--color--base); }
 img { height: auto; max-width: 100%; }
 
 /* Text written in the editor: the content of a book or a page. */
-.wp-block-post-content { display: flow-root; }
 :root :where(.wp-block-post-content) { font-family: var(--font-reading); font-size: var(--size-reading); line-height: 1.6; }
 .wp-block-post-content :where(ul, ol) { box-sizing: border-box; padding-left: var(--wp--preset--spacing--70); }
 .wp-block-post-content > :where(blockquote) { border: solid var(--wp--preset--color--primary); border-width: 0 0 0 1px; box-sizing: border-box; padding-left: var(--wp--preset--spacing--50); }

@@ -32,7 +32,6 @@
     top: 0;
   }
 }
-.wc-block-cart__empty-cart__title { font-size: inherit; }
 .wc-block-cart__empty-cart__title.with-empty-cart-icon::before {
   background-color: currentcolor;
   content: "";
@@ -53,3 +52,10 @@
 shopping-cart { display: block; }
 shopping-cart [hidden] { display: none; }
 .cart-size { container-type: inline-size; }
+/* A container keeps the margin of the cart inside. In the original it overlaps with the space above the footer. */
+@container (min-width: 701px) {
+  .cart-size .is-sized.wc-block-cart { margin-bottom: max(0px, 3em - var(--wp--style--block-gap)); }
+}
+@container (max-width: 700px) {
+  .cart-size .is-sized.wc-block-cart { margin-bottom: 0; }
+}

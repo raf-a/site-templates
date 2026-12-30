@@ -1,4 +1,4 @@
-:host { gap: var(--wp--preset--spacing--40) 1rem; }
+:host { gap: 2em 1rem; }
 .words > * + * { margin-block-start: var(--wp--preset--spacing--50); }
 .large { margin-inline: 0; margin-bottom: 0; }
 .large img { aspect-ratio: 4/3; box-sizing: border-box; height: auto; max-width: 100%; object-fit: cover; vertical-align: bottom; width: 100%; }

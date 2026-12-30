@@ -2,7 +2,7 @@
   <div class="has-global-padding is-layout-constrained">
     <div class="is-layout-flex">
       <div class="wp-block-post-author-name"><a sb:bind:href="{post.author.url}" class="wp-block-post-author-name__link" sb:text="{post.author.title}"></a></div>
-      <div class="wp-block-post-date has-small-font-size"><a sb:bind:href="{post.url}"><time sb:bind:datetime="{post.date}" sb:text="{post.date | date:'long'}"></time></a></div>
+      <div class="wp-block-post-date has-small-font-size"><time sb:bind:datetime="{post.date}"><a sb:bind:href="{post.url}" sb:text="{post.date | date:'long'}"></a></time></div>
       <div class="wp-block-post-terms has-small-font-size"><a sb:bind:href="{post.category.url}" sb:text="{post.category.title}"></a></div>
       <div class="wp-block-post-terms has-small-font-size" sb:if="post.tags"><span sb:for="t in post.tags"><a sb:bind:href="{t.tag.url}" sb:text="{t.tag.title}"></a><span class="wp-block-post-terms__separator" sb:if="not $last">, </span></span></div>
     </div>

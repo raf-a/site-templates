@@ -1,7 +1,7 @@
 :host { background-color: var(--wp--preset--color--tertiary); box-sizing: border-box; color: var(--wp--preset--color--primary); padding-top: var(--wp--preset--spacing--80); }
 :host[data-look=dark] { background-color: var(--wp--preset--color--primary); color: var(--wp--preset--color--base); padding-inline: var(--wp--preset--spacing--50); padding-top: 0; }
 .about { box-sizing: border-box; padding-block: var(--wp--preset--spacing--60) var(--wp--preset--spacing--80); }
-.about > .wp-block-columns { gap: var(--wp--preset--spacing--40) 1rem; }
+.about > .wp-block-columns { gap: 2em 1rem; }
 .about > * + * { margin-block-start: var(--wp--preset--spacing--70); }
 .part { box-sizing: border-box; padding-right: var(--wp--preset--spacing--40); }
 p { color: inherit; margin: 0; }

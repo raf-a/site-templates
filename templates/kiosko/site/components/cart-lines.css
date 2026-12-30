@@ -102,7 +102,6 @@ table.wc-block-cart-items .wc-block-cart-items__row .wc-block-components-product
   .is-sized.wc-block-cart .wc-block-cart-items td:last-child { padding-right: 16px; }
 }
 @container (max-width: 700px) {
-  .is-sized table.wc-block-cart-items { margin: 0; }
   .is-sized table.wc-block-cart-items td { padding: 0; }
   .is-sized table.wc-block-cart-items .wc-block-cart-item__remove-link,
   .is-sized table.wc-block-cart-items .wc-block-cart-items__header { display: none; }
@@ -118,5 +117,6 @@ cart-lines { display: contents; }
 .wc-block-cart-item__total .wc-block-components-sale-badge { margin-top: 4px; }
 .wc-block-cart-item__total [hidden] { display: none; }
 @container (max-width: 520px) {
+  .is-sized table.wc-block-cart-items { margin: 0; }
   .is-sized .wc-block-cart-item__total .wc-block-components-sale-badge { display: none; }
 }

@@ -179,7 +179,7 @@ body .is-layout-flex { display: flex; }
 .wp-block-group { box-sizing: border-box; }
 
 .wp-block-columns { box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: normal !important; gap: 0; }
-.wp-block-column { flex-grow: 1; min-width: 0; overflow-wrap: break-word; word-break: normal; }
+.wp-block-column { flex-grow: 1; min-width: 0; overflow-wrap: break-word; word-break: break-word; }
 @media (max-width: 781px) {
   .wp-block-columns:not(.is-not-stacked-on-mobile) > .wp-block-column { flex-basis: 100% !important; }
 }
@@ -197,15 +197,14 @@ h1, h2, h3, h4, h5, h6 { color: var(--wp--preset--color--secondary); font-family
 h1 { font-size: var(--size-title); letter-spacing: 0.1rem; line-height: 1; text-transform: uppercase; }
 h2 { line-height: 1; }
 :root :where(.wp-block-heading) { padding-top: var(--wp--preset--spacing--20); }
-:root :where(.wp-block-post-title) { box-sizing: border-box; font-family: var(--font-text); font-size: var(--size-text); line-height: 1.4; overflow-wrap: anywhere; word-break: normal; }
+:root :where(.wp-block-post-title) { box-sizing: border-box; font-family: var(--font-text); font-size: var(--size-text); line-height: 1.4; word-break: break-word; }
 :root :where(.wp-block-site-title) { box-sizing: border-box; font-size: var(--wp--preset--font-size--small); letter-spacing: var(--title-spacing); line-height: 1; }
-:root :where(.wp-block-site-title a) { color: inherit; font: inherit; letter-spacing: inherit; text-decoration: none; }
+:root :where(.wp-block-site-title a) { color: inherit; text-decoration: none; }
 :root :where(.wp-block-site-title a:hover) { text-decoration: underline; }
 .wp-block-post-terms { box-sizing: border-box; line-height: 1.4; }
 .has-small-font-size { font-size: var(--wp--preset--font-size--small); }
 
 /* Text and pictures written in the editor: the content of a page or a dish. */
-.wp-block-post-content { display: flow-root; }
 .wp-block-post-content :where(img) { box-sizing: border-box; filter: var(--wp--preset--duotone--default); height: auto; max-width: 100%; vertical-align: bottom; }
 .wp-block-post-content :where(figure) { margin-inline: 0; }
 .wp-block-post-content :where(figcaption) { margin-bottom: 1em; margin-top: .5em; }

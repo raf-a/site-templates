@@ -166,7 +166,8 @@ p { text-wrap: pretty; }
 :root :where(p) { color: var(--wp--preset--color--primary); }
 :root :where(.wp-block-heading, .wp-block-post-content :is(h1, h2, h3, h4, h5, h6)) { color: var(--wp--preset--color--contrast); margin-top: 3rem; }
 .is-layout-flex > .wp-block-heading { margin-top: 0; }
-.wp-block-post-title { box-sizing: border-box; overflow-wrap: anywhere; word-break: normal; }
+.wp-block-post-title { box-sizing: border-box; word-break: break-word; }
+.wp-block-post-title a { display: inline-block; }
 .wp-block-post-title :where(a) { font: inherit; letter-spacing: inherit; }
 :root :where(.wp-block-post-title) { color: var(--wp--preset--color--contrast); line-height: 1.2; margin-bottom: 0; }
 :root :where(.wp-block-post-title a) { color: var(--wp--preset--color--contrast); text-decoration: none; }

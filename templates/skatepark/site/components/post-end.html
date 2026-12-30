@@ -8,7 +8,7 @@
       <div class="wp-block-column is-layout-flow">
         <hr class="wp-block-separator">
         <div class="meta is-layout-flow">
-          <div><a sb:bind:href="{url}"><time sb:bind:datetime="{date | date:'iso'}" sb:text="{date | date:'long'}"></time></a></div>
+          <div><time sb:bind:datetime="{date | date:'iso'}"><a sb:bind:href="{url}" sb:text="{date | date:'long'}"></a></time></div>
           <div sb:if="category"><a rel="tag" sb:bind:href="{category-url}" sb:text="{category}"></a></div>
           <div sb:if="tag"><a rel="tag" sb:bind:href="{tag-url}" sb:text="{tag}"></a></div>
         </div>

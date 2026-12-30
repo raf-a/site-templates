@@ -1,0 +1,524 @@
+{
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 999,
+      "sha256": "64763c7cd4f29b7c895757f3309f5999a6d5f3d0cefa28e7a6e3c1ca939da1f1"
+    },
+    {
+      "path": "assets/css/main.css",
+      "bytes": 18333,
+      "sha256": "d9ad3d7fe81cb904ed89044961bd7f16d3a49c2919ee9a92eab1a40bce58180c"
+    },
+    {
+      "path": "assets/fonts/OFL.txt",
+      "bytes": 4367,
+      "sha256": "135357cfd4773b830670fe5c4d47bece5560d57a684d0a2261203806f2a2f6c6"
+    },
+    {
+      "path": "assets/fonts/besley/besley_italic_700.ttf",
+      "bytes": 61540,
+      "sha256": "13e6c4378a57dcb04f4a56452b90b5e79b78cb9188bdcd4010400717aa6c09aa"
+    },
+    {
+      "path": "assets/fonts/besley/besley_normal_400.ttf",
+      "bytes": 60500,
+      "sha256": "1ee3b1db07661a9cc8b0fdff20fc508bf14336eadf704d42384e368b0a3ecb7b"
+    },
+    {
+      "path": "assets/fonts/besley/besley_normal_700.ttf",
+      "bytes": 60540,
+      "sha256": "f61384ffa5ba0f0e2edfc0c1b2256b8b947401ce7d126b7605fbbb882047e23d"
+    },
+    {
+      "path": "assets/fonts/involve/involve_italic_400.ttf",
+      "bytes": 121832,
+      "sha256": "e67807eb308ebc54eb149a7ec9d79e577549a2bcab2831b6e04725f700c24230"
+    },
+    {
+      "path": "assets/fonts/involve/involve_italic_700.ttf",
+      "bytes": 118684,
+      "sha256": "94cbd83b8e156dd817e8c2eea83a5b210df0ee9b80eddce7b6ec358af46c460b"
+    },
+    {
+      "path": "assets/fonts/involve/involve_normal_400.ttf",
+      "bytes": 121240,
+      "sha256": "2106e35c2cb397e87043e2f21cf9c4ddda5dd18dae479a66798ad02f63f790f4"
+    },
+    {
+      "path": "assets/fonts/involve/involve_normal_700.ttf",
+      "bytes": 118948,
+      "sha256": "5790ea0ae54b72dd7a97c172aadebee6d342b084f23463df87a28784ab78b7d0"
+    },
+    {
+      "path": "assets/fonts/libre-bodoni/libre-bodoni_italic_400.ttf",
+      "bytes": 73852,
+      "sha256": "c605597d5ae0e715d763734836894a8d5e95a486523eac25251d9e28c49e6683"
+    },
+    {
+      "path": "assets/fonts/libre-bodoni/libre-bodoni_italic_700.ttf",
+      "bytes": 74160,
+      "sha256": "dec67875b79f2709d06f096c2aa491179aa00a08ec0365d95168749b8e6f5538"
+    },
+    {
+      "path": "assets/fonts/libre-bodoni/libre-bodoni_normal_400.ttf",
+      "bytes": 73500,
+      "sha256": "f35de78b23b6040b0793719b50ddba7cdf2bd55fb057a989a3432c2d346b7766"
+    },
+    {
+      "path": "assets/fonts/libre-bodoni/libre-bodoni_normal_700.ttf",
+      "bytes": 73584,
+      "sha256": "bbe2e548b0eba29baeec7f3f58f9309ea762bbefb388c9547eeff509a03a8488"
+    },
+    {
+      "path": "assets/fonts/overused-grotesk/overused-grotesk_italic_400.woff2",
+      "bytes": 41388,
+      "sha256": "3a84170ac3258ae2bc1395fb6ac24971963b361bacd65ee6420558df450669c3"
+    },
+    {
+      "path": "assets/fonts/overused-grotesk/overused-grotesk_italic_500.woff2",
+      "bytes": 41216,
+      "sha256": "1a592f02541244db641ba7d99ecf6f69feac3f626412d66a674ca9a057abe5d7"
+    },
+    {
+      "path": "assets/fonts/overused-grotesk/overused-grotesk_italic_600.woff2",
+      "bytes": 40928,
+      "sha256": "87da9708fa54dcdc25d26d17f63e3fb96366d6f5c474ff8263f0060e25dd2872"
+    },
+    {
+      "path": "assets/fonts/overused-grotesk/overused-grotesk_normal_400.woff2",
+      "bytes": 38104,
+      "sha256": "59725e5bfecc72d290bdfa2559a49a2c28fd328fb76023161ee45c5451cfecc8"
+    },
+    {
+      "path": "assets/fonts/overused-grotesk/overused-grotesk_normal_500.woff2",
+      "bytes": 38096,
+      "sha256": "579756b59bc3e4b9e135a84b46bad34119d18219f3d7dbb4035924d62692e1ea"
+    },
+    {
+      "path": "assets/fonts/overused-grotesk/overused-grotesk_normal_600.woff2",
+      "bytes": 37816,
+      "sha256": "494e559e9dcfca82b8ec749a709992f0e931fd64acb15679082ab7e0a693954c"
+    },
+    {
+      "path": "assets/fonts/times-newer-roman/times-newer-roman_italic_400.ttf",
+      "bytes": 247092,
+      "sha256": "c25ae529b4cecdbca148b6ccb862ee0abad770af8b1fd29c8dba619d1b8da78a"
+    },
+    {
+      "path": "assets/fonts/times-newer-roman/times-newer-roman_italic_700.ttf",
+      "bytes": 238612,
+      "sha256": "192e1b0d18e90334e999a99f8c32808d6a2e74b3698b8cd90c943c2249a46549"
+    },
+    {
+      "path": "assets/fonts/times-newer-roman/times-newer-roman_normal_400.ttf",
+      "bytes": 330412,
+      "sha256": "4e98adeff8ccc8ef4e3ece8d4547e288ff85fdc9c7ca711a4599c234874bbe86"
+    },
+    {
+      "path": "assets/fonts/times-newer-roman/times-newer-roman_normal_700.ttf",
+      "bytes": 333900,
+      "sha256": "4357b63cef20c01661a53c5dae70ffd20cb4765503aaed6d38b17a57c5a90bff"
+    },
+    {
+      "path": "assets/img/logo.svg",
+      "bytes": 238,
+      "sha256": "5655c6dd72c729ac15488e055b76253baae826aaca6336b364c75d7a5319ee27"
+    },
+    {
+      "path": "assets/img/visitor.svg",
+      "bytes": 230,
+      "sha256": "c5652c5c92d137a1bafb3d66dccb2ad5e006c8103ea29a58f210a03a6da991f2"
+    },
+    {
+      "path": "components/base-layout.html",
+      "bytes": 1033,
+      "sha256": "d6f50f2de74350b0bc3a32f02bfe77f3a0c206bbd313f2b4c62a23d605bf3021"
+    },
+    {
+      "path": "components/event-comment.css",
+      "bytes": 441,
+      "sha256": "da28d2d808d5b5ad2324a54af2d02450fa5ca9d8baf4c1771749585d9c867b4b"
+    },
+    {
+      "path": "components/event-comment.html",
+      "bytes": 865,
+      "sha256": "241a7b6d58e5b262de8e9f8be0aced055b024e990c53fb728adf3eaf3fab070c"
+    },
+    {
+      "path": "components/event-comments.css",
+      "bytes": 1212,
+      "sha256": "77f33255737a2f6d499f7d8959bdafe34497e6a1f495054db2d523daab22493e"
+    },
+    {
+      "path": "components/event-comments.html",
+      "bytes": 5048,
+      "sha256": "a456b44100516d4df75b175b7c5f2ead2fcd9da80c59f591552671216ba5367a"
+    },
+    {
+      "path": "components/event-comments.js",
+      "bytes": 2227,
+      "sha256": "903447273fc667dec89c93aec18462ad18e84e3b4db05b5cd76601f725d25f1d"
+    },
+    {
+      "path": "components/event-heading.css",
+      "bytes": 490,
+      "sha256": "a3d3d3f61be435f26a1f924e5871fcc98927c5ac6836e41f3ec38e3eae74db4e"
+    },
+    {
+      "path": "components/event-heading.html",
+      "bytes": 1411,
+      "sha256": "dfa07cf183aeba30a356d8cc0e6f30775464ef820999b023e7d515a8a7a2050a"
+    },
+    {
+      "path": "components/event-list.css",
+      "bytes": 262,
+      "sha256": "dee579d363adc4ffc88ef892578059efd0ca820cafc9f754b94bf1bebcadacbd"
+    },
+    {
+      "path": "components/event-list.html",
+      "bytes": 337,
+      "sha256": "6fff9896e9cbc919de2a1b8e7f5f7deb352f71e216a0c4c7a9d80e7313164b48"
+    },
+    {
+      "path": "components/event-neighbors.css",
+      "bytes": 250,
+      "sha256": "74c828263589e3215c438c61d9122561a35eec4ac95e57ca077dc76f0fdf3bd4"
+    },
+    {
+      "path": "components/event-neighbors.html",
+      "bytes": 1335,
+      "sha256": "90aea5670fb1925a84470c25ebdc876b91014bc91cf8667cab724866e93d7b5d"
+    },
+    {
+      "path": "components/event-row.css",
+      "bytes": 445,
+      "sha256": "c2f9168f5852d7d5d0d6f2d66fec550fcc2d3f8b6bf80caa2c9bf4006b77c0ae"
+    },
+    {
+      "path": "components/event-row.html",
+      "bytes": 1102,
+      "sha256": "625adc479d4a66787661d3cf803d91dc72005ce5f322d17bd91c395720b75860"
+    },
+    {
+      "path": "components/home-header.css",
+      "bytes": 610,
+      "sha256": "a339c688170f2f2d69b3aea20f7dcbbd47c575882c126a1a956d8fb76311aedb"
+    },
+    {
+      "path": "components/home-header.html",
+      "bytes": 1029,
+      "sha256": "d72a4eab5fcc468314bea67716689c2b8dcce66b99ba04e9cf1fb86f760baa3e"
+    },
+    {
+      "path": "components/not-found.css",
+      "bytes": 382,
+      "sha256": "82c524171706787fab64eaac9b61714ccc290efdc362df65f0cfeeef1e025cb7"
+    },
+    {
+      "path": "components/not-found.html",
+      "bytes": 482,
+      "sha256": "b291622f3fabb0da8521027338abde4692f444cd7f1956b5111997d5068fb903"
+    },
+    {
+      "path": "components/page-header.css",
+      "bytes": 385,
+      "sha256": "89a8782466023efc6f4ae477e327a24406b5d47722e57ca1d400c6af65625ee3"
+    },
+    {
+      "path": "components/page-header.html",
+      "bytes": 1068,
+      "sha256": "0d03b59c7846e246b91282b01ccaedcdbcb0b2db4923e10c68dc5ab48354edb7"
+    },
+    {
+      "path": "components/page-heading.css",
+      "bytes": 58,
+      "sha256": "b8a7ff5774575f8d8b75f213c752dc39fe35c60d1a2e66a651b0469141233ff8"
+    },
+    {
+      "path": "components/page-heading.html",
+      "bytes": 209,
+      "sha256": "e134b32490b7ed66f6bee4b40884f092eebcfcf99a1967388021f58cb97d6156"
+    },
+    {
+      "path": "components/page-row.html",
+      "bytes": 681,
+      "sha256": "87532b4446a723b35db032afbc17718c35f5178d8884ac31e78538a2924e0448"
+    },
+    {
+      "path": "components/picture-tints.css",
+      "bytes": 92,
+      "sha256": "e1fd925789e6da9f2ec12df8a9ff0b86e7a5b3d51298a5e14ffa34282a8edaaf"
+    },
+    {
+      "path": "components/picture-tints.html",
+      "bytes": 3376,
+      "sha256": "60f2bdcbbec4998f5153ac2d87277e2fd86d4fdea8d064e92db1c043f5269ad4"
+    },
+    {
+      "path": "components/search-form.css",
+      "bytes": 965,
+      "sha256": "9d7e7759467b2e0064723de8dfbe136e2534c656b66205e2813ba25a4ac27679"
+    },
+    {
+      "path": "components/search-form.html",
+      "bytes": 707,
+      "sha256": "43d24192d05ff89926bcdd7bbe87148afbc49b8d3397bc33db9310e47c00c8c2"
+    },
+    {
+      "path": "components/search-form.js",
+      "bytes": 3647,
+      "sha256": "7b47000440867f1f5da5f9b04b1fdda5cceef50b67ea18692385077adfa6ee7c"
+    },
+    {
+      "path": "components/season-intro.css",
+      "bytes": 17,
+      "sha256": "d3754042429e00f7ff000f4180f34b7ca9b7f9a57d1992be8bd1a967a33030a4"
+    },
+    {
+      "path": "components/season-intro.html",
+      "bytes": 517,
+      "sha256": "e47f20b8be3e87ce15423d03cc5407743cf1b9ca54c163b34a135288b5705318"
+    },
+    {
+      "path": "components/site-footer.css",
+      "bytes": 534,
+      "sha256": "29f47b87ba1e0f033e81ff526c06b8d30f661e912a606bfe577a864ab3ac41f6"
+    },
+    {
+      "path": "components/site-footer.html",
+      "bytes": 1022,
+      "sha256": "126fb83654e54750d4e86695c22c4dbfc025343364a58f413a62b3ef54c47ac5"
+    },
+    {
+      "path": "components/site-logo.css",
+      "bytes": 264,
+      "sha256": "9989cf65ee15719881dcc06d2306bb91e702f5c8d61ea84fc63951c57a7b996b"
+    },
+    {
+      "path": "components/site-logo.html",
+      "bytes": 250,
+      "sha256": "9ea0171e70961fe811a6d596f0d829c8234d2cd2a7f5eb1a2b6abcb1b5d1496d"
+    },
+    {
+      "path": "components/site-menu.css",
+      "bytes": 2020,
+      "sha256": "e4526849e03887dc9379ef6f341509948d4c6eb8f2f04a68220bbab4e0633be7"
+    },
+    {
+      "path": "components/site-menu.html",
+      "bytes": 1532,
+      "sha256": "90803b03095377ad1bac27f852b23fab4eea2c546616e5d9b7badb11ebd54d38"
+    },
+    {
+      "path": "components/site-menu.js",
+      "bytes": 2092,
+      "sha256": "9dad85887c63702c327d98136edc8662da7ad72703bd25cfbda3a1b153c2b3df"
+    },
+    {
+      "path": "data/categories/concerts/entry.json",
+      "bytes": 26,
+      "sha256": "6702a82eef8cd421d9d5a4a42193adcbfe582c5df367a9d6ba4d176374781a57"
+    },
+    {
+      "path": "data/categories/plays/entry.json",
+      "bytes": 23,
+      "sha256": "80a93cdd8d7b671cd468c5d5ad0776467c5bbd841e7ea83a4acbc1730640c6a5"
+    },
+    {
+      "path": "data/categories/schema.json",
+      "bytes": 160,
+      "sha256": "893c01b1879e13637b8f9c5ec7b6eb19edd624716097f72941088a2b32aa3632"
+    },
+    {
+      "path": "data/comments/anna/entry.json",
+      "bytes": 75,
+      "sha256": "e724994e7750ebf5de1d11f2dba180f5bd3bbb47fcb3c93cf378eaddd7910be7"
+    },
+    {
+      "path": "data/comments/anna/text.html",
+      "bytes": 52,
+      "sha256": "5fa29897cfe86bb409b19ea61b91af61c5311e5872c278d45b7089b6fea240c8"
+    },
+    {
+      "path": "data/comments/luca/entry.json",
+      "bytes": 71,
+      "sha256": "e28375477c69d8bfd42af90f94f82ff31179376163bff6bce00368e02260e70c"
+    },
+    {
+      "path": "data/comments/luca/text.html",
+      "bytes": 92,
+      "sha256": "b185e142b20a5e287d7736664070938dd9e3dbc08ee72740dd924200e50abf26"
+    },
+    {
+      "path": "data/comments/reply-to-anna/entry.json",
+      "bytes": 107,
+      "sha256": "4fc97f0997beae1cea5d80f74a626e0e1af2c1be51bd21a5c9f6a05441bd7bbe"
+    },
+    {
+      "path": "data/comments/reply-to-anna/text.html",
+      "bytes": 46,
+      "sha256": "f3bc5daebc2732c240a76b468057ae55733ac9cf1bd9e389735d29bfc33dfb71"
+    },
+    {
+      "path": "data/comments/schema.json",
+      "bytes": 578,
+      "sha256": "4f403f861eb3f123ea2c07c75448b2412aaa7f76e6b6c99aab50058fe474ae4b"
+    },
+    {
+      "path": "data/events/bertolt-brecht/body.html",
+      "bytes": 219,
+      "sha256": "22ee993beee08110a6ba7897b64fdec95439c549bd91b025c355faaecc6ed677"
+    },
+    {
+      "path": "data/events/bertolt-brecht/entry.json",
+      "bytes": 292,
+      "sha256": "875d189a027236458b176bfa91d055598f32e26f3e933e89704ef69056e73c7e"
+    },
+    {
+      "path": "data/events/carlo-goldoni/body.html",
+      "bytes": 242,
+      "sha256": "666c8dd7f3b136759f7ccaeaf6d881006bf37dea40f2fb5a28345f2f0f0256ce"
+    },
+    {
+      "path": "data/events/carlo-goldoni/entry.json",
+      "bytes": 326,
+      "sha256": "0f0a6fe9c19322aa0f9de7636edfc9513c77875b12730a695da9570e16f362f3"
+    },
+    {
+      "path": "data/events/claude-debussy/body.html",
+      "bytes": 195,
+      "sha256": "6d66bfec768161df993292dd47fcad435f42afbbc45e1c1c38e09699d8a71c55"
+    },
+    {
+      "path": "data/events/claude-debussy/entry.json",
+      "bytes": 302,
+      "sha256": "115bbd073bde29b6d816db3d2c8ed318547a932ac4b7d94bf9550d6fefe373ea"
+    },
+    {
+      "path": "data/events/erik-satie/body.html",
+      "bytes": 202,
+      "sha256": "24796e4eba4b80839735cd17d195c3289590186d81ac83f2f45aa8c44d2444c7"
+    },
+    {
+      "path": "data/events/erik-satie/entry.json",
+      "bytes": 305,
+      "sha256": "9099285088ab9d29316e6ed1558330c0517a5d94f86e639ffb8577b9d68bcc15"
+    },
+    {
+      "path": "data/events/richard-strauss/body.html",
+      "bytes": 435,
+      "sha256": "5d793b6a741762ebf29227ca4ee51438d2935603e2f09dc192fdd8dabbf83036"
+    },
+    {
+      "path": "data/events/richard-strauss/entry.json",
+      "bytes": 420,
+      "sha256": "a2818923e1611ede36b992c1da61ff23fbf526d2c916bc204700d621ddf754f9"
+    },
+    {
+      "path": "data/events/schema.json",
+      "bytes": 767,
+      "sha256": "436518c42227e0e20896cef5e998d4ffbe5920c1645e4a3509a734479f6bd9ac"
+    },
+    {
+      "path": "data/events/tchaikovsky/body.html",
+      "bytes": 381,
+      "sha256": "abeb431afaacea7710f673b37f7817a04bb967cba4bd82176cd635cb20b697cd"
+    },
+    {
+      "path": "data/events/tchaikovsky/entry.json",
+      "bytes": 470,
+      "sha256": "4f5de37983cf683b74b5244921101575abccf07fb10eddd5fdd4ab194c758a14"
+    },
+    {
+      "path": "data/pages/about/entry.json",
+      "bytes": 92,
+      "sha256": "581532561cee3572f5c5fd6ea7bedba745132af7154f3fb3175968ef1548ef1b"
+    },
+    {
+      "path": "data/pages/schema.json",
+      "bytes": 566,
+      "sha256": "e66ee2aa2d1ee23fe75212943a6c0d38f5d876f9b3fead4791907661d20c92ee"
+    },
+    {
+      "path": "data/pages/subscriptions/body.html",
+      "bytes": 117,
+      "sha256": "42ed651baf7cfc5ef5cfaafc8d3efbd27b079af6bdb7e12587518f34c1d69ce9"
+    },
+    {
+      "path": "data/pages/subscriptions/entry.json",
+      "bytes": 94,
+      "sha256": "096a1b7a4c0ac3917d02dc425c8b8d4b85d563d78f6bee7452a639bae8132598"
+    },
+    {
+      "path": "data/site/entry.json",
+      "bytes": 784,
+      "sha256": "643aa5422c074681766c643d485601f6aa79e06a87c03f016c50125f50f4e847"
+    },
+    {
+      "path": "data/site/schema.json",
+      "bytes": 1541,
+      "sha256": "ab79f280601bded59d6bb7d5e5fba566f213b2f9850ea7faa2d0b82c5a8b9884"
+    },
+    {
+      "path": "data/tags/comedy/entry.json",
+      "bytes": 24,
+      "sha256": "57db9de1c310429a92bc9e365ff8641381ef600f01e27d28d4c9100d5a709848"
+    },
+    {
+      "path": "data/tags/drama/entry.json",
+      "bytes": 23,
+      "sha256": "181d0e5e04dddfe336139446768603d1a6bd29c608da2f3b49d22c4df96699f0"
+    },
+    {
+      "path": "data/tags/orchestra/entry.json",
+      "bytes": 27,
+      "sha256": "24a19b8fdb59547b3509d98a7483887ab0b8278995eae33e0642721483c529c9"
+    },
+    {
+      "path": "data/tags/piano/entry.json",
+      "bytes": 23,
+      "sha256": "fdce6c5c68a9d144bda8a108ff34fb5ad344c55453bfb6ac22c96f23d8f3ddda"
+    },
+    {
+      "path": "data/tags/schema.json",
+      "bytes": 154,
+      "sha256": "53b023ff65c734d85cdbed21a15877067f85e31f13b8ce0f58a9335941fdf370"
+    },
+    {
+      "path": "pages/404.html",
+      "bytes": 161,
+      "sha256": "f3087e308d78adf865663c9007a2ba01cc01efd65e41d4f59678227b2b31e71f"
+    },
+    {
+      "path": "pages/[slug].html",
+      "bytes": 733,
+      "sha256": "0ec310952301d6a41e07cf099701c0b16b14a7f4f76e07f91684944b7e140ef5"
+    },
+    {
+      "path": "pages/category/[slug].html",
+      "bytes": 403,
+      "sha256": "2524d1fe8b62e4e9f9654751a2cf8a91c61d5d569e6351a99c2b72993d9d19bb"
+    },
+    {
+      "path": "pages/events/[slug].html",
+      "bytes": 837,
+      "sha256": "b2504bb020c5d35e113539ffc48a9456012906f5e5740ff2336a5d4cbb89f806"
+    },
+    {
+      "path": "pages/index.html",
+      "bytes": 391,
+      "sha256": "8240d063b49aa14888636e6355ae61441ecad6c9d198352c57d465a198841724"
+    },
+    {
+      "path": "pages/search.html",
+      "bytes": 782,
+      "sha256": "f9e0209262ca0f61cfea6c5d44ec604571f07f3295c34d633bae7cc0caa3f553"
+    },
+    {
+      "path": "pages/tag/[slug].html",
+      "bytes": 387,
+      "sha256": "a475fd5db5bea4eb37be86ea3bb5c3bec84d923d0f3fcdf4a37635ca33f95e55"
+    }
+  ]
+}

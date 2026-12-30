@@ -13,7 +13,6 @@ customElements.define(
         document.documentElement.classList.add("has-modal-open")
         dialog.setAttribute("role", "dialog")
         dialog.setAttribute("aria-modal", "true")
-        dialog.setAttribute("aria-label", dialog.dataset.label)
         dialog.querySelector(".items a[href]")?.focus()
       })
       const close = () => {
@@ -21,13 +20,10 @@ customElements.define(
         const inside = overlay.contains(document.activeElement)
         overlay.classList.remove("is-menu-open", "has-modal-open")
         document.documentElement.classList.remove("has-modal-open")
-        for (const name of ["role", "aria-modal", "aria-label"]) dialog.removeAttribute(name)
+        for (const name of ["role", "aria-modal"]) dialog.removeAttribute(name)
         if (inside) open.focus()
       }
       this.querySelector(".close").addEventListener("click", close)
-      overlay.addEventListener("focusout", (event) => {
-        if (event.relatedTarget === null) close()
-      })
       overlay.addEventListener("keydown", (event) => {
         // On a wide screen the links are a plain row, and the keyboard goes on to the page.
         if (!overlay.classList.contains("is-menu-open")) return

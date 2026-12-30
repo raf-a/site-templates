@@ -1,0 +1,1204 @@
+{
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 1488,
+      "sha256": "a2527de70ff0d4e31268efbfce57580f36b97ca42d47b2b1d32d4b30e8f5d39b"
+    },
+    {
+      "path": "assets/css/main.css",
+      "bytes": 37831,
+      "sha256": "af8b93e51649d1b95a73362d002137181c963ce644fe61e913147aac41d177fa"
+    },
+    {
+      "path": "assets/fonts/instrument-sans/OFL.txt",
+      "bytes": 4538,
+      "sha256": "c27a3c53c3beed7f5c26853afa15991478ff7145d3754a36b0382f84e10c0d03"
+    },
+    {
+      "path": "assets/fonts/instrument-sans/instrument-sans-latin-italic.woff2",
+      "bytes": 31828,
+      "sha256": "77210cdde0281b5ecb0d592e063a98656f1bc36993a3b98f506eb91ff4a433a5"
+    },
+    {
+      "path": "assets/fonts/instrument-sans/instrument-sans-latin.woff2",
+      "bytes": 30092,
+      "sha256": "2ee17598a98d8a59e4df8152d015bec9ab8e4d5672cc0ab42bef806b568e3971"
+    },
+    {
+      "path": "assets/img/home/collections-mobile.webp",
+      "bytes": 49454,
+      "sha256": "8461b408457dd00bda36a2279d7b11041254ba7bdeec3fcf4fb71ee2932cceb6"
+    },
+    {
+      "path": "assets/img/home/collections.webp",
+      "bytes": 97588,
+      "sha256": "a2d044e7675db3a27774b715ae4c225fba9983fc4b8b2edd2b8b49cebd5992dc"
+    },
+    {
+      "path": "assets/img/home/hero-mobile.webp",
+      "bytes": 74058,
+      "sha256": "8837b160681013b2a9031aa38553cf09e75b25e9ec53c4643f5be14b96bd2f76"
+    },
+    {
+      "path": "assets/img/home/hero.webp",
+      "bytes": 102858,
+      "sha256": "57a74911cdfd3923e38a2234797cab6d575b256113d366b43c5accfe98166655"
+    },
+    {
+      "path": "assets/img/journal/behind-the-craft.webp",
+      "bytes": 130646,
+      "sha256": "1a6adf734748d124eaf00cadc4a95de8c3a55435dbcf9e6019e0ea2df1c85050"
+    },
+    {
+      "path": "assets/img/journal/design-inspirations.webp",
+      "bytes": 127822,
+      "sha256": "774fd74db2eaf9d678770f3604c0495d25119b20bbde9c27f5391935f7573e75"
+    },
+    {
+      "path": "assets/img/journal/transform-your-living-space.webp",
+      "bytes": 182638,
+      "sha256": "2e7c1b581f6617f01f88fd8b170dbe7cdb0026877b7afee00cf005e281585e6f"
+    },
+    {
+      "path": "assets/img/products/crescent-edge-armchair-no-1-detail.webp",
+      "bytes": 75296,
+      "sha256": "8a82bd86f7615966176fb094e11d5333d98dd8d94c2ab0a2dadf3b67a2ee8971"
+    },
+    {
+      "path": "assets/img/products/crescent-edge-armchair-no-1-view.webp",
+      "bytes": 34576,
+      "sha256": "8d8a3f11c0167a093ed0e7ebb6e7071ea1a5961de5aad3b15eedf02910e29339"
+    },
+    {
+      "path": "assets/img/products/crescent-edge-armchair-no-1.webp",
+      "bytes": 40740,
+      "sha256": "4de0bdf32188b4125596f8e350ca63e6429bc8c4ddc282d7899cb0923d4ea010"
+    },
+    {
+      "path": "assets/img/products/crescent-edge-armchair-no-2-detail.webp",
+      "bytes": 44100,
+      "sha256": "bef5f42ac530b9d6724f3fb656c5ed81aa34ce99e614c245ca973ec67fc27836"
+    },
+    {
+      "path": "assets/img/products/crescent-edge-armchair-no-2-view.webp",
+      "bytes": 30852,
+      "sha256": "d9f9b84d1a60caabfcb5825f8870bcc137e6f8124c505f41a05884a9755c77b6"
+    },
+    {
+      "path": "assets/img/products/crescent-edge-armchair-no-2.webp",
+      "bytes": 28058,
+      "sha256": "4be0b5e0a63f5c17478e050472a36bbcc7df7b5c29db62ba44352d8d309cf9df"
+    },
+    {
+      "path": "assets/img/products/crescent-edge-armchair-no-3-detail.webp",
+      "bytes": 104728,
+      "sha256": "a5bcb3ea3fc1d6fc81bd8c768a57594be14eafaac5c22611300dfd8e63b94064"
+    },
+    {
+      "path": "assets/img/products/crescent-edge-armchair-no-3-view.webp",
+      "bytes": 45506,
+      "sha256": "c832a1b892107235cca44d4f091725a962d4bc82b6873214cdb1de23f465e2ab"
+    },
+    {
+      "path": "assets/img/products/crescent-edge-armchair-no-3.webp",
+      "bytes": 60352,
+      "sha256": "8a8d703297fe545d6533bda0e92debf3f152bcc944e3e47d62a58a35e82818de"
+    },
+    {
+      "path": "assets/img/products/crescent-edge-armchair-no-4-detail.webp",
+      "bytes": 43238,
+      "sha256": "702ac6cb0e3c147ea022c5112677fdb71e5a0bb69e4f0ebfc9b03c866811055f"
+    },
+    {
+      "path": "assets/img/products/crescent-edge-armchair-no-4-view.webp",
+      "bytes": 28440,
+      "sha256": "022be69bb87fbda1e6b291db3ca1a156d02378731ed83004d3f2abf96a600858"
+    },
+    {
+      "path": "assets/img/products/crescent-edge-armchair-no-4.webp",
+      "bytes": 24990,
+      "sha256": "50ad6639fa7c519d22a05329fe192f1f4190e534b0921c8400c0bdc09a6da73b"
+    },
+    {
+      "path": "assets/img/products/crescent-edge-armchair-no-5-detail.webp",
+      "bytes": 44512,
+      "sha256": "d28d76151f3443095bf4ffcc10d12b636f4c36320d7604da765bf07447c4d278"
+    },
+    {
+      "path": "assets/img/products/crescent-edge-armchair-no-5-view.webp",
+      "bytes": 24114,
+      "sha256": "db08da98fc8734a74061b9a629d738115a796b05eac7446190bd449d20f3e68e"
+    },
+    {
+      "path": "assets/img/products/crescent-edge-armchair-no-5.webp",
+      "bytes": 35066,
+      "sha256": "7a9333a2979e0250bfa36b723638f24de5d9e4d2cb9731af002b5058c6dd5ddd"
+    },
+    {
+      "path": "assets/img/products/crescent-edge-armchair-no-6-detail.webp",
+      "bytes": 62290,
+      "sha256": "acb396167ceeae5a53fac2a5d8dfeeb9118aca287124b0f4d626fbfc7c38ba9a"
+    },
+    {
+      "path": "assets/img/products/crescent-edge-armchair-no-6-view.webp",
+      "bytes": 39256,
+      "sha256": "ecafbe01299f9f62f2b9198fba9b24770b9f0106aa0e66d4c26cdc789b1a3f45"
+    },
+    {
+      "path": "assets/img/products/crescent-edge-armchair-no-6.webp",
+      "bytes": 58646,
+      "sha256": "dd8c08dd2473070b62d4cc45d19c483f90a25bd80c4fcfec05dbe3a01651a69f"
+    },
+    {
+      "path": "assets/img/products/crescent-edge-armchair-no-7-detail.webp",
+      "bytes": 63720,
+      "sha256": "e43e23fbe5dd330bc0e25c20a3d0bacdb6545b8f09d5e119ce3afe7720cfb740"
+    },
+    {
+      "path": "assets/img/products/crescent-edge-armchair-no-7-view.webp",
+      "bytes": 37040,
+      "sha256": "2d03ba33e564f07af0820931f36a9d0b27c9c0e5666207c1e436f8b8b2eac4b0"
+    },
+    {
+      "path": "assets/img/products/crescent-edge-armchair-no-7.webp",
+      "bytes": 33746,
+      "sha256": "ab2f60acf0dec329addf072567808558ebec470fbfb2d70441906c152e6e0ea7"
+    },
+    {
+      "path": "assets/img/products/elysian-lounge-seat-no-1-detail.webp",
+      "bytes": 88872,
+      "sha256": "ecb29c25b239b422fa6b151cfc447157c0aea0f216372d7c0f76486968be2692"
+    },
+    {
+      "path": "assets/img/products/elysian-lounge-seat-no-1-view.webp",
+      "bytes": 40408,
+      "sha256": "bf64b37295cbdb6bd73ac96b4121d91924f2b8c9f5b2dcaef57c908fcedb7ed4"
+    },
+    {
+      "path": "assets/img/products/elysian-lounge-seat-no-1.webp",
+      "bytes": 41566,
+      "sha256": "f4eec295c5a01b0e1d3b59758ec8e40cd9c789fe4440df9a98062938e6aeadbf"
+    },
+    {
+      "path": "assets/img/products/elysian-lounge-seat-no-2-detail.webp",
+      "bytes": 38574,
+      "sha256": "55c3976f1fd05c6142bbbcb3aabda79befe48d4ae3d843560863ecffe020f8a3"
+    },
+    {
+      "path": "assets/img/products/elysian-lounge-seat-no-2-view.webp",
+      "bytes": 28202,
+      "sha256": "31061e4a20d7f23680566ea71680e0643bc8cf8177d00c72dc762a7d2a6f619f"
+    },
+    {
+      "path": "assets/img/products/elysian-lounge-seat-no-2.webp",
+      "bytes": 24932,
+      "sha256": "685bab8e8487873f263fdcd47befbfa02c93e14bdc5473211bc6adc5a02ec579"
+    },
+    {
+      "path": "assets/img/products/elysian-lounge-seat-no-3-detail.webp",
+      "bytes": 60446,
+      "sha256": "800bb9fd6c19f85fbf04f41bd6806a4dd8156af7006aa0761bc156f0b672ea5c"
+    },
+    {
+      "path": "assets/img/products/elysian-lounge-seat-no-3-view.webp",
+      "bytes": 29200,
+      "sha256": "5562434fe9dadccc920aa53ff1406c9ca62bcc8f4aae891a25746c3f7d96d08b"
+    },
+    {
+      "path": "assets/img/products/elysian-lounge-seat-no-3.webp",
+      "bytes": 27518,
+      "sha256": "49ef3df9c6d1051c9a0e12e91d6ee755da89d800b8d85dd5e98a526ac02d833a"
+    },
+    {
+      "path": "assets/img/products/elysian-lounge-seat-no-4-detail.webp",
+      "bytes": 102682,
+      "sha256": "12a6efb0e0a33d7744dcaccb32e3090d9c91024388e0928bf379669b9f23c2fe"
+    },
+    {
+      "path": "assets/img/products/elysian-lounge-seat-no-4-view.webp",
+      "bytes": 51964,
+      "sha256": "375ace7543ebcfde2fa41d113e1e4f7469518b444d756e2d2d9f98405c34e188"
+    },
+    {
+      "path": "assets/img/products/elysian-lounge-seat-no-4.webp",
+      "bytes": 41666,
+      "sha256": "bae6267d129040eaafdf6f1dff0c0edca2aed023d3e7cdb83d15af9cd2d33f6b"
+    },
+    {
+      "path": "assets/img/products/elysian-lounge-seat-no-5-detail.webp",
+      "bytes": 81148,
+      "sha256": "081f95fe380c353c9f4dc474d132961b66c36f2086ae984571eaa99d67a4c0fb"
+    },
+    {
+      "path": "assets/img/products/elysian-lounge-seat-no-5-view.webp",
+      "bytes": 44906,
+      "sha256": "4f74e1b5afbb71080d71c05d29cd0cca004a6de828f6879a9229a799feb655f6"
+    },
+    {
+      "path": "assets/img/products/elysian-lounge-seat-no-5.webp",
+      "bytes": 46412,
+      "sha256": "8064150074f495872db75665b4abb7f962d0a69d72daaa3db4a114997c83d69c"
+    },
+    {
+      "path": "assets/img/products/elysian-lounge-seat-no-6-detail.webp",
+      "bytes": 64440,
+      "sha256": "111ca8f5e086a0138ed12a48ed878a348dad6d1451ff3a3bdf73171c03e245cc"
+    },
+    {
+      "path": "assets/img/products/elysian-lounge-seat-no-6-view.webp",
+      "bytes": 47604,
+      "sha256": "e8d3a5ce0c9a3cdd8e6033d06d9b96961faf9a7b6cd201498181d7c1cf4040be"
+    },
+    {
+      "path": "assets/img/products/elysian-lounge-seat-no-6.webp",
+      "bytes": 39638,
+      "sha256": "260e080e8862e8e906090aad67102dafeaa700381bc79194e6e62167d4248c9e"
+    },
+    {
+      "path": "assets/img/products/elysian-lounge-seat-no-7-detail.webp",
+      "bytes": 59682,
+      "sha256": "7e122c28f0f09483b3c67df69fe44767197dd33f686093279b088a44d896d05b"
+    },
+    {
+      "path": "assets/img/products/elysian-lounge-seat-no-7-side.webp",
+      "bytes": 44650,
+      "sha256": "6512ed33904d6fcf9de1a0b9fa123cde3a4a5679e23fbad22cb7a095d3d842c6"
+    },
+    {
+      "path": "assets/img/products/elysian-lounge-seat-no-7.webp",
+      "bytes": 57344,
+      "sha256": "8d64f8efda59fc4ed7249034d910e4503d4437ea28d5922e66fbb487a3c6a520"
+    },
+    {
+      "path": "assets/img/products/lunar-glow-lamp-no-1-detail.webp",
+      "bytes": 32946,
+      "sha256": "28f7c5372b8541f2798ce79d97ba7e036b0c3ee77c0e42efeb97ed2b56813b12"
+    },
+    {
+      "path": "assets/img/products/lunar-glow-lamp-no-1-view.webp",
+      "bytes": 25260,
+      "sha256": "3341d82d2fea3ef0087ecd97525afac2d3eb897e8cdf24b5491479c095fa10c6"
+    },
+    {
+      "path": "assets/img/products/lunar-glow-lamp-no-1.webp",
+      "bytes": 25604,
+      "sha256": "40df7c68198282c578a1fb402e68a45eb65e3cc8411bd26ab5c460327b27724e"
+    },
+    {
+      "path": "assets/img/products/lunar-glow-lamp-no-2-detail.webp",
+      "bytes": 55494,
+      "sha256": "7175d74dd35e8eb3c9cb5a122f9c0a54f0036320f451aad5bb330322e6469ad3"
+    },
+    {
+      "path": "assets/img/products/lunar-glow-lamp-no-2-view.webp",
+      "bytes": 36124,
+      "sha256": "fc069e3e433dd73731a18ec1f3972cdf916f43abb06d2872a36abde7dfef4227"
+    },
+    {
+      "path": "assets/img/products/lunar-glow-lamp-no-2.webp",
+      "bytes": 33816,
+      "sha256": "2363c02cefcb08b8a0f858614a09cc0112e24cbdcb719cfe096a256d6aa56e24"
+    },
+    {
+      "path": "assets/img/products/lunar-glow-lamp-no-3-detail.webp",
+      "bytes": 13214,
+      "sha256": "e381dd1587035a5ad05d797416efcf3b20ff1446c00c46dc98001dce9d9b3a49"
+    },
+    {
+      "path": "assets/img/products/lunar-glow-lamp-no-3-view.webp",
+      "bytes": 20016,
+      "sha256": "ca2199960c021f8e8cfcfe27a0b8f58085341ed61839a247c96feb6991cfd384"
+    },
+    {
+      "path": "assets/img/products/lunar-glow-lamp-no-3.webp",
+      "bytes": 12274,
+      "sha256": "e533f454ed900ffc35325f64bd6467b89ae91cf8070073cd9c141c042c52ce8e"
+    },
+    {
+      "path": "assets/img/products/lunar-glow-lamp-no-4-detail.webp",
+      "bytes": 39008,
+      "sha256": "3ed1cb24a9480f45dcedd0557c2897016075f36334a78a7ece08b83f9678c40c"
+    },
+    {
+      "path": "assets/img/products/lunar-glow-lamp-no-4-view.webp",
+      "bytes": 41228,
+      "sha256": "d696c13448ebdfef071b64aa2429b91e1dfeab0305715558612522d0b91f9965"
+    },
+    {
+      "path": "assets/img/products/lunar-glow-lamp-no-4.webp",
+      "bytes": 32978,
+      "sha256": "6dd2c9dea95f1967494904d35470861024abc8111e653dda7a371a1e9b68cfb1"
+    },
+    {
+      "path": "assets/img/products/lunar-glow-lamp-no-5-detail.webp",
+      "bytes": 20896,
+      "sha256": "4fad1fbea35c215aa46935ad968590415a5561ad2e852400d906a0a719c0d40d"
+    },
+    {
+      "path": "assets/img/products/lunar-glow-lamp-no-5-view.webp",
+      "bytes": 16078,
+      "sha256": "98671c1171d47b9e8ad3891d1c8935042a24b639c88ff7ad0d9f16e568c78bb6"
+    },
+    {
+      "path": "assets/img/products/lunar-glow-lamp-no-5.webp",
+      "bytes": 13794,
+      "sha256": "3b0c01e63f45f4ff9d5b84fcbf9ed525d75423558e6ef35d8b3788e482317440"
+    },
+    {
+      "path": "assets/img/products/lunar-glow-lamp-no-6-detail.webp",
+      "bytes": 32076,
+      "sha256": "754de3055f729460c899355ae0d18c1756a8d343a14a3620827030f211a658d5"
+    },
+    {
+      "path": "assets/img/products/lunar-glow-lamp-no-6-view.webp",
+      "bytes": 27338,
+      "sha256": "578d1a3d72ab4749c12ea3f620b8e2d3ce4c97ae8e51b230b5b62fb3b2287b77"
+    },
+    {
+      "path": "assets/img/products/lunar-glow-lamp-no-6.webp",
+      "bytes": 28688,
+      "sha256": "7c730feb01e00229b227f16edca36391db218a85e7ce8741e03fd438bb0b5e89"
+    },
+    {
+      "path": "assets/img/products/lunar-glow-lamp-no-7.webp",
+      "bytes": 20740,
+      "sha256": "611e2fac82724b50f2bbea0958c5ddf235ecb32d7905ae55eec0f23a88fc5470"
+    },
+    {
+      "path": "assets/img/products/lunar-glow-lamp-no-8-detail.webp",
+      "bytes": 48260,
+      "sha256": "691c320a740400eb88ed67d3606842fa240e67204b8458e87e6260ab290d696d"
+    },
+    {
+      "path": "assets/img/products/lunar-glow-lamp-no-8-view.webp",
+      "bytes": 22566,
+      "sha256": "22630460d16984568faebcb91e38e940ad32d62d746b147a615b9d9032445b60"
+    },
+    {
+      "path": "assets/img/products/lunar-glow-lamp-no-8.webp",
+      "bytes": 25630,
+      "sha256": "4827542f611e54f79f096bf560a5682f7794c6f23369341ef457e02838a14c94"
+    },
+    {
+      "path": "assets/img/products/tranquil-coffee-table-no-1-detail.webp",
+      "bytes": 19210,
+      "sha256": "683b26a7d7276d034baecd9d457aaf5b2c23cef5033c66ffabb38e8f046e6b26"
+    },
+    {
+      "path": "assets/img/products/tranquil-coffee-table-no-1-view.webp",
+      "bytes": 14850,
+      "sha256": "b7e1356932fcb4edc77ba201957036778b8ca547a05d86494bdd8ed395d9cdbb"
+    },
+    {
+      "path": "assets/img/products/tranquil-coffee-table-no-1.webp",
+      "bytes": 15382,
+      "sha256": "8e2e5e1be575a8020943e9be8a7552fd6374fe0d94f1899c48cdab66c5a38a3d"
+    },
+    {
+      "path": "assets/img/products/tranquil-coffee-table-no-2-detail.webp",
+      "bytes": 63384,
+      "sha256": "9c432f9a7bec82c549a7c581fe58b5a138200d869b335807bdad674b572361c0"
+    },
+    {
+      "path": "assets/img/products/tranquil-coffee-table-no-2-view.webp",
+      "bytes": 32326,
+      "sha256": "e89248de2d12d4a3cdc8be8ca500d4ecb685c6294a811291f486f31b262aff29"
+    },
+    {
+      "path": "assets/img/products/tranquil-coffee-table-no-2.webp",
+      "bytes": 32598,
+      "sha256": "d8338e701e986b7851375b1d9f811c2654e8d77fbd87d989f22291f0536974fb"
+    },
+    {
+      "path": "assets/img/products/tranquil-coffee-table-no-3-detail.webp",
+      "bytes": 25956,
+      "sha256": "213b1ffe8d9c65fd5777d5d3c6b0405b865d6e0ff64e37747dac4673b90699ea"
+    },
+    {
+      "path": "assets/img/products/tranquil-coffee-table-no-3-view.webp",
+      "bytes": 21416,
+      "sha256": "5be19a80d3c49cd722c86c0d5621bfb091bd45622c71b41e85902ce2a0e7b86b"
+    },
+    {
+      "path": "assets/img/products/tranquil-coffee-table-no-3.webp",
+      "bytes": 15306,
+      "sha256": "95325180f5a34632e61326c53045e0dfbf456b106802130a4dba41797e16a5fc"
+    },
+    {
+      "path": "assets/img/products/tranquil-coffee-table-no-4-detail.webp",
+      "bytes": 41882,
+      "sha256": "677990238077463f14eb88777a898fcd26122d755e1ad10d22711410bbb4e6c6"
+    },
+    {
+      "path": "assets/img/products/tranquil-coffee-table-no-4-view.webp",
+      "bytes": 31416,
+      "sha256": "372ca13fa6859ac1ed961b7146e7c77041893ce002b8e1b4621d2ef818328511"
+    },
+    {
+      "path": "assets/img/products/tranquil-coffee-table-no-4.webp",
+      "bytes": 25842,
+      "sha256": "dbbd295687542d30643553fac9dbe9db95684747e142dab018a4ee081a6cf52b"
+    },
+    {
+      "path": "assets/img/products/tranquil-coffee-table-no-5-detail.webp",
+      "bytes": 41862,
+      "sha256": "07203a5d1b4c96c4185e89be61a1182f93d7c12f80b70defc779684b505c2c8f"
+    },
+    {
+      "path": "assets/img/products/tranquil-coffee-table-no-5-view.webp",
+      "bytes": 26520,
+      "sha256": "fac2721507d8153d466104043ca943fd81f93a44fc6acb839f096295d9b8095a"
+    },
+    {
+      "path": "assets/img/products/tranquil-coffee-table-no-5.webp",
+      "bytes": 20230,
+      "sha256": "512d216ceb4a2ebdaca59cf09dfb06ea7271ffd9307e98c361583ed870657064"
+    },
+    {
+      "path": "assets/img/products/tranquil-coffee-table-no-6-detail.webp",
+      "bytes": 22984,
+      "sha256": "bf0c687f15ea9214c5af084afcb848571ed31b24e6052fc0a79d3843ba5bc631"
+    },
+    {
+      "path": "assets/img/products/tranquil-coffee-table-no-6-view.webp",
+      "bytes": 22124,
+      "sha256": "8454df86111716d9d221dc9c537313bb666e112f5405e0d2aea849e9a06d7798"
+    },
+    {
+      "path": "assets/img/products/tranquil-coffee-table-no-6.webp",
+      "bytes": 14936,
+      "sha256": "2362cc4d838d83e77860bf01c896ac3eeacc4272e1dbde2dc6ac1bc8a815da61"
+    },
+    {
+      "path": "assets/img/share/behind-the-craft.jpg",
+      "bytes": 106908,
+      "sha256": "59f8b59a30e4be415dd4c5db628141d4a31edb1bf02d0dbc039a3635b1c8b78b"
+    },
+    {
+      "path": "assets/img/share/design-inspirations.jpg",
+      "bytes": 93634,
+      "sha256": "4f8dcdc89943131593e9b098976d9c15793c0ccccf648a783df1b12f73557b25"
+    },
+    {
+      "path": "assets/img/share/home.jpg",
+      "bytes": 55882,
+      "sha256": "9af84b131fc4ea2146334691351ff7b350d365814b1bcfec75f9c39e26fdfbd7"
+    },
+    {
+      "path": "assets/img/share/transform-your-living-space.jpg",
+      "bytes": 131896,
+      "sha256": "1fc0bc0da61128667ec7ec895fd2ed53e056e4b3a3d892751e8670364feb1ad7"
+    },
+    {
+      "path": "assets/js/LICENSES.txt",
+      "bytes": 11581,
+      "sha256": "43b520d16c1e905f6c42941aa6ebb7fa90632c8d330de98496db834d6cad9979"
+    },
+    {
+      "path": "assets/js/embla-carousel.js",
+      "bytes": 26829,
+      "sha256": "790d578814b6f0a5bae24998351ac68b524a50ecd7f869c5e9d96c051ecede57"
+    },
+    {
+      "path": "assets/js/page-transitions.js",
+      "bytes": 106030,
+      "sha256": "16038056ff33428eabc82d65061737df3ae2fea1d22f85961d746a0b34445542"
+    },
+    {
+      "path": "assets/js/smooth-scroll.js",
+      "bytes": 32497,
+      "sha256": "53511244b881c5821ee76fad281a18d4009b028f1235c20b613c1d82555dc807"
+    },
+    {
+      "path": "assets/js/webgl-transitions.js",
+      "bytes": 917255,
+      "sha256": "f0a839895bfa0642c000ce8706fc685bdd874207d63614f80299315132bb95ce"
+    },
+    {
+      "path": "components/arrow-circle.html",
+      "bytes": 1250,
+      "sha256": "7257d62c88d0dd2e33e5a177f7eb2b30e1119a9a65cfd950844f06ae44e74a1a"
+    },
+    {
+      "path": "components/art-photo.html",
+      "bytes": 615,
+      "sha256": "50bdef7cfa8f6bbef50d136a447f96fc18fcd9f2bc00bdfe2fd5579459a18337"
+    },
+    {
+      "path": "components/base-layout.html",
+      "bytes": 3696,
+      "sha256": "2fec0e9d658150bb91967c2fdbb6071bbc80ea4829abef2cee0c83eabce3c868"
+    },
+    {
+      "path": "components/collection-grid.html",
+      "bytes": 756,
+      "sha256": "886c76b323fabff418892bd005b014b6705fbee443b1969b8afbc6b052e405be"
+    },
+    {
+      "path": "components/collection-heading.html",
+      "bytes": 1358,
+      "sha256": "aa2d34baf71ab5b8a83454951984508efa7ef77413e926056c3dc42cad8c33ed"
+    },
+    {
+      "path": "components/collection-row.html",
+      "bytes": 456,
+      "sha256": "b695ca50a6972842d41645aaf4f0648c9008a960539169d33d709379cf8d0aed"
+    },
+    {
+      "path": "components/hero-photo.html",
+      "bytes": 471,
+      "sha256": "7d16f8cac078c64329933e5dc633e7454a0b98ad1ee35c73423b63ed456ad948"
+    },
+    {
+      "path": "components/latest-story.html",
+      "bytes": 913,
+      "sha256": "04766e7388319afd2351cdd2495fe94011c33462295a46f3e20b070a5f724c76"
+    },
+    {
+      "path": "components/newsletter-dialog.html",
+      "bytes": 1178,
+      "sha256": "08ebf891f3def705eea07869be4794145f758077b2fb2df4a2915acb7be03c34"
+    },
+    {
+      "path": "components/newsletter-dialog.js",
+      "bytes": 2156,
+      "sha256": "79a66ec2f26c8474f0705798534f4f5d29c8d9337df6080885b7071fb6a4ef36"
+    },
+    {
+      "path": "components/number-badge.html",
+      "bytes": 309,
+      "sha256": "08c68cb9dc64ffef695495db495c7f3d9b2380b78518cdbc4ea7c2a092cffe58"
+    },
+    {
+      "path": "components/phone-menu.html",
+      "bytes": 839,
+      "sha256": "94450a41ae53ade6df548bb50eb51ce503e0619809b11965d37e990c75503f38"
+    },
+    {
+      "path": "components/phone-menu.js",
+      "bytes": 2984,
+      "sha256": "c76134ac3b9209c0ccb6dc805b2b3ba75c061dfb42f5a9c4e0233ea70ab975d6"
+    },
+    {
+      "path": "components/photo-link.html",
+      "bytes": 569,
+      "sha256": "756be01310b9545d5f715cf91d1be63d7f47e0f357f1aff5961926de4d5e6c38"
+    },
+    {
+      "path": "components/product-bar.html",
+      "bytes": 393,
+      "sha256": "d73affaa97a0f2153396d652a0e96042589b837e4cafe83b64c730f0a4a2499b"
+    },
+    {
+      "path": "components/product-facts.html",
+      "bytes": 519,
+      "sha256": "9f2de94c05e6f5e3bffa8bf9ede58b033bc6fdb8c356b53e120da6ef29f5a5da"
+    },
+    {
+      "path": "components/product-gallery.html",
+      "bytes": 3447,
+      "sha256": "94f444f61c728fe332c71b0e3bdb1d773782bd8f9f3fe61f0a944dd1f9c6384e"
+    },
+    {
+      "path": "components/product-gallery.js",
+      "bytes": 3022,
+      "sha256": "add7bf865bd58d86df2999f2465fbe053c97263d3e1b5aae349c64adca612289"
+    },
+    {
+      "path": "components/product-heading.html",
+      "bytes": 351,
+      "sha256": "b48a4c28532008a78b8a903bdf83d327fddb53e0b6b491855cd4c9e7ac31e08e"
+    },
+    {
+      "path": "components/product-panel.html",
+      "bytes": 650,
+      "sha256": "0f3b4e23cbc9937ac028ee662e9b6054ff9d331e40b478acedd8d9e1bed89c7d"
+    },
+    {
+      "path": "components/product-row.html",
+      "bytes": 917,
+      "sha256": "43004f9f5416905755d1fe7fb82e2ea8169252ed472dfe772f6f6bcc1bd6668c"
+    },
+    {
+      "path": "components/product-row.js",
+      "bytes": 1699,
+      "sha256": "27a1cb02c2ff3a40ec146c32c03391b94fbbb615579ab3c6cb6396781f505ad4"
+    },
+    {
+      "path": "components/product-tile.html",
+      "bytes": 506,
+      "sha256": "e89649b8e556134a23f640f0f6cdbb55380bbeef3564fa4d891ae521bc134976"
+    },
+    {
+      "path": "components/red-list.css",
+      "bytes": 201,
+      "sha256": "2741fe240e203341676677d83bbb22949c4bb0e09945888ed8483810e296dda0"
+    },
+    {
+      "path": "components/red-list.html",
+      "bytes": 519,
+      "sha256": "2f33e8d6d5e6515f581288b93d770ac7b937fd0a2a859923a6e37afd3e32fbca"
+    },
+    {
+      "path": "components/share-link.html",
+      "bytes": 332,
+      "sha256": "7402d6e7248fb6f856843e5095f23226cfd15dd8ff5581488613223562fbb933"
+    },
+    {
+      "path": "components/shopping-cart.html",
+      "bytes": 3121,
+      "sha256": "b8398acb0780e1dad5c6d39a346e4f789a6ebf7b6c13a492f89b9526809c6719"
+    },
+    {
+      "path": "components/shopping-cart.js",
+      "bytes": 6372,
+      "sha256": "91a11b26c4dc0881361d3c5627079e0ad7551b4b9e8c9412f18fed1cc4644aad"
+    },
+    {
+      "path": "components/site-footer.html",
+      "bytes": 613,
+      "sha256": "e524fc0bd4900cf89c939eb892a9495ef9f8fb5dd947d7845589297cf81025cd"
+    },
+    {
+      "path": "components/site-header.html",
+      "bytes": 2187,
+      "sha256": "29d0d604bcd1147bc3b588c3c6ddf73ecdbfd6ff2bc58bf9f5dc41d727ed5f73"
+    },
+    {
+      "path": "components/stories-of-year.css",
+      "bytes": 142,
+      "sha256": "8b84dc660141614043749240ea2bd6294dd0ae841feb96ebd4b164a5cfd36bbb"
+    },
+    {
+      "path": "components/stories-of-year.html",
+      "bytes": 840,
+      "sha256": "8bf4ecc16dd996e3656b503e24d67c8cc180138c16efec98b420d58f31efb1ad"
+    },
+    {
+      "path": "components/story-card.html",
+      "bytes": 543,
+      "sha256": "5f6a04e12f0fabe3010ac70c1a7eb6b58adb75345172c8a97ea16edd259c3072"
+    },
+    {
+      "path": "components/story-row.html",
+      "bytes": 708,
+      "sha256": "94718b6d41908b57870e9e68ea1974fce5866a520c6f70e05744dd7d5aa32327"
+    },
+    {
+      "path": "components/transition-layer.html",
+      "bytes": 1003,
+      "sha256": "d7f9167542f19836fce93b0dfa4d4869248cd5134a6129d816730db376a6f3d4"
+    },
+    {
+      "path": "data/collaborations/alder-solis-collective/entry.json",
+      "bytes": 111,
+      "sha256": "7578ede7a45c2aea5c7b8bad0b5045ddf34648531b0fff8a18fdaea50b103e87"
+    },
+    {
+      "path": "data/collaborations/ardor-stillwood-house/entry.json",
+      "bytes": 109,
+      "sha256": "58f565931da18409c848f02e9484d881a47f7981bc42b00d02a1a86177cfece0"
+    },
+    {
+      "path": "data/collaborations/eben-loft-works/entry.json",
+      "bytes": 97,
+      "sha256": "2c5db829c3e6ef3dd5293620d66eaf335cf402e069075f9c11ce5291a6c37126"
+    },
+    {
+      "path": "data/collaborations/hale-thornwood-interiors/entry.json",
+      "bytes": 105,
+      "sha256": "81b7adc0b01731e4cbe1ba2844e293bebb0ea8d4530594c51817a32cb1e5c9ca"
+    },
+    {
+      "path": "data/collaborations/linden-moore-collection/entry.json",
+      "bytes": 111,
+      "sha256": "74a1128cd7239d86a8e8047d34aceae3ca5dea37080a2065d22f63d8000e1420"
+    },
+    {
+      "path": "data/collaborations/merrow-eton-design/entry.json",
+      "bytes": 100,
+      "sha256": "7672810902885a323377ac57f88dc90602334a808f0e111942a969c5de67bbfb"
+    },
+    {
+      "path": "data/collaborations/sable-thornwood-atelier/entry.json",
+      "bytes": 113,
+      "sha256": "8604b3acb93def60d9a34e5a5d66183d79d36017e2dc77162299e9007fe43f1a"
+    },
+    {
+      "path": "data/collaborations/schema.json",
+      "bytes": 474,
+      "sha256": "8fee298c20d12783f7a7187d8dd5e71b6c0014bf2e495e241782a0c1d76a8653"
+    },
+    {
+      "path": "data/collaborations/voss-ember-studio/entry.json",
+      "bytes": 101,
+      "sha256": "bc57c92b71246084fce2daa2c88c533b6748d77805c86e91b9f7608fb307b3e8"
+    },
+    {
+      "path": "data/collections/crescent-edge-armchairs/entry.json",
+      "bytes": 364,
+      "sha256": "2871c688a95bdbadc1f8c8d9070a2828bd73274b37b9d5002a76a0613cf761a8"
+    },
+    {
+      "path": "data/collections/elysian-lounge-seats/entry.json",
+      "bytes": 408,
+      "sha256": "ef67a286b51fc45dec3b3a8a846a1cd5b1c0c5c33b87f60912115f8c6c5226c0"
+    },
+    {
+      "path": "data/collections/lunar-glow-lamps/entry.json",
+      "bytes": 365,
+      "sha256": "c4bbc1a1df928290b4b329acccf10423d89f11b1e83f97295c55a8239675b75e"
+    },
+    {
+      "path": "data/collections/schema.json",
+      "bytes": 516,
+      "sha256": "6eadfb839dd6d94b746d32b76536619e401e75e5fa3c526f645094478d5a8caf"
+    },
+    {
+      "path": "data/collections/tranquil-coffee-tables/entry.json",
+      "bytes": 318,
+      "sha256": "72126f789278ec979fd21ae5561082d08774d5d4a808a0086447019700ebd120"
+    },
+    {
+      "path": "data/journal/behind-the-craft/body.html",
+      "bytes": 1930,
+      "sha256": "64f9d9f34466dee8b2be659ed1bea3db2b08c01426f33ab116779a96c2fc746c"
+    },
+    {
+      "path": "data/journal/behind-the-craft/entry.json",
+      "bytes": 607,
+      "sha256": "13a87f923c786ed2b93523569d9f71967d6450437f8ef339811180b8ce6f3bf1"
+    },
+    {
+      "path": "data/journal/design-inspirations/body.html",
+      "bytes": 1642,
+      "sha256": "ce1265cb9f86dc80f5220e3e1301abcbb28b1a198acbc4c632d13da3e4780389"
+    },
+    {
+      "path": "data/journal/design-inspirations/entry.json",
+      "bytes": 584,
+      "sha256": "f3a4b1061374dcd57ac5aeb067d884466c16419f06d08f48a2330eb5cdb4924c"
+    },
+    {
+      "path": "data/journal/schema.json",
+      "bytes": 1497,
+      "sha256": "b5f6bb71af61e70e763ad9bdc7f46a5cfad213dfd211badcdb44feb4c7bb9db5"
+    },
+    {
+      "path": "data/journal/transform-your-living-space/body.html",
+      "bytes": 2226,
+      "sha256": "15c7ea0d55b5e8a6c128a245acd3b5becf2e49135831822c68610e31f84b0431"
+    },
+    {
+      "path": "data/journal/transform-your-living-space/entry.json",
+      "bytes": 588,
+      "sha256": "1803d340781c07769fb3fcebb6e202406d9c27a50df398c5b9030a067d6deb3b"
+    },
+    {
+      "path": "data/press/copper-leaf-journal-april-2022/entry.json",
+      "bytes": 82,
+      "sha256": "41a874a679f2dd0c36f17d85433259a20a93eeefc274ffdc544d5cde3b5c234f"
+    },
+    {
+      "path": "data/press/fieldstone-fern-january-2021/entry.json",
+      "bytes": 82,
+      "sha256": "0bd8ea2322ec9deddeac9108983b249ef72aa86a6b9fe6ff37a8a06a7aa29732"
+    },
+    {
+      "path": "data/press/hearth-grain-may-2023/entry.json",
+      "bytes": 75,
+      "sha256": "a1443cb89f05fcc9c4e9ab821474f8c8c7cbcd162d9f0088febaae95c2f12cd9"
+    },
+    {
+      "path": "data/press/linen-hours-september-2021/entry.json",
+      "bytes": 78,
+      "sha256": "ebeb60b5226fb17a9b7ebb68d45a0d5720232d28b813ab004fb985e34e30eb53"
+    },
+    {
+      "path": "data/press/low-lamp-review-october-2020/entry.json",
+      "bytes": 81,
+      "sha256": "063b2f86b2815425ddd7527297e9d0163cde86990f3c118c70b7f6735c5f83c0"
+    },
+    {
+      "path": "data/press/north-window-review-august-2020/entry.json",
+      "bytes": 84,
+      "sha256": "b8986b7c70bf91296bc12e1a6381a5c5f6667d608698b39e93bf240fc6963210"
+    },
+    {
+      "path": "data/press/northlight-interiors-february-2020/entry.json",
+      "bytes": 87,
+      "sha256": "edd1baea6c030a25812c1cd4d1f4d444c8bfa907b83a3fc3caad726f6e512084"
+    },
+    {
+      "path": "data/press/northlight-interiors-february-2024/entry.json",
+      "bytes": 86,
+      "sha256": "36642020ff298024598339bcb22c84157f95990055d40e816b001dbc099ee7cf"
+    },
+    {
+      "path": "data/press/oak-ember-review-december-2022/entry.json",
+      "bytes": 84,
+      "sha256": "2b5c92bb51461e0b624af2fa9c5406f79ec6effc00aa9a43c957dfaf54730e48"
+    },
+    {
+      "path": "data/press/quiet-rooms-quarterly-july-2023/entry.json",
+      "bytes": 83,
+      "sha256": "9d4a6b56247fe802a30daf9c3bd1588213f5339a2192fbc2b1086c8008a879de"
+    },
+    {
+      "path": "data/press/saltmarsh-living-november-2022/entry.json",
+      "bytes": 82,
+      "sha256": "1990c8c0e0e39057fbdc1ddbbb87d2d26548b246bb7677ebeb475aad3eef4c00"
+    },
+    {
+      "path": "data/press/schema.json",
+      "bytes": 395,
+      "sha256": "e47a7d2e2abbf1c4f93c87df992be36dce0ab564935817e9b04d762cd82a4788"
+    },
+    {
+      "path": "data/press/still-interiors-march-2021/entry.json",
+      "bytes": 78,
+      "sha256": "81bf8fe0f8a7b62edded2180de8b1d09af68acaf27b45aa1149e36d85bf7c965"
+    },
+    {
+      "path": "data/products/crescent-edge-armchair-no-1/body.html",
+      "bytes": 262,
+      "sha256": "51854ae896afe54290a447fa69ca4d076bf99a37aaa94c9d65ab90bd43b5104c"
+    },
+    {
+      "path": "data/products/crescent-edge-armchair-no-1/entry.json",
+      "bytes": 861,
+      "sha256": "5ccc3747c8e4507e1a8ae442dbe09d46278623a2ebfff2529f2b41ff422df926"
+    },
+    {
+      "path": "data/products/crescent-edge-armchair-no-2/body.html",
+      "bytes": 284,
+      "sha256": "bb8f47bc46d2768e68e9290b370b45bc5407260f0e07c934b779e7184440c1ee"
+    },
+    {
+      "path": "data/products/crescent-edge-armchair-no-2/entry.json",
+      "bytes": 820,
+      "sha256": "eb70c4b5bb43ebfe0225faac0d7a6662786c759b17c7637c213413004efc8c40"
+    },
+    {
+      "path": "data/products/crescent-edge-armchair-no-3/body.html",
+      "bytes": 251,
+      "sha256": "abe45e0244ffa6f01bf2dc463029539be2ae210e8166b65d77ba297cfd1a264f"
+    },
+    {
+      "path": "data/products/crescent-edge-armchair-no-3/entry.json",
+      "bytes": 879,
+      "sha256": "f66aeab684a297c98686f3ecc4315d0ee262f834c46fc0de6eeeb1f0ce2ca4cb"
+    },
+    {
+      "path": "data/products/crescent-edge-armchair-no-4/body.html",
+      "bytes": 249,
+      "sha256": "b44b1cc725425f8a3ae6e07e29c143c3011297c1630d468825a86d05ee9ccfb5"
+    },
+    {
+      "path": "data/products/crescent-edge-armchair-no-4/entry.json",
+      "bytes": 886,
+      "sha256": "dc951916f8bf21c90997d41988917b387b32329c96134d1e5fe2cf0645907d6f"
+    },
+    {
+      "path": "data/products/crescent-edge-armchair-no-5/body.html",
+      "bytes": 274,
+      "sha256": "c529d45e08651fc1c5696ac5ea9b33189db960517943b6595c0492d2013a1426"
+    },
+    {
+      "path": "data/products/crescent-edge-armchair-no-5/entry.json",
+      "bytes": 868,
+      "sha256": "5499a2bf6b81e0fafd12d3cacea094cb7d731a8d7432ba91886531ce1817c111"
+    },
+    {
+      "path": "data/products/crescent-edge-armchair-no-6/body.html",
+      "bytes": 244,
+      "sha256": "24cef66edd5887bddd24c8b7a503dec0428885079573aa85da2af13ca0319a00"
+    },
+    {
+      "path": "data/products/crescent-edge-armchair-no-6/entry.json",
+      "bytes": 840,
+      "sha256": "ed527550507001beaa4db3d0d88935ccafd5f881668e3e7424c8f192b9c5da0c"
+    },
+    {
+      "path": "data/products/crescent-edge-armchair-no-7/body.html",
+      "bytes": 260,
+      "sha256": "1a22af6b20667bfa696a5820dc3a53b153c2e104291fbaf578155e5c25f4a64d"
+    },
+    {
+      "path": "data/products/crescent-edge-armchair-no-7/entry.json",
+      "bytes": 850,
+      "sha256": "afb65676603f552586b70586c0a4234542531eeeb51432650414f3dd99395c92"
+    },
+    {
+      "path": "data/products/elysian-lounge-seat-no-1/body.html",
+      "bytes": 418,
+      "sha256": "59ec2f326d60e1ad0e06b10fa439a433eab69bee686b06fbc014b96e584a96ef"
+    },
+    {
+      "path": "data/products/elysian-lounge-seat-no-1/entry.json",
+      "bytes": 890,
+      "sha256": "5f5ace01856044761e8aed014941f118e1938bc1eb62ca59d55a288449a3146e"
+    },
+    {
+      "path": "data/products/elysian-lounge-seat-no-2/body.html",
+      "bytes": 373,
+      "sha256": "f7eb52d56bade13aff0db0713aaa289eac36f8178bc1aeb2932faaee22a7c2b9"
+    },
+    {
+      "path": "data/products/elysian-lounge-seat-no-2/entry.json",
+      "bytes": 850,
+      "sha256": "0e39adb01458d818bef54780fd0ea8b2de0d3ed1e429f2a2a8a950a5ee4103f8"
+    },
+    {
+      "path": "data/products/elysian-lounge-seat-no-3/body.html",
+      "bytes": 312,
+      "sha256": "1b30b50f5c2359aab5b6cd662202497208567e82ba2b0c7390834eef315c32cf"
+    },
+    {
+      "path": "data/products/elysian-lounge-seat-no-3/entry.json",
+      "bytes": 857,
+      "sha256": "346316b6457b910b87187f28c7aea011bd33d3c8a9fa8434d08fd04c2d4853c3"
+    },
+    {
+      "path": "data/products/elysian-lounge-seat-no-4/body.html",
+      "bytes": 313,
+      "sha256": "8108e379e3cd624f2f1d3fafc79f3ff00d9ceaf784cf55855b4bfbb7b70e95cf"
+    },
+    {
+      "path": "data/products/elysian-lounge-seat-no-4/entry.json",
+      "bytes": 898,
+      "sha256": "f88d3095e45c4b9fbf3fbe3cde99b1557bdf8fa7b8ab5dcfdb2b82552fcf165a"
+    },
+    {
+      "path": "data/products/elysian-lounge-seat-no-5/body.html",
+      "bytes": 341,
+      "sha256": "ddea737b436b8c562cc438898af50f8e5339993537ecac5028d18c9d3c1abb1c"
+    },
+    {
+      "path": "data/products/elysian-lounge-seat-no-5/entry.json",
+      "bytes": 828,
+      "sha256": "0ee98962f706f002340a772261904f4eb6517199368fe6a0884e09fd343a1d8d"
+    },
+    {
+      "path": "data/products/elysian-lounge-seat-no-6/body.html",
+      "bytes": 301,
+      "sha256": "f341f25e9618ddc0a742a8ee9bc9678d19978fdf8e8bf160c0817255998eddfd"
+    },
+    {
+      "path": "data/products/elysian-lounge-seat-no-6/entry.json",
+      "bytes": 860,
+      "sha256": "cadff62af9858da64da553e3d9e70d9e8949dcd0ee1596a99e36c2b58ccc45c2"
+    },
+    {
+      "path": "data/products/elysian-lounge-seat-no-7/body.html",
+      "bytes": 438,
+      "sha256": "b8fda96922183302cb4383c3e2853bd5fb00be7a6656dcfe2ba6f134e5e89000"
+    },
+    {
+      "path": "data/products/elysian-lounge-seat-no-7/entry.json",
+      "bytes": 923,
+      "sha256": "61d8738a80ea162c2d1b9b388ff3c9e10c7c7e1b1a14dc6471f9f1aa5b5c186e"
+    },
+    {
+      "path": "data/products/lunar-glow-lamp-no-1/body.html",
+      "bytes": 289,
+      "sha256": "b6aec3c9da8a1d01b591f05a8fdbc57b1c1ce38fa9cb192cb88c502b0ae0e3fc"
+    },
+    {
+      "path": "data/products/lunar-glow-lamp-no-1/entry.json",
+      "bytes": 814,
+      "sha256": "a3f3f58d0e317d1510fa012f128aa032288778ce17c9a2626a5a78ee3ef13188"
+    },
+    {
+      "path": "data/products/lunar-glow-lamp-no-2/body.html",
+      "bytes": 311,
+      "sha256": "625223bd39cbf1c63073aa7dd2820d4b28587d9be11cb200d35f375a796b3e9b"
+    },
+    {
+      "path": "data/products/lunar-glow-lamp-no-2/entry.json",
+      "bytes": 796,
+      "sha256": "63d94327c41241f18fc8877290d46590ceb44a4430d3b5e197f0e9d88baa42ef"
+    },
+    {
+      "path": "data/products/lunar-glow-lamp-no-3/body.html",
+      "bytes": 313,
+      "sha256": "7d5c2f93ef52bda19581950b2896c409e422e2f26431fe6a7927721744631780"
+    },
+    {
+      "path": "data/products/lunar-glow-lamp-no-3/entry.json",
+      "bytes": 843,
+      "sha256": "7a7a96953592e486279f8dc34ed5d2e339e46e5e6942a44f318e07c0d686a800"
+    },
+    {
+      "path": "data/products/lunar-glow-lamp-no-4/body.html",
+      "bytes": 277,
+      "sha256": "1417aa575a8bf96f034cc391e0783cfe7fc392a76add5cbacbef93befcfdf4a3"
+    },
+    {
+      "path": "data/products/lunar-glow-lamp-no-4/entry.json",
+      "bytes": 817,
+      "sha256": "07af0d055d89d0d429b2f4133579223f2f1479e29193bd22f28549b9ea479c5b"
+    },
+    {
+      "path": "data/products/lunar-glow-lamp-no-5/body.html",
+      "bytes": 297,
+      "sha256": "bcc81b197161ecdd3d00321213fadbee6a1d5232b6c5b3e28f2060b69db155a7"
+    },
+    {
+      "path": "data/products/lunar-glow-lamp-no-5/entry.json",
+      "bytes": 825,
+      "sha256": "24e4a4bd8347db5b6b6ffff5e4842494e620cf0efd29cd8565d8ab7315773c9a"
+    },
+    {
+      "path": "data/products/lunar-glow-lamp-no-6/body.html",
+      "bytes": 243,
+      "sha256": "21f8850c8705d75e1af37fe18f5ab6d1ce3100bf2df7dc1b08ffaf2af678942f"
+    },
+    {
+      "path": "data/products/lunar-glow-lamp-no-6/entry.json",
+      "bytes": 777,
+      "sha256": "00fc14c3a3f5b2343881c2b95f7b8d43b950dbd635fe25dbf16347e63b7e1761"
+    },
+    {
+      "path": "data/products/lunar-glow-lamp-no-7/body.html",
+      "bytes": 277,
+      "sha256": "c85e7c86841a870c536259cd0950dddf690ecfc7f66f2b785d73682a4a677de3"
+    },
+    {
+      "path": "data/products/lunar-glow-lamp-no-7/entry.json",
+      "bytes": 517,
+      "sha256": "1541a6b3cf8bb68d8875f9dee7db6fb89b8db94cd9bea04ccc34be8d02048d18"
+    },
+    {
+      "path": "data/products/lunar-glow-lamp-no-8/body.html",
+      "bytes": 273,
+      "sha256": "b863fae2b195f53721cf015b3ff59e8a41ac24f2b1eeedc2c952ac42560aa053"
+    },
+    {
+      "path": "data/products/lunar-glow-lamp-no-8/entry.json",
+      "bytes": 809,
+      "sha256": "f56fe504ea642e200a450a617d8406142830e6a3b06c265ec3f4fbfcc5ae5e7a"
+    },
+    {
+      "path": "data/products/schema.json",
+      "bytes": 1769,
+      "sha256": "1f9e34a0614c6516400c411d79212c32d509339d7016307be39d5e4e154a1395"
+    },
+    {
+      "path": "data/products/tranquil-coffee-table-no-1/body.html",
+      "bytes": 307,
+      "sha256": "f744dac310e134ed873e15c8e7f210fc6fb49cc6ac1a85aefb861780927a73bf"
+    },
+    {
+      "path": "data/products/tranquil-coffee-table-no-1/entry.json",
+      "bytes": 863,
+      "sha256": "fe514b1e7c00782608fa6c74f668ab6c8899086f708da55193ca180a6056a210"
+    },
+    {
+      "path": "data/products/tranquil-coffee-table-no-2/body.html",
+      "bytes": 292,
+      "sha256": "0b9897e837342df9fa249d12945a0957c44faaa0db9c83974797865fba4f2a84"
+    },
+    {
+      "path": "data/products/tranquil-coffee-table-no-2/entry.json",
+      "bytes": 864,
+      "sha256": "5677a9b7fc2e9aaec279035ff78e54691c3e106c328bfa66ce40f1c210feb336"
+    },
+    {
+      "path": "data/products/tranquil-coffee-table-no-3/body.html",
+      "bytes": 277,
+      "sha256": "f481122ea3001ba1ba3ba438f008795b90bba7c0a5b3fd6574ef118acb52e547"
+    },
+    {
+      "path": "data/products/tranquil-coffee-table-no-3/entry.json",
+      "bytes": 804,
+      "sha256": "70b85828151fb177538b774ab0a0524cf601c32ccb47a15604ab35959eea46b6"
+    },
+    {
+      "path": "data/products/tranquil-coffee-table-no-4/body.html",
+      "bytes": 244,
+      "sha256": "6ce93d6b994f91c902c349423291da4f39a5c5ee5801e92a18801b1efd66d620"
+    },
+    {
+      "path": "data/products/tranquil-coffee-table-no-4/entry.json",
+      "bytes": 827,
+      "sha256": "900874abf1d388223c4be998c18f9e6ddfd535c4a4dd734b0d0a075b1ded6dc0"
+    },
+    {
+      "path": "data/products/tranquil-coffee-table-no-5/body.html",
+      "bytes": 253,
+      "sha256": "3835f885476c9b6c54b7dc7cd83ea4afcb84ee90a1ad8b6f83cff257268fa0d0"
+    },
+    {
+      "path": "data/products/tranquil-coffee-table-no-5/entry.json",
+      "bytes": 881,
+      "sha256": "9988eae720ceca3063882d59d7b1013dffd6db1ced2d82585b1d121feec24426"
+    },
+    {
+      "path": "data/products/tranquil-coffee-table-no-6/body.html",
+      "bytes": 269,
+      "sha256": "f57b83956c5dcf87d8e9096d93679dc8c2a4b0b21e86fa5a1cbe79785c12ae89"
+    },
+    {
+      "path": "data/products/tranquil-coffee-table-no-6/entry.json",
+      "bytes": 840,
+      "sha256": "f74dbf41f4e9c2ff7cdf4cbd8295f785126d9f14534266c716f6bfb04631f7b4"
+    },
+    {
+      "path": "data/site/entry.json",
+      "bytes": 1334,
+      "sha256": "c64779b22b97b1bc8c929d577250744453ce1bd222fa6d6ade95a7724b236b26"
+    },
+    {
+      "path": "data/site/schema.json",
+      "bytes": 3887,
+      "sha256": "3edc50a338263ece859877fc99705901ff1a96e1687fda6fbcd1f07a93fce700"
+    },
+    {
+      "path": "pages/404.html",
+      "bytes": 766,
+      "sha256": "e287e826f059d1a9a6386148186f9d900a2a455c464e39a2dbc53973e212904a"
+    },
+    {
+      "path": "pages/about.html",
+      "bytes": 1544,
+      "sha256": "b04d3ce9ed847e7b239cca8095c66bf9fac2f3ae6958c6a2497e2e8eb3151f23"
+    },
+    {
+      "path": "pages/index.html",
+      "bytes": 1432,
+      "sha256": "f7a9c687dc3c80cdeda0c6b8b148f86bfeb0532fff4ebc3537f5413a75e15ceb"
+    },
+    {
+      "path": "pages/journal/[slug].html",
+      "bytes": 2529,
+      "sha256": "fe1af9009da69e23fcf6699e25844757829b28822eeb9ce2e43cd846be971503"
+    },
+    {
+      "path": "pages/journal/index.html",
+      "bytes": 875,
+      "sha256": "22d4262ce776611a4b73a2584e969b55d563bb8a0af76cc335970af45cd6b45d"
+    },
+    {
+      "path": "pages/shop/[slug].html",
+      "bytes": 1480,
+      "sha256": "9d11ce530ab12e30583b8fdf1c2db41abede367e39b7a843d7cbfa68424168c3"
+    },
+    {
+      "path": "pages/shop/index.html",
+      "bytes": 496,
+      "sha256": "8ee6329967a53375afeab6f48b7ed73b792cb2732f270249fe75f82f4d251d20"
+    },
+    {
+      "path": "public/favicon.svg",
+      "bytes": 222,
+      "sha256": "56c7d88117a272cad40e0beed130fb2a7cb717228d0d213e64b97872d6356e3f"
+    },
+    {
+      "path": "sb.json",
+      "bytes": 19,
+      "sha256": "8607dce99dfe63e7e16f490ccdec0e27bd6669a81fd0161a79673b0d0a871f96"
+    }
+  ]
+}

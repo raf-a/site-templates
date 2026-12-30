@@ -17,7 +17,7 @@
   text-transform: inherit;
   text-decoration: unset !important;
 }
-:root :where(.wp-block-search) { font-size: var(--wp--preset--font-size--small); line-height: 1; }
+:root :where(.wp-block-search .wp-block-search__label, .wp-block-search .wp-block-search__input, .wp-block-search .wp-block-search__button) { font-size: var(--wp--preset--font-size--small); line-height: 1; }
 .wp-block-search__input { line-height: inherit; border-color: var(--wp--preset--color--tertiary); }
 /* own */
 .wp-block-search__input[data-layout=icon] { font-size: var(--wp--preset--font-size--x-small); }

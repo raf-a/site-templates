@@ -2,5 +2,5 @@
   <project-heading sb:bind:title="{p.title}" sb:bind:excerpt="{p.excerpt}" sb:bind:author="{p.author}" sb:bind:date="{p.date}" sb:bind:categories="{p.categories}" sb:bind:tags="{p.tags}"></project-heading>
   <text-column sb:bind:title="{p.title}"><div class="is-layout-flow" sb:html="{p.body}"></div></text-column>
   <full-picture sb:bind:image="{p.picture}" sb:bind:alt="{p.picture_alt}"></full-picture>
-  <div class="alignwide"><project-comments sb:bind:project="{p.slug}" sb:bind:project-title="{p.title}"></project-comments></div>
+  <project-comments sb:bind:project="{p.slug}" sb:bind:project-title="{p.title}"></project-comments>
 </base-layout>

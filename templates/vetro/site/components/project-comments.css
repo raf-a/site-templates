@@ -1,6 +1,4 @@
-:host { --project-comments-field: #ffffff; /* @label Fields */ --project-comments-line: #949494; /* @label Lines around the fields */ --project-comments-words: #000000; /* @label Words in the fields */ box-sizing: border-box; display: block; }
-/* The line above goes over the whole window. */
-.comments { box-sizing: border-box; padding: 60px 25% 60px 0; }
+:host { --project-comments-field: #ffffff; /* @label Fields */ --project-comments-line: #949494; /* @label Lines around the fields */ --project-comments-words: #000000; /* @label Words in the fields */ box-sizing: border-box; display: block; max-width: var(--wp--style--global--wide-size); padding: 60px 25% 60px 0; }
 h2 { line-height: 1; }
 .number { counter-reset: responses; }
 .one { counter-increment: responses; }
@@ -9,7 +7,7 @@ q { quotes: "“" "”"; }
 ol { box-sizing: border-box; line-height: 1; list-style: none; margin-bottom: 0; max-width: 100%; padding: 0; }
 ol ol { padding-left: 2rem; }
 li { clear: both; }
-.respond { box-sizing: border-box; font-size: var(--wp--preset--font-size--small); font-weight: 500; }
+.respond { box-sizing: border-box; font-size: var(--wp--preset--font-size--small); font-weight: 500; line-height: 1.4; }
 h3 { font-size: inherit; font-weight: inherit; margin-bottom: 0; }
 h3 small { font-size: var(--wp--preset--font-size--medium); margin-left: .5em; }
 label[for=author], label[for=email], label[for=url] { display: block; margin-bottom: .25em; }

@@ -12,7 +12,7 @@ The folder of an illustrator: only the works, their names and an address, on one
 Golos Text in small capitals for every label. Libre Baskerville, larger, for the introduction and the titles in lists.
 
 ## Layout
-Dotted lines run across the whole window and divide the page as the tabs of a folder. Pictures hang from the line, without a gap above them. Four on a row, then two large ones.
+Dotted lines run across the whole window (on Work, from margin to margin) and divide the page as the tabs of a folder. Pictures hang from the line, without a gap above them. Four on a row, then two large ones.
 
 ## Do's and Don'ts
 - Do let the pictures bring the other colors.

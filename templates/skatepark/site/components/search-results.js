@@ -28,11 +28,13 @@ customElements.define(
             if (content) {
               const parts = [...content.querySelectorAll("h2, h3, h4, h5, h6, p, li")].map((part) => part.textContent.replace(/\s+/g, " ").trim())
               const all = parts.join(" ").split(" ")
-              if (!text) excerpt.textContent = all.slice(0, LENGTH).join(" ") + (all.length > LENGTH ? "…" : "")
+              if (!text) excerpt.textContent = all.slice(0, LENGTH).join(" ") + (all.length > LENGTH ? " […]" : "")
               text = [...parts, ...[...content.querySelectorAll("img")].map((picture) => picture.alt)].join(" ").toLowerCase()
             }
             row.hidden = !has()
           }
+          // A long post is cut by the format, with three dots.
+          if (excerpt.textContent.length > 270) excerpt.textContent = excerpt.textContent.replace(/\s*…$/, " […]")
           return { row, at, title, text }
         }),
       )

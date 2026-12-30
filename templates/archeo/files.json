@@ -1,0 +1,549 @@
+{
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 1035,
+      "sha256": "e0c2b44b9d857295333128effb0f26261e56d0b19f0449335dcae9f652c1d5cf"
+    },
+    {
+      "path": "assets/css/main.css",
+      "bytes": 11449,
+      "sha256": "9a63525fe66fc36b27bd639f0f551cee97306e7e12f279e163133ecbf2bd926f"
+    },
+    {
+      "path": "assets/fonts/chivo/Chivo-Bold.woff2",
+      "bytes": 35504,
+      "sha256": "e68328c260a0ac61193c27a464231df4c333cdb8a877c247e519f2b75d709f79"
+    },
+    {
+      "path": "assets/fonts/chivo/Chivo-BoldItalic.woff2",
+      "bytes": 37328,
+      "sha256": "22cadc858ba93a17be2f018ece199af8210c16147aa82975bf37582dab8dc22c"
+    },
+    {
+      "path": "assets/fonts/chivo/Chivo-Italic.woff2",
+      "bytes": 37612,
+      "sha256": "1c2c9f2df9408f8156af7eba2921f4c6ceda1374df4418ecc43f812959b4542f"
+    },
+    {
+      "path": "assets/fonts/chivo/Chivo-Regular.woff2",
+      "bytes": 37148,
+      "sha256": "ec712cf11f7ca6526de0bed8a4e6c7d0ea5ae857b10fae83369c18e159e1cc2f"
+    },
+    {
+      "path": "assets/fonts/chivo/Chivo-Thin.woff2",
+      "bytes": 37344,
+      "sha256": "23aa65f0c7a6f77d865f91158f3e9ec54731228e384321ae63886a6cd8249504"
+    },
+    {
+      "path": "assets/fonts/chivo/Chivo-ThinItalic.woff2",
+      "bytes": 39316,
+      "sha256": "90d17d74da9a8785eca330009d1e329961aa599b91ec327a8d6453f78b2d3215"
+    },
+    {
+      "path": "assets/fonts/chivo/OFL.txt",
+      "bytes": 4462,
+      "sha256": "2549246307f5a0959388e0a0845a4d899030314147109692b30f9b307de77062"
+    },
+    {
+      "path": "assets/img/castle-chichen-itza.jpg",
+      "bytes": 222117,
+      "sha256": "f03ce7f57e3d61aaa990960d47da333a013ee32a375eb9c1b67d28dd90967067"
+    },
+    {
+      "path": "assets/img/gigantic-figure-izamal.jpg",
+      "bytes": 184571,
+      "sha256": "a926d3e064d162938bac35ee51b71c5662f0fe8f6062c1d9aab13be042b3d5ee"
+    },
+    {
+      "path": "assets/img/main-gate-uxmal.jpg",
+      "bytes": 223760,
+      "sha256": "f1fe5e0523fb3d176b0a4b616444e9c2b30fff35191a251da15816ba575a3216"
+    },
+    {
+      "path": "assets/img/palace-of-the-circus.jpg",
+      "bytes": 371708,
+      "sha256": "32c87919b0024b7dc03764236f3fd9f0cbab80d656c157001c1cb86dbd5a5596"
+    },
+    {
+      "path": "assets/img/palace-uxmal.jpg",
+      "bytes": 337641,
+      "sha256": "6d464cd5def4afd93e5736a07ce0d89e43f6748302bcf89c75cf8693ad333bd1"
+    },
+    {
+      "path": "assets/img/pyramid-uxmal.jpg",
+      "bytes": 262107,
+      "sha256": "07e11008e9862fbab0ebbdb86b11b81c9467c384262cc14a48723f33b81e6fdf"
+    },
+    {
+      "path": "assets/img/rain-deity.webp",
+      "bytes": 559826,
+      "sha256": "bdef667b10631abf6decbbc0972960d38a0e63f47cb78a594961257f068979ff"
+    },
+    {
+      "path": "assets/img/visitor.svg",
+      "bytes": 239,
+      "sha256": "0ccbae6cff5cc10e2ac3ab0434a5e09da652df02f7abf9ecff8739bde851251d"
+    },
+    {
+      "path": "components/base-layout.html",
+      "bytes": 1144,
+      "sha256": "94442cecb724712c5a4acf77ce6894680e043a6cb8665c5aba8e4e33cce7ed38"
+    },
+    {
+      "path": "components/beside-picture.css",
+      "bytes": 589,
+      "sha256": "6d516f8252a1c2dfa6d92180e9496b2a2a77b7184252b1a7e84036c187f340d2"
+    },
+    {
+      "path": "components/beside-picture.html",
+      "bytes": 631,
+      "sha256": "300e8d38ca53be443ce2c1b621154ee80ee740c2cd277d799c90367b9ccf8a67"
+    },
+    {
+      "path": "components/captioned-picture.css",
+      "bytes": 140,
+      "sha256": "b0412730bb9d803eb8533c90dd8d62a0b73f01752376b7c8fa39d02af042899e"
+    },
+    {
+      "path": "components/captioned-picture.html",
+      "bytes": 623,
+      "sha256": "d6453470af00b3b5ec07c27ddebd72d07f6f59cee0dc24bcfa7ee98bef243ca3"
+    },
+    {
+      "path": "components/dark-picture.css",
+      "bytes": 634,
+      "sha256": "d62b55b83034ccdd55ebb73aaa73d726976c5b2cf2f1867ec96271750486f988"
+    },
+    {
+      "path": "components/dark-picture.html",
+      "bytes": 452,
+      "sha256": "3aebc9aaa846e9b14c00d9028da5e855c3f44a5947ab95de121cbaf252b4e70d"
+    },
+    {
+      "path": "components/layered-picture.css",
+      "bytes": 785,
+      "sha256": "aaab79a283e99f5257f7a0ee2a643be55a942448d3bac92938bcdf981c460e58"
+    },
+    {
+      "path": "components/layered-picture.html",
+      "bytes": 911,
+      "sha256": "4a6726ae13821c8b03c105de5fb7aa51dc8ed35afa7065a5e6ffa5d5fb143c65"
+    },
+    {
+      "path": "components/list-heading.css",
+      "bytes": 55,
+      "sha256": "873eaf05b88fe1277bbf916b4c58f996a415377e5d1b251d303126da868c6ebe"
+    },
+    {
+      "path": "components/list-heading.html",
+      "bytes": 138,
+      "sha256": "5ad77b464d2472ee98223fd7f9d6cc0279979f912063725b9aedd7deb8961774"
+    },
+    {
+      "path": "components/not-found.css",
+      "bytes": 233,
+      "sha256": "ebb38221c4415b53674a939087983a9904cc0156ee608db5cde5db176a85787f"
+    },
+    {
+      "path": "components/not-found.html",
+      "bytes": 277,
+      "sha256": "9ed7cd05ff4d3760251f0882ded5b8e1e45974422f0b99a5a822e85fb05b90e2"
+    },
+    {
+      "path": "components/object-intro.css",
+      "bytes": 273,
+      "sha256": "389bbf24f692a3457ad8de4c13ec6471b7db9fae8d43d732aa2b3716c5f2cc31"
+    },
+    {
+      "path": "components/object-intro.html",
+      "bytes": 619,
+      "sha256": "68c4465fb41d1f81dea10ed7682141d3351d387f0434e26402c5acb3396b956e"
+    },
+    {
+      "path": "components/page-heading.css",
+      "bytes": 259,
+      "sha256": "37af28b4bd2296fd074c0371e0ef545669bfcef8cdda4a3a1d38afb7c9b2aba1"
+    },
+    {
+      "path": "components/page-heading.html",
+      "bytes": 404,
+      "sha256": "f1a49fc9537f94adc0a1bba4d541f2c5c606e30c61f05fbb450c9878b342e182"
+    },
+    {
+      "path": "components/quoted-picture.css",
+      "bytes": 167,
+      "sha256": "9f645cfb52820c5a5aa10e56d945a4addb3c97b375cd3280f0f08008a44ea558"
+    },
+    {
+      "path": "components/quoted-picture.html",
+      "bytes": 461,
+      "sha256": "6405c7e1db3b64b4861f342e048dec8e196b7b08d448d586f3cbf885a533bac9"
+    },
+    {
+      "path": "components/search-form.css",
+      "bytes": 601,
+      "sha256": "b5155016277f0622edb1d75ba4f1512f0acd6fabb1edbee68851ee719bc9445a"
+    },
+    {
+      "path": "components/search-form.html",
+      "bytes": 891,
+      "sha256": "0185eee7378b5bffc292d929690f58bbf0e0636a87c2b1da6bb42bb673711399"
+    },
+    {
+      "path": "components/search-form.js",
+      "bytes": 4903,
+      "sha256": "565cc71a3a1ff954397d70dee6bef46fe698e2a99c9cb7cebd61a57e910e7573"
+    },
+    {
+      "path": "components/site-footer.css",
+      "bytes": 371,
+      "sha256": "5bb0a413230a2ac9e90a984e4a41e5b5d8dbabaf7f8ed17609ef6553cd5e9363"
+    },
+    {
+      "path": "components/site-footer.html",
+      "bytes": 627,
+      "sha256": "a97413c766346168e5e68ee4225b5d3ef910f9787155f7f34a759e37619c9e0f"
+    },
+    {
+      "path": "components/site-header.css",
+      "bytes": 348,
+      "sha256": "cf1623068d32b5fe6228b108e443abd3b67ed266f27b0f3c54939414cd444d28"
+    },
+    {
+      "path": "components/site-header.html",
+      "bytes": 418,
+      "sha256": "cf13c2bd64da1d5dd638ac13a2d4f04a710c4b9969512a13ae8b2d9ef21ae366"
+    },
+    {
+      "path": "components/site-menu.css",
+      "bytes": 2589,
+      "sha256": "aed605449fce281bbe628e2566a594f1adf4858a3e73cde93430a9ab91846be2"
+    },
+    {
+      "path": "components/site-menu.html",
+      "bytes": 1236,
+      "sha256": "5e92b3d3c86b8ecd4a7984024ba2033dcf362b24a55e50785ad0afdb7a685f0b"
+    },
+    {
+      "path": "components/site-menu.js",
+      "bytes": 2133,
+      "sha256": "ae4634be2f9e6a91cc029939b32d5e77e8cf91e5814ce24343434d370d638f3f"
+    },
+    {
+      "path": "components/tall-picture.css",
+      "bytes": 427,
+      "sha256": "5c0e408b90cb16a87995498e52af7f352284366d4b5d126850a0fed0d8569478"
+    },
+    {
+      "path": "components/tall-picture.html",
+      "bytes": 491,
+      "sha256": "c9e5e18d65328178c6061b0f5f794caeca947f1abb695118360e441538845c5b"
+    },
+    {
+      "path": "components/two-pictures.css",
+      "bytes": 742,
+      "sha256": "39e28631f2797aa535db348afec1f3143877edf914b59e8708326b39a10671fc"
+    },
+    {
+      "path": "components/two-pictures.html",
+      "bytes": 1007,
+      "sha256": "f52c40a9f296a3a5c62da8be8eef57cfe4c77685102e3a6d1fc565857390d7b1"
+    },
+    {
+      "path": "components/writing-comment.css",
+      "bytes": 165,
+      "sha256": "a917322c7634e47267bb8f8cb26b5b6d98513278d9cf37160c07ad7030822d72"
+    },
+    {
+      "path": "components/writing-comment.html",
+      "bytes": 881,
+      "sha256": "03e5ed32d860cea25b8d3fb037aa65645bce68ab7a03ad93d5dba4f2134de89b"
+    },
+    {
+      "path": "components/writing-comments.css",
+      "bytes": 1326,
+      "sha256": "267d6647dfb1e537cbf397966bab4727c5e94e72a292b73ee1884add5e434941"
+    },
+    {
+      "path": "components/writing-comments.html",
+      "bytes": 4678,
+      "sha256": "d95cc957ba672899ba11120ec3721dd43afde517fae5e3bbfd6bd11da5fa77ec"
+    },
+    {
+      "path": "components/writing-comments.js",
+      "bytes": 2229,
+      "sha256": "81dadf7bab039e46360aee22ff463603ce6c2ac8fdc75100bcc3c97e3a91614d"
+    },
+    {
+      "path": "components/writing-cover.css",
+      "bytes": 676,
+      "sha256": "f02831763beac103d505a1c9d158432b346ef648a69a89f565c2c1ce24938568"
+    },
+    {
+      "path": "components/writing-cover.html",
+      "bytes": 664,
+      "sha256": "1baaadcd1e6dee085623454b13113e73de0e19a51fc5e1cccd57e1d67ca173d3"
+    },
+    {
+      "path": "components/writing-end.css",
+      "bytes": 841,
+      "sha256": "20ad0e6875ab389588a335976d791e8c255f5e3ddca96590131caab9882550d9"
+    },
+    {
+      "path": "components/writing-end.html",
+      "bytes": 1856,
+      "sha256": "8063d09c309dcfa2d2c7de12bfbe05c391f2cee5b155df0bd78d0b6b533cd9d8"
+    },
+    {
+      "path": "components/writing-excerpt.css",
+      "bytes": 157,
+      "sha256": "ec7ffccb83d5ac8b5cbc83d5063918fa45231f730b625f39b5520cf33fc0baa2"
+    },
+    {
+      "path": "components/writing-excerpt.html",
+      "bytes": 451,
+      "sha256": "06764852b5abbd7e5ffbb035abe82fd10c464e63fe0a007facd9b5ce9ba13692"
+    },
+    {
+      "path": "components/writing-excerpts.css",
+      "bytes": 64,
+      "sha256": "3e97a7de923d93509fb14ff3023256aee54307c4590269c366f024017c452b9d"
+    },
+    {
+      "path": "components/writing-excerpts.html",
+      "bytes": 98,
+      "sha256": "649671e2af70afdd96129879505e4c6f27b973e57878a169b1c3c46b1671488e"
+    },
+    {
+      "path": "components/writing-list.css",
+      "bytes": 542,
+      "sha256": "98ee58e7d5670a25befc037f8af3b3e3f4a00cf4dd89c8c5e0f0e86b3949de11"
+    },
+    {
+      "path": "components/writing-list.html",
+      "bytes": 374,
+      "sha256": "24fa47fa213cf1a86e3e10d58b16774f5a7b38c0dc75d3c137fa2ee044ff4604"
+    },
+    {
+      "path": "components/writing-row.css",
+      "bytes": 160,
+      "sha256": "9b0bd2f751085faa6ebfd69cedb81e559a9c2878dbfa0b3f348e9d8b1b48e6df"
+    },
+    {
+      "path": "components/writing-row.html",
+      "bytes": 349,
+      "sha256": "de6eb1642c7689bbe55cbddb166d97870561af2d8febf0d93e476495562d208e"
+    },
+    {
+      "path": "data/categories/chichen-itza/entry.json",
+      "bytes": 30,
+      "sha256": "6fb3dcde32993df1805076b8fc31aac25932e1a3c5b5808f0bac4189b54c3e07"
+    },
+    {
+      "path": "data/categories/izamal/entry.json",
+      "bytes": 24,
+      "sha256": "78fee4a12501ba4dea7af2483c9af2453afe008a4d95996b5471c9e6dd95fd98"
+    },
+    {
+      "path": "data/categories/museum/entry.json",
+      "bytes": 24,
+      "sha256": "d49bfbb01829d43f4a37b5ca3537a4a246fba7c17134932618f80229b12a7c57"
+    },
+    {
+      "path": "data/categories/schema.json",
+      "bytes": 160,
+      "sha256": "893c01b1879e13637b8f9c5ec7b6eb19edd624716097f72941088a2b32aa3632"
+    },
+    {
+      "path": "data/categories/uxmal/entry.json",
+      "bytes": 23,
+      "sha256": "f02db8019fba6b3be8bd0b4661f4d9db9b6b6289b1484399656edcbe8b02574a"
+    },
+    {
+      "path": "data/comments/anna/entry.json",
+      "bytes": 78,
+      "sha256": "f2c0c8732bd22968a23d16a8d5f637622b5bed272004e278e13b5e0f31265642"
+    },
+    {
+      "path": "data/comments/anna/text.html",
+      "bytes": 37,
+      "sha256": "e8f489ecfc7005af795280a6f98b839f76d96fc8daf18d6e237f0c776339be14"
+    },
+    {
+      "path": "data/comments/marta/entry.json",
+      "bytes": 81,
+      "sha256": "a331021d7e7ba378bae9c51843a2231e23368c3a40409d1478cb5e7c97d6ad49"
+    },
+    {
+      "path": "data/comments/marta/text.html",
+      "bytes": 83,
+      "sha256": "f1711dfb94b6c9e183a906890bc21ea29080dc607c17c1e5d05b91b4df0a0c92"
+    },
+    {
+      "path": "data/comments/reply-to-anna/entry.json",
+      "bytes": 109,
+      "sha256": "654fdb727e43e533bd580a7ae90ea95efb28b552a967faef44fd548af9ad9ef0"
+    },
+    {
+      "path": "data/comments/reply-to-anna/text.html",
+      "bytes": 46,
+      "sha256": "92b7cfda81f43411250545037533e97c9f5454a18e6913e08f4bd4ef0ceef027"
+    },
+    {
+      "path": "data/comments/schema.json",
+      "bytes": 584,
+      "sha256": "74b020822ec5eb28d9688201e34d8059af09e5bd25034e6c4d48969c78ee8e56"
+    },
+    {
+      "path": "data/site/entry.json",
+      "bytes": 530,
+      "sha256": "250f1205b38815cce73b7163eba7526634a6ab629adede48576f7171331ce036"
+    },
+    {
+      "path": "data/site/schema.json",
+      "bytes": 780,
+      "sha256": "eb63107ea5803b0374d65d933467daea79efa0fce09b08a9ee75a75603d281ba"
+    },
+    {
+      "path": "data/tags/palaces/entry.json",
+      "bytes": 25,
+      "sha256": "7fe56cc52caf2303be0c0876128388b7b6b7dba0bcb6edd5b28ee6f1dd556a78"
+    },
+    {
+      "path": "data/tags/pyramids/entry.json",
+      "bytes": 26,
+      "sha256": "716e998d13109d9a69de8c722608924fd1df96f209023769f80e5b199b83bd05"
+    },
+    {
+      "path": "data/tags/reliefs/entry.json",
+      "bytes": 25,
+      "sha256": "91afe7848f979d23acf313651dfe5a65d6e8010fce3ef381853da1df99b41db0"
+    },
+    {
+      "path": "data/tags/schema.json",
+      "bytes": 154,
+      "sha256": "53b023ff65c734d85cdbed21a15877067f85e31f13b8ce0f58a9335941fdf370"
+    },
+    {
+      "path": "data/tags/sculpture/entry.json",
+      "bytes": 27,
+      "sha256": "5d9ad9edb1c51c92eb1d8635afd6b8dd48ec90a4aa0f1fe498dd8de1ff6d3c83"
+    },
+    {
+      "path": "data/writings/chahk-rain-deity/body.html",
+      "bytes": 308,
+      "sha256": "47cb06d5f5a4bed5bb493db6952ead9fde10ee694b3abf38d9405a08649b627b"
+    },
+    {
+      "path": "data/writings/chahk-rain-deity/entry.json",
+      "bytes": 216,
+      "sha256": "a29a9313c1f54c3ab60ce4d3f32c96339b54cf94f23b71e8ef55d46a905d6d94"
+    },
+    {
+      "path": "data/writings/gigantic-figure/body.html",
+      "bytes": 125,
+      "sha256": "d4468131fde39dd33dd109c01e63494f4eaf76741f7193dda6e1654dd08f3bab"
+    },
+    {
+      "path": "data/writings/gigantic-figure/entry.json",
+      "bytes": 242,
+      "sha256": "d1202b25d61ab39db70f2b9c7f2fbc986ea423ef7248f580941e54eb130513e1"
+    },
+    {
+      "path": "data/writings/house-of-the-dwarf/body.html",
+      "bytes": 453,
+      "sha256": "efde90453000bdd83dd41c08b01e9819731c7c901b3120cccab9a9fe75cc8ee3"
+    },
+    {
+      "path": "data/writings/house-of-the-dwarf/entry.json",
+      "bytes": 237,
+      "sha256": "9a93a5178ed4353b928060c30e77b4859fb8755480b9c5eb27dbb8c22e509479"
+    },
+    {
+      "path": "data/writings/palace-of-the-circus/body.html",
+      "bytes": 260,
+      "sha256": "d5c49635547c48fa199acbaccaa955ce9dfbcc7faf89a46e3c1796dca660d88f"
+    },
+    {
+      "path": "data/writings/palace-of-the-circus/entry.json",
+      "bytes": 244,
+      "sha256": "608f55e89fb7a73b043d3c4f3d744b3560a52bdfa9e4ba3d1e9c6565cb03a766"
+    },
+    {
+      "path": "data/writings/schema.json",
+      "bytes": 736,
+      "sha256": "b9aa473f81759de43de9efb86e8a967c52900f996dea9daf03188aa19dd383ea"
+    },
+    {
+      "path": "data/writings/the-castle/body.html",
+      "bytes": 250,
+      "sha256": "8b308a67a3dc75e9a75ba2c49b70ef44da2d24bdb6cfde8b9e8bd64ec197334d"
+    },
+    {
+      "path": "data/writings/the-castle/entry.json",
+      "bytes": 245,
+      "sha256": "5505a268268d280e164bc716f62e480d4710479b585c3ba3ed79480b019277b8"
+    },
+    {
+      "path": "data/writings/the-main-gate/body.html",
+      "bytes": 266,
+      "sha256": "762a30313e7ef2b5ef418d1732e99f694712d6c22050840f2d8cef34003761ad"
+    },
+    {
+      "path": "data/writings/the-main-gate/entry.json",
+      "bytes": 253,
+      "sha256": "c48824ba90529c89c7f0604f54810e0f2a34882a9719f4ad470f7767b957b0b9"
+    },
+    {
+      "path": "pages/404.html",
+      "bytes": 146,
+      "sha256": "6f3761cb5bebfa22d084ace7ef0198cd684975f6c0fb38225a60f4ce095fff90"
+    },
+    {
+      "path": "pages/[slug].html",
+      "bytes": 653,
+      "sha256": "4950d507dfc5bd5b3269ffba09edf42b1a0792fb97bad87202b6e13451b62046"
+    },
+    {
+      "path": "pages/category/[slug].html",
+      "bytes": 438,
+      "sha256": "add817ede37b68469c2195dd9f8dfebd2b2a34f15ff9a09e4b9929b24a891edd"
+    },
+    {
+      "path": "pages/index.html",
+      "bytes": 932,
+      "sha256": "f2aace3ab9eb786a6a9fe6121093579179c13ebfc9736e851bb9ae15c06a649e"
+    },
+    {
+      "path": "pages/ku-tanti.html",
+      "bytes": 894,
+      "sha256": "bb95229c34af8b0f277022b0133462bdf89f04c90b6d1049fc46df5589890605"
+    },
+    {
+      "path": "pages/search.html",
+      "bytes": 593,
+      "sha256": "6157b72b5ce65b66e99919e386aea346aefbf8a6e987e610ef8acbb95b453d37"
+    },
+    {
+      "path": "pages/tabaaniloob.html",
+      "bytes": 968,
+      "sha256": "a96ed028887d680b8d35c02b19d16f72dfcb50e63879b75b6c9b96b43a6eb304"
+    },
+    {
+      "path": "pages/tag/[slug].html",
+      "bytes": 422,
+      "sha256": "cb164696c317e7151aeb992f9252cc0a8d246647558963f674c122c983d07b11"
+    },
+    {
+      "path": "pages/xakal-tsiboob.html",
+      "bytes": 548,
+      "sha256": "8a05ae45fd97ea30f46457b2daab0bddb7036f2620bce6bb2eb72fc8e037916f"
+    },
+    {
+      "path": "pages/xokbil-juunoob.html",
+      "bytes": 1044,
+      "sha256": "cf856ed20c718838b6efaffcdd6a2e610ae65454f9d9655769c83736e4a00942"
+    }
+  ]
+}

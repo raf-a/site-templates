@@ -3,4 +3,4 @@ a { display: block; height: 100%; }
 img { border-radius: var(--corners-pictures); box-sizing: border-box; filter: url(#wp-duotone-default); height: 360px; max-width: 100%; object-fit: cover; vertical-align: bottom; width: 100%; }
 :host[data-size=large] img { height: 640px; }
 :host[data-size=full] { margin-bottom: 0; }
-:host[data-size=full] img { border-radius: 0; height: auto; }
+:host[data-size=full] img { border-radius: 0; height: auto; object-fit: fill; }

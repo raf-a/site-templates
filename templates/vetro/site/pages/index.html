@@ -6,9 +6,9 @@
     </project-grid>
   </div>
   <div class="alignwide">
-    <!-- As in the theme, the large projects come again, before the others. -->
+    <!-- As in the theme, the large projects come again before the others, all but the first. -->
     <project-grid columns="four">
-      <project-card sb:for="p in projects(where: p.featured, sort:-date)" sb:bind:title="{p.title}" sb:bind:url="{p.url}" sb:bind:image="{p.picture}" sb:bind:categories="{p.categories}"></project-card>
+      <project-card sb:for="p in projects(where: p.featured, sort:-date, offset:1)" sb:bind:title="{p.title}" sb:bind:url="{p.url}" sb:bind:image="{p.picture}" sb:bind:categories="{p.categories}"></project-card>
       <project-card sb:for="p in projects(where: not p.featured, sort:-date, limit:8)" sb:bind:title="{p.title}" sb:bind:url="{p.url}" sb:bind:image="{p.picture}" sb:bind:categories="{p.categories}"></project-card>
     </project-grid>
   </div>

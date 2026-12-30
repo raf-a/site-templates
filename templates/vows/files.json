@@ -1,0 +1,319 @@
+{
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 1376,
+      "sha256": "e738effca64a2f50521c98b086d9f92baaaaed56be431263ad6ea27d747febc6"
+    },
+    {
+      "path": "assets/css/main.css",
+      "bytes": 17524,
+      "sha256": "c3da2b7ea765282ec17e751fad42a0182809f681144142660d57844ffb622ee8"
+    },
+    {
+      "path": "assets/fonts/OFL.txt",
+      "bytes": 4640,
+      "sha256": "35a6ed984497f5d8ae1b8bd2c213d82291511e5557c5e6eeadb34fef6d07326b"
+    },
+    {
+      "path": "assets/fonts/albert-sans/albert-sans-400-italic.ttf",
+      "bytes": 51836,
+      "sha256": "1b57bd748ea7e7a7ea2f6de9bb6b68b96d3c7587593483a75c43cc09d1cc8b05"
+    },
+    {
+      "path": "assets/fonts/albert-sans/albert-sans-400-normal.ttf",
+      "bytes": 46792,
+      "sha256": "ea6e8dface336f33473f852575e26d0988f804dfe98d6a59c1b2f4267f81cc79"
+    },
+    {
+      "path": "assets/fonts/albert-sans/albert-sans-700-italic.ttf",
+      "bytes": 51836,
+      "sha256": "d7e7a27e77f80ff8946d31d44f133d3e5cfef935d8869a1a164641c47c4e70fb"
+    },
+    {
+      "path": "assets/fonts/albert-sans/albert-sans-700-normal.ttf",
+      "bytes": 46712,
+      "sha256": "0378bf69eea407818c1b7aab3c4ff124e9be67be8a31765659f6be8f132cf3c5"
+    },
+    {
+      "path": "assets/fonts/aventine/aventine-400-normal.otf",
+      "bytes": 56120,
+      "sha256": "99fb6521320aaa6c21de38bb0315da58ff985c4c7bd44af6dbad6eb87ee6fba8"
+    },
+    {
+      "path": "assets/fonts/figtree/figtree-400-italic.woff2",
+      "bytes": 17020,
+      "sha256": "4bf294c8d1e61688c5ade86f4e5bf7791aaee7099c6c1aeff3627284a1a9374f"
+    },
+    {
+      "path": "assets/fonts/figtree/figtree-400-normal.woff2",
+      "bytes": 16576,
+      "sha256": "c67ddcddf1706bc0ecec281cf1d7c1bf1e4383fea34e5de8d7224a70859beffe"
+    },
+    {
+      "path": "assets/fonts/figtree/figtree-700-italic.woff2",
+      "bytes": 17168,
+      "sha256": "42038ed5e28133d327cc9734018f55c23a6b99d6ae0b3a797d63708a94a5d298"
+    },
+    {
+      "path": "assets/fonts/figtree/figtree-700-normal.woff2",
+      "bytes": 16664,
+      "sha256": "4ae25c2cc226bae9f8b427ffc206ab309b2aeba9532ff36aafccbf0e8e3d988a"
+    },
+    {
+      "path": "assets/fonts/gabarito/gabarito-400-normal.woff2",
+      "bytes": 31312,
+      "sha256": "ddc48ee26c35e234b20d2b7afa072fb7331361fd69146f6cb84355ceb3d687e0"
+    },
+    {
+      "path": "assets/fonts/gabarito/gabarito-700-normal.woff2",
+      "bytes": 35256,
+      "sha256": "90e1df4a7733882beb1f90ed053c33c408327cca2c853a49e17ca24251d1b530"
+    },
+    {
+      "path": "assets/fonts/literata/literata-24-400-italic.ttf",
+      "bytes": 248408,
+      "sha256": "916a1bc31ea93500b6988e07fc8092fe4e07821a267f0e3fdf16a32f94ba0811"
+    },
+    {
+      "path": "assets/fonts/literata/literata-24-400-normal.ttf",
+      "bytes": 255432,
+      "sha256": "880e6a1a21bb462d56baeadff94e2ec2ecf5e2c9e8e266c9b8a3a81a1698a3a0"
+    },
+    {
+      "path": "assets/fonts/literata/literata-24-700-italic.ttf",
+      "bytes": 254116,
+      "sha256": "4ff6119a065bb439ccb2965aee6165fe5038fee2bdb59055400f5e6938b162e8"
+    },
+    {
+      "path": "assets/fonts/literata/literata-24-700-normal.ttf",
+      "bytes": 261188,
+      "sha256": "e4dfa9a52e2caebfba049b4631b1d4198019068aaa09202dba65080085020923"
+    },
+    {
+      "path": "assets/fonts/playfair-display/playfair-display-600-italic.woff2",
+      "bytes": 63344,
+      "sha256": "c906bdfb53298733f137b912283323a300f5141f36781b8f0d50504e47ebec72"
+    },
+    {
+      "path": "assets/fonts/playfair-display/playfair-display-600-normal.woff2",
+      "bytes": 65832,
+      "sha256": "22577a0b1098b807fc1a233c3b4fdd26276abc1b7dac1eec2798c92eec3ca44b"
+    },
+    {
+      "path": "assets/img/paper.png",
+      "bytes": 68786,
+      "sha256": "0b8392a3b6605a710d19db4a6a8721d83a8e72efd08b72fc3ef9b823f61622a0"
+    },
+    {
+      "path": "assets/img/veil.jpg",
+      "bytes": 421505,
+      "sha256": "dac76c9f9c098329b7c031a89859b4dd6e976c9deefd4a99c155b93e08e861e3"
+    },
+    {
+      "path": "components/base-layout.html",
+      "bytes": 1136,
+      "sha256": "8c77dd6f8098fd93be431daa8182553ddd4c0381e4e579f89e5e85156bb81c54"
+    },
+    {
+      "path": "components/menu-row.css",
+      "bytes": 215,
+      "sha256": "56a51f947f2c2b8823b0ba1af2afd04af8c9b97c88459cf57acadcc26e3b5440"
+    },
+    {
+      "path": "components/menu-row.html",
+      "bytes": 159,
+      "sha256": "34340f3336a43b0cbb5fedd69486b94c9c725e26276370b7bf8b1c050e25b738"
+    },
+    {
+      "path": "components/page-section.css",
+      "bytes": 1142,
+      "sha256": "14a93bfba8d5700ec1d38a7c3277026260c267c421f6b85acb5bb32fdfdb0cdf"
+    },
+    {
+      "path": "components/page-section.html",
+      "bytes": 557,
+      "sha256": "bdef64299f8a11d998641ef87f561621ee19a0b1b712ec0079c2ebfbe437a852"
+    },
+    {
+      "path": "components/post-list.css",
+      "bytes": 145,
+      "sha256": "fa5c438a8aafd05a59827899964c7459cb1f7d947ae76ef20d5e16d6c97ad4fb"
+    },
+    {
+      "path": "components/post-list.html",
+      "bytes": 76,
+      "sha256": "1a23973b04833d0783d1b698f76fe8a8a9a4248cca8e37746703f4fdcd21c2ab"
+    },
+    {
+      "path": "components/post-row.css",
+      "bytes": 695,
+      "sha256": "4bbebbf7cf33574b632c54e3c0dd18b12f9e7f920f696f9d9b4c6eb9f098fece"
+    },
+    {
+      "path": "components/post-row.html",
+      "bytes": 591,
+      "sha256": "da0589554b05f607948c99f2d240a761a118f90ffdd66c24d132d11cdc3688e9"
+    },
+    {
+      "path": "components/save-the-date.css",
+      "bytes": 1387,
+      "sha256": "a1b1e9e5b9212792522cc3159f2024b2b081d01744674811c9d5d565a094e832"
+    },
+    {
+      "path": "components/save-the-date.html",
+      "bytes": 535,
+      "sha256": "50577f059ee7d244b74c6b2efed8f4df05706f14bf9e93edd3a13e7e7d28ca7e"
+    },
+    {
+      "path": "components/search-form.css",
+      "bytes": 914,
+      "sha256": "92881c927cdc013124b7b6621ec3d5ed6f92234ab48df0b9a7d46fdecfcc45d6"
+    },
+    {
+      "path": "components/search-form.html",
+      "bytes": 712,
+      "sha256": "01e01124729c4abb93ff070f9a479ea20055864678da81f48a8cff0444d3110a"
+    },
+    {
+      "path": "components/search-results.css",
+      "bytes": 35,
+      "sha256": "9a935d8111dcca474b40c57465523956b3cb4a1e09b4f6e39bec201569ad4c32"
+    },
+    {
+      "path": "components/search-results.html",
+      "bytes": 231,
+      "sha256": "f6ea1480c755a3ae2594c10eb254c010fe527452e1bb308d441b22786884057a"
+    },
+    {
+      "path": "components/search-results.js",
+      "bytes": 1533,
+      "sha256": "245e82ab231f44514cdbd3e9857f876dbccecc4a8aaed1d247056f4a49b0806d"
+    },
+    {
+      "path": "components/site-footer.css",
+      "bytes": 380,
+      "sha256": "a6a6be1628dad7fe0ca2f25a6e8b2a3bb4a37cbc489c598d526a0ddb1aef2522"
+    },
+    {
+      "path": "components/site-footer.html",
+      "bytes": 510,
+      "sha256": "6ffbdc3109631168337a752a2460457ecacdc5a0e9b39f32b6705df1b71a882f"
+    },
+    {
+      "path": "components/wedding-intro.html",
+      "bytes": 181,
+      "sha256": "1ac1bca649742caddfe32e6dd05908ff6e1e2e45d122d281df68115e65551641"
+    },
+    {
+      "path": "data/categories/about-us/entry.json",
+      "bytes": 26,
+      "sha256": "8f1f4142d271716ecdd22b170e64cbeeded91ec9b930540d3045dca79370c775"
+    },
+    {
+      "path": "data/categories/for-our-guests/entry.json",
+      "bytes": 32,
+      "sha256": "a87041c88de501939acbec6a4f7f141551bd2a56b7db06c9a422fae2ae8e10a5"
+    },
+    {
+      "path": "data/categories/schema.json",
+      "bytes": 160,
+      "sha256": "893c01b1879e13637b8f9c5ec7b6eb19edd624716097f72941088a2b32aa3632"
+    },
+    {
+      "path": "data/posts/accommodations/body.html",
+      "bytes": 231,
+      "sha256": "f7adf4d816ba9f4fa62cde656ce84053d7380bb314c997075f2fd533bbfca79e"
+    },
+    {
+      "path": "data/posts/accommodations/entry.json",
+      "bytes": 184,
+      "sha256": "311d8eba664fabf6073d5034c13316e3989620e6dac36ca22f9ec64465bdc192"
+    },
+    {
+      "path": "data/posts/ceremony/body.html",
+      "bytes": 390,
+      "sha256": "e494b086be1c15997a130d89b7dd027d96cecabe237e2240ddc045a77e792953"
+    },
+    {
+      "path": "data/posts/ceremony/entry.json",
+      "bytes": 196,
+      "sha256": "7cb3d87c87bed7e96a1ea687f04dc13f0b1f7818de910c173dc67f29af777371"
+    },
+    {
+      "path": "data/posts/our-story/body.html",
+      "bytes": 254,
+      "sha256": "4f0a7bf853d92726b1811ed2c58117d65c6b807bdb52c6375eceb49873ba5b44"
+    },
+    {
+      "path": "data/posts/our-story/entry.json",
+      "bytes": 177,
+      "sha256": "9333d8bc1bb24446f6bfb70c3b068f7090e3a8655638b3e6691db1894f04b80f"
+    },
+    {
+      "path": "data/posts/reception/body.html",
+      "bytes": 307,
+      "sha256": "8248aa5b4155735492ca2e42128350236f4354c291d8456733268a51fdb87622"
+    },
+    {
+      "path": "data/posts/reception/entry.json",
+      "bytes": 172,
+      "sha256": "978206f0650928699a88913b133fd36f875ab9c0eca0fa2700594f3b1f163981"
+    },
+    {
+      "path": "data/posts/schema.json",
+      "bytes": 632,
+      "sha256": "8da4fafea76bcfdc5359db9e2a51e63ebda78604c2f0e7739a38ab010cf494e6"
+    },
+    {
+      "path": "data/posts/wedding-registry/body.html",
+      "bytes": 215,
+      "sha256": "0460e515ade905c93c6ca6231f76b62c7fa0d2e2ade7b270ef5f9f656716618c"
+    },
+    {
+      "path": "data/posts/wedding-registry/entry.json",
+      "bytes": 150,
+      "sha256": "0dcf267d026d819a704d665567a138815b7f05fb4a753bac43be85ac94c7ad46"
+    },
+    {
+      "path": "data/site/entry.json",
+      "bytes": 411,
+      "sha256": "265fc3be8f103ed4347b840c8b3c1adcc25a70610cd8f212c4a4ab863afd3ff8"
+    },
+    {
+      "path": "data/site/schema.json",
+      "bytes": 1107,
+      "sha256": "1864a3ccffd5bef3d3ded18c8224cd111815faf95ae6506f43953f50b49a722e"
+    },
+    {
+      "path": "pages/404.html",
+      "bytes": 324,
+      "sha256": "07d4d8f35784d834d81db9eb0c9371b2ac97f6750f86d4c6e112fd2ab91c42aa"
+    },
+    {
+      "path": "pages/[slug].html",
+      "bytes": 230,
+      "sha256": "b6952932a348d91bf0d27b4a8e31c0948a829b6618b651c74d95924110af1dd6"
+    },
+    {
+      "path": "pages/blog.html",
+      "bytes": 330,
+      "sha256": "4f74237791006833d72708b91c41c0fc75298d478dc2834c611f98daf1a15b1b"
+    },
+    {
+      "path": "pages/category/[slug].html",
+      "bytes": 433,
+      "sha256": "f65d3e572028ef98ec63721296a6723f6d0b0ab80abf018c14f4a80a79130808"
+    },
+    {
+      "path": "pages/index.html",
+      "bytes": 293,
+      "sha256": "1ccadbe7f2d804bc410779a7422404d8bc52f01355bc2e69eedb1f6d61189496"
+    },
+    {
+      "path": "pages/search.html",
+      "bytes": 623,
+      "sha256": "c1d5a4aa776b2ee878427a237c76b3828d29ba4fca3ef46fe0e26b01ca9e5061"
+    }
+  ]
+}

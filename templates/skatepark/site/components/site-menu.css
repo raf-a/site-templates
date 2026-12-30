@@ -24,13 +24,6 @@ li a { z-index: 1; }
   display: flex; flex-direction: column; overflow: auto; z-index: 100000;
   padding: var(--wp--custom--spacing--outer) var(--wp--custom--spacing--outer) var(--wp--custom--spacing--large);
 }
-@media not (prefers-reduced-motion) {
-  .wp-block-navigation__responsive-container.is-menu-open { animation: overlay-menu__fade-in-animation .1s ease-out; animation-fill-mode: forwards; }
-}
-@keyframes overlay-menu__fade-in-animation {
-  0% { opacity: 0; transform: translateY(.5em); }
-  to { opacity: 1; transform: translateY(0); }
-}
 .frame { width: 100%; }
 .frame:focus { outline: none; }
 .is-menu-open .items { align-items: flex-start; flex-flow: column; padding-top: calc(2rem + 24px); }

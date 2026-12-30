@@ -8,7 +8,7 @@
         <p sb:text="{text | truncate:280}"></p>
         <p class="more"><a sb:bind:href="{url}" sb:text="{more}"></a></p>
       </div>
-      <div class="date"><a sb:bind:href="{url}"><time sb:bind:datetime="{date | date:'iso'}" sb:text="{date | date:'long'}"></time></a></div>
+      <div class="date"><time sb:bind:datetime="{date | date:'iso'}"><a sb:bind:href="{url}" sb:text="{date | date:'long'}"></a></time></div>
     </div>
   </li>
 </template>

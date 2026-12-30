@@ -9,6 +9,7 @@ p { margin: var(--wp--style--block-gap) 0 0; }
 :host[data-layout=black] a { color: var(--site-white); }
 :host[data-layout=black] .words { box-sizing: content-box; flex: 0 1 100%; margin: 0; min-width: 0; padding: var(--wp--preset--spacing--100); }
 :host[data-layout=black] figure { order: 1; flex: 0 1 100%; min-width: 0; }
+:host[data-layout=black] figure img { height: 100%; }
 :host[data-layout=black] h2 { font-size: var(--wp--preset--font-size--x-large); margin: var(--wp--style--block-gap) 0; }
 @media (min-width: 782px) {
   :host[data-layout=black] { flex-wrap: nowrap; }

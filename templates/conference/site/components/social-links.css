@@ -1,4 +1,4 @@
-:host { font-size: 16px; gap: var(--wp--preset--spacing--40) 0.5rem; list-style: none; margin: 0; padding: 0; }
+:host { font-size: 16px; gap: 0.5em 0.5rem; list-style: none; margin: 0; padding: 0; }
 li { background-color: var(--wp--preset--color--primary); border-radius: 9999px; color: var(--wp--preset--color--base); display: inline-block; margin: 0; }
 @media not (prefers-reduced-motion) { li { transition: transform .1s ease; } }
 li:hover { transform: scale(1.1); }

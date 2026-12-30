@@ -1,5 +1,5 @@
 :host { margin-bottom: 1.75em; padding-bottom: 40px; }
-.wp-block-column.picture { flex: 0 1 40px; line-height: 0; }
-.picture img { border: 1px solid var(--wp--preset--color--foreground); border-radius: var(--corners-buttons); box-sizing: border-box; }
+.wp-block-column.picture { flex: 0 1 40px; }
+.picture img { border: 1px solid var(--wp--preset--color--foreground); border-radius: var(--corners-buttons); }
 .date { padding: 5px 0; }
 .reply { font-size: 0.8rem; font-weight: 600; text-decoration: underline; text-transform: uppercase; }

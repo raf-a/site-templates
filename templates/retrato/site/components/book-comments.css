@@ -13,4 +13,4 @@ label[for=author], label[for=email], label[for=url] { display: block; margin-bot
 input:not([type=checkbox]):not([type=hidden]), textarea { background-color: var(--book-comments-field); border: 1px solid var(--book-comments-line); box-sizing: border-box; display: block; font-family: inherit; font-size: 1em; padding: calc(0.667em + 2px); width: 100%; }
 .consent { display: flex; gap: 0.25em; }
 #remember { border: 1px solid var(--book-comments-line); font-family: inherit; font-size: 1em; margin-top: 0.35em; }
-button { box-sizing: border-box; display: inline-block; overflow-wrap: anywhere; text-align: center; }
+button { box-sizing: border-box; display: inline-block; word-break: break-word; text-align: center; }

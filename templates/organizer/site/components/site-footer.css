@@ -4,6 +4,6 @@ li { border-radius: 9999px; color: var(--wp--preset--color--contrast); display: 
 @media not (prefers-reduced-motion) { li { transition: transform .1s ease; } }
 li:hover { transform: scale(1.1); }
 li a { align-items: center; color: currentColor; display: flex; line-height: 0; text-decoration: none; }
-li svg { fill: currentColor; height: 1em; width: 1em; }
+li svg { fill: currentColor; height: 1.25em; width: 1.25em; }
 .alignwide { min-height: calc(var(--wp--preset--font-size--label) * 1.6); }
 .note { font-size: var(--wp--preset--font-size--label); letter-spacing: -0.02rem; text-align: right; text-transform: uppercase; }

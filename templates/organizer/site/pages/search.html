@@ -1,6 +1,6 @@
 <base-layout title="Search">
-  <page-heading title="Search"></page-heading>
-  <div class="has-global-padding"><div class="search-field alignwide"><search-form results-title="Search Results for “…”"></search-form></div></div>
+  <page-heading title="Search" sides="none"></page-heading>
+  <div class="search-field alignwide"><search-form results-title="Search Results for “…”"></search-form></div>
   <div class="search-results" data-search-results>
     <work-list>
       <work-row width="half" sb:for="w in works(sort:-date)" sb:bind:title="{w.title}" sb:bind:url="{w.url}" sb:bind:picture="{w.picture}" sb:bind:category="{w.category.title}" sb:bind:category-url="{w.category.url}" sb:bind:words="{w.body}"></work-row>

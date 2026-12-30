@@ -6,7 +6,7 @@
     </div>
     <post-list>
       <li sb:for="p in posts(sort:-date)" sb:bind:data-date="{p.date}"><post-row sb:bind:post="{p}"></post-row><template data-full><div sb:html="{p.body}"></div></template></li>
-      <li sb:for="p in products(sort:-date)" sb:bind:data-date="{p.date}"><found-row sb:bind:title="{p.title}" sb:bind:url="{p.url}" sb:bind:text="{p.summary}" sb:bind:date="{p.date}" sb:bind:picture="{p.picture}"></found-row><template data-full><p sb:text="{p.summary}"></p><div sb:html="{p.body}"></div></template></li>
+      <li sb:for="p in products(sort:-date)" sb:bind:data-date="{p.date}"><found-row sb:for="a in authors(limit:1)" sb:bind:title="{p.title}" sb:bind:url="{p.url}" sb:bind:text="{p.summary}" sb:bind:date="{p.date}" sb:bind:picture="{p.picture}" sb:bind:author="{a.title}" sb:bind:author-url="{a.url}"></found-row><template data-full><p sb:text="{p.summary}"></p><div sb:html="{p.body}"></div></template></li>
       <li sb:for="a in authors(limit:1)" data-date="2024-03-01"><found-row title="About" url="/about/" sb:bind:text="{site.about} {site.about_more}" date="2024-03-01" sb:bind:author="{a.title}" sb:bind:author-url="{a.url}"></found-row><template data-full><p sb:html="{site.about}"></p><p sb:html="{site.about_more}"></p></template></li>
       <li sb:for="a in authors(limit:1)" data-date="2024-03-01"><found-row title="Contact" url="/contact/" sb:bind:text="{site.address} {site.phone}" date="2024-03-01" sb:bind:author="{a.title}" sb:bind:author-url="{a.url}"></found-row><template data-full><p sb:html="{site.address}"></p><p sb:for="h in site.hours" sb:text="{h}"></p><p sb:text="{site.phone}"></p></template></li>
     </post-list>

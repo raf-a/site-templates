@@ -2,7 +2,7 @@
   <page-heading slot="heading" size="small" sb:bind:title="{b.title}" sb:bind:text="{b.excerpt}" sb:bind:body="{b.body}" sb:bind:category="{b.category.title}" sb:bind:tag="{b.tag.title}"></page-heading>
   <with-sidebar>
     <div class="post is-layout-flex is-stacked">
-      <div class="wp-block-post-date"><a sb:bind:href="{b.url}"><time sb:bind:datetime="{b.date | date:'iso'}" sb:text="{b.date | date:'long'}"></time></a></div>
+      <div class="wp-block-post-date"><time sb:bind:datetime="{b.date | date:'iso'}"><a sb:bind:href="{b.url}" sb:text="{b.date | date:'long'}"></a></time></div>
       <div class="wp-block-post-content is-layout-constrained" sb:html="{b.body}"></div>
     </div>
     <book-comments sb:bind:book="{b.slug}"></book-comments>

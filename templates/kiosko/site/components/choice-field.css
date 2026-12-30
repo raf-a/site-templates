@@ -5,7 +5,8 @@
 .wc-block-components-country-input,
 .wc-block-components-state-input { margin-top: 16px; }
 
-.components-combobox-control__suggestions-container { align-items: flex-start; display: flex; flex-wrap: wrap; line-height: inherit; position: relative; width: 100%; }
+.components-combobox-control__suggestions-container { align-items: flex-start; display: flex; flex-wrap: wrap; line-height: inherit; position: relative; transition: box-shadow 0.1s linear; width: 100%; }
+.components-combobox-control__suggestions-container:focus-within { box-shadow: 0 0 0 0.5px #007cba; }
 .components-base-control__field { position: relative; }
 input.components-combobox-control__input {
   background: #fff;

@@ -1,8 +1,5 @@
-<template sb:props="title:text, found-title:text, tab-title:text" sb:scoped>
-  <div class="alignwide" sb:bind:data-title="{found-title}" sb:bind:data-tab="{tab-title}">
-    <list-heading look="archive" sb:bind:title="{title}"><search-form></search-form></list-heading>
-    <dish-list>
-      <slot></slot>
-    </dish-list>
+<template sb:props="found-title:text, tab-title:text" sb:scoped>
+  <div class="alignwide" sb:bind:data-title="{found-title}" sb:bind:data-tab="{tab-title}" sb:bind:data-site="{site.title}">
+    <slot></slot>
   </div>
 </template>

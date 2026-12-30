@@ -1,0 +1,514 @@
+{
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 1014,
+      "sha256": "c83cdc146a883dd5de4c8fcb97592b84c11a06b5dc1896add0518218a52b7de6"
+    },
+    {
+      "path": "assets/css/main.css",
+      "bytes": 8881,
+      "sha256": "2272bfe2abeaccc45a928b26de215730f7783acc136be8941ebfbc577446f4bb"
+    },
+    {
+      "path": "assets/fonts/OFL.txt",
+      "bytes": 4139,
+      "sha256": "8c20a50549904e6aeae1efa2da151cf94ba5dc3341e7bfdb0a0dbfd74c328a12"
+    },
+    {
+      "path": "assets/fonts/inter/inter_500.ttf",
+      "bytes": 314712,
+      "sha256": "10d48331f5b3c7362ca357b00c17ac4863ad35199b13b0eceb0962c8c1ad7dc9"
+    },
+    {
+      "path": "assets/fonts/inter/inter_600.ttf",
+      "bytes": 315756,
+      "sha256": "e8cbc2b88bc4268237ff5e251776d3c54edcb14e015a9e66e4883bde4b55f13f"
+    },
+    {
+      "path": "assets/img/angled-roof.webp",
+      "bytes": 83964,
+      "sha256": "ca00f40190463960617430dd503e18ac4181fa58ea7173e60bd3d6b12fa15182"
+    },
+    {
+      "path": "assets/img/folded-facade.webp",
+      "bytes": 100774,
+      "sha256": "44c0f31ccba5dc8574436e541c502e04be66b2118fc7758be6ce43e97184ee02"
+    },
+    {
+      "path": "assets/img/green-wall.webp",
+      "bytes": 249360,
+      "sha256": "044e72c1ece83999a92fb880e935bde3f272cc0fd5e8d2c0e480662f3de79e17"
+    },
+    {
+      "path": "assets/img/light-gallery.webp",
+      "bytes": 123690,
+      "sha256": "480d989bfa8ed057a5b287bcb02dd6d44603ee0015e497375a97d17e92516c6b"
+    },
+    {
+      "path": "assets/img/night-balconies.webp",
+      "bytes": 82374,
+      "sha256": "99639d08984605a70deefa2178b06cc11f93b5d09c262617a2f8ecf80f5145fe"
+    },
+    {
+      "path": "assets/img/open-lattice.jpg",
+      "bytes": 325687,
+      "sha256": "15dd2d0e3f4aa677b8338f131cda2e8726bd1faf963213784f281e3961bce8bc"
+    },
+    {
+      "path": "assets/img/quiet-windows.webp",
+      "bytes": 126244,
+      "sha256": "a8b72c3a34a4ac883406005c0fab343d64894c978b3dda1b6bb00eed01e9409e"
+    },
+    {
+      "path": "assets/img/spiral-stair.webp",
+      "bytes": 118230,
+      "sha256": "7b7ef1992e6ddc642b746e3f1136f971c09420664653b40d122c21ccdeacf82c"
+    },
+    {
+      "path": "assets/img/visitor.svg",
+      "bytes": 239,
+      "sha256": "e3102eaf95321be403598e633ac7d07c440bd8b99a3832adf1ac345b530cc8aa"
+    },
+    {
+      "path": "components/base-layout.html",
+      "bytes": 966,
+      "sha256": "0af61f7ff0976c105e44aba2985118e10c96a3829dbcacb8bc63caf4ccf21bb4"
+    },
+    {
+      "path": "components/full-picture.css",
+      "bytes": 138,
+      "sha256": "bdc55bda52d34e380c98cdb8fbacb165a226fc22cdd9c440a2a691695d088ec1"
+    },
+    {
+      "path": "components/full-picture.html",
+      "bytes": 218,
+      "sha256": "c1b52bba2c89a237394a5f735e88df4da1c7e805d60ef572048ab30084259189"
+    },
+    {
+      "path": "components/matching-project.html",
+      "bytes": 719,
+      "sha256": "1fee429d79e2cb778ab951ebad201fbbc569def6975699fe537995f926f68cd0"
+    },
+    {
+      "path": "components/not-found.css",
+      "bytes": 257,
+      "sha256": "9a47bd8fe7107bd89c176a88faa0838c0b32e8e130b0b2a1934e609e249b5eb5"
+    },
+    {
+      "path": "components/not-found.html",
+      "bytes": 220,
+      "sha256": "b9dc5ef84fe8190837052da303b9c58ee8f8d5cf5a656b001075a03838890277"
+    },
+    {
+      "path": "components/picture-tones.css",
+      "bytes": 212,
+      "sha256": "668436f9c937262ba90a317926d2ab099b1202f6f53a2762592cf6a941b1d48b"
+    },
+    {
+      "path": "components/picture-tones.html",
+      "bytes": 946,
+      "sha256": "4059cc5efe19efa41513f0dc78325eec42182f245513e81e80f065a51812d7c3"
+    },
+    {
+      "path": "components/project-card.css",
+      "bytes": 157,
+      "sha256": "48b31fcbe471bc69021c3f003c2968b391b9d505be25b4311cd2d773d5cbdc1e"
+    },
+    {
+      "path": "components/project-card.html",
+      "bytes": 468,
+      "sha256": "f9bc79e1f942914d3128d9ec6f3f7566ae25a063265cfbac5db2a3219b0a26bc"
+    },
+    {
+      "path": "components/project-comment.css",
+      "bytes": 341,
+      "sha256": "5261d4b20a18168f294e1f9823145bec7e56c4866501080cbe0eb90074f2e152"
+    },
+    {
+      "path": "components/project-comment.html",
+      "bytes": 1120,
+      "sha256": "d69ef7b15d5913f9732172599f15492cb427b717b1f949839664ce4c0d005fca"
+    },
+    {
+      "path": "components/project-comments.css",
+      "bytes": 1585,
+      "sha256": "e1a81b8e48d1abf12f4a2ba27a16d7d2d47829782b208594a5df16c2fd09464d"
+    },
+    {
+      "path": "components/project-comments.html",
+      "bytes": 4620,
+      "sha256": "af11c76383c86654cafc77be210b8fe7407dbe04dffe025224d1ae58639312d6"
+    },
+    {
+      "path": "components/project-comments.js",
+      "bytes": 2552,
+      "sha256": "cac37f3932641a54c36be2dede30b3d99a87a2dbb72e593fcbbe4a298cb844ad"
+    },
+    {
+      "path": "components/project-grid.css",
+      "bytes": 336,
+      "sha256": "55a418a8a0879e0ac47a39c641d13e29bf5d32d7c2cc5b844f7b84c1c7781482"
+    },
+    {
+      "path": "components/project-grid.html",
+      "bytes": 152,
+      "sha256": "cfaedfe77776f92a3d6d22a6beaea265ee5cc9e440515efbccce68f1417b45a0"
+    },
+    {
+      "path": "components/project-heading.css",
+      "bytes": 400,
+      "sha256": "b98bddd865bd795164aaf8b290edb915703abdb25ab72c77d3aa1dd2f0f5d644"
+    },
+    {
+      "path": "components/project-heading.html",
+      "bytes": 844,
+      "sha256": "ad8609ed675e6c96c3a221d9f69af320e9cf102553c61902539cdbc285f2b394"
+    },
+    {
+      "path": "components/project-index.css",
+      "bytes": 54,
+      "sha256": "a3df05c6c599f5a8990b9cba30567a027ef4f57518f3bb300630a1a0bc7e0187"
+    },
+    {
+      "path": "components/project-index.html",
+      "bytes": 121,
+      "sha256": "9ee8296b38907558e27ab1e53a443fa883cec3731c29a7b48150ed7a72d7ea4a"
+    },
+    {
+      "path": "components/project-picture.css",
+      "bytes": 447,
+      "sha256": "98fce7955f1fd84a1b3e68b4a6a0776440242771ec855ac5ad49b6256fbc24a4"
+    },
+    {
+      "path": "components/project-picture.html",
+      "bytes": 612,
+      "sha256": "7b5b9c3ad1d77ddc1ddcd6eb50315248e2aa60fa15f5b33735acad0fd5d12a07"
+    },
+    {
+      "path": "components/project-row.css",
+      "bytes": 270,
+      "sha256": "8e6a5769264eac1125901b0044b6e500a1aa474d5696ed9cdb0f886c8e19688b"
+    },
+    {
+      "path": "components/project-row.html",
+      "bytes": 806,
+      "sha256": "bb05c75c509094445ec3f1ab88726e71fd247dbf99c6ef637a84363e7a92b9fa"
+    },
+    {
+      "path": "components/project-terms.css",
+      "bytes": 160,
+      "sha256": "c763333629f48542a39aa9a027e0733da29dfb53444d0d4f8ded45a9bd71a720"
+    },
+    {
+      "path": "components/project-terms.html",
+      "bytes": 727,
+      "sha256": "ac9222a8f7167bcd1c9e1d62cdf001f84f456c399db145daf0cd7aeb25a0c877"
+    },
+    {
+      "path": "components/search-form.css",
+      "bytes": 1041,
+      "sha256": "ca1d187c3b1439e2895df86dc77495d56fcabb2c3e14c56d5db85d4242e6327b"
+    },
+    {
+      "path": "components/search-form.html",
+      "bytes": 756,
+      "sha256": "42c3a1c4e43e0bf21ed44edfe5c29b42af7436ebbe57ca8c1b4883c5c87e73dc"
+    },
+    {
+      "path": "components/search-form.js",
+      "bytes": 2694,
+      "sha256": "09e31eea5c04e8a78973b9e564f1094ffc8c5fa6bc0b0b161d6c7c6187006903"
+    },
+    {
+      "path": "components/search-result.css",
+      "bytes": 179,
+      "sha256": "9a8a510d23c0332aebf09166a200bb05f678dc22856c3132f3baa8858c17ed0e"
+    },
+    {
+      "path": "components/search-result.html",
+      "bytes": 680,
+      "sha256": "5214293c849300c7a7ef9104e5fa5e18280ac816410040bcf20d7c92101ee1af"
+    },
+    {
+      "path": "components/search-results.css",
+      "bytes": 540,
+      "sha256": "bbfbc93ad726fb32a7c03fee4b46f7c9590cbade7b86f7e175b8aea1b9072a76"
+    },
+    {
+      "path": "components/search-results.html",
+      "bytes": 367,
+      "sha256": "5f914e7684ed3917c2fc083e216692fbfc0e2a693aa87f93dc953dde230c4001"
+    },
+    {
+      "path": "components/site-footer.css",
+      "bytes": 549,
+      "sha256": "885a5e12c86da5e2aa3ecc2c1ac5bd694593e4ada6e03ee5cc0d555b8a8d064e"
+    },
+    {
+      "path": "components/site-footer.html",
+      "bytes": 359,
+      "sha256": "1dacab7060652a77b80b1f4e491ae76f868d925f81b1a99ea19d3a8e33f60f07"
+    },
+    {
+      "path": "components/site-header.css",
+      "bytes": 588,
+      "sha256": "311ba85519fd38e480b9cf6e018eafe691b544217cf723ffd81b2b0e224d6b4e"
+    },
+    {
+      "path": "components/site-header.html",
+      "bytes": 545,
+      "sha256": "c9b18469a280ac341591b5d82fd11af51ea7dfcd8a0947a8872d5bc444d8f9ed"
+    },
+    {
+      "path": "components/site-menu.css",
+      "bytes": 2622,
+      "sha256": "9a74031f2f61b57bb7340f3fa7629381fa3221417eea5bf9d06fe990dd1750b0"
+    },
+    {
+      "path": "components/site-menu.html",
+      "bytes": 1190,
+      "sha256": "df3b0faf3fef5c5880df6618778ab9f4b33a676398668519240949f0a7ec678b"
+    },
+    {
+      "path": "components/site-menu.js",
+      "bytes": 1940,
+      "sha256": "7acd9483641f8339e1fdd3bfa49fd6acdb6b5a48775dcd120eaa9c72c2f78156"
+    },
+    {
+      "path": "components/studio-intro.css",
+      "bytes": 932,
+      "sha256": "967488b953971de0d94e0d70efef18d87ee1f09fcaa433b97dad0081d93bca4c"
+    },
+    {
+      "path": "components/studio-intro.html",
+      "bytes": 938,
+      "sha256": "92f04cc0e871010e085b6806c28c33529bb2869d564f3b681d4e27c08ffe5948"
+    },
+    {
+      "path": "components/text-column.css",
+      "bytes": 227,
+      "sha256": "b6aa9e26f915a0b9323022e7ff37bba3eb5279f306e1998f12ae9f06ce129ae5"
+    },
+    {
+      "path": "components/text-column.html",
+      "bytes": 504,
+      "sha256": "0dc81df6d2c730a1c21da7f0c247415736906e45bf97f6d4b23936f4ee7f9113"
+    },
+    {
+      "path": "data/categories/architecture/entry.json",
+      "bytes": 30,
+      "sha256": "2aa0abab19ad143c0d05e32f2f11d2bf4328d00edf32b1837d547b7d1dd6659e"
+    },
+    {
+      "path": "data/categories/interiors/entry.json",
+      "bytes": 27,
+      "sha256": "d83fbfc246bad509b3542672903e3b59f511294617504d7ef534b9ff95547a28"
+    },
+    {
+      "path": "data/categories/landscapes/entry.json",
+      "bytes": 28,
+      "sha256": "af6761beedd36bb96509a9969fa7c6b1e4651ae70408f43e515815bc183b025d"
+    },
+    {
+      "path": "data/categories/schema.json",
+      "bytes": 160,
+      "sha256": "893c01b1879e13637b8f9c5ec7b6eb19edd624716097f72941088a2b32aa3632"
+    },
+    {
+      "path": "data/comments/anna/entry.json",
+      "bytes": 138,
+      "sha256": "4db394f11ce89c050fb6c5e5ea2bc31241170816af20e24516b832f461d1bda8"
+    },
+    {
+      "path": "data/comments/reply-to-anna/entry.json",
+      "bytes": 124,
+      "sha256": "375707410da1d31bda3fd18ffa6252e2c7d9fe1a566ee962a9d0ca3ebf8642a8"
+    },
+    {
+      "path": "data/comments/schema.json",
+      "bytes": 598,
+      "sha256": "05e9e46c161fffdabb65653efc4600b901d8adcab71c9dc260a54b3f89cb0187"
+    },
+    {
+      "path": "data/pages/info/body.html",
+      "bytes": 98,
+      "sha256": "20aa462f65b076c3ff08c36317ef70af62af5f69f9bb77f48eb413176f232179"
+    },
+    {
+      "path": "data/pages/info/entry.json",
+      "bytes": 73,
+      "sha256": "57c263eb511a59dd8537322cf768546f01f9fc373ccf231de94e3352aab46a13"
+    },
+    {
+      "path": "data/pages/schema.json",
+      "bytes": 607,
+      "sha256": "bb47289e5ac909d37e2ae4bf0eab6346b6931606628b03d1fa6be45074533be6"
+    },
+    {
+      "path": "data/projects/angled-roof/body.html",
+      "bytes": 259,
+      "sha256": "c39f0d42c56955061fe37a03d34279ad4b9d902a55bc32afc9adee3fdc434a29"
+    },
+    {
+      "path": "data/projects/angled-roof/entry.json",
+      "bytes": 470,
+      "sha256": "ed4715ace070644ce92292eb2cec86496fede868654a7fdadc3b1e26844a586f"
+    },
+    {
+      "path": "data/projects/folded-facade/body.html",
+      "bytes": 116,
+      "sha256": "2e773a98ba74c2dd18d767472087e0436395614762421b389c3df01bb68a267f"
+    },
+    {
+      "path": "data/projects/folded-facade/entry.json",
+      "bytes": 338,
+      "sha256": "c3ee056c0d70d0b57deb0d1bf262dac7f678bdb3243aeccf179611e4a80f7214"
+    },
+    {
+      "path": "data/projects/green-wall/body.html",
+      "bytes": 112,
+      "sha256": "77dc7fa9f8d44dba2d689266a7714aad82937c367ef09763990bfeac171740c9"
+    },
+    {
+      "path": "data/projects/green-wall/entry.json",
+      "bytes": 351,
+      "sha256": "1ecbe8a2d20ee5110acce12f607bce3fa4f79288d334ad9c4a6799c77a173343"
+    },
+    {
+      "path": "data/projects/light-gallery/body.html",
+      "bytes": 118,
+      "sha256": "4540c94ef7bc94433ab11d892c842102de5bdcbb00607eed268872745116f107"
+    },
+    {
+      "path": "data/projects/light-gallery/entry.json",
+      "bytes": 396,
+      "sha256": "8926ba8bc46115585740baccca0f716e3095f2c57465bf138ac69c2ef85d0d88"
+    },
+    {
+      "path": "data/projects/night-balconies/body.html",
+      "bytes": 106,
+      "sha256": "904ac312e3825c5d0fa864b516f926b10f3d88348ad9eef4effc304f520fe62e"
+    },
+    {
+      "path": "data/projects/night-balconies/entry.json",
+      "bytes": 355,
+      "sha256": "8cf8a93b1b4590c197c0081f81ac10beb151086aa80ba509b85f095910f6873c"
+    },
+    {
+      "path": "data/projects/open-lattice/body.html",
+      "bytes": 180,
+      "sha256": "45809a474c8af1acd022001290752ff47ffcfa8d799da425df576fb1f0e94d45"
+    },
+    {
+      "path": "data/projects/open-lattice/entry.json",
+      "bytes": 475,
+      "sha256": "6eb43785f61e383dd9051f457cc4ddb6662a28e9c1d8c9f1521a7a16cd4f5298"
+    },
+    {
+      "path": "data/projects/quiet-windows/body.html",
+      "bytes": 110,
+      "sha256": "0acf5718a9e6036affdf89391fb083080853d0dfcd6a1c62bb5b9f49e677a008"
+    },
+    {
+      "path": "data/projects/quiet-windows/entry.json",
+      "bytes": 406,
+      "sha256": "8bc39b2e507f52c778af8008bdb34e34fbe6785432fc233f2fcf9aaaa5312f5a"
+    },
+    {
+      "path": "data/projects/schema.json",
+      "bytes": 1246,
+      "sha256": "b5fad850283ca98486de50cdb2a4218ea0688c0dd52b82f342c7aaad7d7fd847"
+    },
+    {
+      "path": "data/projects/spiral-stair/body.html",
+      "bytes": 188,
+      "sha256": "8c9094bd65ebb84778bdde825fdb96a323620172efab90b5508fc3004d5cb009"
+    },
+    {
+      "path": "data/projects/spiral-stair/entry.json",
+      "bytes": 415,
+      "sha256": "becdeccd83146698c35b3d22ba5c55f8d26a815b4449ac0c6a694285c0bcb428"
+    },
+    {
+      "path": "data/site/entry.json",
+      "bytes": 864,
+      "sha256": "d5319a8765684a6f288a460bbd2e99f45d6684db087c3933d33b3a467d9fff09"
+    },
+    {
+      "path": "data/site/schema.json",
+      "bytes": 1429,
+      "sha256": "a75751af040ff6cfd22f18de2f3cb92fe0388ef79b634d9314f121ba2dff4514"
+    },
+    {
+      "path": "data/tags/concrete/entry.json",
+      "bytes": 26,
+      "sha256": "f2128d161c8e2135fefa0b40e70a420c999f0fd7a0cc40cd132c43bcf73db7cd"
+    },
+    {
+      "path": "data/tags/glass/entry.json",
+      "bytes": 23,
+      "sha256": "71c384413fbaa093603da532096c4f7118b0f513f9667fd92a5fa0a2bb8f137a"
+    },
+    {
+      "path": "data/tags/metal/entry.json",
+      "bytes": 23,
+      "sha256": "338115cf14546267fa95bed05b8ff839d206efff7c65369aaba4ed42481e16f6"
+    },
+    {
+      "path": "data/tags/schema.json",
+      "bytes": 154,
+      "sha256": "53b023ff65c734d85cdbed21a15877067f85e31f13b8ce0f58a9335941fdf370"
+    },
+    {
+      "path": "data/tags/timber/entry.json",
+      "bytes": 24,
+      "sha256": "6334c67aad8612c11bf637254fbcc7407799ddc732052e96809789f2a11c1f1f"
+    },
+    {
+      "path": "pages/404.html",
+      "bytes": 178,
+      "sha256": "ec463b3ba79641860da7b68a7ffc78ee633dffe15aa6058bf21964d8146c374e"
+    },
+    {
+      "path": "pages/[slug].html",
+      "bytes": 392,
+      "sha256": "31a9315865d930003b666828b309002de2e4105fc49289dfcde42a1a9ce58e60"
+    },
+    {
+      "path": "pages/category/[slug].html",
+      "bytes": 1205,
+      "sha256": "3cdf25e12429495b217b5f70e4e36da9705ef41b7a82f8bac1b25935caa073f3"
+    },
+    {
+      "path": "pages/index.html",
+      "bytes": 1101,
+      "sha256": "a3414a7afd4969a8372855a3c9ddddc6060ac9113c6aecbde6e11d72acd28f9e"
+    },
+    {
+      "path": "pages/search.html",
+      "bytes": 683,
+      "sha256": "6fa20d04e4829fd0a3d1e258552aaa524d1f2519a52a19dea751f254ab295970"
+    },
+    {
+      "path": "pages/tag/[slug].html",
+      "bytes": 1194,
+      "sha256": "37d5d7d24774ab88409679558e6f09ed2aaa7ac8aaddedfae2ab7d0a29415c72"
+    },
+    {
+      "path": "pages/work.html",
+      "bytes": 675,
+      "sha256": "f13aa1b60a5013209132d69267fac7b9ceedeb15f47e412a6e26eb1430bb6295"
+    },
+    {
+      "path": "pages/work/[slug].html",
+      "bytes": 642,
+      "sha256": "da4751712c99f7640c50d1c58e401a8c1fe980f9ad642d48ea03003643935af4"
+    },
+    {
+      "path": "sb.json",
+      "bytes": 20,
+      "sha256": "b8b12029a96a701b23283f9bd1078261d725e4cae7f1709a4e35851e6bdf9fe7"
+    }
+  ]
+}

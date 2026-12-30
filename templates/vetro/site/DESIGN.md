@@ -8,7 +8,7 @@ The portfolio of an architecture studio, printed in two colors. A port of the Wo
 - The theme's three other styles (Orchids, Lemon, Neutral) are in Content > Site for the whole site, and as section colors for one part.
 
 ## Typography
-Inter for everything: one very large, tight sentence per page, and medium weight for the rest. The name of the site is in the font of the computer.
+Inter for everything: one very large, tight sentence per page, and medium weight for the rest.
 
 ## Layout
 Everything starts at the left edge and leaves the right side empty. Two large projects, then four in a row. One picture over the whole window.

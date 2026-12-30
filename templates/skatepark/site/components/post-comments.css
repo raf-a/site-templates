@@ -11,4 +11,4 @@ input:not([type=hidden], [type=checkbox]), textarea { box-sizing: border-box; di
 input:not([type=hidden]), textarea { background-color: var(--wp--preset--color--background); border: var(--line) solid var(--wp--preset--color--primary); border-radius: var(--corners); color: var(--wp--preset--color--primary); font-family: inherit; font-size: 1em; }
 .consent { display: flex; gap: 0.25em; }
 #remember { margin-top: 0.35em; }
-.send button { box-sizing: border-box; display: inline-block; line-height: inherit; overflow-wrap: anywhere; padding: calc(0.667em + 2px) calc(1.333em + 2px); text-align: center; }
+.send button { box-sizing: border-box; display: inline-block; line-height: normal; overflow-wrap: anywhere; padding: calc(0.667em + 2px) calc(1.333em + 2px); text-align: center; }

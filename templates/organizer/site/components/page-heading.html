@@ -1,5 +1,5 @@
-<template sb:props="title:text, topic:text?" sb:scoped>
-  <div class="has-global-padding">
+<template sb:props="title:text, topic:text?, sides:select(space|none)=space" sb:scoped>
+  <div class="has-global-padding" sb:bind:data-sides="{sides}">
     <h1 class="alignwide" sb:if="topic"><span sb:text="{title}: "></span><span sb:text="{topic}"></span></h1>
     <h1 class="alignwide" sb:else sb:text="{title}"></h1>
   </div>

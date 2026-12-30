@@ -1,0 +1,669 @@
+{
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 1179,
+      "sha256": "ffdde47337b57c2eb485b3001c691540962ba7b60ffcc4d61593ee6cc6761425"
+    },
+    {
+      "path": "assets/css/main.css",
+      "bytes": 12270,
+      "sha256": "6df83eb9cb12c02c424f04829e0d534366ce0104188ccf4a9a448096899434f0"
+    },
+    {
+      "path": "assets/fonts/red-hat-display/OFL.txt",
+      "bytes": 4392,
+      "sha256": "a7feee73f4584b0d13b1519a2a820c4c582d0fd868c1c91fff1a9d5a8c0c73bc"
+    },
+    {
+      "path": "assets/fonts/red-hat-display/red-hat-display-500.woff2",
+      "bytes": 13120,
+      "sha256": "8ca53b08f3b7eb9c6d27155e46cf532bd0394559df02297a40d04a53a54c35b1"
+    },
+    {
+      "path": "assets/fonts/red-hat-display/red-hat-display-500italic.woff2",
+      "bytes": 14136,
+      "sha256": "7b5d194f0c067ace578d7670a2d08000ba609a0482c30560037638befc4a2b73"
+    },
+    {
+      "path": "assets/fonts/red-hat-display/red-hat-display-700.woff2",
+      "bytes": 13180,
+      "sha256": "57f41f0328fb624e235fe6f1d79ae59f04139f55ad516a847c47dd29d28e5a35"
+    },
+    {
+      "path": "assets/fonts/red-hat-display/red-hat-display-700italic.woff2",
+      "bytes": 13984,
+      "sha256": "716decc03517cfad046d312c733c0e25d080dac39575cff6f28cc4b5822d5320"
+    },
+    {
+      "path": "assets/fonts/red-hat-display/red-hat-display-900.woff2",
+      "bytes": 12500,
+      "sha256": "405b6fb6c59b64d0dae16861b6a0af6e729bf37023e8e8dace368aaad2943a60"
+    },
+    {
+      "path": "assets/fonts/red-hat-display/red-hat-display-900italic.woff2",
+      "bytes": 13288,
+      "sha256": "73eaecce3ac8ca60b67fb6ee17a9ed4f4dabd3504712a878e2ee4f27a7adcfc0"
+    },
+    {
+      "path": "assets/fonts/red-hat-display/red-hat-display-italic.woff2",
+      "bytes": 13280,
+      "sha256": "fe7339f8b957960e5363d5d8eb54fc9c75e900ad06de50dba45bfb2c9788049e"
+    },
+    {
+      "path": "assets/fonts/red-hat-display/red-hat-display-regular.woff2",
+      "bytes": 12632,
+      "sha256": "4e6eb91a08240ca79c4b8ec1e0acdcbca08390ae46bf5d5589714a0da8e01c14"
+    },
+    {
+      "path": "assets/img/drop-in.jpg",
+      "bytes": 104396,
+      "sha256": "eacb88268a61c6f64aefc167e4273cad8b693e209315cc79d49895ac7b07c7ad"
+    },
+    {
+      "path": "assets/img/palm-trees.jpg",
+      "bytes": 96627,
+      "sha256": "69fb03fe20e4bc49fd427db8574f892d523eb8723f2a1de5b1cc35884303b532"
+    },
+    {
+      "path": "assets/img/riding-skateboard.webp",
+      "bytes": 44888,
+      "sha256": "ac3620d17d5b6474d36104a5fd3467f3e5ba9406b591009e4cd0a3a174593da1"
+    },
+    {
+      "path": "assets/img/skateboard-sideways.jpg",
+      "bytes": 55576,
+      "sha256": "01c4637bfffccc47cad739ffb93e3cf7d9ed7d55e53a45d622f776ec211e7d1e"
+    },
+    {
+      "path": "assets/img/skatepark.jpg",
+      "bytes": 111917,
+      "sha256": "458d3834af4bcb6a5e9bd61637cb2d41d67ac633a2109685588863edff0c78ee"
+    },
+    {
+      "path": "assets/img/visitor.svg",
+      "bytes": 230,
+      "sha256": "c5652c5c92d137a1bafb3d66dccb2ad5e006c8103ea29a58f210a03a6da991f2"
+    },
+    {
+      "path": "assets/img/wheels.jpg",
+      "bytes": 72174,
+      "sha256": "fde23b8cf1165a865ba60c75cf051cc49df5e32ef15fb9eb8ab37596b38ec23c"
+    },
+    {
+      "path": "components/base-layout.html",
+      "bytes": 1331,
+      "sha256": "359e0f8a61408ada90595688fc2d83949d8853f2319ce26efd41aae321fb3cde"
+    },
+    {
+      "path": "components/big-quote.css",
+      "bytes": 293,
+      "sha256": "fc3342addab9444e6816f18e78a3ecb86fd49560af9b334f9c0b9d270653d43f"
+    },
+    {
+      "path": "components/big-quote.html",
+      "bytes": 340,
+      "sha256": "edd57c0305c765788485390f7c70a4c55112f798d3b824051c3714812ad90792"
+    },
+    {
+      "path": "components/coach-list.css",
+      "bytes": 636,
+      "sha256": "1f081cba84b63e1cdd5728edc29def2451928b4461abbf1db99d6cc87b760a4a"
+    },
+    {
+      "path": "components/coach-list.html",
+      "bytes": 398,
+      "sha256": "9f924d283b342d74b10b5cc23cf950b732570b5194f3abbbc0682233cbeffbaf"
+    },
+    {
+      "path": "components/featured-picture.css",
+      "bytes": 153,
+      "sha256": "012c41799a2521c3766ace185e2adb3c0ba6602cc60b45d3cc75f8780a8d4200"
+    },
+    {
+      "path": "components/featured-picture.html",
+      "bytes": 273,
+      "sha256": "3477b2a41a74c53799443ef1e18574aeee8c8b2b6c4f47a4a88bdb417f7c3c14"
+    },
+    {
+      "path": "components/framed-picture.css",
+      "bytes": 504,
+      "sha256": "28a68b7c9678b53b069b9d07432d032b2081eb779937997631d10f769a458233"
+    },
+    {
+      "path": "components/framed-picture.html",
+      "bytes": 436,
+      "sha256": "029759f4b111e1ce808b59820b1a2dfdb1c44858cd9a08cbc9c520a2549d980d"
+    },
+    {
+      "path": "components/framed-story.css",
+      "bytes": 576,
+      "sha256": "f30edee8e637b9f64ab409d99eb8e0456d98c4b699f451a15d1e74d510a7efc1"
+    },
+    {
+      "path": "components/framed-story.html",
+      "bytes": 1018,
+      "sha256": "4ea545f5bad16430e5649f3205864b75accaf46a15c86ee47b373e1f99c04ebc"
+    },
+    {
+      "path": "components/home-opening.css",
+      "bytes": 110,
+      "sha256": "745dd41d2ce2d47cc87e1c7df67d27f843b90734ba9a31def62f0585e54f8977"
+    },
+    {
+      "path": "components/home-opening.html",
+      "bytes": 348,
+      "sha256": "72abe6d000dc31e893ec4657ab7a25ef2fa5c6dc645659666db5dadda57f13d4"
+    },
+    {
+      "path": "components/list-heading.css",
+      "bytes": 31,
+      "sha256": "3d397f21e98f555f19dcef287ee7ed94e0bac5c9ae7041339134a8d4d6581e20"
+    },
+    {
+      "path": "components/list-heading.html",
+      "bytes": 210,
+      "sha256": "972f667394afbf7044456bf8c33e92bb3ce3cbaf3f2e5983121832f0dd2c0217"
+    },
+    {
+      "path": "components/not-found.css",
+      "bytes": 119,
+      "sha256": "b59fcbba792725b11e92c0073ef14e6eacd69ca059c2cb3a0a1b8d1fb90e7b9d"
+    },
+    {
+      "path": "components/not-found.html",
+      "bytes": 244,
+      "sha256": "5326871de27ef84a970d01f50d736096b6490890de60ceb490a6e184e815c471"
+    },
+    {
+      "path": "components/page-heading.css",
+      "bytes": 399,
+      "sha256": "d1cdcf667154e6c9c7ecda524c31eec81b2b71730c707b417e29772e013fa6a5"
+    },
+    {
+      "path": "components/page-heading.html",
+      "bytes": 288,
+      "sha256": "ac4688d5b247c1e4a9be39b782285165a5fbd3cb7686c9ee2ab26f8b41bf4a9a"
+    },
+    {
+      "path": "components/picture-tones.css",
+      "bytes": 212,
+      "sha256": "786c00e88197f960d1dda694e541d53d0bc329fb2331655d4a905e404bc8ac2a"
+    },
+    {
+      "path": "components/picture-tones.html",
+      "bytes": 4088,
+      "sha256": "a430f884f332e6409a0c97f8804973b629ced9614d2417abc18ac984a7d7f57e"
+    },
+    {
+      "path": "components/post-card.css",
+      "bytes": 651,
+      "sha256": "56802b16f6d9ef95efffff494767d95ccaf343fa95734a2775adf935faf101e4"
+    },
+    {
+      "path": "components/post-card.html",
+      "bytes": 929,
+      "sha256": "02539f560885eee8ea137a21c8f311d1b417537c6136bf924e4861c1f69c3f59"
+    },
+    {
+      "path": "components/post-comment.css",
+      "bytes": 325,
+      "sha256": "2f2064aedb37598326d175e1b10bad4d39d65995bfa7a6bd3e478bfe23c6f4b3"
+    },
+    {
+      "path": "components/post-comment.html",
+      "bytes": 795,
+      "sha256": "547ad32c10d7401a92051af601ec7edc86ae14c8fd2d280749d6c84aa03cc51a"
+    },
+    {
+      "path": "components/post-comments.css",
+      "bytes": 1075,
+      "sha256": "d253bce047e1f08ae8d4d4db0dfffa0faa778a424fd41e66991d53e2ae177363"
+    },
+    {
+      "path": "components/post-comments.html",
+      "bytes": 4865,
+      "sha256": "dca6df789aa77ee8b50aedba7f756fe65ae85b97ac25772f22c0214ca5300841"
+    },
+    {
+      "path": "components/post-comments.js",
+      "bytes": 2051,
+      "sha256": "5655ff2fdcca6880abaeab82833d0d98b1e36ca9e5d8eb2f2747ffb37e4a6344"
+    },
+    {
+      "path": "components/post-end.css",
+      "bytes": 426,
+      "sha256": "6db61fc7833f29240698e97de41b13ae304067ebc19234b4184c76c47c9724bb"
+    },
+    {
+      "path": "components/post-end.html",
+      "bytes": 994,
+      "sha256": "b5febb6f6e452a3a5aacbfa38ddb2a0ae50862c0d2ef93a1cfedb98ed41f28ad"
+    },
+    {
+      "path": "components/post-list.css",
+      "bytes": 787,
+      "sha256": "3abf72d4009445fb43055cbdd95bcaadb4aa128dc9f0a43610097ab3d9d730d3"
+    },
+    {
+      "path": "components/post-list.html",
+      "bytes": 490,
+      "sha256": "a92a86ead2d4ca8e3d44636fce8e7193b20f9f19c63d5d313796721076abf1f4"
+    },
+    {
+      "path": "components/post-list.js",
+      "bytes": 1357,
+      "sha256": "acbd4a37439668ab4fa961bd204c17de40fbfe82ced8825fe293ce7154dfdbd2"
+    },
+    {
+      "path": "components/post-neighbors.css",
+      "bytes": 141,
+      "sha256": "4fde9b789dd02d00fe00f6f45d8ec706576bbc286861b7ae5de6f71534a4d0a7"
+    },
+    {
+      "path": "components/post-neighbors.html",
+      "bytes": 1205,
+      "sha256": "7517bc569c00b034c994b2ec171dc09f9f47265f99f243ec323c558e330e5006"
+    },
+    {
+      "path": "components/question-answer.html",
+      "bytes": 220,
+      "sha256": "41793f1c51e8c7506b7b6e6762ae1aba4616920f4725db93b5767fb5026c87c4"
+    },
+    {
+      "path": "components/search-form.css",
+      "bytes": 1105,
+      "sha256": "307d15fe31d5146f5e9f0c11dde45e5a7ba699bb1a2dd0cbcd47c3ea7d8a7763"
+    },
+    {
+      "path": "components/search-form.html",
+      "bytes": 518,
+      "sha256": "a3b2cb3365fd36e1c8256d0bbc605ba316566f589f9584079ab3f193c7402aa4"
+    },
+    {
+      "path": "components/search-results.css",
+      "bytes": 111,
+      "sha256": "2f94e77a1f98e8dbbfcfab3459b60b7f83701085b6682bd2ea7aa58ef24f0943"
+    },
+    {
+      "path": "components/search-results.html",
+      "bytes": 168,
+      "sha256": "f558d96b5a994663a09057ce86cc63836b27726f5ae9007521e0b2461fb999f5"
+    },
+    {
+      "path": "components/search-results.js",
+      "bytes": 2924,
+      "sha256": "8b2749d45b45f2db662586177ab9584c237a7a232edd18a3614c19170594d36c"
+    },
+    {
+      "path": "components/search-row.css",
+      "bytes": 222,
+      "sha256": "4764cb6b370036f7d313d67da28f30bb8c2aa9be99443619f0de526cd0c1ef6d"
+    },
+    {
+      "path": "components/search-row.html",
+      "bytes": 305,
+      "sha256": "b5d207a0b9c65aa15ab7aa5659e2713d8aa59a9221b9420f3a4ff428dd88f4ca"
+    },
+    {
+      "path": "components/site-footer.css",
+      "bytes": 304,
+      "sha256": "17c54db8b1d8a06be6882df8c67908acbc38c70994b84b0af638eb958f14be23"
+    },
+    {
+      "path": "components/site-footer.html",
+      "bytes": 1275,
+      "sha256": "94882b6f392b6461b6603be11e1b7a7336b1a82ebb883b971c1738eaf59b7c13"
+    },
+    {
+      "path": "components/site-header.css",
+      "bytes": 245,
+      "sha256": "612da82f046c2a0c6f6e226f0e30aaa192e7ef73475beebc799b604ddf261ef6"
+    },
+    {
+      "path": "components/site-header.html",
+      "bytes": 473,
+      "sha256": "276dc23eb72699013724bfe738d65d3b31344c9d96799f5db49bbb03978538f7"
+    },
+    {
+      "path": "components/site-menu.css",
+      "bytes": 1879,
+      "sha256": "5ec7c1f3e914d3305b31c450e04d4facef48d6dabbda23a1115f6a1da306dccb"
+    },
+    {
+      "path": "components/site-menu.html",
+      "bytes": 1256,
+      "sha256": "32d55551f6998dc61c51aaf9ec639e197f0151c2dc703cc9aa7d8c1204e3e1cc"
+    },
+    {
+      "path": "components/site-menu.js",
+      "bytes": 2133,
+      "sha256": "ae4634be2f9e6a91cc029939b32d5e77e8cf91e5814ce24343434d370d638f3f"
+    },
+    {
+      "path": "components/social-links.css",
+      "bytes": 690,
+      "sha256": "2ba6fe8a023e6e8fc2be03b542cfb96382e7c5ca333af71b50eae12d40338887"
+    },
+    {
+      "path": "components/social-links.html",
+      "bytes": 5889,
+      "sha256": "2d73c17fc4ceb0110bef1bcd7667b3257afef1d12a42a9c122ae28440b3820c2"
+    },
+    {
+      "path": "components/text-with-quote.css",
+      "bytes": 351,
+      "sha256": "d7d784272262a1fed436bea24618c481b70faacd46e5fd1c372aac52c481bc44"
+    },
+    {
+      "path": "components/text-with-quote.html",
+      "bytes": 543,
+      "sha256": "d59b09b1eee2422294b527265e9a109f84d03066eccbe1fd57b7e805e8766eb7"
+    },
+    {
+      "path": "components/titled-text.html",
+      "bytes": 145,
+      "sha256": "a9c2a5269698aac64fada63bb40eddb7a67e72892051a206fde7e9dff7220c6f"
+    },
+    {
+      "path": "components/wide-picture.css",
+      "bytes": 288,
+      "sha256": "b4e740cf792def707ff36c40cf9d8c81526d42c9a4bdc4440eaabec3cc455d9e"
+    },
+    {
+      "path": "components/wide-picture.html",
+      "bytes": 464,
+      "sha256": "a33bdd6d0c78ef886a481b6bd2e9a193d2a56173b76d702f04d4e00422377111"
+    },
+    {
+      "path": "data/authors/schema.json",
+      "bytes": 234,
+      "sha256": "c37df909eb091aed29d5b0ed864bf3068c6c328c1c3a311048be1225b5f54040"
+    },
+    {
+      "path": "data/authors/skatepark/entry.json",
+      "bytes": 90,
+      "sha256": "8a88eaab671c212cd9d6dee40bb9aabd016aaac44348c30e3c67a01b4035efe9"
+    },
+    {
+      "path": "data/categories/camp/entry.json",
+      "bytes": 22,
+      "sha256": "2eaaecfaabc86170b2ff78a3a9b783c58e6fddae784cb07e8c6e68d40d6d5aa9"
+    },
+    {
+      "path": "data/categories/gear/entry.json",
+      "bytes": 22,
+      "sha256": "3edceeb63bce07ca6161d4d4e33b07dad761168aeba06c74b142990e9809b2e2"
+    },
+    {
+      "path": "data/categories/schema.json",
+      "bytes": 160,
+      "sha256": "893c01b1879e13637b8f9c5ec7b6eb19edd624716097f72941088a2b32aa3632"
+    },
+    {
+      "path": "data/categories/tricks/entry.json",
+      "bytes": 24,
+      "sha256": "57585e001da077c096f0e6c8e4dda3944d9f7d345fb43f0cef0ba493dee82b3d"
+    },
+    {
+      "path": "data/coaches/bob-lopez/entry.json",
+      "bytes": 26,
+      "sha256": "26b47436b7f64d8846d50e7004e930ef760b5b2c31545db5cf30ef9690d316a1"
+    },
+    {
+      "path": "data/coaches/buddy-sellers/entry.json",
+      "bytes": 30,
+      "sha256": "e4db409f9e62dc5202ae53f3b5818f4d5a8dc4c472498d56f65c7a4da4b22133"
+    },
+    {
+      "path": "data/coaches/chris-wright/entry.json",
+      "bytes": 29,
+      "sha256": "6ad4cf43ed425b6889e837f350b4352ea922935c631ff3dfd45bad2bec461fae"
+    },
+    {
+      "path": "data/coaches/kaden-price/entry.json",
+      "bytes": 28,
+      "sha256": "ad3fa6883b7124c6f79569cfc7e0b836aa44ee0ce87942a23d2cf1d1d6ff458b"
+    },
+    {
+      "path": "data/coaches/lily-rivera/entry.json",
+      "bytes": 28,
+      "sha256": "16d40839e373dd4692843b07060f958a5d545e77c5a8572c1e1aeea8a7f67244"
+    },
+    {
+      "path": "data/coaches/mehmet-farrow/entry.json",
+      "bytes": 30,
+      "sha256": "fd725e7c45e9046bdbf3096e79cea74f004a14d28e72f55a84909fadba5bb268"
+    },
+    {
+      "path": "data/coaches/sammy-sanchez/entry.json",
+      "bytes": 30,
+      "sha256": "dfabf596a5412e79b640d7e6d1c244284a041cc57322976d6820b9642702e7e4"
+    },
+    {
+      "path": "data/coaches/schema.json",
+      "bytes": 156,
+      "sha256": "e39db04343115d031fb15a05d75e5abf8aedd967b37d0d1523cd59d0861dc830"
+    },
+    {
+      "path": "data/coaches/steph-harper/entry.json",
+      "bytes": 29,
+      "sha256": "c79b1d3893c6ba68a22bb57f5276daacec6d9917ef7eff0ca6a735f449167e12"
+    },
+    {
+      "path": "data/coaches/tammy-habich/entry.json",
+      "bytes": 29,
+      "sha256": "87b000b8235d16011c09a2607a1bf1cc9aeb75966d19014330b3fc1a497eda6c"
+    },
+    {
+      "path": "data/coaches/tye-barclay/entry.json",
+      "bytes": 28,
+      "sha256": "b0887d25b042852a38f68cf6a7e46003f858a7ce1aead58486b75bd3286a9369"
+    },
+    {
+      "path": "data/comments/reply-to-sam/entry.json",
+      "bytes": 215,
+      "sha256": "7fca5fb595b815bd589f150eb930b018dfd72a7fb6244af850cb5aad71f83c49"
+    },
+    {
+      "path": "data/comments/sam/entry.json",
+      "bytes": 171,
+      "sha256": "06fe64426c485444ad454d7a9109593c5d9b58f0c47c3f7a6ac7e2f8561f7483"
+    },
+    {
+      "path": "data/comments/schema.json",
+      "bytes": 657,
+      "sha256": "d2520519bc8c7953f154802c1f3d95ed59e8de1fe23c1ff9f220fb1cbcaedcd7"
+    },
+    {
+      "path": "data/posts/a-day-at-the-bowl/body.html",
+      "bytes": 244,
+      "sha256": "3beecb75b3fd202fba02a4aad15234ba5742f5f0e131a77bf6caeedfd2810764"
+    },
+    {
+      "path": "data/posts/a-day-at-the-bowl/entry.json",
+      "bytes": 254,
+      "sha256": "91fecda0d4f9d9ed6e7730adea230e4894366b9cd67f05e9c45471fc907af79c"
+    },
+    {
+      "path": "data/posts/how-to-look-after-your-wheels/body.html",
+      "bytes": 223,
+      "sha256": "f749d3a033e0b429626422324a4282112ced99992820c65b39a6a78bd4fe60d7"
+    },
+    {
+      "path": "data/posts/how-to-look-after-your-wheels/entry.json",
+      "bytes": 234,
+      "sha256": "aab70fcee119db69928b8012944ff72df7abc77b888ca3938d58cb544f400e89"
+    },
+    {
+      "path": "data/posts/meet-your-mentors/body.html",
+      "bytes": 221,
+      "sha256": "88cfee3b56178ae30f2fbd85dde4b7822f118d4add8a38c2e9ae7031552498fc"
+    },
+    {
+      "path": "data/posts/meet-your-mentors/entry.json",
+      "bytes": 242,
+      "sha256": "2b87296def4d6317abe92467a2eaa22e26b71b23e721f86eb72fab3e6fa35db0"
+    },
+    {
+      "path": "data/posts/schema.json",
+      "bytes": 761,
+      "sha256": "b05a08a66b69a2101d1251423b62e646771173b62401064d46ec6bb25255bb21"
+    },
+    {
+      "path": "data/posts/summer-camp-starts-now/body.html",
+      "bytes": 275,
+      "sha256": "23d0450bb69e8a4ad8bf0b831422f9f36f72223ff1ff4ce7a857c59140715756"
+    },
+    {
+      "path": "data/posts/summer-camp-starts-now/entry.json",
+      "bytes": 319,
+      "sha256": "813f4061bd1e2e1d9b9c8c86c4230cc2235d62bf9a1368307bfb4f27cfb4a37f"
+    },
+    {
+      "path": "data/posts/what-to-bring-to-camp/body.html",
+      "bytes": 198,
+      "sha256": "6ea8bf44bb2102cf833fdbf93b8e7c525329ea28382ba74fc5d94ae256471290"
+    },
+    {
+      "path": "data/posts/what-to-bring-to-camp/entry.json",
+      "bytes": 256,
+      "sha256": "1f7565f8a201c19ef6be82800dcce9dd6aebd227bb9746c4a81b0d7ad9bac17a"
+    },
+    {
+      "path": "data/posts/your-first-kick-flip/body.html",
+      "bytes": 353,
+      "sha256": "35ee531477c9369ff6e8865cd8106b8bc842f33acfe6beb9f71ab641effb29b1"
+    },
+    {
+      "path": "data/posts/your-first-kick-flip/entry.json",
+      "bytes": 391,
+      "sha256": "7f04ffafb650db3d6e6711ed07e0c8a38e8d4e30fbb1c7fdc41295335225cf81"
+    },
+    {
+      "path": "data/questions/know-how-to-skate/answer.html",
+      "bytes": 126,
+      "sha256": "23705ae41ec1794a11bd04aa2bf7c14e57b1b99686a7ad1e4db3e5d0d1e8ab43"
+    },
+    {
+      "path": "data/questions/know-how-to-skate/entry.json",
+      "bytes": 52,
+      "sha256": "84ae4da3ebc6c63c82ef180cd178a3352f04c6c7f208e6618f297d611d1e0279"
+    },
+    {
+      "path": "data/questions/own-board/answer.html",
+      "bytes": 83,
+      "sha256": "eecc94d7c264420fed8ba8ce7aff2bf12bb77e130a1f7dc9d7759fc8f38ebf08"
+    },
+    {
+      "path": "data/questions/own-board/entry.json",
+      "bytes": 44,
+      "sha256": "cf434c05a7d09aa1007d097e433f05e55d1ed7685064a690148ab4e09913431a"
+    },
+    {
+      "path": "data/questions/safety/answer.html",
+      "bytes": 151,
+      "sha256": "1106bbcf5d8f69eb21cf48b841b7f27add9403e18554d1d901ad9cd1c41cfae1"
+    },
+    {
+      "path": "data/questions/safety/entry.json",
+      "bytes": 32,
+      "sha256": "11dd6179c895d48c01e6ba3aa46f509430f630fdd8818b0e6e43142dd43f701e"
+    },
+    {
+      "path": "data/questions/schema.json",
+      "bytes": 235,
+      "sha256": "81c58d096040ad66a6127623025bf0a98a596122838520371f9dbef9cec708a6"
+    },
+    {
+      "path": "data/quotes/jane-doe/entry.json",
+      "bytes": 141,
+      "sha256": "73b34a35d137e063d40fa4d73013beeafda38dec37d2fcaf18a95e340aa0697a"
+    },
+    {
+      "path": "data/quotes/schema.json",
+      "bytes": 318,
+      "sha256": "79cde0a6a76926281f22ab0e34ec2406a83b5b84deb90897d4679956bcd790af"
+    },
+    {
+      "path": "data/site/entry.json",
+      "bytes": 586,
+      "sha256": "3cb5462352530728b9759c9c330d343138f9b5add2ac34a8c38c4b08a72f1c98"
+    },
+    {
+      "path": "data/site/schema.json",
+      "bytes": 1091,
+      "sha256": "96dfe57dd9e07e59e3b0c6bd8ae88a06badc20e658a1556ae2bedd76d3e258d9"
+    },
+    {
+      "path": "data/tags/beginners/entry.json",
+      "bytes": 27,
+      "sha256": "bac49c86d7ec320e0c68c004960f80b03c12c61781ace0654944f94015c65707"
+    },
+    {
+      "path": "data/tags/boards/entry.json",
+      "bytes": 24,
+      "sha256": "541f01aa8ddefe32a6eda4f1cf9ee8b8bca7aa67230987918ff4269c3c0985ae"
+    },
+    {
+      "path": "data/tags/coaches/entry.json",
+      "bytes": 25,
+      "sha256": "e9668e53de2551421b022a0bf4a27c20802fb927e9b2f3eef2305dff6eecaf1f"
+    },
+    {
+      "path": "data/tags/schema.json",
+      "bytes": 154,
+      "sha256": "53b023ff65c734d85cdbed21a15877067f85e31f13b8ce0f58a9335941fdf370"
+    },
+    {
+      "path": "data/tags/trips/entry.json",
+      "bytes": 23,
+      "sha256": "b032067ac8112b6a58a62fa94c6f89ca2c09a11605832c2b74c2b276e9f88778"
+    },
+    {
+      "path": "pages/404.html",
+      "bytes": 212,
+      "sha256": "31092cdbf0328bb3be9fc2692306006528897da3b6de8f7b876bb55d9eaa5781"
+    },
+    {
+      "path": "pages/[slug].html",
+      "bytes": 899,
+      "sha256": "82e45b5e68aa95b583aa5fe6518201e6dc8f383c95b85ccd2179c3458d95dcf1"
+    },
+    {
+      "path": "pages/about.html",
+      "bytes": 2595,
+      "sha256": "bed71b81b336a4d40f67aee7568ebbc6ece5f1b8b9a6ff217a2c07bfd03a1213"
+    },
+    {
+      "path": "pages/category/[slug].html",
+      "bytes": 481,
+      "sha256": "9d56ab352f6df7508a9ef11cf211766cdc1872524fa237ead290f80dade77bf7"
+    },
+    {
+      "path": "pages/contact.html",
+      "bytes": 701,
+      "sha256": "21a58bb30d938625148818d49523cbb1b98d69e26ad1b84719a1263450ecd600"
+    },
+    {
+      "path": "pages/faqs.html",
+      "bytes": 468,
+      "sha256": "81486fd747ab4e28637a8e43eb94c8af16e4ef1036b7153fe132bd10c7f5dc3d"
+    },
+    {
+      "path": "pages/index.html",
+      "bytes": 2084,
+      "sha256": "4664ad5904782044e9c63eec56510fa65cf588eef3dc6a7b7fcb62e33950b8d8"
+    },
+    {
+      "path": "pages/search.html",
+      "bytes": 508,
+      "sha256": "008716515b8774e0d0dc15fd0e4660284e47da20c1f76b44efccbf7190cbee9e"
+    },
+    {
+      "path": "pages/tag/[slug].html",
+      "bytes": 465,
+      "sha256": "0da686bb05ac53744674174394e5846aa4bb1e90bcc3bd4d6323bdbdf96b05c4"
+    }
+  ]
+}

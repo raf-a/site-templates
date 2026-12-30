@@ -4,8 +4,8 @@
     <div class="checkout-size">
       <div class="wc-block-components-sidebar-layout wc-block-checkout is-sized">
         <div class="wc-block-components-main wc-block-checkout__main">
-          <div class="checkout-size">
-            <form class="wc-block-components-form wc-block-checkout__form is-sized" method="post" sb:bind:action="{site.orders_address}" novalidate>
+          <div>
+            <form class="wc-block-components-form wc-block-checkout__form" method="post" sb:bind:action="{site.orders_address}" novalidate>
               <checkout-step sb:bind:title="{contact}" sb:bind:text="{contact-text}">
                 <div class="wc-block-components-address-form"><text-field name="email" label="Email address" fill="email" capitals="none" required="true"></text-field></div>
               </checkout-step>

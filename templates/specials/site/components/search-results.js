@@ -10,7 +10,7 @@ customElements.define(
       const put = (text) => text.replace("…", () => words)
       this.querySelector("h1").textContent = put(root.dataset.title)
       this.querySelector("input[type=search]").value = words
-      document.title = document.title.replace(/^.*(?= – )/, () => put(root.dataset.tab))
+      document.title = `${put(root.dataset.tab)} – ${root.dataset.site}`
 
       const whole = words.replaceAll('"', "").toLowerCase()
       const wanted = [...words.toLowerCase().matchAll(/"([^"]+)"|[^\s"]+/g)].map((m) => m[1] ?? m[0])

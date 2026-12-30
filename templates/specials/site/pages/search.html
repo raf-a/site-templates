@@ -1,13 +1,16 @@
 <base-layout title="Search Results">
   <div class="has-global-padding">
-    <search-results title="Search results" found-title="Search results for: “…”" tab-title="Search Results for “…”">
-      <ul sb:for="s in sections(sort:order)">
-        <dish-row look="list" sb:for="d in dishes(where: d.section.slug == s.slug, sort:order)" sb:bind:title="{d.title}" sb:bind:text="{d.text}" sb:bind:price="{d.price}" sb:bind:price-url="{d.url}price/"><span hidden sb:if="d.body" sb:bind:data-more="{d.body}"></span></dish-row>
-      </ul>
-      <ul>
-        <dish-row look="list" sb:for="d in dishes(where: not d.section, sort:order)" sb:bind:title="{d.title}" sb:bind:text="{d.text}" sb:bind:price="{d.price}" sb:bind:price-url="{d.url}price/"><span hidden sb:if="d.body" sb:bind:data-more="{d.body}"></span></dish-row>
-        <dish-row look="list" sb:for="p in pages(sort:title)" sb:bind:title="{p.title}"><p><span sb:if="p.show_tagline" sb:text="{site.tagline}"></span> <span sb:if="p.show_contact" sb:text="{site.contact}"></span> <span sb:if="p.body" sb:text="{p.body | truncate:200}" sb:bind:data-more="{p.body}"></span></p><span hidden sb:if="p.picture_alt" sb:bind:data-more="{p.picture_alt}"></span></dish-row>
-      </ul>
+    <search-results found-title="Search results for: “…”" tab-title="Search Results for “…”">
+      <list-heading look="archive" title="Search results"><search-form></search-form></list-heading>
+      <dish-list>
+        <ul sb:for="s in sections(sort:order)">
+          <dish-row look="list" sb:for="d in dishes(where: d.section.slug == s.slug, sort:order)" sb:bind:title="{d.title}" sb:bind:text="{d.text}" sb:bind:price="{d.price}" sb:bind:price-url="{d.url}price/"><span hidden sb:if="d.body" sb:bind:data-more="{d.body}"></span></dish-row>
+        </ul>
+        <ul>
+          <dish-row look="list" sb:for="d in dishes(where: not d.section, sort:order)" sb:bind:title="{d.title}" sb:bind:text="{d.text}" sb:bind:price="{d.price}" sb:bind:price-url="{d.url}price/"><span hidden sb:if="d.body" sb:bind:data-more="{d.body}"></span></dish-row>
+          <dish-row look="list" sb:for="p in pages(sort:title)" sb:bind:title="{p.title}"><p><span sb:if="p.show_tagline" sb:text="{site.tagline}"></span> <span sb:if="p.show_contact" sb:text="{site.contact}"></span> <span sb:if="p.body" sb:text="{p.body | truncate:200}" sb:bind:data-more="{p.body}"></span></p><span hidden sb:if="p.picture_alt" sb:bind:data-more="{p.picture_alt}"></span></dish-row>
+        </ul>
+      </dish-list>
     </search-results>
   </div>
 </base-layout>

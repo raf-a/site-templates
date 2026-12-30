@@ -9,7 +9,7 @@
   .wp-block-social-link { transition: transform 0.1s; }
 }
 .wp-block-social-link { height: auto; }
-.wp-block-social-link a { align-items: center; display: flex; line-height: 0; }
+.wp-block-social-link a { align-items: center; display: flex; line-height: 0; transition: transform 0.1s; }
 .wp-block-social-link:hover { transform: scale(1.1); }
 .wp-block-social-links .wp-block-social-link.wp-social-link { display: inline-block; margin: 0; padding: 0; }
 .wp-block-social-links .wp-block-social-link.wp-social-link .wp-block-social-link-anchor,

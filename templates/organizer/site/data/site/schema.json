@@ -98,7 +98,7 @@
       }
     },
     "footer_note": {
-      "type": "text",
+      "type": "html",
       "label": "Footer, right"
     }
   }

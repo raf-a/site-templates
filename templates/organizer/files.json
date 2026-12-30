@@ -1,0 +1,379 @@
+{
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 1165,
+      "sha256": "19b96f2f82d5cb9453d71bd6b589858655d00cfd4829605ff9c9002da835296d"
+    },
+    {
+      "path": "assets/css/main.css",
+      "bytes": 8934,
+      "sha256": "9fb1058f20b8d91cb5c1b4a7b9e9f946a8e0b46fa09520e9df5b887ac431d108"
+    },
+    {
+      "path": "assets/fonts/OFL.txt",
+      "bytes": 4313,
+      "sha256": "b7c0037e5a8cc33a98e501cb78d1106f5cdd52eee22f59507208520316c7ab60"
+    },
+    {
+      "path": "assets/fonts/golos-text/golos-text_normal_400.ttf",
+      "bytes": 67864,
+      "sha256": "264e7be6142ac484a14ec7bfc08f16926db2e3c43d29c4a3767a3fa6754bdbfc"
+    },
+    {
+      "path": "assets/fonts/golos-text/golos-text_normal_700.ttf",
+      "bytes": 67728,
+      "sha256": "566b5e689965c4c720a3a1103717383dce1eb14a374223f4326c24a713446125"
+    },
+    {
+      "path": "assets/fonts/libre-baskerville/libre-baskerville_italic_400.ttf",
+      "bytes": 172212,
+      "sha256": "8f06984bb4162917d71aeea01e8a7c11db5e897205b9442ca5fb044f5309fdcc"
+    },
+    {
+      "path": "assets/fonts/libre-baskerville/libre-baskerville_normal_400.ttf",
+      "bytes": 154676,
+      "sha256": "243bcf9e0e2ae68c2e2fcd430e9a40d0dc03979918dd85233cdcd2a4b19dd2e2"
+    },
+    {
+      "path": "assets/img/desk.svg",
+      "bytes": 1831,
+      "sha256": "1048e6d7d9a7873f88307c1112126529f23c729eaa0c5335cf591ed1c24c3989"
+    },
+    {
+      "path": "assets/img/works/america.webp",
+      "bytes": 550898,
+      "sha256": "3bed3c18d5d643e6113fd96351d0f33226eac82260754580ea690a2b1fd90510"
+    },
+    {
+      "path": "assets/img/works/devoured-by-gravity.webp",
+      "bytes": 632444,
+      "sha256": "512a0ba356daab234f0ee6dacc6489b06fa7406f34ee99ec37c14c6737fe80f1"
+    },
+    {
+      "path": "assets/img/works/dont-overexpose.webp",
+      "bytes": 247080,
+      "sha256": "50352df9ed813d2785b3d75a808ebdcc72154d1f5b42e46ec5a20ae333da28e4"
+    },
+    {
+      "path": "assets/img/works/iby-1972.webp",
+      "bytes": 485494,
+      "sha256": "91821a9db60348616a4da4593893f9ad032dbda51825f1425e53bc0eb9defcb2"
+    },
+    {
+      "path": "assets/img/works/loss-and-grief.webp",
+      "bytes": 283104,
+      "sha256": "ed6cc557d0bc4a321e764c153f4ed2e6146e8e2ae2104de255818cd2b301a431"
+    },
+    {
+      "path": "assets/img/works/stoic-tiger.webp",
+      "bytes": 199842,
+      "sha256": "4bb9b64d1a0ed9c20ea98c316a2b727026ce35895b8ceceda898d2c3f4f952ea"
+    },
+    {
+      "path": "components/base-layout.html",
+      "bytes": 799,
+      "sha256": "deeb615fb80e3dbe921ec2f23a9a67b5f271897a90721a8108409943639ce26d"
+    },
+    {
+      "path": "components/framed-picture.css",
+      "bytes": 133,
+      "sha256": "ec0c04c42676dc6b9dbe260022b8f4186dd2090b1b23353f3cb250739eeb8e30"
+    },
+    {
+      "path": "components/framed-picture.html",
+      "bytes": 350,
+      "sha256": "5b850b1b4968bce7f4f7a97bad4af75620af820c633de3039a2330d8dd918c0b"
+    },
+    {
+      "path": "components/intro-text.css",
+      "bytes": 210,
+      "sha256": "67321894ef98969c4fdebf640075c531ac5e51f47f2a295b3b1abe48142b21ba"
+    },
+    {
+      "path": "components/intro-text.html",
+      "bytes": 139,
+      "sha256": "5d96bcab18a5d5502a8fe3e1034829b91974f0af0b1d1262775be21b85b591a1"
+    },
+    {
+      "path": "components/not-found.css",
+      "bytes": 456,
+      "sha256": "1b711b663aa42d50b50bf9edaaf8ae08166a4ec953d5608b7a1b49100047fcfb"
+    },
+    {
+      "path": "components/not-found.html",
+      "bytes": 417,
+      "sha256": "9106b2b313c87b5ee8aec011afd89c36f58713bf46b30ca1485aeaea2e87eeee"
+    },
+    {
+      "path": "components/page-heading.css",
+      "bytes": 143,
+      "sha256": "29bea0fd0e7061cd6ec780c160c94b0b92b31580aade920ea0c68161e73e6cac"
+    },
+    {
+      "path": "components/page-heading.html",
+      "bytes": 341,
+      "sha256": "fb55fa00a7a0225bc827cb07b68bc31f86e4546165ea095abba8cdf51cac4e30"
+    },
+    {
+      "path": "components/page-text.css",
+      "bytes": 30,
+      "sha256": "7039915af1eb2cfb849331b24bd47bdad373782d1036d7c8f168d46169449188"
+    },
+    {
+      "path": "components/page-text.html",
+      "bytes": 226,
+      "sha256": "f5497932f8445fcd1e6ac242f13364f701a401f72dca781ee08f1a9107828b25"
+    },
+    {
+      "path": "components/search-form.css",
+      "bytes": 794,
+      "sha256": "4d9a7e26741d799ffe1561fd5c0e5b51b4a959cbf1c15985640a0431205525aa"
+    },
+    {
+      "path": "components/search-form.html",
+      "bytes": 721,
+      "sha256": "90f5225c1117e3cc1d173b0ba46768e1a3a53f794cf6d4dee774658f61c66060"
+    },
+    {
+      "path": "components/search-form.js",
+      "bytes": 1902,
+      "sha256": "2438bf7d1a3cf2ac51a38b442ab97f0734332eb9133bf13b9b5d4a437ccce44e"
+    },
+    {
+      "path": "components/site-footer.css",
+      "bytes": 769,
+      "sha256": "ce908104d9fea2f499128d129b43079d30bec8b4db61fb83c8f5d5f355f056bc"
+    },
+    {
+      "path": "components/site-footer.html",
+      "bytes": 538,
+      "sha256": "ab64e2124fa7e97c82b44e015393ec96324e840c17b6699444c707fef4652018"
+    },
+    {
+      "path": "components/site-header.css",
+      "bytes": 968,
+      "sha256": "957ba861f6e22aa56652d31a6690208f23cfa4e887f41aae740b7dea45a4cf65"
+    },
+    {
+      "path": "components/site-header.html",
+      "bytes": 990,
+      "sha256": "c22cf086743e07715851d42b34e521f405085656e1dbd758214440373bf8aba1"
+    },
+    {
+      "path": "components/social-icon.html",
+      "bytes": 28371,
+      "sha256": "83a45dd94682cfc306941cc5ba7673b925fcef61d3f99d45b1bb25881797c281"
+    },
+    {
+      "path": "components/text-section.css",
+      "bytes": 76,
+      "sha256": "6accf82800885bb309f48ab03532248639330cf126793207ee745c803378b035"
+    },
+    {
+      "path": "components/text-section.html",
+      "bytes": 116,
+      "sha256": "85c5bfaa9186930ce534089d626d52fa0cf5fd03efd3a56b707f7731d8a7a808"
+    },
+    {
+      "path": "components/work-card.css",
+      "bytes": 377,
+      "sha256": "7ffc85207b7227b71200db78f8ab9c648933d251b1909c05f38fe2007863e6cb"
+    },
+    {
+      "path": "components/work-card.html",
+      "bytes": 796,
+      "sha256": "1957e3d766ce49d04cca9efcc11d64f43ff877fef6738499b46ccb5ba0517587"
+    },
+    {
+      "path": "components/work-line.css",
+      "bytes": 187,
+      "sha256": "fa7aeaff0222f6c02fb807d74721f384949be6da770155daf5bbb7fc59755e6c"
+    },
+    {
+      "path": "components/work-line.html",
+      "bytes": 497,
+      "sha256": "cae0b97d07b5ba41d42829ba94f4fee56cd301a09eec425bf4d3bc6938f8f745"
+    },
+    {
+      "path": "components/work-list.css",
+      "bytes": 242,
+      "sha256": "f406effe9cd3e4c469fc7f6a639b066fbc962d4df52dff160749ff0318a23509"
+    },
+    {
+      "path": "components/work-list.html",
+      "bytes": 58,
+      "sha256": "c749b5d8d310f92ba112558a47288d7f146dbb8082e51f75e236f1719738d016"
+    },
+    {
+      "path": "components/work-row.css",
+      "bytes": 521,
+      "sha256": "63dad0cbb10e67fc235044f8b0e6d79f795aaefacc536da324548198c5e2938f"
+    },
+    {
+      "path": "components/work-row.html",
+      "bytes": 814,
+      "sha256": "0634b85772c2516886b933325b17ddc4769c033c7a4f6e70f0f137cbeec6f2e2"
+    },
+    {
+      "path": "components/work-shelf.css",
+      "bytes": 370,
+      "sha256": "aafc203b79b3b3243b4e5bcee1dc87f1a3f6903d82ca285ac33bc841f2cd3985"
+    },
+    {
+      "path": "components/work-shelf.html",
+      "bytes": 196,
+      "sha256": "98a12e684ce45c5050bb765cb22406a3550238409b206999f703d58ee9b1ee93"
+    },
+    {
+      "path": "data/categories/advertisement/entry.json",
+      "bytes": 31,
+      "sha256": "5cb98f55c3465df0b55fbb2c417c65be1326c1f0ddb035304cd6cd1c3ea0118d"
+    },
+    {
+      "path": "data/categories/book-cover/entry.json",
+      "bytes": 28,
+      "sha256": "0499a0a6735d07280bcf4ee1dbd8f660708b8039fa24d292966fde816f387d6c"
+    },
+    {
+      "path": "data/categories/illustrations/entry.json",
+      "bytes": 31,
+      "sha256": "794a41994acb7d254d26f298e527ef8d6dac734b3a442ab0d5d1ecf787a53fd7"
+    },
+    {
+      "path": "data/categories/posters/entry.json",
+      "bytes": 25,
+      "sha256": "4cb4b40b7cdc1f82d2fc62a0140270fbd533191dc4702a7a406845709218a4ef"
+    },
+    {
+      "path": "data/categories/schema.json",
+      "bytes": 160,
+      "sha256": "893c01b1879e13637b8f9c5ec7b6eb19edd624716097f72941088a2b32aa3632"
+    },
+    {
+      "path": "data/pages/info/body.html",
+      "bytes": 221,
+      "sha256": "cb7c28f55c7c9f9070c40371eea33256031d82eb392138975c2924d5a1c26f5c"
+    },
+    {
+      "path": "data/pages/info/entry.json",
+      "bytes": 196,
+      "sha256": "0bb904acdd4b0c6adabe1de7081b5712257045d7f5708333ecc189a8356977f3"
+    },
+    {
+      "path": "data/pages/schema.json",
+      "bytes": 765,
+      "sha256": "f1a7d369f9f0cb8b592781cc9bd46e6b21421edf786e362dde3b91587716eadf"
+    },
+    {
+      "path": "data/pages/work/entry.json",
+      "bytes": 66,
+      "sha256": "c5090ed7e891237063cf89ee4016ce5ff68c8d5affafdfae6f397671f4583c5b"
+    },
+    {
+      "path": "data/site/entry.json",
+      "bytes": 994,
+      "sha256": "a757692fe272da35ba7adb561cfc2b2c320022747961a7318f0ffae66000f2ea"
+    },
+    {
+      "path": "data/site/schema.json",
+      "bytes": 2112,
+      "sha256": "7b799ffe74ae3910485f0be1bf09f75b28833808d7e487b33b4915b10ae82e2f"
+    },
+    {
+      "path": "data/works/america/body.html",
+      "bytes": 218,
+      "sha256": "a4cd0dcb07acd8852a52669f8b07c0677aa0d2bd893895d13b4fbba3e509195f"
+    },
+    {
+      "path": "data/works/america/entry.json",
+      "bytes": 259,
+      "sha256": "84e75ad9c57d9e37d4a89875c089d2b18329d98a82ba4b46040ecde8752dd785"
+    },
+    {
+      "path": "data/works/devoured-by-gravity/body.html",
+      "bytes": 163,
+      "sha256": "aa7bc36b6bb9d6eff08f820e10549c6b88226d73a367a87984386e8d72adb77a"
+    },
+    {
+      "path": "data/works/devoured-by-gravity/entry.json",
+      "bytes": 263,
+      "sha256": "ee2ef81b62a638b9d5feb6a9ff0fdaae886b9566635b06d5cdadea59c56da2a1"
+    },
+    {
+      "path": "data/works/dont-overexpose-classified-information/body.html",
+      "bytes": 206,
+      "sha256": "5d6ffa50aeb6b126a02b33bcef2e867e3109b6a18ee9739211162ba81901059f"
+    },
+    {
+      "path": "data/works/dont-overexpose-classified-information/entry.json",
+      "bytes": 280,
+      "sha256": "80d1615bea5273194203e20d5bcb0eeeaa47545d4a3adc55b7842fa825bac668"
+    },
+    {
+      "path": "data/works/iby-1972/body.html",
+      "bytes": 212,
+      "sha256": "e1afa1e0fa0e911b0cdd72d06c91f9be8d43b1205dbf51a037186e31aec91558"
+    },
+    {
+      "path": "data/works/iby-1972/entry.json",
+      "bytes": 231,
+      "sha256": "eda0959742f788bf91f5409808a33c3334081dceac675ff06bd683d3692760b4"
+    },
+    {
+      "path": "data/works/loss-and-grief/body.html",
+      "bytes": 237,
+      "sha256": "a42060fb30ad9843048a76e4c3cdb3dfc3cfe1f9bfc4b7798dec00c72ee1f31b"
+    },
+    {
+      "path": "data/works/loss-and-grief/entry.json",
+      "bytes": 282,
+      "sha256": "327d72984f703487011dcc37e4ebeef11eb6779db2955653c635c78899a74100"
+    },
+    {
+      "path": "data/works/schema.json",
+      "bytes": 714,
+      "sha256": "0a161799c06dc2ff134c4523285030793187ee9acc4c086d8d1a0ff5416159ee"
+    },
+    {
+      "path": "data/works/stoic-tiger/body.html",
+      "bytes": 155,
+      "sha256": "d343c3ec4e8c6d4d34a260b418bf180d184ca1a98e1ec57358a5c1cd57a99846"
+    },
+    {
+      "path": "data/works/stoic-tiger/entry.json",
+      "bytes": 261,
+      "sha256": "c60de7bb81d5c25f7c25be3152d519d9688e6453b67c579a59552dbc28c932af"
+    },
+    {
+      "path": "pages/404.html",
+      "bytes": 238,
+      "sha256": "8dc8d6e904027c6d1dd7c0230614c2f7bbf542f449952c4333fee877dbb59eb2"
+    },
+    {
+      "path": "pages/[slug].html",
+      "bytes": 1167,
+      "sha256": "e2c7ced7b6e02fa74e6bb93e029455bf98a8d9f26f1949ceb3e24a8aa68f53cb"
+    },
+    {
+      "path": "pages/category/[slug].html",
+      "bytes": 457,
+      "sha256": "224a95168009ea7e9ad029530be03bea14cef2086a606c9ab04aa29024b6d4e0"
+    },
+    {
+      "path": "pages/index.html",
+      "bytes": 696,
+      "sha256": "4c5c5dd6ebae3bb270101c8211a7d7266acc39099211d21b3fc6b4e6bc04fe16"
+    },
+    {
+      "path": "pages/search.html",
+      "bytes": 990,
+      "sha256": "26996abe2e1ccea19d68d0b44ed4b5cb7631e7ab8c09c2738f69b5fdf4ded1de"
+    },
+    {
+      "path": "pages/work/[slug].html",
+      "bytes": 344,
+      "sha256": "8b5f590d92f694aac8c5ddc2502fd3426af01b68fbfb208f22bd01577881f4d6"
+    }
+  ]
+}

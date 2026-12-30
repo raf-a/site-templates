@@ -12,6 +12,8 @@ customElements.define(
       posts.forEach((post, at) => {
         if (Math.floor(at / size) + 1 !== now) post.remove()
       })
+      // WordPress 6.0 ends a text that goes on with […]. The format cuts it with three dots.
+      for (const text of list.querySelectorAll(".excerpt p")) if (text.textContent.length > 270) text.textContent = text.textContent.replace(/\s*…$/, " […]")
       const point = (link, page) => {
         if (page < 1 || page > last) link.remove()
         link.href = page === 1 ? location.pathname : `${location.pathname}?query-page=${page}`
