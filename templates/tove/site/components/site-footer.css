@@ -1,4 +1,4 @@
-.locations { --most: 2; }
+.locations { --least: 120px; --most: 2; }
 .wp-block-column > p { margin-block: 0; }
 .is-layout-flow > p { margin-block: var(--wp--style--block-gap) 0; }
 .is-layout-flow > p:first-child { margin-block-start: 0; }

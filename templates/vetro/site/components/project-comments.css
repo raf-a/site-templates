@@ -2,6 +2,10 @@
 /* The line above goes over the whole window. */
 .comments { box-sizing: border-box; padding: 60px 25% 60px 0; }
 h2 { line-height: 1; }
+.number { counter-reset: responses; }
+.one { counter-increment: responses; }
+.number:has(.one)::after { content: counter(responses); }
+q { quotes: "“" "”"; }
 ol { box-sizing: border-box; line-height: 1; list-style: none; margin-bottom: 0; max-width: 100%; padding: 0; }
 ol ol { padding-left: 2rem; }
 li { clear: both; }

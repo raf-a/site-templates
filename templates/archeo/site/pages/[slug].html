@@ -2,6 +2,6 @@
   <writing-cover sb:bind:title="{w.title}" sb:bind:date="{w.date}" sb:bind:picture="{w.picture}" sb:bind:alt="{w.picture_alt}"></writing-cover>
   <div class="wp-block-post-content has-global-padding is-layout-constrained" sb:html="{w.body}"></div>
   <writing-end sb:bind:date="{w.date}" sb:bind:slug="{w.slug}" sb:bind:category="{w.category.title}" sb:bind:category-url="{w.category.url}" sb:bind:tag="{w.tag.title}" sb:bind:tag-url="{w.tag.url}">
-    <writing-comments sb:bind:writing="{w.slug}" sb:bind:writing-title="{w.title}" sb:bind:count="{w.comment_count}"></writing-comments>
+    <writing-comments sb:bind:writing="{w.slug}" sb:bind:writing-title="{w.title}"></writing-comments>
   </writing-end>
 </base-layout>

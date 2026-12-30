@@ -1,27 +1,31 @@
-<template sb:props="event:text, event-title:text, count:number=0" sb:scoped>
+<template sb:props="event:text, event-title:text, reply-to:text=Reply to" sb:scoped>
   <div class="wp-block-columns is-layout-flex">
     <div class="wp-block-column is-third"></div>
     <div class="wp-block-column is-nothing"></div>
     <div class="wp-block-column is-two-thirds">
       <div class="comments">
-        <h2 id="comments" class="has-large-font-size" sb:if="count > 1" sb:text="{count} responses to “{event-title}”"></h2>
-        <h2 id="comments" class="has-large-font-size" sb:if="count == 1" sb:text="One response to “{event-title}”"></h2>
+        <!-- How many: the place, from 0, of the last one in a list with one comment of another event added. While all comments are on this event, the script counts. -->
+        <h2 id="comments" class="has-large-font-size" sb:for="one in comments(where: one.event.slug == event, limit:1)">
+          <span sb:for="two in comments(where: two.event.slug == event, offset:1, limit:1)"><span class="number"><span sb:for="other in comments(where: other.event.slug != event, limit:1)"><span sb:for="c in comments(where: c.event.slug == event or c.slug == other.slug)" sb:if="$last" sb:text="{$index}"></span></span></span> <span>responses to</span></span>
+          <span sb:empty>One response to</span>
+          <span sb:text="“{event-title}”"></span>
+        </h2>
         <!-- The first loop of each list only asks whether there is a comment. Five levels, and no Reply on the last. -->
         <ol sb:for="first in comments(where: first.event.slug == event and not first.reply_to, limit:1)">
           <li sb:for="a in comments(where: a.event.slug == event and not a.reply_to, sort:date)" sb:bind:id="comment-{a.slug}">
-            <event-comment sb:bind:name="{a.name}" sb:bind:date="{a.date}" sb:bind:text="{a.text}" sb:bind:slug="{a.slug}"></event-comment>
+            <event-comment sb:bind:name="{a.name}" sb:bind:date="{a.date}" sb:bind:text="{a.text}" sb:bind:slug="{a.slug}" sb:bind:reply-to="{reply-to}"></event-comment>
             <ol sb:for="first in comments(where: first.reply_to.slug == a.slug, limit:1)">
               <li sb:for="b in comments(where: b.reply_to.slug == a.slug, sort:date)" sb:bind:id="comment-{b.slug}">
-                <event-comment sb:bind:name="{b.name}" sb:bind:date="{b.date}" sb:bind:text="{b.text}" sb:bind:slug="{b.slug}"></event-comment>
+                <event-comment sb:bind:name="{b.name}" sb:bind:date="{b.date}" sb:bind:text="{b.text}" sb:bind:slug="{b.slug}" sb:bind:reply-to="{reply-to}"></event-comment>
                 <ol sb:for="first in comments(where: first.reply_to.slug == b.slug, limit:1)">
                   <li sb:for="c in comments(where: c.reply_to.slug == b.slug, sort:date)" sb:bind:id="comment-{c.slug}">
-                    <event-comment sb:bind:name="{c.name}" sb:bind:date="{c.date}" sb:bind:text="{c.text}" sb:bind:slug="{c.slug}"></event-comment>
+                    <event-comment sb:bind:name="{c.name}" sb:bind:date="{c.date}" sb:bind:text="{c.text}" sb:bind:slug="{c.slug}" sb:bind:reply-to="{reply-to}"></event-comment>
                     <ol sb:for="first in comments(where: first.reply_to.slug == c.slug, limit:1)">
                       <li sb:for="d in comments(where: d.reply_to.slug == c.slug, sort:date)" sb:bind:id="comment-{d.slug}">
-                        <event-comment sb:bind:name="{d.name}" sb:bind:date="{d.date}" sb:bind:text="{d.text}" sb:bind:slug="{d.slug}"></event-comment>
+                        <event-comment sb:bind:name="{d.name}" sb:bind:date="{d.date}" sb:bind:text="{d.text}" sb:bind:slug="{d.slug}" sb:bind:reply-to="{reply-to}"></event-comment>
                         <ol sb:for="first in comments(where: first.reply_to.slug == d.slug, limit:1)">
                           <li sb:for="e in comments(where: e.reply_to.slug == d.slug, sort:date)" sb:bind:id="comment-{e.slug}">
-                            <event-comment sb:bind:name="{e.name}" sb:bind:date="{e.date}" sb:bind:text="{e.text}" sb:bind:slug="{e.slug}" reply="false"></event-comment>
+                            <event-comment sb:bind:name="{e.name}" sb:bind:date="{e.date}" sb:bind:text="{e.text}" sb:bind:slug="{e.slug}" sb:bind:reply-to="{reply-to}" reply="false"></event-comment>
                           </li>
                         </ol>
                       </li>
@@ -41,7 +45,7 @@
             <p><label for="email">Email <span>*</span></label> <input id="email" name="email" type="email" size="30" maxlength="100" aria-describedby="email-notes" autocomplete="email" required></p>
             <p><label for="url">Website</label> <input id="url" name="url" type="url" size="30" maxlength="200" autocomplete="url"></p>
             <p class="consent"><input id="remember" name="remember" type="checkbox" value="yes"> <label for="remember">Save my name, email, and website in this browser for the next time I comment.</label></p>
-            <p><input type="submit" class="wp-element-button" value="Post Comment"><input type="hidden" name="event" sb:bind:value="{event}"><input type="hidden" name="reply_to" value=""></p>
+            <p><button type="submit" class="wp-element-button">Post Comment</button><input type="hidden" name="event" sb:bind:value="{event}"><input type="hidden" name="reply_to" value=""></p>
           </form>
         </div>
       </div>

@@ -16,13 +16,24 @@ customElements.define(
         for (const box of boxes) box.addEventListener("change", () => this.choose(kind, boxes.filter((b) => b.checked).map((b) => b.value)))
       this.ranges.forEach((range, at) => {
         range.addEventListener("input", () => {
-          // Steps of ten, and the two ends never cross.
-          const value = Math.round(range.value / 1000) * 1000
-          const other = Number(this.ranges[1 - at].value)
-          range.value = at ? Math.max(value, Math.min(other + 1000, range.max)) : Math.min(value, Math.max(other - 1000, range.min))
+          // Whole dollars. An end that meets the other one pushes it along.
+          const [low, high] = this.ranges
+          const [min, max] = [Number(range.min), Number(range.max)]
+          const value = Math.max(at ? min + 100 : min, Math.min(at ? max : max - 100, Math.round(range.value / 100) * 100))
+          range.value = value
+          if (at && low.value >= value) low.value = value - 100
+          if (!at && high.value <= value) high.value = value + 100
           this.drawPrice()
         })
         range.addEventListener("change", () => this.choosePrice())
+      })
+      // Where the two ends are close, the one nearer to the pointer lies on top.
+      this.ranges[0].parentElement.parentElement.addEventListener("pointermove", ({ clientX, buttons }) => {
+        if (buttons) return
+        const { left, width } = this.ranges[0].getBoundingClientRect()
+        const away = this.ranges.map((range) => Math.abs(clientX - left - (width * (range.value - range.min)) / (range.max - range.min || 1)))
+        this.ranges[0].style.zIndex = away[0] > away[1] ? 20 : 21
+        this.ranges[1].style.zIndex = away[0] > away[1] ? 21 : 20
       })
       this.amounts.forEach((amount, at) => {
         amount.addEventListener("focus", () => amount.select())
@@ -46,6 +57,7 @@ customElements.define(
     }
 
     go(params) {
+      params.delete("page")
       history.pushState(null, "", `${location.pathname}${params.size ? `?${decodeURIComponent(params)}` : ""}`)
       this.draw()
     }
@@ -83,6 +95,7 @@ customElements.define(
       const priced = ({ price }) => price >= min && price <= max
       const has = (product) => this.kinds.every(({ kind }) => !chosen[kind].length || chosen[kind].some((slug) => product[kind].includes(slug)))
       this.list.replaceChildren(...this.tiles.filter(({ product }) => priced(product) && has(product)).map(({ el }) => el))
+      this.list.dispatchEvent(new Event("list-change"))
 
       for (const { el, kind, boxes } of this.kinds) {
         for (const box of boxes) {
@@ -122,7 +135,7 @@ customElements.define(
       bar.style.setProperty("--low", place(low))
       bar.style.setProperty("--high", place(high))
       this.ranges.forEach((range, at) => {
-        this.amounts[at].value = shop.money(Number(range.value)).replace(/\.00$/, "")
+        this.amounts[at].value = shop.money(Number(range.value))
         range.setAttribute("aria-valuetext", range.value / 100)
       })
     }
@@ -139,20 +152,20 @@ customElements.define(
 
     drawActive(chosen, min, max) {
       const list = this.active.querySelector(".wc-block-active-filters__list")
-      const words = (name) => this.active.querySelector(`template[data-${name}]`).content.textContent
+      const { between, from, upTo } = this.active.dataset
       const make = (name) => this.active.querySelector(`template[data-${name}]`).content.firstElementChild.cloneNode(true)
       const item = (text, remove) => {
         const li = make("item")
         const button = li.querySelector("button")
         const hint = button.querySelector("[data-remove]")
-        hint.textContent = hint.dataset.remove.replace("%", text)
+        hint.textContent = hint.dataset.remove.replace("%", () => text)
         button.nextElementSibling.textContent = text
         button.addEventListener("click", remove)
         return li
       }
       const rows = []
       if (min || max !== Infinity) {
-        const text = min && max !== Infinity ? words("between").replace("%", shop.money(min)).replace("%", shop.money(max)) : min ? words("from").replace("%", shop.money(min)) : words("up-to").replace("%", shop.money(max))
+        const text = min && max !== Infinity ? between.replace("%", () => shop.money(min)).replace("%", () => shop.money(max)) : min ? from.replace("%", () => shop.money(min)) : upTo.replace("%", () => shop.money(max))
         const li = item(text, () => {
           const params = new URLSearchParams(location.search)
           params.delete("min_price")

@@ -24,6 +24,13 @@
   "like": "Like",
   "dislike": "Dislike",
   "reply": "Reply",
+  "play": "Play audio",
+  "pause": "Pause audio",
+  "position": "Position",
+  "speed": "Adjust playback speed",
+  "mute": "Mute",
+  "unmute": "Unmute",
+  "volume": "Volume",
   "transcript": "Read the transcript",
   "open_transcript": "Expand toggle to read content"
 }

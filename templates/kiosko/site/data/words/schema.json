@@ -1,0 +1,251 @@
+{
+  "kind": "single",
+  "label": "Words of the shop",
+  "fields": {
+    "product": {
+      "type": "text",
+      "label": "Cart: head of the pictures",
+      "required": true
+    },
+    "details": {
+      "type": "text",
+      "label": "Cart: head of the names",
+      "required": true
+    },
+    "total": {
+      "type": "text",
+      "label": "Cart: total",
+      "required": true
+    },
+    "save": {
+      "type": "text",
+      "label": "Cart: mark of a product on sale, before the amount",
+      "required": true
+    },
+    "remove_item": {
+      "type": "text",
+      "label": "Cart: button that takes a product out",
+      "required": true
+    },
+    "previous_price": {
+      "type": "text",
+      "label": "For screen readers: before the old price",
+      "required": true
+    },
+    "discounted_price": {
+      "type": "text",
+      "label": "For screen readers: before the new price",
+      "required": true
+    },
+    "quantity_of": {
+      "type": "text",
+      "label": "For screen readers: field for the quantity (% is the product)",
+      "required": true
+    },
+    "quantity_less": {
+      "type": "text",
+      "label": "For screen readers: minus button (% is the product)",
+      "required": true
+    },
+    "quantity_more": {
+      "type": "text",
+      "label": "For screen readers: plus button (% is the product)",
+      "required": true
+    },
+    "remove_product": {
+      "type": "text",
+      "label": "For screen readers: button that takes a product out (% is the product)",
+      "required": true
+    },
+    "said_more": {
+      "type": "text",
+      "label": "For screen readers: after plus (% is the quantity)",
+      "required": true
+    },
+    "said_less": {
+      "type": "text",
+      "label": "For screen readers: after minus (% is the quantity)",
+      "required": true
+    },
+    "said_gone": {
+      "type": "text",
+      "label": "For screen readers: after taking a product out (% is the product)",
+      "required": true
+    },
+    "subtotal": {
+      "type": "text",
+      "label": "Totals: subtotal",
+      "required": true
+    },
+    "discount": {
+      "type": "text",
+      "label": "Totals: discount",
+      "required": true
+    },
+    "coupon_add": {
+      "type": "text",
+      "label": "Coupon: link that opens the field",
+      "required": true
+    },
+    "coupon_enter": {
+      "type": "text",
+      "label": "Coupon: name of the field",
+      "required": true
+    },
+    "coupon_apply": {
+      "type": "text",
+      "label": "Coupon: button",
+      "required": true
+    },
+    "coupon_blank": {
+      "type": "text",
+      "label": "Coupon: no code typed",
+      "required": true
+    },
+    "coupon_unknown": {
+      "type": "text",
+      "label": "Coupon: wrong code (% is the code)",
+      "required": true
+    },
+    "coupon_used": {
+      "type": "text",
+      "label": "Coupon: used twice",
+      "required": true
+    },
+    "coupon_added": {
+      "type": "text",
+      "label": "Coupon: notice when it goes in (% is the code)",
+      "required": true
+    },
+    "coupon_removed": {
+      "type": "text",
+      "label": "Coupon: notice when it goes out (% is the code)",
+      "required": true
+    },
+    "coupon_spoken": {
+      "type": "text",
+      "label": "For screen readers: a coupon in use (% is the code)",
+      "required": true
+    },
+    "coupon_remove": {
+      "type": "text",
+      "label": "For screen readers: button that removes a coupon (% is the code)",
+      "required": true
+    },
+    "dismiss": {
+      "type": "text",
+      "label": "For screen readers: button that closes a notice",
+      "required": true
+    },
+    "added_one": {
+      "type": "text",
+      "label": "Notice after Add to cart, one piece (% is the product)",
+      "required": true
+    },
+    "added_many": {
+      "type": "text",
+      "label": "Notice after Add to cart, several pieces (# is the quantity, % the product)",
+      "required": true
+    },
+    "order_one": {
+      "type": "text",
+      "label": "For screen readers: one piece in the order",
+      "required": true
+    },
+    "order_many": {
+      "type": "text",
+      "label": "For screen readers: pieces in the order (% is the number)",
+      "required": true
+    },
+    "order_total_one": {
+      "type": "text",
+      "label": "For screen readers: before the price of one piece (% is the product)",
+      "required": true
+    },
+    "order_total_many": {
+      "type": "text",
+      "label": "For screen readers: before the price of several pieces (# is the quantity, % the product)",
+      "required": true
+    },
+    "clear_all": {
+      "type": "text",
+      "label": "Filters: link that clears all",
+      "required": true
+    },
+    "clear_all_spoken": {
+      "type": "text",
+      "label": "For screen readers: link that clears all filters",
+      "required": true
+    },
+    "reset": {
+      "type": "text",
+      "label": "Filters: link that clears one",
+      "required": true
+    },
+    "reset_price": {
+      "type": "text",
+      "label": "For screen readers: link that clears the price",
+      "required": true
+    },
+    "reset_option": {
+      "type": "text",
+      "label": "For screen readers: link that clears color or size",
+      "required": true
+    },
+    "remove_filter": {
+      "type": "text",
+      "label": "For screen readers: button that removes one choice (% is the choice)",
+      "required": true
+    },
+    "price_between": {
+      "type": "text",
+      "label": "Filters: chosen prices, both ends (the first % is the lowest, the second the highest)",
+      "required": true
+    },
+    "price_from": {
+      "type": "text",
+      "label": "Filters: chosen prices, lowest (% is the price)",
+      "required": true
+    },
+    "price_up_to": {
+      "type": "text",
+      "label": "Filters: chosen prices, highest (% is the price)",
+      "required": true
+    },
+    "field_error": {
+      "type": "text",
+      "label": "Checkout: field that is empty or wrong (% is the name of the field)",
+      "required": true
+    },
+    "optional": {
+      "type": "text",
+      "label": "Checkout: after the name of a field that can stay empty",
+      "required": true
+    },
+    "reviews_one": {
+      "type": "text",
+      "label": "Reviews: heading for one, before the product",
+      "required": true
+    },
+    "reviews_many": {
+      "type": "text",
+      "label": "Reviews: heading for several, before the product (% is the number)",
+      "required": true
+    },
+    "review_ask": {
+      "type": "text",
+      "label": "Reviews: no stars chosen",
+      "required": true
+    },
+    "previous_page": {
+      "type": "text",
+      "label": "Long lists: link to the page before",
+      "required": true
+    },
+    "next_page": {
+      "type": "text",
+      "label": "Long lists: link to the page after",
+      "required": true
+    }
+  }
+}

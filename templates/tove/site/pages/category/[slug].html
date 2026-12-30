@@ -1,6 +1,6 @@
 <base-layout sb:page-for="c in categories()" layout="list" sb:bind:title="{c.title}">
-  <list-heading kind="Category" sb:bind:name="{c.title}"></list-heading>
-  <post-list look="grid">
+  <list-heading kind="Category:" sb:bind:name="{c.title}"></list-heading>
+  <post-list sb:bind:look="{c.look | default:'three-columns'}">
     <post-tile sb:bind:title="{p.title}" sb:bind:date="{p.date}" sb:bind:picture="{p.picture}" sb:bind:url="{p.url}" sb:for="p in posts(where: p.category.slug == c.slug, sort:-date)"></post-tile>
   </post-list>
 </base-layout>

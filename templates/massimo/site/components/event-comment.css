@@ -1,4 +1,4 @@
-:host { gap: var(--wp--preset--spacing--70) var(--wp--preset--spacing--30); margin-bottom: 1.75em; }
+:host { gap: 2em var(--wp--preset--spacing--30); margin-bottom: 1.75em; }
 .wp-block-column.picture { flex: 0 1 40px; line-height: 0; }
 .picture img { border-radius: 20px; box-sizing: border-box; filter: var(--wp--preset--duotone--default); }
 .date { margin-top: 0; }

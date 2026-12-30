@@ -3,6 +3,6 @@
   <featured-picture space="large" sb:if="p.picture" sb:bind:picture="{p.picture}" sb:bind:alt="{p.picture_alt}"></featured-picture>
   <div class="wp-block-post-content is-layout-constrained" sb:html="{p.body}"></div>
   <post-end sb:bind:url="{p.url}" sb:bind:date="{p.date}" sb:bind:author="{p.author.name}" sb:bind:about="{p.author.about}" sb:bind:category="{p.category.title}" sb:bind:category-url="{p.category.url}" sb:bind:tag="{p.tag.title}" sb:bind:tag-url="{p.tag.url}"></post-end>
-  <post-comments slot="after" sb:bind:post="{p.slug}" sb:bind:post-title="{p.title}" sb:bind:count="{p.comment_count}"></post-comments>
+  <post-comments slot="after" sb:bind:post="{p.slug}" sb:bind:post-title="{p.title}"></post-comments>
   <post-neighbors slot="after" sb:bind:date="{p.date}" sb:bind:slug="{p.slug}"></post-neighbors>
 </base-layout>

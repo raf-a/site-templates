@@ -34,10 +34,6 @@
       "type": "text",
       "label": "What the picture shows"
     },
-    "comment_count": {
-      "type": "number",
-      "label": "Number in the heading of the comments (the comments show without it)"
-    },
     "body": {
       "type": "html",
       "label": "Text"

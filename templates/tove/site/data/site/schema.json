@@ -10,6 +10,10 @@
       "type": "text",
       "label": "Tagline, in the title of the home page"
     },
+    "news_text": {
+      "type": "text",
+      "label": "Sentence beside the latest news, on the home page"
+    },
     "logo": {
       "type": "media",
       "label": "Logo"

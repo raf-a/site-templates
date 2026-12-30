@@ -1,23 +1,27 @@
-<template sb:props="project:text, project-title:text, count:number=0" sb:scoped>
+<template sb:props="project:text, project-title:text" sb:scoped>
   <div class="comments">
-    <h2 id="comments" sb:if="count > 1" sb:text="{count} responses to “{project-title}”"></h2>
-    <h2 id="comments" sb:if="count == 1" sb:text="One response to “{project-title}”"></h2>
+    <!-- How many: the place, from 0, of the last one in a list with one comment of another project added. While all comments are on this project, each leaves a mark that the stylesheet counts, and the script writes the number. -->
+    <h2 id="comments" sb:for="one in comments(where: one.project.slug == project, limit:1)">
+      <span sb:for="two in comments(where: two.project.slug == project, offset:1, limit:1)"><span class="number"><span sb:for="other in comments(where: other.project.slug != project, limit:1)"><span sb:for="c in comments(where: c.project.slug == project or c.slug == other.slug)" sb:if="$last" sb:text="{$index}"></span></span><span sb:empty><i class="one" sb:for="c in comments()"></i></span></span> <span>responses to</span></span>
+      <span sb:empty>One response to</span>
+      <q sb:text="{project-title}"></q>
+    </h2>
     <!-- The first loop of each list only asks whether there is a comment. Five levels, and no Reply on the last. -->
     <ol sb:for="first in comments(where: first.project.slug == project and not first.reply_to, limit:1)">
       <li sb:for="a in comments(where: a.project.slug == project and not a.reply_to, sort:date)" sb:bind:id="comment-{a.slug}">
-        <project-comment sb:bind:name="{a.name}" sb:bind:day="{a.day}" sb:bind:date="{a.date}" sb:bind:text="{a.text}" sb:bind:slug="{a.slug}"></project-comment>
+        <project-comment sb:bind:name="{a.name}" sb:bind:date="{a.date}" sb:bind:text="{a.text}" sb:bind:slug="{a.slug}"></project-comment>
         <ol sb:for="first in comments(where: first.reply_to.slug == a.slug, limit:1)">
           <li sb:for="b in comments(where: b.reply_to.slug == a.slug, sort:date)" sb:bind:id="comment-{b.slug}">
-            <project-comment sb:bind:name="{b.name}" sb:bind:day="{b.day}" sb:bind:date="{b.date}" sb:bind:text="{b.text}" sb:bind:slug="{b.slug}"></project-comment>
+            <project-comment sb:bind:name="{b.name}" sb:bind:date="{b.date}" sb:bind:text="{b.text}" sb:bind:slug="{b.slug}"></project-comment>
             <ol sb:for="first in comments(where: first.reply_to.slug == b.slug, limit:1)">
               <li sb:for="c in comments(where: c.reply_to.slug == b.slug, sort:date)" sb:bind:id="comment-{c.slug}">
-                <project-comment sb:bind:name="{c.name}" sb:bind:day="{c.day}" sb:bind:date="{c.date}" sb:bind:text="{c.text}" sb:bind:slug="{c.slug}"></project-comment>
+                <project-comment sb:bind:name="{c.name}" sb:bind:date="{c.date}" sb:bind:text="{c.text}" sb:bind:slug="{c.slug}"></project-comment>
                 <ol sb:for="first in comments(where: first.reply_to.slug == c.slug, limit:1)">
                   <li sb:for="d in comments(where: d.reply_to.slug == c.slug, sort:date)" sb:bind:id="comment-{d.slug}">
-                    <project-comment sb:bind:name="{d.name}" sb:bind:day="{d.day}" sb:bind:date="{d.date}" sb:bind:text="{d.text}" sb:bind:slug="{d.slug}"></project-comment>
+                    <project-comment sb:bind:name="{d.name}" sb:bind:date="{d.date}" sb:bind:text="{d.text}" sb:bind:slug="{d.slug}"></project-comment>
                     <ol sb:for="first in comments(where: first.reply_to.slug == d.slug, limit:1)">
                       <li sb:for="e in comments(where: e.reply_to.slug == d.slug, sort:date)" sb:bind:id="comment-{e.slug}">
-                        <project-comment sb:bind:name="{e.name}" sb:bind:day="{e.day}" sb:bind:date="{e.date}" sb:bind:text="{e.text}" sb:bind:slug="{e.slug}" reply="false"></project-comment>
+                        <project-comment sb:bind:name="{e.name}" sb:bind:date="{e.date}" sb:bind:text="{e.text}" sb:bind:slug="{e.slug}" reply="false"></project-comment>
                       </li>
                     </ol>
                   </li>

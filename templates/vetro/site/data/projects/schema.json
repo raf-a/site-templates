@@ -14,7 +14,7 @@
     },
     "featured": {
       "type": "boolean",
-      "label": "Large at the top of the home page"
+      "label": "Large at the top of the home page, and first in Work"
     },
     "picture": {
       "type": "media",
@@ -52,11 +52,7 @@
     },
     "author": {
       "type": "text",
-      "label": "Author"
-    },
-    "comment_count": {
-      "type": "number",
-      "label": "Number in the heading of the comments (the comments show without it)"
+      "label": "Author, if not the one in Content > Site"
     },
     "body": {
       "type": "html",

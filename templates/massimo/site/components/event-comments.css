@@ -8,7 +8,7 @@ li { clear: both; }
 h3 { margin-bottom: 0; }
 h3 small { font-size: var(--wp--preset--font-size--medium); margin-left: .5em; }
 label[for=author], label[for=email], label[for=url] { display: block; margin-bottom: .25em; }
-input:not([type=submit]):not([type=checkbox]):not([type=hidden]), textarea { background-color: var(--event-comments-field); border: 1px solid var(--event-comments-line); box-sizing: border-box; display: block; font-family: inherit; font-size: 1em; padding: calc(.667em + 2px); width: 100%; }
+input:not([type=checkbox]):not([type=hidden]), textarea { background-color: var(--event-comments-field); border: 1px solid var(--event-comments-line); box-sizing: border-box; display: block; font-family: inherit; font-size: 1em; padding: calc(.667em + 2px); width: 100%; }
 .consent { display: flex; gap: .25em; }
 #remember { border: 1px solid var(--event-comments-line); font-family: inherit; font-size: 1em; margin-top: .35em; }
-input[type=submit] { box-sizing: border-box; display: inline-block; height: 100%; overflow-wrap: anywhere; text-align: center; }
+button { box-sizing: border-box; display: inline-block; font-weight: 400; height: 100%; overflow-wrap: anywhere; text-align: center; }

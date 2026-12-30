@@ -5,13 +5,14 @@
 
 :root {
   /* @group Colors */
-  --wp--preset--color--foreground: #374AC8; /* @label Ink: text, lines and shadows @text --wp--preset--color--background */
+  --wp--preset--color--foreground: #374AC8; /* @label Ink: text, borders and shadows @text --wp--preset--color--background */
   --wp--preset--color--background: #FBF4EF; /* @label Page @text --wp--preset--color--foreground */
   --wp--preset--color--senary: #FFFFFF; /* @label Cards and fields @text --wp--preset--color--foreground */
   --wp--preset--color--primary: #FFC3CF; /* @label Pink: buttons @text --wp--preset--color--foreground */
   --wp--preset--color--secondary: #FFF3C3; /* @label Yellow: bands and labels @text --wp--preset--color--foreground */
   --wp--preset--color--tertiary: #D5C3FF; /* @label Purple @text --wp--preset--color--foreground */
   --wp--preset--color--quaternary: #C3FFF3; /* @label Mint @text --wp--preset--color--foreground */
+  --line-color: #808080; /* @label Lines between parts */
 
   /* @group Fonts */
   --wp--preset--font-family--dm-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif; /* @label Font */
@@ -51,6 +52,7 @@
   --wp--custom--typography--letter-spacing--heading: -0.03em; /* @hidden */
   --wp--custom--typography--letter-spacing--body: -0.01em; /* @hidden */
   --wp--custom--typography--letter-spacing--uppercase: 0.04em; /* @hidden */
+  --site-line-color: var(--line-color); /* @hidden */
   --site-foreground: var(--wp--preset--color--foreground); /* @hidden */
   --site-background: var(--wp--preset--color--background); /* @hidden */
   --site-senary: var(--wp--preset--color--senary); /* @hidden */
@@ -62,6 +64,7 @@
 
 /* A section with ink for its ground. */
 [data-colors=ink] {
+  --line-color: var(--site-line-color);
   --wp--preset--color--foreground: var(--site-background);
   --wp--preset--color--background: var(--site-foreground);
   --wp--preset--color--senary: var(--site-foreground);
@@ -134,10 +137,10 @@ main { display: block; }
   .wp-block-columns:not(.is-not-stacked-on-mobile) > .wp-block-column { flex-basis: 100% !important; }
 }
 
-/* Columns from a list: as many side by side as "--most" says, and more of them go to a next row. */
+/* Columns from a list: as many side by side as "--most" says, none narrower than "--least", and more of them go to a next row. */
 .even-columns { --columns-gap: var(--wp--style--block-gap); box-sizing: border-box; display: grid; gap: var(--columns-gap); grid-template-columns: 100%; }
 @media (min-width: 782px) {
-  .even-columns { grid-template-columns: repeat(auto-fit, minmax(max(200px, (100% - (var(--most) - 1) * var(--columns-gap)) / var(--most)), 1fr)); }
+  .even-columns { grid-template-columns: repeat(auto-fit, minmax(max(var(--least, 200px), (100% - (var(--most) - 1) * var(--columns-gap)) / var(--most)), 1fr)); }
 }
 
 /* Text. */
@@ -183,7 +186,7 @@ cite { font-size: var(--wp--preset--font-size--heading-6); font-style: normal; f
 @media (max-width: 700px) { .hide-mobile { display: none !important; } }
 
 /* Lines. */
-.wp-block-separator { border: 0; border-top: 2px solid currentColor; }
+.wp-block-separator { border: 0; border-top: 2px solid var(--line-color); }
 
 /* Buttons. */
 input, textarea, select, button { background-color: inherit; border-radius: 0; font-family: inherit; font-size: inherit; letter-spacing: inherit; margin: 0; }
@@ -275,7 +278,7 @@ label { font-size: var(--wp--preset--font-size--small); font-weight: 500; }
 .wp-block-post-content :where(blockquote cite) { display: block; margin: 1em 0 0; }
 .wp-block-post-content :where(img) { box-sizing: border-box; height: auto; max-width: 100%; }
 .wp-block-post-content :where(figcaption) { font-size: var(--wp--preset--font-size--small); margin-top: 1em; }
-.wp-block-post-content :where(hr) { border: 0; border-top: 2px solid; }
+.wp-block-post-content :where(hr) { border: 0; border-top: 2px solid var(--line-color); }
 .wp-block-post-content :where(table) { border-collapse: collapse; font-size: var(--wp--preset--font-size--small); width: 100%; }
 .wp-block-post-content :where(td, th) { border: 1px solid; padding: 0.5em; }
 .wp-block-image.is-style-tove-shaded { border: none; box-shadow: none; }

@@ -1,6 +1,6 @@
 {
   "kind": "single",
-  "label": "Words of the search, the share dialog and the comments",
+  "label": "Words of the search, the player, the share dialog and the comments",
   "fields": {
     "search": {
       "type": "text",
@@ -101,6 +101,34 @@
     "reply": {
       "type": "text",
       "label": "Comments, reply"
+    },
+    "play": {
+      "type": "text",
+      "label": "Player, play button"
+    },
+    "pause": {
+      "type": "text",
+      "label": "Player, pause button"
+    },
+    "position": {
+      "type": "text",
+      "label": "Player, slider for the position"
+    },
+    "speed": {
+      "type": "text",
+      "label": "Player, speed button"
+    },
+    "mute": {
+      "type": "text",
+      "label": "Player, button that turns the sound off"
+    },
+    "unmute": {
+      "type": "text",
+      "label": "Player, button that turns the sound on"
+    },
+    "volume": {
+      "type": "text",
+      "label": "Player, slider for the volume"
     },
     "transcript": {
       "type": "text",

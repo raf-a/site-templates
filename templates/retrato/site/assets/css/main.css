@@ -51,21 +51,21 @@
 
 /* The style variations of the theme. data-colors gives one to a section; data-style, chosen in Content > Site, to the whole site. */
 [data-colors=darkmoss],
-[data-style=darkmoss] {
+[data-style=Darkmoss] {
   --wp--preset--color--base: #f4f6f3;
   --wp--preset--color--contrast: #25434c;
   --wp--preset--color--primary: #25434c;
   --wp--preset--color--secondary: #25434c;
 }
 [data-colors=denim],
-[data-style=denim] {
+[data-style=Denim] {
   --wp--preset--color--base: #f4f6f3;
   --wp--preset--color--contrast: #2c3ea5;
   --wp--preset--color--primary: #2c3ea5;
   --wp--preset--color--secondary: #2c3ea5;
 }
 [data-colors=plum],
-[data-style=plum] {
+[data-style=Plum] {
   --wp--preset--color--base: #f4f6f3;
   --wp--preset--color--contrast: #570f33;
   --wp--preset--color--primary: #570f33;

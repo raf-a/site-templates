@@ -1,7 +1,7 @@
 <template sb:props="product:text, title:text">
   <div id="reviews" class="woocommerce-Reviews">
     <div id="comments">
-      <h2 class="woocommerce-Reviews-title" sb:bind:data-product="{product}" sb:for="r in reviews(limit:1, where: r.product.slug == product)"><span data-heading data-one="1 review for" data-many="% reviews for">Reviews for</span> <span sb:text="{title}"></span></h2>
+      <h2 class="woocommerce-Reviews-title" sb:bind:data-product="{product}" sb:for="r in reviews(limit:1, where: r.product.slug == product)"><span data-heading sb:bind:data-one="{words.reviews_one}" sb:bind:data-many="{words.reviews_many}">Reviews for</span> <span sb:text="{title}"></span></h2>
       <h2 class="woocommerce-Reviews-title" sb:empty>Reviews</h2>
       <ol class="commentlist">
         <li class="review" sb:for="r in reviews(sort:date, where: r.product.slug == product)" sb:bind:id="review-{r.slug}">
@@ -22,7 +22,7 @@
         <span class="comment-reply-title" id="reply-title"><span sb:for="r in reviews(limit:1, where: r.product.slug == product)">Add a review</span><span sb:empty sb:text="Be the first to review “{title}”"></span></span>
         <form method="post" sb:bind:action="{site.reviews_address}" class="comment-form">
           <p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> <span>Required fields are marked <span class="required">*</span></span></p>
-          <div class="comment-form-rating"><label for="rating"><span>Your rating</span>&nbsp;<span class="required">*</span></label><template><p class="stars"> <span><a class="star-1" href="#">1</a> <a class="star-2" href="#">2</a> <a class="star-3" href="#">3</a> <a class="star-4" href="#">4</a> <a class="star-5" href="#">5</a></span></p></template><select name="rating" id="rating" required data-ask="Please select a rating">
+          <div class="comment-form-rating"><label for="rating"><span>Your rating</span>&nbsp;<span class="required">*</span></label><template><p class="stars"> <span><a class="star-1" href="#">1</a> <a class="star-2" href="#">2</a> <a class="star-3" href="#">3</a> <a class="star-4" href="#">4</a> <a class="star-5" href="#">5</a></span></p></template><select name="rating" id="rating" required sb:bind:data-ask="{words.review_ask}">
             <option value="">Rate…</option>
             <option value="5">Perfect</option>
             <option value="4">Good</option>

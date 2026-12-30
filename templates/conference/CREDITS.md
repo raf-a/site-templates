@@ -12,6 +12,7 @@ The photos are all [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Th
 - `assets/img/badge.jpg`: a badge on a lanyard, https://wordpress.org/photos/photo/9456465197/
 - `assets/img/road.jpg`: a road and a snowy mountain, https://pxhere.com/en/photo/1374255
 - `assets/img/hall.webp`: a hall with a curved ramp, https://www.rawpixel.com/image/3297419/free-photo-image-interior-hallway-architecture, from the theme [Jenn](https://github.com/Automattic/themes/tree/trunk/jenn) by Automattic.
+- `assets/img/guests.jpg`: four friends arm in arm, by Helena Lopes, https://stocksnap.io/photo/friends-hugging-6ZYX4YY4IR, from the theme [Coachben](https://github.com/Automattic/themes/tree/trunk/coachben) by Automattic. Changed for this conversion: cropped, in gray, the people darkened to silhouettes and the ground made lighter.
 - `assets/img/logo.svg`: drawn for this conversion after the logo in the theme's screenshot. GPL-2.0-or-later, as the rest.
 - `assets/img/visitor.svg`: the picture beside a comment, drawn for this conversion. GPL-2.0-or-later, as the rest.
 - `assets/img/sponsors/`: logos of seven companies that don't exist, drawn for this conversion with letters of Inter and Inter Tight. GPL-2.0-or-later, as the rest.

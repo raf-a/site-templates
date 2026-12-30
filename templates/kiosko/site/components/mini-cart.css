@@ -53,6 +53,8 @@
 .wc-block-mini-cart__quantity-badge { align-items: center; display: flex; position: relative; }
 .wc-block-mini-cart__badge {
   align-items: center;
+  background: var(--wp--preset--color--base);
+  border: 0.15em solid;
   border-radius: 1em;
   box-sizing: border-box;
   display: flex;
@@ -69,8 +71,6 @@
   white-space: nowrap;
   z-index: 1;
 }
-:where(.wc-block-mini-cart__badge) { background-color: transparent; color: transparent; }
-.wc-block-mini-cart__badge:empty { opacity: 0; }
 .wc-block-mini-cart__icon { display: block; height: 2em; margin: -0.25em; width: 2em; }
 .wc-block-components-drawer__screen-overlay--with-slide-out { transition: opacity 0.3s; }
 .wc-block-components-drawer__screen-overlay--with-slide-out .wc-block-components-drawer { transition: transform 0.3s; }
@@ -117,7 +117,6 @@ h2.wc-block-mini-cart__title span:first-child { margin-right: 8px; }
 }
 :root :where(.wp-block-woocommerce-mini-cart) { font-size: var(--wp--preset--font-size--x-small); }
 :where(.wp-block-woocommerce-mini-cart-contents) { background-color: #fff; }
-:where(.wc-block-mini-cart__badge) { background-color: #3b3b3b; color: #fff; }
 /* own */
 mini-cart { display: contents; }
 .wp-block-woocommerce-mini-cart { font-size: 12px; }

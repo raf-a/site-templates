@@ -5,4 +5,4 @@
 .name, .reply { font-weight: 700; }
 .date a, .reply a { text-decoration: none; }
 .date a:hover, .reply a:hover { text-decoration: underline; }
-hr { color: var(--wp--preset--color--foreground); margin-block: 32px 0; }
+hr { border-color: var(--wp--preset--color--foreground); margin-block: 32px 0; }

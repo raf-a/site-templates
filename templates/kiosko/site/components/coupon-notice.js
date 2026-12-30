@@ -10,6 +10,7 @@ customElements.define(
         const close = () => notice.remove()
         notice.querySelector("button").addEventListener("click", close)
         setTimeout(close, 10000)
+        list.querySelector(":scope > .wc-block-components-notice-snackbar")?.remove()
         list.append(notice)
       }
       addEventListener("coupon-notice", this.show)

@@ -1,4 +1,4 @@
 :host { margin-bottom: 1.75em; }
-.wp-block-column.picture { flex: 0 1 40px; line-height: 0; }
+.wp-block-column.picture { flex: 0 1 40px; }
 .picture img { border-radius: 20px; box-sizing: border-box; }
 .date { margin-top: 0; }

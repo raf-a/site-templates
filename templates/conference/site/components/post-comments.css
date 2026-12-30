@@ -14,3 +14,6 @@ label[for=author], label[for=email], label[for=url] { display: block; margin-bot
 input:not([type=checkbox]):not([type=hidden]), textarea { border: 1px solid var(--post-comments-line); box-sizing: border-box; display: block; font-family: inherit; font-size: 1em; padding: calc(0.667em + 2px); width: 100%; }
 .consent { display: flex; gap: 0.25em; }
 #remember { border: 1px solid var(--post-comments-line); font-family: inherit; font-size: 1em; margin-top: 0.35em; }
+.tally { counter-reset: tally; }
+.tally i { counter-increment: tally; }
+.tally::after { content: counter(tally); }

@@ -2,7 +2,8 @@
 A friendly café drawn with one pen: blue ink on warm paper, pastel boxes and a cup that smiles. For a café, a bakery, a small shop or a studio. A port of the WordPress theme Tove by Anders Norén.
 
 ## Colors
-- `--wp--preset--color--foreground`: the blue ink. Text, lines, shadows and drawings all have it.
+- `--wp--preset--color--foreground`: the blue ink. Text, borders of boxes, shadows and drawings all have it.
+- `--line-color`: gray, for the thin lines between parts. The lines between comments are ink.
 - `--wp--preset--color--background`: the paper, a warm white. `--wp--preset--color--senary`: white, for cards and fields.
 - `--wp--preset--color--primary`: pink, for buttons. `--wp--preset--color--secondary`: yellow, for bands and labels.
 - `--wp--preset--color--tertiary` and `--wp--preset--color--quaternary`: purple and mint, for a third and fourth card.

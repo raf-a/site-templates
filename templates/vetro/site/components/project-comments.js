@@ -5,6 +5,11 @@ customElements.define(
   "project-comments",
   class extends HTMLElement {
     connectedCallback() {
+      const marks = this.querySelectorAll(".number .one")
+      if (marks.length) this.querySelector(".number").textContent = marks.length
+      // The theme shows the day of a comment without its year.
+      const day = new Intl.DateTimeFormat(document.documentElement.lang || "en", { month: "short", day: "numeric", timeZone: "UTC" })
+      for (const time of this.querySelectorAll(".date time")) time.textContent = day.format(new Date(time.dateTime))
       const respond = this.querySelector("#respond")
       const form = respond.querySelector("form")
       const heading = respond.querySelector(".reply-to")

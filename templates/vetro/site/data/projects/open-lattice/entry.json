@@ -1,0 +1,24 @@
+{
+  "title": "Open Lattice",
+  "date": "2022-12-01",
+  "featured": true,
+  "picture": "/assets/img/open-lattice.jpg",
+  "picture_alt": "A white facade of slanted openings that rises toward the sky",
+  "excerpt": "A facade that works as a sunshade and lets the daylight in.",
+  "categories": [
+    {
+      "category": "architecture"
+    },
+    {
+      "category": "landscapes"
+    }
+  ],
+  "tags": [
+    {
+      "tag": "concrete"
+    },
+    {
+      "tag": "glass"
+    }
+  ]
+}

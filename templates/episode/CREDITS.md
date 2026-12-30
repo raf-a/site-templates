@@ -8,12 +8,14 @@ Design: [Episode](https://github.com/TryGhost/Themes/tree/main/packages/episode)
 - `assets/img/art-gallery.jpg`: via rawpixel, public domain (CC0), https://www.rawpixel.com/image/3286187/free-photo-image-person-stairs-architecture. From the theme Jenn by Automattic.
 - `assets/img/angular-roof.jpg`: via rawpixel, public domain (CC0), https://www.rawpixel.com/image/3289063/free-photo-image-architectural-detail-architecture. From the theme Jenn by Automattic.
 - `assets/img/museum.jpg`: via rawpixel, public domain (CC0), https://www.rawpixel.com/image/3297419/free-photo-image-interior-hallway-architecture. From the theme Jenn by Automattic.
-- `assets/img/windows.jpg`: via rawpixel, public domain (CC0), https://www.rawpixel.com/image/3286615/free-photo-image-texture-architecture-building. From the theme Jenn by Automattic.
+- `assets/img/organ.jpg`: via rawpixel, public domain (CC0), https://www.rawpixel.com/image/5902479/photo-image-public-domain-free-music. From the theme Mann by Automattic.
+- `assets/img/desk.jpg`: cut from a photo via PxHere, public domain (CC0), https://pxhere.com/pt/photo/1590. From the theme Awburn by Automattic.
+- `assets/img/kitchen.jpg`: cut from a photo via rawpixel, public domain (CC0), https://www.rawpixel.com/image/5942627/free-public-domain-cc0-photo. From the theme Cottage by Automattic.
 - `assets/img/abstract-geometric-art.jpg`: via rawpixel, public domain (CC0), https://www.rawpixel.com/image/3283970/free-photo-image-pattern-artwork-abstract. From the theme Jenn by Automattic.
 - `assets/img/green-staircase.jpg`: via rawpixel, public domain (CC0), https://www.rawpixel.com/image/430558/free-photo-image-abstract-architecture-art-public-domain. From the theme Jenn by Automattic.
 - `assets/img/mushrooms.jpg`: via rawpixel, public domain (CC0), https://www.rawpixel.com/image/2880233/free-illustration-image-mushroom-watercolor-vintage. From the theme Cottage by Automattic.
 - `assets/img/tea.jpg`: via rawpixel, public domain (CC0), https://www.rawpixel.com/image/3237388/free-photo-image-tea-open-book-bed. From the theme Cottage by Automattic.
-- `assets/img/maya.jpg`: cut from a portrait via StockSnap, public domain (CC0), one of https://stocksnap.io/photo/smiling-woman-W6GFOSFAXA and https://stocksnap.io/photo/smiling-woman-OQWE4BR8SP. From the theme Pendant by Automattic.
+- `assets/img/maya.jpg`: cut from a portrait by Matt Moloney via StockSnap, public domain (CC0), https://stocksnap.io/photo/smiling-woman-W6GFOSFAXA. From the theme Pendant by Automattic.
 - `assets/img/jonas.jpg`: cut from a portrait via StockSnap, public domain (CC0), https://stocksnap.io/photo/man-smiling-MKVSGM8TO9. From the theme Pendant by Automattic.
 
 ## Fonts

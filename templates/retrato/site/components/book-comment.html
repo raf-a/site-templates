@@ -7,7 +7,7 @@
         <time sb:bind:datetime="{date | date:'iso'}"><a sb:if="time" sb:bind:href="#comment-{slug}" sb:text="{date | date:'long'} at {time}"></a><a sb:else sb:bind:href="#comment-{slug}" sb:text="{date | date:'long'}"></a></time>
       </div>
     </div>
-    <div class="words"><p sb:html="{text}"></p></div>
+    <div class="words" sb:html="{text}"></div>
     <div class="reply small" sb:if="reply"><a rel="nofollow" class="comment-reply-link" href="#respond" sb:bind:data-comment="{slug}" sb:bind:aria-label="Reply to {name}">Reply</a></div>
   </div>
 </template>

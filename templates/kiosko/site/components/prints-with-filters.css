@@ -6,3 +6,4 @@
 .prints-with-filters .wp-block-search { margin-bottom: 28px; }
 .prints-with-filters > .wp-block-column:last-child { padding-bottom: var(--wp--style--block-gap); }
 .prints-with-filters .wp-block-post-template { padding-bottom: 1px; }
+.prints-with-filters .wp-block-query-pagination { margin-bottom: calc(var(--wp--style--block-gap) * -1); margin-top: calc(var(--wp--style--block-gap) * 2); }

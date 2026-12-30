@@ -14,8 +14,7 @@
 
   /* @group Fonts */
   --wp--preset--font-family--chivo: "Chivo", sans-serif; /* @label Font */
-  --weight-headings: 100; /* @label Weight of the large words @options Thin=100 | Regular=400 | Bold=700 */
-  --weight-titles: 700; /* @label Weight of the titles of writings and pages @options Thin=100 | Regular=400 | Bold=700 */
+  --weight-headings: 100; /* @label Weight of the headings @options Thin=100 | Regular=400 | Bold=700 */
 
   /* @group Sizes */
   --wp--style--global--content-size: 620px; /* @label Width of the text @range 480 960 20 */
@@ -125,8 +124,7 @@ h3 { font-size: var(--wp--preset--font-size--large); }
 h4 { font-size: var(--wp--preset--font-size--medium); }
 h5 { font-size: var(--wp--preset--font-size--normal); }
 h6 { font-size: var(--wp--preset--font-size--small); }
-:where(h1, h2, h3, h4, h5, h6) { font-weight: var(--weight-titles); }
-:root :where(.wp-block-heading) { font-weight: var(--weight-headings); line-height: 1.1; }
+:where(h1, h2, h3, h4, h5, h6) { font-weight: var(--weight-headings); line-height: 1.1; }
 .wp-block-post-title { box-sizing: border-box; overflow-wrap: anywhere; word-break: normal; }
 .wp-block-post-title :where(a) { font: inherit; letter-spacing: inherit; }
 .wp-block-post-title a:not(:hover) { text-decoration-line: none; }
@@ -141,13 +139,12 @@ h6 { font-size: var(--wp--preset--font-size--small); }
 
 /* Text written in the editor: the content of a writing or a page. */
 .wp-block-post-content { display: flow-root; }
-.wp-block-post-content > :where(h1, h2, h3, h4, h5, h6) { font-weight: var(--weight-headings); line-height: 1.1; }
 .wp-block-post-content > :where(blockquote) { border: 0 solid; border-left-width: 1px; box-sizing: border-box; overflow-wrap: break-word; padding-left: 1em; }
 .wp-block-post-content > blockquote > :first-child { margin-top: 0; }
 .wp-block-post-content > blockquote > :last-child { margin-bottom: 0; }
 .wp-block-post-content > :where(img, figure img) { box-sizing: border-box; height: auto; max-width: 100%; }
 .wp-block-post-content :where(ul, ol) { box-sizing: border-box; }
-.wp-block-post-content > :where(hr) { border: solid var(--wp--preset--color--foreground); border-width: 0 0 2px; }
+.wp-block-post-content > :where(hr) { border: solid #808080; border-width: 0 0 2px; }
 .wp-block-post-content :where(table) { border-collapse: collapse; width: 100%; }
 .wp-block-post-content :where(td, th) { border: 1px solid; padding: 0.5em; }
 

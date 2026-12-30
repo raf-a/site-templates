@@ -1,7 +1,7 @@
-<template sb:props="book:text, count:number=0" sb:scoped>
+<template sb:props="book:text" sb:scoped>
   <div class="comments">
-    <h2 id="comments" sb:if="count > 1" sb:text="{count} responses"></h2>
-    <h2 id="comments" sb:if="count == 1">One response</h2>
+    <!-- How many: the place, from 0, of the last one in a list with one comment of another book added. While all comments are on this book, the script counts. -->
+    <h2 id="comments" sb:for="one in comments(where: one.book.slug == book, limit:1)"><span sb:for="two in comments(where: two.book.slug == book, offset:1, limit:1)"><span class="number"><span sb:for="other in comments(where: other.book.slug != book, limit:1)"><span sb:for="c in comments(where: c.book.slug == book or c.slug == other.slug)" sb:if="$last" sb:text="{$index}"></span></span></span> <span class="word">responses</span></span><span sb:empty>One response</span></h2>
     <!-- The first loop of each list only asks whether there is a comment. Five levels, and no Reply on the last. -->
     <ol sb:for="first in comments(where: first.book.slug == book and not first.reply_to, limit:1)">
       <li sb:for="a in comments(where: a.book.slug == book and not a.reply_to, sort:date)" sb:bind:id="comment-{a.slug}">

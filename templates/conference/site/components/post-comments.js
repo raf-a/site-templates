@@ -5,6 +5,8 @@ customElements.define(
   "post-comments",
   class extends HTMLElement {
     connectedCallback() {
+      const tally = this.querySelector(".tally")
+      if (tally) tally.replaceWith(String(tally.children.length))
       const respond = this.querySelector("#respond")
       const form = respond.querySelector("form")
       const heading = respond.querySelector(".reply-to")

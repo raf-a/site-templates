@@ -12,25 +12,25 @@
   "gallery": [
     {
       "picture": "/assets/img/museum.jpg",
-      "alt": "A narrow hall with white walls and light from above"
+      "alt": "A curved ramp in a tall white hall"
     },
     {
       "picture": "/assets/img/green-staircase.jpg",
-      "alt": "A bright green stair wall under a white sky"
+      "alt": "A wooden handrail on a bright green wall"
     },
     {
-      "picture": "/assets/img/windows.jpg",
-      "alt": "Rows of windows with blinds in a white wall"
+      "picture": "/assets/img/organ.jpg",
+      "alt": "The worn keys and round stops of an old organ"
     }
   ],
-  "gallery_caption": "Three stairs that came up in the conversation.",
+  "gallery_caption": "A ramp, a handrail, and an organ. All three came up in the conversation.",
   "links": [
     {
       "title": "A hundred stairs, measured and drawn",
       "description": "The survey our guest keeps on the desk: one stair a page, with every rise and run written beside it.",
       "url": "https://example.com/stairs/",
       "site": "example.com",
-      "picture": "/assets/img/windows.jpg"
+      "picture": "/assets/img/desk.jpg"
     }
   ]
 }

@@ -1,6 +1,6 @@
 <base-layout title="Search Results" layout="list">
   <h1 class="has-text-align-center">Search Results</h1>
-  <search-form label="Search…" hint="Search for..." found="Search results for"></search-form>
+  <search-form label="Search…" hint="Search for..." found="Search results for: “%”" tab-title="Search Results for “%”"></search-form>
   <div class="alignwide" data-search-results>
     <post-list look="rows">
       <post-row sb:bind:title="{p.title}" sb:bind:date="{p.date}" sb:bind:picture="{p.picture}" sb:bind:url="{p.url}" with-picture="true" sb:for="p in posts(sort:-date)"></post-row>

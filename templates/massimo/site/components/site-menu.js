@@ -13,7 +13,7 @@ customElements.define(
         document.documentElement.classList.add("has-modal-open")
         dialog.setAttribute("role", "dialog")
         dialog.setAttribute("aria-modal", "true")
-        dialog.setAttribute("aria-label", "Menu")
+        dialog.setAttribute("aria-label", dialog.dataset.label)
         dialog.querySelector(".items a[href]")?.focus()
       })
       const close = () => {
@@ -29,6 +29,8 @@ customElements.define(
         if (event.relatedTarget === null) close()
       })
       overlay.addEventListener("keydown", (event) => {
+        // Closed, the menu keeps no key to itself.
+        if (!overlay.classList.contains("is-menu-open")) return
         if (event.key === "Escape") {
           event.stopPropagation()
           close()

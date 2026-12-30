@@ -30,7 +30,7 @@ customElements.define(
           say(box.dataset[answer].replace("%", () => code))
           return input.focus()
         }
-        dispatchEvent(new CustomEvent("coupon-notice", { detail: { code: code.toLowerCase(), what: "added" } }))
+        dispatchEvent(new CustomEvent("coupon-notice", { detail: { code, what: "added" } }))
         input.value = ""
         content.replaceWith(link)
       })

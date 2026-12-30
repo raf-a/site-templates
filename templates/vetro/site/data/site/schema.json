@@ -10,6 +10,10 @@
       "type": "text",
       "label": "Tagline (in the browser tab of the home page)"
     },
+    "author": {
+      "type": "text",
+      "label": "Author of projects, pages and comments that name nobody else"
+    },
     "notice": {
       "type": "text",
       "label": "Small text in the header"

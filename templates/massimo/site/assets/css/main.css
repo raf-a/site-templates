@@ -208,6 +208,7 @@ h1, h2, h3, h4, h5, h6, blockquote, caption, figcaption { text-wrap: balance; }
 p { text-wrap: pretty; }
 :root :where(.wp-block-heading, .wp-block-heading a) { color: var(--wp--preset--color--secondary); }
 .wp-block-post-title { box-sizing: border-box; overflow-wrap: anywhere; word-break: normal; }
+h1.wp-block-post-title { line-height: 1; }
 .wp-block-post-title :where(a) { font: inherit; letter-spacing: inherit; }
 :root :where(.wp-block-post-title a) { color: var(--wp--preset--color--secondary); text-decoration: none; }
 :root :where(.wp-block-post-title a:hover) { text-decoration: underline; }

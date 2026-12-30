@@ -3,7 +3,7 @@
   <welcome-band label="You’re welcome at…" picture="/assets/img/cup-illustration-square.png"></welcome-band>
   <info-banner text="Note! We switch to our fall opening hours on September 1." label="Read More →" url="/fall-hours/"></info-banner>
   <special-panel sb:for="l in locations(sort:order, limit:1)" sb:bind:label="{l.title}" title="Our Specials" text="See our recommendations for the best experiences at Niofika in Hammarby Sjöstad." button="Discover →" url="/fall-menu/" picture="/assets/img/cup-illustration-square.png"></special-panel>
-  <latest-news title="Latest News" sb:bind:text="Stay up to date with the latest news at {site.title}.">
+  <latest-news title="Latest News" sb:bind:text="{site.news_text}">
     <news-card sb:bind:title="{p.title}" sb:bind:date="{p.date}" sb:bind:picture="{p.picture}" sb:bind:url="{p.url}" sb:bind:text="{p.excerpt}" sb:bind:start="{p.body | truncate:330}" sb:for="p in posts(where: not p.featured, sort:-date, limit:3)"></news-card>
   </latest-news>
   <guest-quotes></guest-quotes>

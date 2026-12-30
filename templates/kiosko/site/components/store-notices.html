@@ -1,5 +1,5 @@
 <template sb:props="link:text">
   <div class="woocommerce wc-block-store-notices alignwide" data-notices>
-    <template><div class="woocommerce-notices-wrapper"><div class="wc-block-components-notice-banner is-success" role="alert"><svg aria-hidden="true" focusable="false" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M16.7 7.1l-6.3 8.5-3.3-2.5-.9 1.2 4.5 3.4L17.9 8z"></path></svg><div class="wc-block-components-notice-banner__content"><a class="button wc-forward wp-element-button" href="/cart/" sb:text="{link}"></a> <span data-text data-one="“%” has been added to your cart." data-many="# × “%” have been added to your cart."></span></div></div></div></template>
+    <template><div class="woocommerce-notices-wrapper"><div class="wc-block-components-notice-banner is-success" role="alert"><svg aria-hidden="true" focusable="false" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M16.7 7.1l-6.3 8.5-3.3-2.5-.9 1.2 4.5 3.4L17.9 8z"></path></svg><div class="wc-block-components-notice-banner__content"><a class="button wc-forward wp-element-button" href="/cart/" sb:text="{link}"></a> <span data-text sb:bind:data-one="{words.added_one}" sb:bind:data-many="{words.added_many}"></span></div></div></div></template>
   </div>
 </template>

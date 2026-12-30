@@ -7,6 +7,18 @@
     font-size: calc(2.6rem * var(--font-multiplier, 1));
 }
 
+.comments-number {
+    counter-reset: comments;
+}
+
+.comments-number i {
+    counter-increment: comments;
+}
+
+.comments-number::after {
+    content: counter(comments) " ";
+}
+
 /* The space below the count is there without a comment, too */
 .gh-article-comments .comments-box {
     margin-top: 48px;

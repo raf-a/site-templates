@@ -1,0 +1,8 @@
+<!-- Cuts the list before it in pages. Without scripts the whole list shows. -->
+<template sb:props="size:number, numbers:boolean=true">
+  <nav class="wp-block-query-pagination is-layout-flex" aria-label="Pagination" sb:bind:data-size="{size}" hidden>
+    <template data-previous><a class="wp-block-query-pagination-previous"><span class="wp-block-query-pagination-previous-arrow" aria-hidden="true" sb:if="not numbers">←</span><span sb:text="{words.previous_page}"></span></a></template>
+    <template data-numbers sb:if="numbers"><div class="wp-block-query-pagination-numbers"></div></template>
+    <template data-next><a class="wp-block-query-pagination-next"><span sb:text="{words.next_page}"></span><span class="wp-block-query-pagination-next-arrow" aria-hidden="true" sb:if="not numbers">→</span></a></template>
+  </nav>
+</template>

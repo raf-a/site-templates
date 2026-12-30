@@ -11,6 +11,8 @@ customElements.define(
     }
     row(slug) {
       const row = document.importNode(this.querySelector("template").content.querySelector(`[data-line="${CSS.escape(slug)}"]`), true)
+      const { title } = shop.products.get(slug)
+      for (const el of row.querySelectorAll("[aria-label]")) el.ariaLabel = el.ariaLabel.replace("%", () => title)
       const input = row.querySelector("input")
       const [minus, plus] = row.querySelectorAll(".wc-block-components-quantity-selector__button")
       const say = (what, value) => {
@@ -31,7 +33,7 @@ customElements.define(
       minus.addEventListener("click", () => set(Number(input.value) - 1))
       plus.addEventListener("click", () => set(Number(input.value) + 1))
       row.querySelector(".wc-block-cart-item__remove-link").addEventListener("click", () => {
-        say("gone", shop.products.get(slug).title)
+        say("gone", title)
         shop.set(slug, 0)
         this.querySelector("table").focus({ preventScroll: true })
       })

@@ -1,11 +1,11 @@
-<template sb:props="name:text, date:date, text:text, slug:text, reply:boolean=true" sb:scoped>
+<template sb:props="name:text, date:date, text:text, slug:text, reply-to:text=Reply to, reply:boolean=true" sb:scoped>
   <div class="writing-comment wp-block-columns is-layout-flex">
     <div class="picture wp-block-column"><img src="/assets/img/visitor.svg" sb:bind:alt="{name} Avatar" width="40" height="40"></div>
     <div class="wp-block-column is-layout-flow">
       <div class="has-small-font-size" sb:text="{name}"></div>
       <div class="date has-small-font-size"><time sb:bind:datetime="{date | date:'iso'}"><a sb:bind:href="#comment-{slug}" sb:text="{date | date:'long'}"></a></time></div>
-      <div><p sb:html="{text}"></p></div>
-      <div class="has-small-font-size" sb:if="reply"><a rel="nofollow" class="comment-reply-link" href="#respond" sb:bind:data-comment="{slug}" sb:bind:aria-label="Reply to {name}">Reply</a></div>
+      <div class="words" sb:html="{text}"></div>
+      <div class="has-small-font-size" sb:if="reply"><a rel="nofollow" class="comment-reply-link" href="#respond" sb:bind:data-comment="{slug}" sb:bind:aria-label="{reply-to} {name}">Reply</a></div>
     </div>
   </div>
 </template>

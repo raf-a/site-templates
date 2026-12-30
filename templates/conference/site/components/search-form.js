@@ -17,6 +17,9 @@ const excerptOf = (content) => {
   return words.slice(0, EXCERPT_WORDS).join(" ") + (words.length > EXCERPT_WORDS ? "…" : "")
 }
 
+// Capitals and accents make no difference: "Reykjavik" finds "Reykjavík".
+const plain = (text) => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase()
+
 customElements.define(
   "search-form",
   class extends HTMLElement {
@@ -68,8 +71,8 @@ customElements.define(
       const list = document.querySelector("[data-search-results] ul")
       if (!list) return
       const words = new URLSearchParams(location.search).get("s")?.trim() ?? ""
-      const wanted = [...words.toLowerCase().matchAll(/"([^"]+)"|[^\s"]+/g)].map(([word, phrase]) => phrase ?? word)
-      const rows = [...list.children].map((row) => ({ row, date: row.dataset.date, title: row.querySelector("h2").textContent.toLowerCase(), text: row.textContent.toLowerCase() }))
+      const wanted = [...plain(words).matchAll(/"([^"]+)"|[^\s"]+/g)].map(([word, phrase]) => phrase ?? word)
+      const rows = [...list.children].map((row) => ({ row, date: row.dataset.date, title: plain(row.querySelector("h2").textContent), text: plain(row.textContent) }))
       const place = ({ title, text }) => {
         if (!wanted.length) return 0
         const all = wanted.join(" ")
@@ -94,7 +97,7 @@ customElements.define(
           if (!content) return
           if (!text.textContent) text.textContent = excerptOf(content)
           const pictures = [...content.querySelectorAll("img")].map((picture) => picture.alt)
-          found.text = `${found.title} ${text.textContent} ${content.textContent} ${pictures.join(" ")}`.toLowerCase()
+          found.text = plain(`${found.title} ${text.textContent} ${content.textContent} ${pictures.join(" ")}`)
           found.row.hidden = !has(found)
         }),
       )

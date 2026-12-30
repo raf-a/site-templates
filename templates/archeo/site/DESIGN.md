@@ -8,7 +8,7 @@ A quiet archive of old photographs and carved stone, for a museum, a collection 
 - The pictures bring the only other tone, the brown of old prints.
 
 ## Typography
-Chivo for everything: thin and very large for headlines, mostly in capitals, bold for the titles of writings, regular for texts.
+Chivo for everything: thin and large for every heading, often in capitals, regular for texts.
 
 ## Layout
 One subject at a time. A large picture stands beside or behind a few thin words, dark and light sections take turns, and texts keep to a narrow column.

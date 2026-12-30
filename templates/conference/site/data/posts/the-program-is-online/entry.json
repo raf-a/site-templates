@@ -6,6 +6,5 @@
   "excerpt": "Five days, ten sessions, and a long lunch between them. Read who speaks when, and plan your week.",
   "picture": "/assets/img/speaker.jpg",
   "picture_alt": "A speaker with a microphone in front of an audience",
-  "layout": "columns",
-  "comment_count": 2
+  "layout": "columns"
 }

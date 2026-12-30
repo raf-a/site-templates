@@ -1,11 +1,13 @@
-<template sb:props="name:text, date:date, day:text?, text:text, slug:text, reply:boolean=true" sb:scoped>
+<template sb:props="name:text?, date:date, text:text, slug:text, reply:boolean=true" sb:scoped>
   <div class="project-comment wp-block-columns">
-    <div class="picture wp-block-column"><img src="/assets/img/visitor.svg" sb:bind:alt="{name} Avatar" width="40" height="40"></div>
+    <div class="picture wp-block-column"><img src="/assets/img/visitor.svg" sb:if="name" sb:bind:alt="{name} Avatar" width="40" height="40"><img src="/assets/img/visitor.svg" sb:else sb:bind:alt="{site.author} Avatar" width="40" height="40"></div>
     <div class="wp-block-column">
-      <div sb:text="{name}"></div>
-      <div class="date"><time sb:if="day" sb:bind:datetime="{date | date:'iso'}" sb:text="{day}"></time><time sb:else sb:bind:datetime="{date | date:'iso'}" sb:text="{date | date:'short'}"></time></div>
+      <div sb:if="name" sb:text="{name}"></div>
+      <!-- A comment without a name is by the studio. -->
+      <div sb:else sb:text="{site.author}"></div>
+      <div class="date"><time sb:bind:datetime="{date | date:'iso'}" sb:text="{date | date:'short'}"></time></div>
       <div><p sb:html="{text}"></p></div>
-      <div class="reply" sb:if="reply"><a rel="nofollow" class="comment-reply-link" href="#respond" sb:bind:data-comment="{slug}" sb:bind:aria-label="Reply to {name}">Reply</a></div>
+      <div class="reply" sb:if="reply"><a sb:if="name" rel="nofollow" class="comment-reply-link" href="#respond" sb:bind:data-comment="{slug}" sb:bind:aria-label="Reply to {name}">Reply</a><a sb:else rel="nofollow" class="comment-reply-link" href="#respond" sb:bind:data-comment="{slug}" sb:bind:aria-label="Reply to {site.author}">Reply</a></div>
     </div>
   </div>
 </template>

@@ -3,6 +3,10 @@ customElements.define(
   "product-gallery",
   class extends HTMLElement {
     connectedCallback() {
+      // Fades in: the script in product-gallery.html hid it.
+      const gallery = this.querySelector(".woocommerce-product-gallery")
+      gallery.getBoundingClientRect()
+      gallery.classList.remove("is-arriving")
       const trigger = this.querySelector("template")
       trigger?.replaceWith(trigger.content.cloneNode(true))
       const frame = this.querySelector(".woocommerce-product-gallery__image")

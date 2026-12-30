@@ -1,7 +1,9 @@
-<template sb:props="post:text, post-title:text, count:number=0" sb:scoped>
+<template sb:props="post:text, post-title:text" sb:scoped>
   <div class="comments is-layout-constrained"><div class="talk">
-    <h3 id="comments" sb:if="count > 1"><span sb:text="{count}"></span> <span>responses to “</span><span sb:text="{post-title}"></span><span>”</span></h3>
-    <h3 id="comments" sb:if="count == 1"><span>One response to “</span><span sb:text="{post-title}"></span><span>”</span></h3>
+    <!-- How many: the place, from 0, of the last one in a list with one comment of another post added. While all comments are on this post, only two can be told that way, and the script counts the rest. -->
+    <h3 id="comments" sb:for="one in comments(where: one.post.slug == post, limit:1)">
+      <span sb:for="two in comments(where: two.post.slug == post, offset:1, limit:1)"><span sb:for="other in comments(where: other.post.slug != post, limit:1)"><span sb:for="c in comments(where: c.post.slug == post or c.slug == other.slug)" sb:if="$last" sb:text="{$index}"></span></span><span sb:empty><span sb:for="c in comments(where: c.post.slug == post)" sb:if="$last"><span sb:if="$index == 1">2</span><span sb:else class="several">Several</span></span></span> <span>responses to “</span></span><span sb:empty>One response to “</span><span sb:text="{post-title}"></span><span>”</span>
+    </h3>
     <!-- The first loop of each list only asks whether there is a comment. Five levels, and no Reply on the last. -->
     <ol sb:for="first in comments(where: first.post.slug == post and not first.reply_to, limit:1)">
       <li sb:for="a in comments(where: a.post.slug == post and not a.reply_to, sort:date)" sb:bind:id="comment-{a.slug}">

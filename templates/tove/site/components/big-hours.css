@@ -1,3 +1,3 @@
 .even-columns { --most: 3; }
-hr { color: var(--wp--preset--color--primary); }
+hr { border-color: var(--wp--preset--color--primary); }
 h3:first-child { margin-block: 0; }

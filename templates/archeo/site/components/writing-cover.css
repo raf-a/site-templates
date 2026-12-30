@@ -1,5 +1,5 @@
 :host { --writing-cover-height: min(80vh, 60rem); /* @label Height @options Low=min(50vh, 40rem) | High=min(80vh, 60rem) */ --writing-cover-text: #ffffff; /* @label Text */ margin-bottom: calc(48px + 2 * var(--wp--style--block-gap)); }
 .words { align-self: flex-end; width: 100%; }
-.inner { box-sizing: border-box; color: var(--writing-cover-text); display: flex; flex-direction: column; gap: var(--wp--style--block-gap); justify-content: flex-end; min-height: var(--writing-cover-height); padding: min(4vw, 90px); text-transform: uppercase; }
-h1 { margin: 0; }
+.inner { box-sizing: border-box; color: var(--writing-cover-text); display: flex; flex-direction: column; justify-content: flex-end; min-height: var(--writing-cover-height); padding: min(4vw, 90px); text-transform: uppercase; }
+h1 { margin: .67em 0; }
 img { box-sizing: border-box; height: var(--writing-cover-height); max-width: 100%; object-fit: cover; vertical-align: bottom; width: 100%; }

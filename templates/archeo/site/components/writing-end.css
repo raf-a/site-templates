@@ -1,8 +1,9 @@
-:host { --writing-end-line: var(--wp--preset--color--foreground); /* @label Lines over Previous and Next */ margin-top: calc(32px + 2 * var(--wp--style--block-gap)); padding-top: calc(1.25em + 100px + var(--wp--style--block-gap)); padding-bottom: calc(1.25em + 100px); }
+:host { --writing-end-line: #808080; /* @label Lines over Previous and Next */ margin-top: calc(32px + 2 * var(--wp--style--block-gap)); padding-top: calc(1.25em + 100px + var(--wp--style--block-gap)); padding-bottom: calc(1.25em + 100px); }
 .terms { gap: 4px; text-transform: uppercase; }
 .neighbors { margin-top: calc(48px + 2 * var(--wp--style--block-gap)); padding-bottom: calc(48px + var(--wp--style--block-gap)); }
 :host > .talk { margin-bottom: var(--wp--style--block-gap); }
 hr { border: solid var(--writing-end-line); border-width: 0 0 2px; margin-inline: auto; }
 .link { box-sizing: border-box; font-size: var(--wp--preset--font-size--medium); font-weight: var(--weight-headings); text-transform: uppercase; }
+.link a { text-decoration-thickness: auto; }
 .link a:not(:hover) { text-decoration: none; }
 .next { text-align: right; }

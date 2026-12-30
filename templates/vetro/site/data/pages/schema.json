@@ -14,7 +14,7 @@
     },
     "author": {
       "type": "text",
-      "label": "Author (the search shows it)"
+      "label": "Author in the search, if not the one in Content > Site"
     },
     "start": {
       "type": "select",

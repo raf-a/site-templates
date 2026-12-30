@@ -23,9 +23,11 @@ customElements.define(
       }
       const heading = document.querySelector("main h1")
       if (!words) return order()
-      heading.textContent = `${this.querySelector("form").dataset.found}: “${words}”`
+      // The words of both come from the page. "%" is the place of what was looked for.
+      const { found: line, tabTitle } = this.querySelector("form").dataset
+      if (line) heading.textContent = line.replace("%", () => words)
       this.querySelector("input").value = words
-      document.title = document.title.replace(/^.*(?= – )/, () => `Search Results for “${words}”`)
+      if (tabTitle) document.title = document.title.replace(/^.*(?= – )/, () => tabTitle.replace("%", () => words))
       const has = (found) => wanted.every((word) => found.text.includes(word))
       await Promise.all(
         rows.map(async (found) => {

@@ -4,17 +4,12 @@
   "fields": {
     "name": {
       "type": "text",
-      "label": "Name",
-      "required": true
+      "label": "Name (empty: the author in Content > Site)"
     },
     "date": {
       "type": "date",
       "label": "Date",
       "required": true
-    },
-    "day": {
-      "type": "text",
-      "label": "Date as the page shows it"
     },
     "project": {
       "type": "reference",

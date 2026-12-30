@@ -41,6 +41,8 @@
 .woocommerce .wp-block-woocommerce-product-image-gallery span.onsale { left: -1rem; right: unset; z-index: 1; }
 /* own */
 product-gallery { display: block; }
+.woocommerce-product-gallery { transition: opacity 0.25s ease-in-out; }
+.woocommerce-product-gallery.is-arriving { opacity: 0; transition: none; }
 .woocommerce-product-gallery__image { overflow: hidden; position: relative; }
 .woocommerce-product-gallery__image img { height: auto; max-width: 100%; }
 .woocommerce-product-gallery__image img.zoomImg { border: none; left: 0; max-height: none; max-width: none; opacity: 0; position: absolute; top: 0; }

@@ -1,5 +1,5 @@
 <template sb:props="country:text, state:text, contact:text, contact-text:text, address:text, address-text:text, payment:text, note:text, note-hint:text, terms:text, back:text, order:text, closed:text">
-  <div class="wp-block-woocommerce-checkout wc-block-checkout" sb:bind:data-country="{country}" sb:bind:data-state="{state}">
+  <div class="wp-block-woocommerce-checkout wc-block-checkout" sb:bind:data-country="{country}" sb:bind:data-state="{state}" sb:bind:data-optional="{words.optional}">
     <coupon-notice></coupon-notice>
     <div class="checkout-size">
       <div class="wc-block-components-sidebar-layout wc-block-checkout is-sized">

@@ -6,6 +6,14 @@
       "type": "text",
       "label": "Name",
       "required": true
+    },
+    "look": {
+      "type": "select",
+      "label": "List of posts (three columns without it)",
+      "options": [
+        "three-columns",
+        "two-columns"
+      ]
     }
   }
 }

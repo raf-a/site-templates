@@ -54,11 +54,12 @@ customElements.define(
     }
     /** Which fields this country has, and what they are called there. */
     follow(state) {
+      const base = this.firstElementChild.dataset
       const c = this.countries.get(this.country.value)
       const set = (name, label, optional, gone) => {
         const box = this.box(name)
         const input = box.querySelector("input")
-        const words = `${label ?? this.first[name]}${optional ? " (optional)" : ""}`
+        const words = `${label ?? this.first[name]}${optional ? ` ${base.optional}` : ""}`
         box.querySelector("label").textContent = words
         input.ariaLabel = words
         input.required = !optional && !gone
@@ -94,9 +95,13 @@ customElements.define(
         return !right
       })
       const places = [this.country, this.state].filter((field) => !field.check())
-      const first = wrong[0]?.querySelector("input") ?? places[0]?.querySelector("input[role]")
-      first?.focus()
-      return !first
+      if (!wrong.length && !places.length) return true
+      // The first of them comes to the top, unless it is in view already.
+      const first = this.form.querySelector(".has-error input:not([type=hidden])")
+      const { bottom } = first.getBoundingClientRect()
+      if (bottom < 0 || bottom > innerHeight) first.scrollIntoView()
+      first.focus()
+      return false
     }
     /** What is ordered goes with the form. */
     pack() {

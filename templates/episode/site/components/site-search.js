@@ -2,6 +2,8 @@
 // Everything with data-ghost-search opens it, and so do ⌘K, Ctrl K and #/search.
 const EPISODES = "/episodes/"
 const FIRST = 10
+/** Words as Ghost finds them: punctuation divides. */
+const split = (text) => text.toLowerCase().split(/[^\p{L}\p{N}’']+/u).filter(Boolean)
 const escape = (text) => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
 const el = (tag, className, ...children) => {
   const node = document.createElement(tag)
@@ -108,7 +110,9 @@ customElements.define(
 
     show(all = false) {
       const { dialog, input, results } = this
+      // As in Ghost: for the bold marks only spaces divide what was typed, so "tea," also marks the comma.
       const words = input.value.trim().split(/\s+/).filter(Boolean)
+      const wanted = split(input.value)
       const search = this.querySelector(".search-icon svg")
       search.toggleAttribute("hidden", Boolean(input.value))
       search.style.display = input.value ? "none" : ""
@@ -121,9 +125,9 @@ customElements.define(
       if (!words.length) return
 
       const place = (text = "") => {
-        const parts = text.toLowerCase().split(/[^\p{L}\p{N}’']+/u).filter(Boolean)
-        const at = words.map((word) => parts.findIndex((part) => part.startsWith(word.toLowerCase())))
-        return at.includes(-1) ? Infinity : at[0]
+        const parts = split(text)
+        const at = wanted.map((word) => parts.findIndex((part) => part.startsWith(word)))
+        return !at.length || at.includes(-1) ? Infinity : at[0]
       }
       // A title counts more than a text, and a word at the start more than one at the end.
       const hits = this.found

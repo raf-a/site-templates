@@ -1,6 +1,6 @@
 <base-layout sb:page-for="c in categories()" layout="list" sb:bind:title="{c.title}">
   <page-heading slot="heading" kind="Category" sb:bind:title="{c.title}"></page-heading>
   <book-list>
-    <book-entry sb:for="b in books(where: b.category.slug == c.slug, sort:-date)" sb:bind:title="{b.title}" sb:bind:url="{b.url}" sb:bind:date="{b.date}" sb:bind:text="{b.excerpt}" sb:bind:category="{b.category.title}" sb:bind:tag="{b.tag.title}"></book-entry>
+    <book-entry sb:for="b in books(where: b.category.slug == c.slug, sort:-date)" sb:bind:title="{b.title}" sb:bind:url="{b.url}" sb:bind:date="{b.date}" sb:bind:text="{b.excerpt}" sb:bind:body="{b.body}" sb:bind:category="{b.category.title}" sb:bind:tag="{b.tag.title}"></book-entry>
   </book-list>
 </base-layout>

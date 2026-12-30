@@ -8,11 +8,11 @@ Design: [Vetro](https://github.com/Automattic/themes/tree/trunk/vetro) by Automa
 - `assets/img/spiral-stair.webp`: public domain (CC0), via rawpixel, https://www.rawpixel.com/image/3286187/free-photo-image-person-stairs-architecture, from the WordPress theme Jenn by Automattic. Not from the theme Vetro
 - `assets/img/folded-facade.webp`: public domain (CC0), via rawpixel, https://www.rawpixel.com/image/3283970/free-photo-image-pattern-artwork-abstract, from the WordPress theme Jenn by Automattic. Not from the theme Vetro
 - `assets/img/light-gallery.webp`: public domain (CC0), via rawpixel, https://www.rawpixel.com/image/3297419/free-photo-image-interior-hallway-architecture, from the WordPress theme Jenn by Automattic. Not from the theme Vetro
-- `assets/img/long-overhang.webp`: public domain (CC0), via rawpixel, https://www.rawpixel.com/image/430335/free-photo-image-architecture-building-roof, from the WordPress theme Jenn by Automattic. Not from the theme Vetro
 - `assets/img/night-balconies.webp`: public domain (CC0), via rawpixel, https://www.rawpixel.com/image/3286725/free-photo-image-black-and-white-background-photos, from the WordPress theme Jenn by Automattic. Not from the theme Vetro
 - `assets/img/quiet-windows.webp`: public domain (CC0), via rawpixel, https://www.rawpixel.com/image/3286615/free-photo-image-texture-architecture-building, from the WordPress theme Jenn by Automattic. Not from the theme Vetro
 - `assets/img/green-wall.webp`: public domain (CC0), via rawpixel, https://www.rawpixel.com/image/430558/free-photo-image-abstract-architecture-art-public-domain, from the WordPress theme Jenn by Automattic. Not from the theme Vetro
 - `assets/img/visitor.svg`: the picture beside a comment, drawn for this conversion. GPL-2.0-or-later, as the rest.
+- `assets/img/open-lattice.jpg`: public domain (CC0), via PxHere, https://pxhere.com/en/photo/56714, from the WordPress theme Brute by Automattic. Not from the theme Vetro
 
 The theme has no pictures. The two in its screenshot have no known author or license, and are not here.
 

@@ -24,15 +24,11 @@
     },
     "excerpt": {
       "type": "text",
-      "label": "Text under the title (empty: category / tag)"
+      "label": "Text under the title (empty: category / tag, or without a category the start of the text)"
     },
     "featured": {
       "type": "boolean",
       "label": "In a wide cell of the home page (the two newest)"
-    },
-    "comment_count": {
-      "type": "number",
-      "label": "Number in the heading of the comments (the comments show without it)"
     },
     "body": {
       "type": "html",

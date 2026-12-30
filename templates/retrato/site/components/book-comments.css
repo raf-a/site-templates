@@ -3,6 +3,9 @@
 ol { box-sizing: border-box; list-style: none; margin-bottom: 0; max-width: 100%; padding: 0; }
 ol ol { padding-left: 2rem; }
 li { clear: both; }
+/* Without a number, as where scripts are off: "Responses". */
+.number:empty + .word { display: inline-block; }
+.number:empty + .word::first-letter { text-transform: uppercase; }
 .respond { box-sizing: border-box; }
 h3 { margin-bottom: 0; }
 h3 small { font-size: var(--wp--preset--font-size--medium); margin-left: 0.5em; }

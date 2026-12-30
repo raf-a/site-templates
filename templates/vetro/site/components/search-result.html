@@ -4,7 +4,7 @@
     <h2 class="wp-block-post-title"><a sb:bind:href="{url}" sb:text="{title}"></a></h2>
     <div class="facts">
       <project-terms sb:if="categories" sb:bind:categories="{categories}"></project-terms>
-      <div class="wp-block-post-author" sb:if="author"><p sb:text="{author}"></p></div>
+      <div class="wp-block-post-author" sb:if="author or site.author"><p sb:if="author" sb:text="{author}"></p><p sb:else sb:text="{site.author}"></p></div>
     </div>
   </li>
 </template>

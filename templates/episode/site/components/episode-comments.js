@@ -1,4 +1,4 @@
-// The comments of Ghost (MIT), for a visitor who isn't signed in: the count, the colors of the names, the order, and the invitation that every button opens.
+// The comments of Ghost (MIT), for a visitor who isn't signed in: the colors of the names, the order, and the invitation that every button opens.
 /** The color Ghost gives a name: its letters make the hue and the lightness. */
 const colorOf = (name) => {
   let sum = 0
@@ -17,7 +17,8 @@ customElements.define(
     connectedCallback() {
       const comments = [...this.querySelectorAll(".episode-comment")]
       const title = this.querySelector(".gh-article-comments-title")
-      if (title) title.textContent = `${comments.length} ${comments.length === 1 ? title.dataset.one : title.dataset.several}`
+      // The stylesheet counts. Here the number becomes text, to copy and to find.
+      if (title) title.textContent = `${comments.length} ${title.textContent.trim()}`
 
       const year = String(new Date().getFullYear())
       for (const comment of comments) {

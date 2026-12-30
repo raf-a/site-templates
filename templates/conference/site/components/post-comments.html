@@ -1,4 +1,4 @@
-<template sb:props="post:text, count:number=0" sb:scoped>
+<template sb:props="post:text" sb:scoped>
   <div class="comments">
     <div id="respond" class="respond">
       <h3 id="reply-title"><span class="reply-to">Leave a Reply </span><small><a rel="nofollow" class="cancel" href="#respond" hidden>Cancel reply</a></small></h3>
@@ -12,8 +12,11 @@
         <p><button type="submit" class="wp-block-button__link wp-element-button">Post Comment</button><input type="hidden" name="post" sb:bind:value="{post}"><input type="hidden" name="reply_to" value=""></p>
       </form>
     </div>
-    <h2 id="comments" class="label" sb:if="count > 1"><span sb:text="{count}"></span> <span>responses</span></h2>
-    <h2 id="comments" class="label" sb:if="count == 1">One response</h2>
+    <!-- How many: the place, from 0, of the last one in a list with one comment of another post added. While all comments are on this post there is no such list: then one empty mark for each, counted by the stylesheet and written as a number by the script. -->
+    <h2 id="comments" class="label" sb:for="one in comments(where: one.post.slug == post, limit:1)">
+      <span sb:for="two in comments(where: two.post.slug == post, offset:1, limit:1)"><span class="number"><span sb:for="other in comments(where: other.post.slug != post, limit:1)"><span sb:for="c in comments(where: c.post.slug == post or c.slug == other.slug)" sb:if="$last" sb:text="{$index}"></span></span><span class="tally" sb:empty><i sb:for="c in comments(where: c.post.slug == post)"></i></span></span> <span>responses</span></span>
+      <span sb:empty>One response</span>
+    </h2>
     <!-- The first loop of each list only asks whether there is a comment. Five levels, and no Reply on the last. -->
     <ol sb:for="first in comments(where: first.post.slug == post and not first.reply_to, limit:1)">
       <li sb:for="a in comments(where: a.post.slug == post and not a.reply_to, sort:date)" sb:bind:id="comment-{a.slug}">

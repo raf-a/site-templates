@@ -22,10 +22,15 @@ customElements.define(
         return
       }
       count.textContent = this.first.length === 1 ? count.dataset.one : count.dataset.all.replace("%", this.first.length)
+      // A long list shows one page (components/list-pages.js).
+      this.list.addEventListener("list-page", ({ detail: { from, to, total } }) => {
+        if (total > to - from + 1) count.textContent = [from, to, total].reduce((text, n) => text.replace("%", n), count.dataset.some)
+      })
       form.elements.orderby.addEventListener("change", ({ target }) => {
         const params = new URLSearchParams(location.search)
         if (target.value) params.set("orderby", target.value)
         else params.delete("orderby")
+        params.delete("page")
         history.pushState(null, "", `${location.pathname}${params.size ? `?${params}` : ""}`)
         this.order()
       })
@@ -44,6 +49,7 @@ customElements.define(
       const product = (li) => shop.products.get(li.querySelector("[data-product]").dataset.product)
       const oldest = (a, b) => (a.date < b.date ? -1 : 1)
       this.list.append(...(order ? this.first.toSorted((x, y) => order(product(x), product(y)) || oldest(product(x), product(y))) : this.first))
+      this.list.dispatchEvent(new Event("list-change"))
     }
   },
 )

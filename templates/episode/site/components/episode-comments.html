@@ -1,6 +1,7 @@
 <template sb:props="episode:text">
   <div class="gh-article-comments gh-canvas">
-    <h2 class="gh-article-comments-title" sb:for="any in comments(where: any.episode.slug == episode, limit:1)" sb:bind:data-one="{words.comment}" sb:bind:data-several="{words.comments}" sb:text="{words.comments}"></h2>
+    <!-- One empty mark per comment: the stylesheet counts them, so the number is right without scripts too. -->
+    <h2 class="gh-article-comments-title" sb:for="any in comments(where: any.episode.slug == episode, limit:1)"><span class="comments-number"><i sb:for="c in comments(where: c.episode.slug == episode)"></i></span> <span sb:for="second in comments(where: second.episode.slug == episode, offset:1, limit:1)" sb:text="{words.comments}"></span><span sb:empty sb:text="{words.comment}"></span></h2>
     <div class="comments-box">
       <section class="comments-invitation" sb:if="site.members">
         <h3 sb:for="any in comments(where: any.episode.slug == episode, limit:1)" sb:text="{membership.comments_title}"></h3>

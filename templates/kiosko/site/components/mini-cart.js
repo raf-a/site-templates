@@ -52,7 +52,7 @@ customElements.define(
       const count = shop.count()
       const { one, many } = this.button.dataset
       this.button.ariaLabel = count === 1 ? one : many.replace("%", count)
-      this.querySelector(".wc-block-mini-cart__badge").textContent = count || ""
+      this.querySelector(".wc-block-mini-cart__badge").textContent = count
       if (count) this.empty.remove()
       else this.contents.prepend(this.empty)
       if (!this.shown) return

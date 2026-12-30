@@ -34,6 +34,28 @@ customElements.define(
         event.preventDefault()
         open()
       })
+      // While the menu is open, Escape and a click beside it close the menu only.
+      dialog.addEventListener("keydown", (event) => {
+        if (event.key !== "Escape" || event.isComposing || menu.hidden) return
+        event.preventDefault()
+        if (menu.contains(document.activeElement)) more.focus()
+        showMenu(false)
+      })
+      dialog.addEventListener("cancel", (event) => {
+        if (menu.hidden) return
+        event.preventDefault()
+        showMenu(false)
+      })
+      dialog.addEventListener(
+        "click",
+        (event) => {
+          if (menu.hidden || event.target.closest(".gh-portal-share-more")) return
+          event.preventDefault()
+          event.stopPropagation()
+          showMenu(false)
+        },
+        true,
+      )
       dialog.addEventListener("click", (event) => {
         if (event.target.closest(".more")) return showMenu(menu.hidden)
         if (event.target.closest(".gh-portal-closeicon-container") || event.target.matches("[data-close]")) return dialog.close()

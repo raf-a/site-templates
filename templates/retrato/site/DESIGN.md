@@ -5,7 +5,7 @@ A writer's page: a portrait that hangs over the edge of a red cover, and the boo
 - `--wp--preset--color--base`: the paper, a very light gray-green, and the words on red.
 - `--wp--preset--color--contrast`: the red of the text, the lines and the header.
 - `--wp--preset--color--primary` and `--wp--preset--color--secondary`: links, buttons and the cover of the home page, the same red.
-- The theme's other styles (darkmoss, denim, plum) are in Content > Site for the whole site, and as section colors for one part.
+- The theme's other styles (Darkmoss, Denim, Plum) are in Content > Site for the whole site, and as section colors for one part.
 
 ## Typography
 - `--font-titles`, Instrument Serif: the name and the titles of pages, very large.

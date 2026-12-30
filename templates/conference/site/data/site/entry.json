@@ -39,18 +39,22 @@
   "social": [
     {
       "label": "Tumblr",
+      "url": "https://www.tumblr.com/",
       "network": "tumblr"
     },
     {
       "label": "Facebook",
+      "url": "https://www.facebook.com/",
       "network": "facebook"
     },
     {
       "label": "Instagram",
+      "url": "https://www.instagram.com/",
       "network": "instagram"
     },
     {
       "label": "X",
+      "url": "https://x.com/",
       "network": "x"
     }
   ],

@@ -38,10 +38,10 @@
       "type": "select",
       "label": "Style",
       "options": [
-        "default",
-        "darkmoss",
-        "denim",
-        "plum"
+        "Default",
+        "Darkmoss",
+        "Denim",
+        "Plum"
       ]
     },
     "menu": {

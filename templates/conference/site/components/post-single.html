@@ -1,4 +1,4 @@
-<template sb:props="title:text, picture:media?, alt:text?, post:text, count:number=0" sb:scoped>
+<template sb:props="title:text, picture:media?, alt:text?, post:text" sb:scoped>
   <div class="alignwide">
     <div class="words is-layout-flex">
       <h1 class="wp-block-post-title" sb:text="{title}"></h1>
@@ -6,6 +6,6 @@
     </div>
     <figure class="large" sb:if="picture"><img sb:bind:src="{picture}" sb:bind:alt="{alt | default: ''}" sizes="(max-width: 1200px) 100vw, 1200px"></figure>
     <slot></slot>
-    <post-comments sb:bind:post="{post}" sb:bind:count="{count}"></post-comments>
+    <post-comments sb:bind:post="{post}"></post-comments>
   </div>
 </template>

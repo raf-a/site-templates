@@ -36,7 +36,7 @@
     },
     "email_example": {
       "type": "text",
-      "label": "Example of an email address"
+      "label": "Example of an email address, also in the sign-up band"
     },
     "name_missing": {
       "type": "text",

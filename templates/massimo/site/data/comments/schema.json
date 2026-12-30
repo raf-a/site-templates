@@ -24,7 +24,7 @@
       "to": "comments"
     },
     "text": {
-      "type": "text",
+      "type": "html",
       "label": "Comment",
       "required": true
     }
