@@ -36,7 +36,7 @@
     },
     "style": {
       "type": "select",
-      "label": "Style",
+      "label": "Style. With any but default, the colors of the Design panel do nothing",
       "options": [
         "Default",
         "Darkmoss",

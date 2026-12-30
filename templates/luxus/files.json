@@ -407,8 +407,8 @@
     },
     {
       "path": "data/site/schema.json",
-      "bytes": 2376,
-      "sha256": "ea725018bd2a1dabf0113186584541dd93cb990c7bbc7e394600fbd4675e7c33"
+      "bytes": 2433,
+      "sha256": "c4d1485e6f5a9f5ba52102f1f1bdd9d1c9e7ef23c9035ffebcd496e4ada49e27"
     },
     {
       "path": "pages/404.html",

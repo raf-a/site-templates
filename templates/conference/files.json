@@ -7,8 +7,8 @@
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 18750,
-      "sha256": "6c78aed2adfd0223de323971c2c70f19fe0003ff11d471a1586a2c3fc248011a"
+      "bytes": 18964,
+      "sha256": "a497ab51326f65f9209754151b67d1a2069168aef2cac6f5b5e925cec15d35ab"
     },
     {
       "path": "assets/fonts/OFL.txt",
@@ -287,13 +287,13 @@
     },
     {
       "path": "components/picture-tints.css",
-      "bytes": 92,
-      "sha256": "e1fd925789e6da9f2ec12df8a9ff0b86e7a5b3d51298a5e14ffa34282a8edaaf"
+      "bytes": 212,
+      "sha256": "172df6e512d9f2d00bfed2dfe630e674794332c79d0b195a392f30a30f78f2aa"
     },
     {
       "path": "components/picture-tints.html",
-      "bytes": 2728,
-      "sha256": "37db52f8ebcea7bf4a54a89aca88ba14c469d09e4fe6b2720ca06aa93c8bb619"
+      "bytes": 2799,
+      "sha256": "066811302ac1a1fec41877e39924f70d3a4e0a2ff9af04ec93aa033242cbec94"
     },
     {
       "path": "components/place-block.css",
@@ -337,13 +337,13 @@
     },
     {
       "path": "components/post-comments.css",
-      "bytes": 1494,
-      "sha256": "f5cb7c12235e9ee5569b0606ba07a352801c9323214f5eec90c45ebcba4d0e55"
+      "bytes": 1544,
+      "sha256": "4631a9f22e63b9ba8f12f4cd79b521951d23f6fd3144f7269089808528ccf60e"
     },
     {
       "path": "components/post-comments.html",
-      "bytes": 4693,
-      "sha256": "ed1c87dd276920f692e1a245a1e777a87f254f6a93a49554452af62c2b03d68b"
+      "bytes": 4679,
+      "sha256": "f6ecd4e4e61a974053070c015fe0eaf160c15c36a743eaa6ae2ec312a68f7e86"
     },
     {
       "path": "components/post-comments.js",
@@ -777,8 +777,8 @@
     },
     {
       "path": "data/site/schema.json",
-      "bytes": 3065,
-      "sha256": "4948d0b400a0f1e56b77b23c305e7bb446eb1f35dd6dcecac3d119ae2b57a3cb"
+      "bytes": 3122,
+      "sha256": "3b854cbdbef7d27b81e165c34fb8763c43d152387143d80deb7979679d06d9f2"
     },
     {
       "path": "data/speakers/adaeze-nwosu/entry.json",

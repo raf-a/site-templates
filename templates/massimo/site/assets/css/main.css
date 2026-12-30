@@ -29,6 +29,8 @@
   --wp--preset--color--contrast: #e62b1a; /* @label Accent @text --wp--preset--color--background */
   --wp--preset--color--foreground: #292724; /* @label Lines inside texts */
   --wp--preset--color--primary: #fafafa; /* @label Pressed buttons */
+  --picture-dark: var(--wp--preset--color--contrast); /* @label Dark tone of the logo */
+  --picture-light: var(--wp--preset--color--background); /* @label Light tone of the logo */
 
   /* @group Fonts */
   --font-headings: var(--wp--preset--font-family--overused-grotesk); /* @label Headings @options Overused Grotesk=var(--wp--preset--font-family--overused-grotesk) | Libre Bodoni=var(--wp--preset--font-family--libre-bodoni) | Besley=var(--wp--preset--font-family--besley) | Involve=var(--wp--preset--font-family--involve) | Times Newer Roman=var(--wp--preset--font-family--times-newer-roman) */

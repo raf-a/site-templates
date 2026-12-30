@@ -12,6 +12,7 @@
     <a class="skip-link screen-reader-text" href="#content">Skip to content</a>
     <site-header></site-header>
     <main id="content" sb:bind:data-layout="{layout}"><slot></slot></main>
-    <site-footer></site-footer>
+    <site-footer sb:if="layout == 'home'" sides="none"></site-footer>
+    <site-footer sb:else></site-footer>
   </body>
 </html>

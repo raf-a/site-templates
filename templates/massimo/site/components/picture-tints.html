@@ -1,10 +1,13 @@
 <template>
-  <!-- The two tones of the logo and of the pictures of visitors: one pair for each style of the theme. -->
+  <!-- The two tones of the logo and of the pictures of visitors: --picture-dark and --picture-light, then one pair for each style of the theme. -->
   <svg class="picture-tints" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" aria-hidden="true"><defs>
-    <filter id="wp-duotone-default">
-      <feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=".299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0"></feColorMatrix>
-      <feComponentTransfer color-interpolation-filters="sRGB"><feFuncR type="table" tableValues="0.901961 0.980392"></feFuncR><feFuncG type="table" tableValues="0.168627 0.980392"></feFuncG><feFuncB type="table" tableValues="0.101961 0.980392"></feFuncB><feFuncA type="table" tableValues="1 1"></feFuncA></feComponentTransfer>
-      <feComposite in2="SourceGraphic" operator="in"></feComposite>
+    <filter id="wp-duotone-default" color-interpolation-filters="sRGB">
+      <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .299 .587 .114 0 0" result="light-parts"></feColorMatrix>
+      <feFlood class="light" result="light"></feFlood>
+      <feComposite in="light" in2="light-parts" operator="in" result="light-print"></feComposite>
+      <feFlood class="dark" result="dark"></feFlood>
+      <feMerge result="print"><feMergeNode in="dark"></feMergeNode><feMergeNode in="light-print"></feMergeNode></feMerge>
+      <feComposite in="print" in2="SourceGraphic" operator="in"></feComposite>
     </filter>
     <filter id="wp-duotone-bodoni">
       <feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=".299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0"></feColorMatrix>

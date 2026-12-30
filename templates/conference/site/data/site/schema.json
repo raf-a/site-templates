@@ -16,7 +16,7 @@
     },
     "style": {
       "type": "select",
-      "label": "Style: colors and fonts",
+      "label": "Style. With any but default, the colors and fonts of the Design panel do nothing",
       "options": [
         "default",
         "cobalt",

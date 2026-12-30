@@ -522,8 +522,8 @@
     },
     {
       "path": "pages/news/[slug].html",
-      "bytes": 973,
-      "sha256": "c32bd0fc6642fce7a3599ea48fb8bfe659edbf19da1ebaafa4918dc58ac491fb"
+      "bytes": 956,
+      "sha256": "fd25941eb433071f6b1e372011076404bceb3dfb89b4ed6dec24b775634650ef"
     },
     {
       "path": "pages/search.html",

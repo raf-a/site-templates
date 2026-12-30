@@ -28,7 +28,7 @@
     },
     "style": {
       "type": "select",
-      "label": "Style: colors",
+      "label": "Style: colors. With any but default, those of the Design panel do nothing",
       "options": [
         "default",
         "orchids",

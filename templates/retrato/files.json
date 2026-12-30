@@ -477,8 +477,8 @@
     },
     {
       "path": "data/site/schema.json",
-      "bytes": 1725,
-      "sha256": "47cd7547ac08f1949140487d5cb70b7cd16b8be960609d63a992567fe2bd3895"
+      "bytes": 1790,
+      "sha256": "55a14306fec9426d469b1d938a6652e1e827c4ab5b8bfa117c2e95d1f97d8cb6"
     },
     {
       "path": "data/tags/schema.json",

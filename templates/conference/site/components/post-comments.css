@@ -1,6 +1,6 @@
 :host { --post-comments-line: #949494; /* @label Lines around the fields */ display: block; }
 .comments { box-sizing: border-box; }
-.comments > h2 { margin: var(--wp--preset--spacing--60) 0 0; }
+.comments > h2 { font-size: var(--wp--preset--font-size--x-small); margin: var(--wp--preset--spacing--60) 0 0; }
 .comments > .respond + h2 { margin-top: calc(var(--wp--preset--spacing--60) + var(--wp--preset--font-size--x-small)); }
 .comments > .respond:last-child { margin-bottom: calc(var(--wp--preset--spacing--60) + var(--wp--preset--font-size--x-small)); }
 ol { box-sizing: border-box; list-style: none; margin-bottom: 0; max-width: 100%; padding: 0; }

@@ -1,1 +1,3 @@
 .picture-tints { visibility: hidden; position: absolute; left: -9999px; overflow: hidden; }
+.picture-tints .light { flood-color: var(--picture-light); }
+.picture-tints .dark { flood-color: var(--picture-dark); }

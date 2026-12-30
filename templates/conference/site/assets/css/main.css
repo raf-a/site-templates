@@ -21,6 +21,8 @@
   --wp--preset--color--primary: #131221; /* @label Text and dark areas */
   --wp--preset--color--secondary: #33f078; /* @label Accent @text --wp--preset--color--primary */
   --wp--preset--color--tertiary: #13122112; /* @label Footer of the inner pages @text --wp--preset--color--primary */
+  --picture-dark: var(--wp--preset--color--primary); /* @label Dark tone of the pictures behind texts */
+  --picture-light: var(--wp--preset--color--secondary); /* @label Light tone of the pictures behind texts */
 
   /* @group Fonts */
   --font-headings: var(--wp--preset--font-family--inter); /* @label Headings @options Inter=var(--wp--preset--font-family--inter) | Tight=var(--wp--preset--font-family--inter-tight) | Serif=var(--wp--preset--font-family--newsreader) | System=var(--wp--preset--font-family--system-font) */

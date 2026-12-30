@@ -7,8 +7,8 @@
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 18333,
-      "sha256": "d9ad3d7fe81cb904ed89044961bd7f16d3a49c2919ee9a92eab1a40bce58180c"
+      "bytes": 18515,
+      "sha256": "21200633502b7f0dc8fb4190656c2e8545a1da8bfc84e4ee8af000370d26e1ee"
     },
     {
       "path": "assets/fonts/OFL.txt",
@@ -247,13 +247,13 @@
     },
     {
       "path": "components/picture-tints.css",
-      "bytes": 92,
-      "sha256": "e1fd925789e6da9f2ec12df8a9ff0b86e7a5b3d51298a5e14ffa34282a8edaaf"
+      "bytes": 212,
+      "sha256": "172df6e512d9f2d00bfed2dfe630e674794332c79d0b195a392f30a30f78f2aa"
     },
     {
       "path": "components/picture-tints.html",
-      "bytes": 3376,
-      "sha256": "60f2bdcbbec4998f5153ac2d87277e2fd86d4fdea8d064e92db1c043f5269ad4"
+      "bytes": 3442,
+      "sha256": "30318678e6691469179969922b4cfdf03b3be743904cb7e21fb915b99254a31b"
     },
     {
       "path": "components/search-form.css",
@@ -457,8 +457,8 @@
     },
     {
       "path": "data/site/schema.json",
-      "bytes": 1541,
-      "sha256": "ab79f280601bded59d6bb7d5e5fba566f213b2f9850ea7faa2d0b82c5a8b9884"
+      "bytes": 1598,
+      "sha256": "65d0eada20854d1080150359e188ac7549827afdd09654a7817831209b4cf5f7"
     },
     {
       "path": "data/tags/comedy/entry.json",

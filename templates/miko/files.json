@@ -412,8 +412,8 @@
     },
     {
       "path": "data/site/schema.json",
-      "bytes": 1436,
-      "sha256": "c5baecafc098d906741270a2420cb7d853113229b54f7071207de7b48fac3273"
+      "bytes": 1496,
+      "sha256": "0152498a5ecc2ac6a4f161cc4a39f604e01e46816b856cbcb30c0abcacaf7f6e"
     },
     {
       "path": "data/tags/editorial/entry.json",

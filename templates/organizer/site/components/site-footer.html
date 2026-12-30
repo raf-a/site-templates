@@ -1,5 +1,5 @@
-<template sb:scoped>
-  <footer class="has-global-padding">
+<template sb:props="sides:select(space|none)=space" sb:scoped>
+  <footer class="has-global-padding" sb:bind:data-sides="{sides}">
     <div class="alignwide is-layout-flex is-nowrap">
       <ul class="is-layout-flex">
         <li sb:for="item in site.social" sb:bind:class="wp-social-link wp-social-link-{item.network}"><a sb:bind:href="{item.url}"><social-icon sb:bind:network="{item.network}"></social-icon><span class="screen-reader-text" sb:text="{item.label}"></span></a></li>

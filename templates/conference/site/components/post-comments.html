@@ -13,7 +13,7 @@
       </form>
     </div>
     <!-- How many: the place, from 0, of the last one in a list with one comment of another post added. While all comments are on this post there is no such list: then one empty mark for each, counted by the stylesheet and written as a number by the script. -->
-    <h2 id="comments" class="label" sb:for="one in comments(where: one.post.slug == post, limit:1)">
+    <h2 id="comments" sb:for="one in comments(where: one.post.slug == post, limit:1)">
       <span sb:for="two in comments(where: two.post.slug == post, offset:1, limit:1)"><span class="number"><span sb:for="other in comments(where: other.post.slug != post, limit:1)"><span sb:for="c in comments(where: c.post.slug == post or c.slug == other.slug)" sb:if="$last" sb:text="{$index}"></span></span><span class="tally" sb:empty><i sb:for="c in comments(where: c.post.slug == post)"></i></span></span> <span>responses</span></span>
       <span sb:empty>One response</span>
     </h2>

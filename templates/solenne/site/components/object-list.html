@@ -2,7 +2,7 @@
   <section class="sec" data-space="flush"><div class="wrap">
     <div class="bar">
       <filter-chips target="#plist"><button class="on" data-f="all">All</button><button sb:for="kind in object-kinds(sort:position)" sb:bind:data-f="{kind.slug}" sb:text="{kind.title}"></button></filter-chips>
-      <span class="count" sb:text="12 {many}"></span>
+      <span class="count" sb:text="{many}"></span>
     </div>
     <div class="pgrid" id="plist"><product-card sb:for="object in objects(sort:position)" sb:bind:title="{object.title}" sb:bind:code="{object.code}" sb:bind:first-line="{object.size}" sb:bind:price="{object.price}" sb:bind:picture="{object.picture}" sb:bind:alt="{object.alt | default: ''}" sb:bind:kinds="{object.kind.slug} {object.second-kind.slug}" sb:bind:link="{object.link}" sb:bind:enquiry="{object.code}"></product-card></div>
   </div></section>

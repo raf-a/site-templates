@@ -25,6 +25,8 @@
   --wp--preset--color--background: #ffcab3; /* @label Background @text --wp--preset--color--secondary */
   --wp--preset--color--secondary: #681d2a; /* @label Text and lines */
   --wp--preset--color--primary: #681d2a; /* @label Header and round icons @text --wp--preset--color--background */
+  --picture-dark: var(--wp--preset--color--secondary); /* @label Dark tone of the pictures */
+  --picture-light: var(--wp--preset--color--background); /* @label Light tone of the pictures */
   --wp--preset--color--foreground: #601b27; /* @label Lines inside texts */
   --wp--preset--color--tertiary: #5f1b2640; /* @label Stripe at the end of a row */
 

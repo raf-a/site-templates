@@ -72,8 +72,8 @@
     },
     {
       "path": "components/base-layout.html",
-      "bytes": 799,
-      "sha256": "deeb615fb80e3dbe921ec2f23a9a67b5f271897a90721a8108409943639ce26d"
+      "bytes": 877,
+      "sha256": "6c33797549fc837eda8fc9bc1960fcc5af9301cd0b59b72bdc8588ce6be8065f"
     },
     {
       "path": "components/framed-picture.css",
@@ -142,13 +142,13 @@
     },
     {
       "path": "components/site-footer.css",
-      "bytes": 769,
-      "sha256": "ce908104d9fea2f499128d129b43079d30bec8b4db61fb83c8f5d5f355f056bc"
+      "bytes": 831,
+      "sha256": "3bbdb1f2732db46b021867421b6f6f0ed8ad2bd43e249350a24e3775ab61d5c8"
     },
     {
       "path": "components/site-footer.html",
-      "bytes": 538,
-      "sha256": "ab64e2124fa7e97c82b44e015393ec96324e840c17b6699444c707fef4652018"
+      "bytes": 609,
+      "sha256": "b906b1506668204e63f74f3674401dc5bcdc325d6fb87d4714074f24fe58ad4a"
     },
     {
       "path": "components/site-header.css",
@@ -277,8 +277,8 @@
     },
     {
       "path": "data/site/schema.json",
-      "bytes": 2112,
-      "sha256": "7b799ffe74ae3910485f0be1bf09f75b28833808d7e487b33b4915b10ae82e2f"
+      "bytes": 2172,
+      "sha256": "d9d0910d38dd07a01a38c3ca023a7c4a1c44815e810ed416427c002f739f4fd9"
     },
     {
       "path": "data/works/america/body.html",
