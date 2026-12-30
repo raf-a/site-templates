@@ -22,8 +22,8 @@
     },
     {
       "path": "assets/img/og-image.png",
-      "bytes": 154877,
-      "sha256": "7a8e7d250b577177bca8643a222627e5555e6a81b27978c42ebd26dc50d9307d"
+      "bytes": 159596,
+      "sha256": "9971b3abcd5fe78ed2336cb61bc7e549aafebb20a550d734da9783eee3b7baf4"
     },
     {
       "path": "assets/img/photos/balcony-grid.webp",
@@ -417,8 +417,8 @@
     },
     {
       "path": "components/site-wordmark.html",
-      "bytes": 452,
-      "sha256": "f0ee714a091709dc585349f29e82db9783b4ac89e14fa222536b3fd439d2580f"
+      "bytes": 1337,
+      "sha256": "cc315d654377619cf79275ce6d604065cfab6f33a6c64224a3fd930efeb98eb2"
     },
     {
       "path": "components/size-control.css",
@@ -797,23 +797,23 @@
     },
     {
       "path": "public/apple-touch-icon.png",
-      "bytes": 1293,
-      "sha256": "f4edc6c3cc46ffe29610e9420914be27789eae42980d68c50164a91fd414ae56"
+      "bytes": 3242,
+      "sha256": "355b18c59b6739395d18e357951fd5b3b375205b6d3f237f4f89104f91e6d6bd"
     },
     {
       "path": "public/favicon.svg",
-      "bytes": 295,
-      "sha256": "7112629f9f245e5f18f9c351db7241306cc6d02b75021f73aefde1afeedbf269"
+      "bytes": 1219,
+      "sha256": "7dbe913d4780ea29350f00d4d6bb360fc4a7723b47d04a43707aff4fece76e24"
     },
     {
       "path": "public/icon-192.png",
-      "bytes": 1370,
-      "sha256": "7053d142da1fe0c1a45df0f4340b01b9fae8de78db03dabb9593b2661713e674"
+      "bytes": 3498,
+      "sha256": "613fa2b92f485df83f5a29c82f1f6097c17358c54b815c82c67910ee5cacf502"
     },
     {
       "path": "public/icon-512.png",
-      "bytes": 7831,
-      "sha256": "ea80a9888ea98d46047f96b4c04171e453ce5847c6fca4251fb2aa103c107254"
+      "bytes": 11655,
+      "sha256": "a93fe58e3c6e4a262b4450308e14f02c604635c5e859632e012e73645df23360"
     },
     {
       "path": "sb.json",

@@ -307,8 +307,8 @@
     },
     {
       "path": "components/not-found.html",
-      "bytes": 315,
-      "sha256": "03b74ef03b4933553896c4d76989ef0bc85139a5467d1b746227ce29013f8f85"
+      "bytes": 334,
+      "sha256": "1cab602a28892ba5b5c7d7313aa43bcfaafe77eeaecb52536ed7e1a3257dacae"
     },
     {
       "path": "components/opening-hours.html",

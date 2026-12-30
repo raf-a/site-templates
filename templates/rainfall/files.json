@@ -11,14 +11,14 @@
       "sha256": "4452d0ff3ed1bb94499061f032856f6be2eeebf43e8e4c98e992441a5d76e306"
     },
     {
-      "path": "assets/img/fatimah.jpg",
-      "bytes": 22578,
-      "sha256": "145aea898e2e17cc6d6529228ec05eede2e5c83d621daa8b6527505239eb174a"
+      "path": "assets/img/fatimah.png",
+      "bytes": 25667,
+      "sha256": "dc021c6a6ae01ffe97610e0598c3907d002b01d39d44ca8af863b9b849154f20"
     },
     {
-      "path": "assets/img/lily.jpg",
-      "bytes": 16410,
-      "sha256": "11e3960da03b01dabdc586de2d0db8057972e2d8f7d87cfec47fa8d8306b81f9"
+      "path": "assets/img/lily.png",
+      "bytes": 22720,
+      "sha256": "5ed9223e2af03c467617375e49d743c3e3995b16e724ad39f0e93dbe5c845c4b"
     },
     {
       "path": "assets/img/museum.jpg",
@@ -37,18 +37,18 @@
     },
     {
       "path": "assets/img/road.jpg",
-      "bytes": 42559,
-      "sha256": "e60ce6aa4d85924ef532e8d6ef750aa868232e53c9464d8c6ef840628d0c2d11"
+      "bytes": 49615,
+      "sha256": "e1b3a1cfb48658415b590e8528bff33f81bdc4b483f3b0a6132db2b086b9299f"
     },
     {
-      "path": "assets/img/sam.jpg",
-      "bytes": 37505,
-      "sha256": "131baf35b86b3e56a4731be4f29a953a479da023b7496b6bb2ff5e24c8159831"
+      "path": "assets/img/sam.png",
+      "bytes": 25048,
+      "sha256": "016fedd9b16a4c13550c4819a07492af30860b78daa4e348f012917f728db01f"
     },
     {
-      "path": "assets/img/selma.jpg",
-      "bytes": 25438,
-      "sha256": "ed5f3f8732f9391181ef6f340c8274814f769693263c0059251c3a68bfe96caf"
+      "path": "assets/img/selma.png",
+      "bytes": 16063,
+      "sha256": "2f6222a9b4a83c6ccee1b07a509bb0bf730d6a9e59cdf8d8d36c955352f8215b"
     },
     {
       "path": "assets/img/stairs.webp",
@@ -473,12 +473,12 @@
     {
       "path": "data/voices/fatimah/entry.json",
       "bytes": 189,
-      "sha256": "0bc7d6294aba827cc8df6decefa5c30e35eed2210cce11ef6ae8c78b44145726"
+      "sha256": "14a3ea7a479bc2c2b96710f050720375fc7db35660b8bf67bf8252c852439a8a"
     },
     {
       "path": "data/voices/lily/entry.json",
       "bytes": 188,
-      "sha256": "d0909d39c3b994a80e621cc2db33dfb03b681b4a7527cd5747c93aa305688620"
+      "sha256": "21137ec65ee9b92ac04a1ada5310df18ac71602f8bb0080e3df1f6ca336da874"
     },
     {
       "path": "data/voices/noah/entry.json",
@@ -488,7 +488,7 @@
     {
       "path": "data/voices/sam/entry.json",
       "bytes": 186,
-      "sha256": "20eca563c62555aa5fa5f31cce4466c7be7b4e804865b3c246acdbc93b125192"
+      "sha256": "36b5cf9aca4b1ecf4112bcd4a216ee7820d19b94379028667d3ac741a7b86371"
     },
     {
       "path": "data/voices/schema.json",
@@ -498,7 +498,7 @@
     {
       "path": "data/voices/selma/entry.json",
       "bytes": 199,
-      "sha256": "bb634586614d271d9cc34c9d226e5de48f3fc123c7343c1de882d3f6eae9fe0b"
+      "sha256": "c2b871334cfbfad93781dbd2681029cd6856e9bd8c2f47c7095f3641a8a723d7"
     },
     {
       "path": "pages/404.html",

@@ -56,24 +56,24 @@
       "sha256": "3523c32ca2fcd5b8bcc764e786d12426f6bda5d3737a06105857df4bd8c9bcef"
     },
     {
-      "path": "assets/img/tools/motion.svg",
-      "bytes": 263,
-      "sha256": "6e89a8b03ff1e61dd5986ef4d116dda2c9e54c285bf5459787949c5d5be3d3a6"
+      "path": "assets/img/tools/figma.svg",
+      "bytes": 864,
+      "sha256": "e6227b7dbc49c86da6f4ccfa02ba439428106b0ca627a0a33ea6ad1e09f335b3"
     },
     {
-      "path": "assets/img/tools/pages.svg",
-      "bytes": 269,
-      "sha256": "f55488f899fb39515e259544c90bdef9a4560c944e8e804bd37f03ad1f9f723c"
+      "path": "assets/img/tools/framer.svg",
+      "bytes": 173,
+      "sha256": "fc5052487e0181a2b15d665d28661a519421a4cd04142394545041998012be8b"
     },
     {
-      "path": "assets/img/tools/shapes.svg",
-      "bytes": 342,
-      "sha256": "1efc9c2ad41e5afd5f92a1530a5dcc4d149e6783321c3617dc19e788170ac9d4"
+      "path": "assets/img/tools/shopify.svg",
+      "bytes": 1618,
+      "sha256": "66166b2e55d67988b56b4bd28b63c271e2b9713358cb723070a92bde17ad7d63"
     },
     {
-      "path": "assets/img/tools/shop.svg",
-      "bytes": 254,
-      "sha256": "f9aea14514b31c06f7f4953ef307b7cdb8fe0d6367c3d491989d34ce64e0bd91"
+      "path": "assets/img/tools/webflow.svg",
+      "bytes": 466,
+      "sha256": "6535b9c9a2b083f3b9603324b01c745b1af096d25cc36f8288233a415456f9aa"
     },
     {
       "path": "assets/img/work/bcombs-family-profile.webp",
@@ -482,13 +482,13 @@
     },
     {
       "path": "data/tools/figma/entry.json",
-      "bytes": 95,
-      "sha256": "d7b4f948c9b98d569885310e64d6e7e923263f914e93f98a647a91cd126d09f9"
+      "bytes": 94,
+      "sha256": "ec9203887d374f137f6c0076ee2a92d90070e146f418a916d593cd62374f70fe"
     },
     {
       "path": "data/tools/framer/entry.json",
       "bytes": 95,
-      "sha256": "5360ad5254c2b31b38d0dd54db3442d584bfbf6d6cda428eb7dbf0beadf230f3"
+      "sha256": "b153d4732e9137217693508597973487c7dcb93a27d0a48ac292be799fbe2e50"
     },
     {
       "path": "data/tools/schema.json",
@@ -497,13 +497,13 @@
     },
     {
       "path": "data/tools/shopify/entry.json",
-      "bytes": 95,
-      "sha256": "c08851f38ed9a249a5ab52307dcda11aaacd90c92c3f7c1d86f369c1ad9af98a"
+      "bytes": 98,
+      "sha256": "adcd514756369da4f14952be3a947b37f679879219066a94238c34f9f7b3c00c"
     },
     {
       "path": "data/tools/webflow/entry.json",
-      "bytes": 96,
-      "sha256": "d35d5df12c4b567044765ee5f0c2a3e059185ce60879d922bf746dfd0f8920e8"
+      "bytes": 98,
+      "sha256": "e97ece8275332decc8eef3e69512295e30572f6250df7b3dc76422b2acace221"
     },
     {
       "path": "data/work/bcombs/body.html",

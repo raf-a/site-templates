@@ -9,7 +9,7 @@ The README of the original says: “The bundled projects, people, and product sc
 - `assets/img/maria.webp`: the portrait of the made-up Maria, released with the original, MIT, Andrei Alba. It looks made with AI; the original does not say how it was made.
 - `assets/img/og-image.png`: the original's own picture for social networks, MIT, Andrei Alba.
 - `assets/img/work/`: screens of made-up products, released with the original, MIT, Andrei Alba. The files that end in `-share.png` are the crops of them that the original makes for social networks. The houses in the pictures of Nestara look made with AI.
-- `assets/img/tools/`: four signs drawn for this conversion, in place of the logos of Figma, Framer, Webflow and Shopify, MIT.
+- `assets/img/tools/`: the logos of Figma, Framer, Webflow and Shopify, from the original.
 - `public/favicon.svg`: the original's own mark, MIT, Andrei Alba.
 
 ## Fonts

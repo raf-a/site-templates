@@ -106,7 +106,7 @@
       "source": "https://github.com/andersnoren/tove",
       "pages": 14,
       "files": 193,
-      "bytes": 464462,
+      "bytes": 464481,
       "preview": "templates/tove/preview.webp",
       "page": "templates/tove/page.webp"
     },
@@ -148,7 +148,7 @@
       "source": "https://github.com/Automattic/themes/tree/trunk/rainfall",
       "pages": 5,
       "files": 106,
-      "bytes": 677749,
+      "bytes": 672372,
       "preview": "templates/rainfall/preview.webp",
       "page": "templates/rainfall/page.webp"
     },
@@ -176,7 +176,7 @@
       "source": "https://github.com/Automattic/themes/tree/trunk/vows",
       "pages": 5,
       "files": 63,
-      "bytes": 2067555,
+      "bytes": 2029839,
       "preview": "templates/vows/preview.webp",
       "page": "templates/vows/page.webp"
     },
@@ -204,7 +204,7 @@
       "source": "https://github.com/xocothemes/unframed",
       "pages": 4,
       "files": 164,
-      "bytes": 8494766,
+      "bytes": 8509195,
       "preview": "templates/unframed/preview.webp",
       "page": "templates/unframed/page.webp"
     },
@@ -232,7 +232,7 @@
       "source": "https://github.com/Automattic/themes/tree/trunk/conference",
       "pages": 7,
       "files": 191,
-      "bytes": 2917178,
+      "bytes": 2914348,
       "preview": "templates/conference/preview.webp",
       "page": "templates/conference/page.webp"
     },
@@ -260,7 +260,7 @@
       "source": "https://github.com/xocothemes/maria",
       "pages": 8,
       "files": 129,
-      "bytes": 3804003,
+      "bytes": 3806000,
       "preview": "templates/maria/preview.webp",
       "page": "templates/maria/page.webp"
     },
