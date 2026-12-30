@@ -1,0 +1,19 @@
+<template>
+  <dialog class="search-dialog" sb:bind:aria-label="{words.search_field}" sb:bind:data-none="{words.search_none}" sb:bind:data-more="{words.search_more}" sb:bind:data-authors="{words.found_authors}" sb:bind:data-topics="{words.found_topics}" sb:bind:data-episodes="{words.found_episodes}">
+    <div class="search-shade"></div>
+    <div class="search-box">
+      <div class="search-bar">
+        <div class="search-icon">
+          <svg aria-hidden="true" height="16" viewBox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg"><path d="M23.38,21.62l-6.53-6.53a9.15,9.15,0,0,0,1.9-5.59,9.27,9.27,0,1,0-3.66,7.36l6.53,6.53a1.26,1.26,0,0,0,1.76,0A1.25,1.25,0,0,0,23.38,21.62ZM2.75,9.5A6.75,6.75,0,1,1,9.5,16.25,6.76,6.76,0,0,1,2.75,9.5Z" fill="currentColor"></path></svg>
+          <button type="button" class="search-clear" sb:bind:aria-label="{words.search_clear}" hidden><svg height="16" viewBox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M.44,21.44a1.49,1.49,0,0,0,0,2.12,1.5,1.5,0,0,0,2.12,0l9.26-9.26a.25.25,0,0,1,.36,0l9.26,9.26a1.5,1.5,0,0,0,2.12,0,1.49,1.49,0,0,0,0-2.12L14.3,12.18a.25.25,0,0,1,0-.36l9.26-9.26A1.5,1.5,0,0,0,21.44.44L12.18,9.7a.25.25,0,0,1-.36,0L2.56.44A1.5,1.5,0,0,0,.44,2.56L9.7,11.82a.25.25,0,0,1,0,.36Z" fill="currentColor" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.4"></path></svg></button>
+        </div>
+        <input type="text" role="combobox" autocomplete="off" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results" sb:bind:aria-label="{words.search_field}" sb:bind:placeholder="{words.search_field}">
+        <button type="button" class="search-cancel" sb:text="{words.search_cancel}"></button>
+      </div>
+      <div class="search-results" id="search-results" role="listbox" sb:bind:aria-label="{words.search_field}" hidden></div>
+    </div>
+    <!-- What can be found besides the episodes, which the script reads from the page that lists them. -->
+    <i hidden data-kind="topics" sb:for="t in topics(sort:name)" sb:bind:data-title="{t.name}" sb:bind:data-url="{t.url}"></i>
+    <i hidden data-kind="authors" sb:for="a in authors(sort:name)" sb:bind:data-title="{a.name}" sb:bind:data-url="{a.url}" sb:bind:data-picture="{a.picture | default: ''}"></i>
+  </dialog>
+</template>

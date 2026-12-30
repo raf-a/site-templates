@@ -1,0 +1,8 @@
+<template sb:props="title:text?">
+  <section class="gh-cta gh-outer">
+    <div class="gh-cta-inner gh-inner">
+      <h2 class="gh-cta-title" sb:if="title" sb:html="{title}"></h2>
+      <button type="button" class="gh-cta-input" data-portal="signup"><em sb:text="{site.signup_example}"></em> <span sb:text="{membership.subscribe_button}"></span></button>
+    </div>
+  </section>
+</template>

@@ -1,0 +1,21 @@
+<template sb:props="title:text, picture:media, alt:text?" sb:scoped>
+  <div class="framed-story alignwide is-layout-flow">
+    <div class="opening wp-block-columns">
+      <div class="title wp-block-column"><h3 sb:text="{title}"></h3></div>
+      <div class="story wp-block-column">
+        <div class="is-layout-flow"><slot></slot></div>
+        <figure class="wp-block-image"><img sb:bind:src="{picture}" sb:bind:alt="{alt | default: ''}" sizes="(min-width: 1160px) 700px, 90vw"></figure>
+      </div>
+    </div>
+    <div class="first-row wp-block-columns">
+      <div class="first wp-block-column"><slot name="first"></slot></div>
+      <div class="empty wp-block-column"></div>
+      <div class="wp-block-column"><slot name="second"></slot></div>
+    </div>
+    <div class="wp-block-columns">
+      <div class="wp-block-column"><hr class="wp-block-separator"></div>
+      <div class="wp-block-column"><slot name="third"></slot></div>
+      <div class="empty wp-block-column"></div>
+    </div>
+  </div>
+</template>

@@ -8,8 +8,8 @@ li { clear: both; }
 h3 { margin-bottom: 0; }
 h3 small { font-size: var(--wp--preset--font-size--medium); margin-left: 0.5em; }
 label[for=author], label[for=email], label[for=url] { display: block; margin-bottom: 0.25em; }
-input:not([type=submit]):not([type=checkbox]):not([type=hidden]), textarea { border: 1px solid var(--writing-comments-line); box-sizing: border-box; display: block; font-family: inherit; font-size: 1em; padding: calc(0.667em + 2px); width: 100%; }
+input:not([type=checkbox]):not([type=hidden]), textarea { border: 1px solid var(--writing-comments-line); box-sizing: border-box; display: block; font-family: inherit; font-size: 1em; padding: calc(0.667em + 2px); width: 100%; }
 .consent { display: flex; gap: 0.25em; }
 #remember { border: 1px solid var(--writing-comments-line); font-family: inherit; font-size: 1em; margin-top: 0.35em; }
-input[type=submit] { background-color: var(--writing-comments-button); box-sizing: border-box; display: inline-block; height: 100%; overflow-wrap: anywhere; text-align: center; }
-input[type=submit]:hover { background-color: var(--wp--preset--color--primary); }
+button { background-color: var(--writing-comments-button); box-sizing: border-box; display: inline-block; height: 100%; overflow-wrap: anywhere; text-align: center; }
+button:hover { background-color: var(--wp--preset--color--primary); }

@@ -1,0 +1,23 @@
+{
+  "kind": "collection",
+  "label": "Sections of the menu",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Name",
+      "required": true
+    },
+    "translation": {
+      "type": "text",
+      "label": "Name in the other language, above it"
+    },
+    "menu_label": {
+      "type": "text",
+      "label": "Word in the header menu (empty: the name)"
+    },
+    "order": {
+      "type": "number",
+      "label": "Place in the menu"
+    }
+  }
+}

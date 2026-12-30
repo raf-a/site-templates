@@ -1,7 +1,7 @@
 {
   "name": "Conference",
   "category": "Event",
-  "description": "A summit in navy, green and blue: program, speakers, place and tickets.",
+  "description": "A design summit in navy, green and blue: speakers, schedule, place, sponsors, news and tickets.",
   "author": "Automattic",
   "license": "GPL-2.0-or-later",
   "source": "https://github.com/Automattic/themes/tree/trunk/conference"

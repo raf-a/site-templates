@@ -1,0 +1,6 @@
+.empty.empty { flex: 0 1 22%; }
+.text.text { box-sizing: content-box; flex: 0 1 56%; padding-right: 10%; }
+.quote.quote { flex: 0 1 22%; padding-top: 4.1em; }
+.words { font-size: var(--wp--preset--font-size--medium); line-height: 1.4; }
+.who { font-weight: 600; }
+@media (max-width: 781px) { .empty.empty, .text.text, .quote.quote { flex-grow: 1; } }

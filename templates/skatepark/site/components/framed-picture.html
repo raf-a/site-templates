@@ -1,0 +1,7 @@
+<template sb:props="picture:media, alt:text?" sb:scoped>
+  <div class="framed-picture alignwide is-layout-constrained">
+    <div class="wp-block-columns alignwide"><slot name="columns"></slot></div>
+    <figure class="wp-block-image alignwide"><img sb:bind:src="{picture}" sb:bind:alt="{alt | default: ''}" sizes="(min-width: 1160px) 1060px, 90vw"></figure>
+    <div class="text is-layout-flow"><slot></slot></div>
+  </div>
+</template>

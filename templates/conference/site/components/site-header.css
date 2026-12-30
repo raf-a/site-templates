@@ -1,0 +1,9 @@
+:host { background-color: var(--wp--preset--color--primary); color: var(--wp--preset--color--base); }
+.bar { box-sizing: border-box; justify-content: space-between; padding-block: var(--wp--preset--spacing--50); }
+.name { flex-grow: 1; gap: 0.5rem; }
+.logo { box-sizing: border-box; line-height: 0; }
+.logo a { display: inline-block; line-height: 0; }
+.logo img { height: auto; max-width: 100%; }
+.title { box-sizing: border-box; font-size: var(--wp--preset--font-size--x-small); font-weight: 700; letter-spacing: 0.025rem; }
+.title a { color: var(--wp--preset--color--base); text-decoration: none; }
+.title a:hover { text-decoration: underline; }

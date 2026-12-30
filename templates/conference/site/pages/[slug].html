@@ -1,0 +1,23 @@
+<base-layout sb:page-for="p in pages()" sb:bind:title="{p.title}" sb:bind:description="{p.heading}">
+  <page-title sb:bind:title="{p.title}"></page-title>
+  <div class="wp-block-post-content alignwide is-layout-flow">
+    <h2 class="wp-block-heading" sb:if="p.heading" sb:html="{p.heading}"></h2>
+    <div class="is-layout-flow" sb:if="p.body" sb:html="{p.body}"></div>
+    <div class="item-grid" sb:if="p.show == 'speakers'">
+      <speaker-item sb:for="s in speakers(sort:place)" sb:bind:name="{s.name}" sb:bind:role="{s.role}" sb:bind:slug="{s.slug}"></speaker-item>
+    </div>
+    <div class="item-grid" sb:if="p.show == 'teams'">
+      <team-item sb:for="t in teams(sort:place)" sb:bind:title="{t.title}" sb:bind:text="{t.text}"></team-item>
+    </div>
+    <ul sb:if="p.show == 'attendees'">
+      <li sb:for="a in attendees(sort:name)" sb:text="{a.name}, {a.city}"></li>
+    </ul>
+    <div class="is-layout-flow" sb:if="p.show == 'schedule'">
+      <day-table sb:for="d in days(sort:place)" sb:bind:title="{d.title}" sb:bind:day="{d.slug}"></day-table>
+    </div>
+    <div class="is-layout-flex" sb:if="p.show == 'sponsors'">
+      <sponsor-logo sb:for="s in sponsors(sort:place)" sb:bind:name="{s.name}" sb:bind:logo="{s.logo}" sb:bind:url="{s.url}"></sponsor-logo>
+    </div>
+    <place-text sb:if="p.show == 'place'"></place-text>
+  </div>
+</base-layout>

@@ -1,0 +1,16 @@
+<template sb:scoped>
+  <div class="footer-news alignwide is-layout-constrained">
+    <div class="alignwide is-layout-flex is-spread">
+      <h2 class="label has-primary-color" sb:text="{site.news_title}"></h2>
+      <a class="all is-layout-flex" sb:bind:href="{site.news_address}"><span class="label" sb:text="{site.news_all}"></span><span class="label" aria-hidden="true">↗</span></a>
+    </div>
+    <ul class="post-grid alignwide">
+      <li sb:for="p in posts(sort:-date, limit:3)">
+        <div class="post is-layout-flex">
+          <div class="date"><time sb:bind:datetime="{p.date | date:'iso'}" sb:text="{p.date | date:'long'}"></time></div>
+          <h2 class="wp-block-post-title"><a sb:bind:href="{p.url}" sb:text="{p.title}"></a></h2>
+        </div>
+      </li>
+    </ul>
+  </div>
+</template>

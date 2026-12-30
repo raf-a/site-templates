@@ -1,0 +1,10 @@
+/* The picture stands in a frame of the dark color. */
+:host { --home-hero-frame: 1rem; /* @label Frame left and right @range 0 4 0.25 */ background-color: var(--wp--preset--color--primary); }
+.wp-block-cover { padding-inline: 1em; align-items: flex-start; border: 0 solid var(--wp--preset--color--primary); border-inline-width: var(--home-hero-frame); margin-inline: calc(var(--wp--preset--spacing--40) * -1); }
+.shade { background-color: var(--wp--preset--color--contrast); inset: 0; opacity: 0.1; position: absolute; z-index: 1; }
+.wp-block-cover__inner-container { margin: 0; }
+.panel { background-color: var(--wp--preset--color--primary); box-sizing: border-box; color: var(--wp--preset--color--base); gap: var(--wp--preset--spacing--50); justify-content: space-between; padding: var(--wp--preset--spacing--40) var(--wp--preset--spacing--60) var(--wp--preset--spacing--60) var(--wp--preset--spacing--40); }
+.facts { gap: var(--wp--preset--spacing--20); }
+.where { gap: 0; }
+p { color: inherit; }
+.tagline { color: var(--wp--preset--color--secondary); font-size: var(--wp--preset--font-size--x-small); font-weight: 700; letter-spacing: 0.05rem; text-transform: uppercase; }

@@ -1,6 +1,11 @@
-<template>
-  <header class="site-header" data-colors="contrast">
-    <a class="site-name" href="/" sb:text="{site.title}"></a>
-    <nav aria-label="Main"><a sb:for="item in site.menu" sb:bind:href="{item.url}" sb:text="{item.label}"></a></nav>
+<template sb:scoped>
+  <header class="has-global-padding is-layout-constrained">
+    <div class="bar alignwide is-layout-flex">
+      <div class="name is-layout-flex">
+        <div class="logo" sb:if="site.logo"><a href="/" rel="home"><img sb:bind:src="{site.logo}" sb:bind:alt="{site.title}" width="32" height="32"></a></div>
+        <p class="title"><a href="/" rel="home" sb:text="{site.title}"></a></p>
+      </div>
+      <site-menu></site-menu>
+    </div>
   </header>
 </template>

@@ -1,0 +1,2 @@
+:host { position: relative; }
+:host[data-space=large] { margin-bottom: calc(2 * var(--wp--style--block-gap) + 3 * var(--wp--custom--gap--horizontal)); }

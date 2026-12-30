@@ -1,6 +1,14 @@
 {
   "title": "Episode",
+  "description": "Share your voice and words with your audience.",
+  "cover": "/assets/img/building-exterior.jpg",
+  "typography": "wide",
+  "navigation_layout": "left-logo",
   "menu": [
+    {
+      "label": "Home",
+      "url": "/"
+    },
     {
       "label": "Episodes",
       "url": "/episodes/"
@@ -10,25 +18,57 @@
       "url": "/about/"
     }
   ],
-  "social": [
+  "primary_header": "A weekly podcast about creativity, design, and building the things we love.",
+  "secondary_header": "Subscribe below to never miss an episode.",
+  "listen_label": "Listen on",
+  "listen_links": [
     {
-      "label": "Instagram",
-      "url": "https://www.instagram.com/"
-    }
-  ],
-  "email": "hello@example.com",
-  "listen": [
-    {
-      "label": "Apple Podcasts",
+      "app": "apple",
+      "name": "Apple Podcasts",
       "url": "https://podcasts.apple.com/"
     },
     {
-      "label": "Spotify",
+      "app": "spotify",
+      "name": "Spotify",
       "url": "https://open.spotify.com/"
     },
     {
-      "label": "RSS",
-      "url": "https://example.com/feed.xml"
+      "app": "youtube-music",
+      "name": "YouTube Music",
+      "url": "https://music.youtube.com/"
     }
-  ]
+  ],
+  "latest_title": "Latest episodes",
+  "all_title": "All episodes",
+  "all_link": "All episodes →",
+  "episode_link": "View episode",
+  "members": true,
+  "signup_text": "Get the latest episodes directly in your inbox",
+  "signup_example": "jamie@example.com",
+  "comments": true,
+  "social": [
+    {
+      "network": "x",
+      "url": "https://x.com/ghost"
+    },
+    {
+      "network": "facebook",
+      "url": "https://www.facebook.com/ghost"
+    },
+    {
+      "network": "instagram",
+      "url": "https://www.instagram.com/ghost"
+    }
+  ],
+  "footer_menu": [
+    {
+      "label": "Sign up",
+      "url": "#/portal/signup"
+    },
+    {
+      "label": "Be a guest",
+      "url": "/be-a-guest/"
+    }
+  ],
+  "footer_text": "© 2026."
 }

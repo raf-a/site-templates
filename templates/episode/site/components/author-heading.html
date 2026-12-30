@@ -1,0 +1,18 @@
+<template sb:props="name:text, picture:media?, bio:text?, place:text?, website:url?">
+  <section class="gh-archive gh-outer">
+    <div class="gh-archive-inner gh-inner">
+      <header class="gh-archive-header">
+        <figure class="gh-archive-image" sb:if="picture"><img sb:bind:src="{picture}" sb:bind:alt="{name}" sizes="176px"></figure>
+        <h1 class="gh-archive-title" sb:text="{name}"></h1>
+        <p class="gh-archive-description" sb:if="bio" sb:html="{bio}"></p>
+        <div class="gh-archive-meta">
+          <div class="gh-archive-location" sb:if="place" sb:text="{place}"></div>
+          <div class="gh-archive-social">
+            <a sb:if="website" sb:bind:href="{website}" target="_blank" rel="noopener" sb:text="{website}"></a>
+            <slot></slot>
+          </div>
+        </div>
+      </header>
+    </div>
+  </section>
+</template>

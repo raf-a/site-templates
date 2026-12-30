@@ -1,0 +1,32 @@
+{
+  "kind": "collection",
+  "label": "Dishes",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Name",
+      "required": true
+    },
+    "text": {
+      "type": "text",
+      "label": "Text under the name"
+    },
+    "price": {
+      "type": "text",
+      "label": "Price"
+    },
+    "section": {
+      "type": "reference",
+      "label": "Section",
+      "to": "sections"
+    },
+    "order": {
+      "type": "number",
+      "label": "Place in the section"
+    },
+    "body": {
+      "type": "html",
+      "label": "More text, on the page of the dish"
+    }
+  }
+}

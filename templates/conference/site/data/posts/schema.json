@@ -1,0 +1,56 @@
+{
+  "kind": "collection",
+  "label": "News",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "date": {
+      "type": "date",
+      "label": "Date",
+      "required": true
+    },
+    "category": {
+      "type": "reference",
+      "label": "Category",
+      "to": "categories",
+      "required": true
+    },
+    "tag": {
+      "type": "reference",
+      "label": "Tag",
+      "to": "tags"
+    },
+    "excerpt": {
+      "type": "text",
+      "label": "Short text for the lists"
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture"
+    },
+    "picture_alt": {
+      "type": "text",
+      "label": "Description of the picture"
+    },
+    "layout": {
+      "type": "select",
+      "label": "Layout",
+      "options": [
+        "columns",
+        "one-column"
+      ],
+      "required": true
+    },
+    "comment_count": {
+      "type": "number",
+      "label": "Number of comments"
+    },
+    "body": {
+      "type": "html",
+      "label": "Text"
+    }
+  }
+}

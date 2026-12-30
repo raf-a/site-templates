@@ -1,17 +1,20 @@
 <!doctype html>
-<html sb:bind:lang="{page.lang}" sb:props="title:text, description:text?, image:media?">
+<html sb:bind:lang="{page.lang}" sb:props="title:text?, description:text?, layout:select(home|list|archive|article)=article">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title sb:text="{title} · {site.title}"></title>
+    <title sb:if="title" sb:text="{title} – {site.title}"></title>
+    <title sb:else sb:text="{site.title} – {site.tagline}"></title>
     <meta name="description" sb:if="description" sb:bind:content="{description}">
-    <meta property="og:title" sb:bind:content="{title} · {site.title}">
-    <meta property="og:image" sb:if="image" sb:bind:content="{image}">
     <link rel="stylesheet" href="/assets/css/main.css">
   </head>
-  <body>
+  <body sb:bind:data-style="{site.style}">
+    <a class="skip-link screen-reader-text" href="#content">Skip to content</a>
     <site-header></site-header>
-    <main><slot></slot></main>
-    <site-footer></site-footer>
+    <main id="content" sb:if="layout == 'home'" data-layout="home"><slot></slot></main>
+    <main id="content" class="has-global-padding is-layout-constrained" sb:else sb:bind:data-layout="{layout}"><slot></slot></main>
+    <site-footer look="dark" sb:if="layout == 'home'"></site-footer>
+    <site-footer sb:else></site-footer>
+    <picture-tints></picture-tints>
   </body>
 </html>

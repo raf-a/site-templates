@@ -1,128 +1,230 @@
-@font-face {
-  font-family: "Rubik Mono One";
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("/assets/fonts/rubik-mono-one/rubik-mono-one-latin-ext-400-normal.woff2") format("woff2");
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
-  font-family: "Rubik Mono One";
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("/assets/fonts/rubik-mono-one/rubik-mono-one-latin-400-normal.woff2") format("woff2");
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: "Urbanist";
-  font-style: normal;
-  font-weight: 100 900;
-  font-display: swap;
-  src: url("/assets/fonts/urbanist/urbanist-latin-ext-wght-normal.woff2") format("woff2");
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
-  font-family: "Urbanist";
-  font-style: normal;
-  font-weight: 100 900;
-  font-display: swap;
-  src: url("/assets/fonts/urbanist/urbanist-latin-wght-normal.woff2") format("woff2");
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
+/* The theme's fonts, its own files. */
+@font-face { font-family: "Involve"; font-style: normal; font-weight: 400; font-display: fallback; src: url("/assets/fonts/involve/involve_normal_400.ttf") format("truetype"); }
+@font-face { font-family: "Involve"; font-style: italic; font-weight: 400; font-display: fallback; src: url("/assets/fonts/involve/involve_italic_400.ttf") format("truetype"); }
+@font-face { font-family: "Involve"; font-style: normal; font-weight: 700; font-display: fallback; src: url("/assets/fonts/involve/involve_normal_700.ttf") format("truetype"); }
+@font-face { font-family: "Involve"; font-style: italic; font-weight: 700; font-display: fallback; src: url("/assets/fonts/involve/involve_italic_700.ttf") format("truetype"); }
+@font-face { font-family: "Rubik Mono One"; font-style: normal; font-weight: 400; font-display: fallback; src: url("/assets/fonts/rubik-mono-one/rubik-mono-one_normal_400.ttf") format("truetype"); }
+@font-face { font-family: "Besley"; font-style: normal; font-weight: 400; font-display: fallback; src: url("/assets/fonts/besley/besley_normal_400.ttf") format("truetype"); }
+@font-face { font-family: "Besley"; font-style: normal; font-weight: 700; font-display: fallback; src: url("/assets/fonts/besley/besley_normal_700.ttf") format("truetype"); }
+@font-face { font-family: "Besley"; font-style: italic; font-weight: 400; font-display: fallback; src: url("/assets/fonts/besley/besley_italic_400.ttf") format("truetype"); }
+@font-face { font-family: "Besley"; font-style: italic; font-weight: 700; font-display: fallback; src: url("/assets/fonts/besley/besley_italic_700.ttf") format("truetype"); }
+@font-face { font-family: "Rubik"; font-style: normal; font-weight: 300; font-display: fallback; src: url("/assets/fonts/rubik/rubik_normal_300.ttf") format("truetype"); }
+@font-face { font-family: "Rubik"; font-style: normal; font-weight: 700; font-display: fallback; src: url("/assets/fonts/rubik/rubik_normal_700.ttf") format("truetype"); }
+@font-face { font-family: "Rubik"; font-style: italic; font-weight: 300; font-display: fallback; src: url("/assets/fonts/rubik/rubik_italic_300.ttf") format("truetype"); }
+@font-face { font-family: "Rubik"; font-style: italic; font-weight: 700; font-display: fallback; src: url("/assets/fonts/rubik/rubik_italic_700.ttf") format("truetype"); }
+@font-face { font-family: "Anton"; font-style: normal; font-weight: 400; font-display: fallback; src: url("/assets/fonts/anton/anton_normal_400.ttf") format("truetype"); }
+@font-face { font-family: "Averia Serif Libre"; font-style: normal; font-weight: 400; font-display: fallback; src: url("/assets/fonts/averia-serif-libre/averia-serif-libre_normal_400.ttf") format("truetype"); }
+@font-face { font-family: "Averia Serif Libre"; font-style: italic; font-weight: 400; font-display: fallback; src: url("/assets/fonts/averia-serif-libre/averia-serif-libre_italic_400.ttf") format("truetype"); }
+@font-face { font-family: "Averia Serif Libre"; font-style: normal; font-weight: 700; font-display: fallback; src: url("/assets/fonts/averia-serif-libre/averia-serif-libre_normal_700.ttf") format("truetype"); }
+@font-face { font-family: "Averia Serif Libre"; font-style: italic; font-weight: 700; font-display: fallback; src: url("/assets/fonts/averia-serif-libre/averia-serif-libre_italic_700.ttf") format("truetype"); }
+@font-face { font-family: "Sorts Mill Goudy"; font-style: normal; font-weight: 400; font-display: fallback; src: url("/assets/fonts/sorts-mill-goudy/sorts-mill-goudy_normal_400.ttf") format("truetype"); }
+@font-face { font-family: "Sorts Mill Goudy"; font-style: italic; font-weight: 400; font-display: fallback; src: url("/assets/fonts/sorts-mill-goudy/sorts-mill-goudy_italic_400.ttf") format("truetype"); }
+
 :root {
   /* @group Colors */
-  --color-background: #ffcab1;
-  --color-text: #621a29;
-  --color-accent: #621a29; /* @text --color-accent-text */
-  --color-accent-text: #ffcab1;
-  --color-surface: #f7c1aa; /* @text --color-text */
-  --color-line: #621a29;
+  --wp--preset--color--background: #ffcab3; /* @label Background @text --wp--preset--color--secondary */
+  --wp--preset--color--secondary: #681d2a; /* @label Text and lines */
+  --wp--preset--color--primary: #681d2a; /* @label Header and round icons @text --wp--preset--color--background */
+  --wp--preset--color--foreground: #601b27; /* @label Lines inside texts */
+  --wp--preset--color--tertiary: #5f1b2640; /* @label Stripe at the end of a row */
+
   /* @group Fonts */
-  --font-headings: Urbanist, system-ui, sans-serif;
-  --font-text: Urbanist, system-ui, sans-serif;
-  /* @group Shape */
-  --corners: 0px; /* @options Square=0px | Soft=8px | Round=20px */
-  --space: 1.75rem; /* @label Spacing @range 2 10 0.5 */
-  --width: 72rem; /* @label Page width @range 50 100 5 */
-  --font-title: "Rubik Mono One", system-ui, sans-serif; /* @label Name */
-  --gutter: clamp(1.25rem, 4vw, 3rem); /* @hidden */
+  --font-text: var(--wp--preset--font-family--involve); /* @label Text and names in lists @options Involve=var(--wp--preset--font-family--involve) | Rubik Mono One=var(--wp--preset--font-family--rubik-mono-one) | Besley=var(--wp--preset--font-family--besley) | Rubik=var(--wp--preset--font-family--rubik) | Anton=var(--wp--preset--font-family--anton) | Averia Serif Libre=var(--wp--preset--font-family--averia-serif-libre) | Sorts Mill Goudy=var(--wp--preset--font-family--sorts-mill-goudy) | System=var(--wp--preset--font-family--system-font) */
+  --font-headings: var(--font-text); /* @label Headings @options Same as the text=var(--font-text) | Involve=var(--wp--preset--font-family--involve) | Rubik Mono One=var(--wp--preset--font-family--rubik-mono-one) | Besley=var(--wp--preset--font-family--besley) | Rubik=var(--wp--preset--font-family--rubik) | Anton=var(--wp--preset--font-family--anton) | Averia Serif Libre=var(--wp--preset--font-family--averia-serif-libre) | Sorts Mill Goudy=var(--wp--preset--font-family--sorts-mill-goudy) | System=var(--wp--preset--font-family--system-font) */
+  --font-menu: var(--font-text); /* @label Menu @options Same as the text=var(--font-text) | Involve=var(--wp--preset--font-family--involve) | Rubik Mono One=var(--wp--preset--font-family--rubik-mono-one) | Besley=var(--wp--preset--font-family--besley) | Rubik=var(--wp--preset--font-family--rubik) | Anton=var(--wp--preset--font-family--anton) | Averia Serif Libre=var(--wp--preset--font-family--averia-serif-libre) | Sorts Mill Goudy=var(--wp--preset--font-family--sorts-mill-goudy) | System=var(--wp--preset--font-family--system-font) */
+  --font-name: var(--wp--preset--font-family--rubik-mono-one); /* @label Large name in the footer @options Involve=var(--wp--preset--font-family--involve) | Rubik Mono One=var(--wp--preset--font-family--rubik-mono-one) | Besley=var(--wp--preset--font-family--besley) | Rubik=var(--wp--preset--font-family--rubik) | Anton=var(--wp--preset--font-family--anton) | Averia Serif Libre=var(--wp--preset--font-family--averia-serif-libre) | Sorts Mill Goudy=var(--wp--preset--font-family--sorts-mill-goudy) | System=var(--wp--preset--font-family--system-font) */
+  --weight-text: 500; /* @label Weight of the text @options Regular=400 | Medium=500 | Bold=700 */
+
+  /* @group Lines */
+  --line: 1px; /* @label Lines @range 0 6 1 */
+  --line-end: 2px; /* @label Line under a list @range 0 8 1 */
+
+  /* @group Sizes */
+  --wp--style--global--wide-size: 1200px; /* @label Width of the menu @range 800 1920 20 */
+  --corners: 0.25rem; /* @label Corners of the buttons @range 0 2 0.05 */
+  --size-text: clamp(0.929rem, 0.929rem + ((1vw - 0.2rem) * 0.856), 1.4rem); /* @label Text @options Small=clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.455), 1.125rem) | Medium=clamp(0.929rem, 0.929rem + ((1vw - 0.2rem) * 0.856), 1.4rem) | Large=clamp(1.083rem, 1.083rem + ((1vw - 0.2rem) * 1.031), 1.65rem) */
+  --size-title: clamp(1.648rem, 1.648rem + ((1vw - 0.2rem) * 2.095), 2.8rem); /* @label Titles of the sections @options Medium=clamp(1.648rem, 1.648rem + ((1vw - 0.2rem) * 2.095), 2.8rem) | Large=clamp(1.976rem, 1.976rem + ((1vw - 0.2rem) * 2.771), 3.5rem) */
+
+  --wp--style--global--content-size: 960px; /* @hidden */
+  --size-sorry: clamp(2.2rem, 2.2rem + ((1vw - 0.2rem) * 3.273), 4rem); /* @hidden */
+  --title-spacing: 0.1rem; /* @hidden */
+  --wp--preset--font-size--small: clamp(0.825rem, 0.825rem + ((1vw - 0.2rem) * 0.433), 1.0625rem); /* @hidden */
+  --wp--preset--font-size--large: clamp(1.75rem, 1.75rem + ((1vw - 0.2rem) * 0.455), 2rem); /* @hidden */
+  --wp--preset--spacing--20: 0.44rem; /* @hidden */
+  --wp--preset--spacing--30: 0.67rem; /* @hidden */
+  --wp--preset--spacing--40: 1rem; /* @hidden */
+  --wp--preset--spacing--50: 1.5rem; /* @hidden */
+  --wp--preset--spacing--70: 3.38rem; /* @hidden */
+  --wp--style--block-gap: 1rem; /* @hidden */
+  --vh: min(1vh, 1rem); /* @hidden */
+  --wp--preset--duotone--default: url(#wp-duotone-default); /* @hidden */
+  --wp--preset--font-family--system-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif; /* @hidden */
+  --wp--preset--font-family--involve: "Involve"; /* @hidden */
+  --wp--preset--font-family--rubik-mono-one: "Rubik Mono One"; /* @hidden */
+  --wp--preset--font-family--besley: "Besley"; /* @hidden */
+  --wp--preset--font-family--rubik: "Rubik"; /* @hidden */
+  --wp--preset--font-family--anton: "Anton"; /* @hidden */
+  --wp--preset--font-family--averia-serif-libre: "Averia Serif Libre"; /* @hidden */
+  --wp--preset--font-family--sorts-mill-goudy: "Sorts Mill Goudy"; /* @hidden */
+}
+
+/* The style variations of the theme. data-colors gives the colors to one section;
+   data-style, chosen in Content > Site, gives colors and fonts to the whole site. */
+[data-colors=black-void],
+[data-style=black-void] {
+  --wp--preset--color--background: #fdfdfd;
+  --wp--preset--color--secondary: #030201;
+  --wp--preset--color--primary: #030201;
+  --wp--preset--color--foreground: #000000;
+  --wp--preset--color--tertiary: #04030140;
+  --wp--preset--duotone--default: url(#wp-duotone-black-void);
+}
+[data-colors=chewing-blue],
+[data-style=chewing-blue] {
+  --wp--preset--color--background: #fbdaf4;
+  --wp--preset--color--secondary: #0e54a7;
+  --wp--preset--color--primary: #0e54a7;
+  --wp--preset--color--foreground: #0c4b97;
+  --wp--preset--color--tertiary: #0d52a540;
+  --wp--preset--duotone--default: url(#wp-duotone-chewing-blue);
+}
+[data-colors=dark-caramel],
+[data-style=dark-caramel] {
+  --wp--preset--color--background: #e2c9a2;
+  --wp--preset--color--secondary: #271b37;
+  --wp--preset--color--primary: #271b37;
+  --wp--preset--color--foreground: #231830;
+  --wp--preset--color--tertiary: #271b3740;
+  --wp--preset--duotone--default: url(#wp-duotone-dark-caramel);
+}
+[data-colors=nautical-frost],
+[data-style=nautical-frost] {
+  --wp--preset--color--background: #dce1cc;
+  --wp--preset--color--secondary: #285b71;
+  --wp--preset--color--primary: #285b71;
+  --wp--preset--color--foreground: #25556a;
+  --wp--preset--color--tertiary: #285b7140;
+  --wp--preset--duotone--default: url(#wp-duotone-nautical-frost);
+}
+[data-colors=sunburst],
+[data-style=sunburst] {
+  --wp--preset--color--background: #ffe900;
+  --wp--preset--color--secondary: #d81919;
+  --wp--preset--color--primary: #d81919;
+  --wp--preset--color--foreground: #cd1818;
+  --wp--preset--color--tertiary: #d7191940;
+  --wp--preset--duotone--default: url(#wp-duotone-sunburst);
+}
+[data-style=black-void] {
+  --font-headings: var(--wp--preset--font-family--anton);
+  --font-text: var(--wp--preset--font-family--rubik);
+  --font-menu: var(--wp--preset--font-family--rubik);
+  --weight-text: 400;
+}
+[data-style=chewing-blue] {
+  --font-headings: var(--wp--preset--font-family--anton);
+  --font-text: var(--wp--preset--font-family--system-font);
+  --font-menu: var(--wp--preset--font-family--system-font);
+  --weight-text: 400;
+  --size-title: clamp(1.976rem, 1.976rem + ((1vw - 0.2rem) * 2.771), 3.5rem);
+}
+[data-style=dark-caramel] {
+  --font-headings: var(--wp--preset--font-family--sorts-mill-goudy);
+  --font-text: var(--wp--preset--font-family--averia-serif-libre);
+  --font-menu: var(--wp--preset--font-family--sorts-mill-goudy);
+  --weight-text: 400;
+}
+[data-style=nautical-frost] {
+  --font-headings: var(--wp--preset--font-family--anton);
+  --font-text: var(--wp--preset--font-family--rubik);
+  --font-menu: var(--wp--preset--font-family--rubik);
+  --weight-text: 400;
+}
+[data-style=sunburst] {
+  --font-headings: var(--wp--preset--font-family--rubik-mono-one);
+  --font-text: var(--wp--preset--font-family--besley);
+  --font-menu: var(--wp--preset--font-family--besley);
+  --weight-text: 500;
+  --title-spacing: -0.01rem;
+}
+[data-colors] {
+  background-color: var(--wp--preset--color--background);
+  color: var(--wp--preset--color--secondary);
+}
+
+/* The page: the layouts WordPress writes for this theme. */
+:where(body) { margin: 0; }
+body {
+  background-color: var(--wp--preset--color--background);
+  color: var(--wp--preset--color--secondary);
   font-family: var(--font-text);
-  color: var(--color-text);
-  background: var(--color-background);
+  font-size: var(--size-text);
+  font-style: normal;
+  font-weight: var(--weight-text);
+  line-height: 1.5;
 }
-*, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; line-height: 1.5; overflow-wrap: break-word; }
-h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
-h1, h2, h3 { font-family: var(--font-headings); font-weight: 600; line-height: 1.1; text-wrap: balance; }
-ul, ol { padding: 0; list-style: none; }
-/* Pictures get their width and height from the file. Without height: auto, one made narrower by CSS would look squashed. */
-img { display: block; max-width: 100%; height: auto; }
-a { color: inherit; text-underline-offset: 0.2em; }
-:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.has-global-padding { padding-right: var(--wp--preset--spacing--50); padding-left: var(--wp--preset--spacing--50); }
+main { display: flow-root; }
+.wp-site-blocks > footer { margin-block-start: 1rem; }
+:root :where(.is-layout-flow) > * { margin-block-start: 1rem; margin-block-end: 0; }
+:root :where(.is-layout-flow) > :first-child { margin-block-start: 0; }
+:root :where(.is-layout-flow) > :last-child { margin-block-end: 0; }
+.alignwide { max-width: var(--wp--style--global--wide-size); margin-left: auto; margin-right: auto; }
+:root :where(.is-layout-flex) { gap: 1rem; }
+body .is-layout-flex { display: flex; }
+.is-layout-flex { flex-wrap: wrap; align-items: center; }
+.is-layout-flex > :is(*, div) { margin: 0; }
+.is-nowrap { flex-wrap: nowrap; }
+.is-stacked { flex-direction: column; align-items: stretch; }
+.wp-block-group { box-sizing: border-box; }
 
-/* Every section runs over the full width, and its content keeps to the page width. */
-.site-header, .site-footer, main > section, main > article { padding-inline: max(var(--gutter), (100% - var(--width)) / 2); }
-main > section, main > article { padding-block: var(--space); }
-
-.button { display: inline-block; padding: 0.6rem 1.4rem; border-radius: var(--corners); background: var(--color-accent); color: var(--color-accent-text); text-decoration: none; }
-.button:hover { text-decoration: underline; }
-.site-header { background: var(--color-text); color: var(--color-background); }
-.site-header > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 2rem; padding: 0.75rem 1.5rem; border-inline: 1px solid; border-bottom: 1px solid; }
-.site-header a { text-decoration: none; text-transform: uppercase; }
-.site-header nav { display: contents; }
-.site-header nav a:hover, .site-header nav a[aria-current="page"] { text-decoration: underline; }
-.site-footer { padding-block: 3.5rem 4rem; }
-.site-footer > div { display: grid; justify-items: start; gap: 0.75rem; padding: 1.75rem; border: 1px solid var(--color-line); border-inline-width: 1px 8px; border-bottom-width: 4px; }
-.big-name { font-family: var(--font-title); font-size: clamp(2.25rem, 7vw, 4.5rem); line-height: 1; text-transform: uppercase; }
-
-/* Formatted text: the body of an entry. */
-.prose { max-width: 42rem; }
-.prose > * + * { margin-top: 1.25em; }
-.prose h2, .prose h3 { margin-top: 2em; }
-.prose ul { padding-left: 1.2em; list-style: disc; }
-.prose ol { padding-left: 1.4em; list-style: decimal; }
-
-/* The parts of this site. */
-body { font-size: 1.25rem; line-height: 1.35; }
-main > section { padding-block: 0; }
-.page-text > div { display: grid; gap: 1.5rem; padding: 3rem 1.5rem; border: 1px solid var(--color-line); border-top: 0; }
-.page-text h1 { font-size: clamp(2.5rem, 7vw, 4.5rem); font-weight: 400; line-height: 1.05; }
-.page-text p { max-width: 38rem; }
-
-/* What the sections with other colors read to follow the site. */
-:root {
-  --site-background: var(--color-background);
-  --site-text: var(--color-text);
-  --site-accent: var(--color-accent);
-  --site-accent-text: var(--color-accent-text);
-  --site-surface: var(--color-surface);
-  --site-line: var(--color-line);
+.wp-block-columns { box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: normal !important; gap: 0; }
+.wp-block-column { flex-grow: 1; min-width: 0; overflow-wrap: break-word; word-break: normal; }
+@media (max-width: 781px) {
+  .wp-block-columns:not(.is-not-stacked-on-mobile) > .wp-block-column { flex-basis: 100% !important; }
 }
+@media (min-width: 782px) {
+  .wp-block-columns { flex-wrap: nowrap; }
+  .wp-block-columns > .wp-block-column { flex-grow: 0; }
+}
+.wp-block-columns.is-not-stacked-on-mobile { flex-wrap: nowrap; }
+.wp-block-columns.is-not-stacked-on-mobile > .wp-block-column { flex-grow: 0; }
 
-[data-colors=soft] {
-  --color-background: color-mix(in oklab, var(--site-background) 94%, var(--site-text));
-  --color-text: var(--site-text);
-  --color-accent: var(--site-accent);
-  --color-accent-text: var(--site-accent-text);
-  --color-surface: var(--site-background);
-  --color-line: color-mix(in oklab, var(--site-background) 80%, var(--site-text));
-}
-[data-colors=contrast] {
-  --color-background: var(--site-text);
-  --color-text: var(--site-background);
-  --color-accent: var(--site-background);
-  --color-accent-text: var(--site-text);
-  --color-surface: color-mix(in oklab, var(--site-text) 90%, var(--site-background));
-  --color-line: color-mix(in oklab, var(--site-text) 70%, var(--site-background));
-}
-[data-colors=accent] {
-  --color-background: var(--site-accent);
-  --color-text: var(--site-accent-text);
-  --color-accent: var(--site-accent-text);
-  --color-accent-text: var(--site-accent);
-  --color-surface: color-mix(in oklab, var(--site-accent) 90%, var(--site-accent-text));
-  --color-line: color-mix(in oklab, var(--site-accent) 65%, var(--site-accent-text));
-}
-[data-colors] { background-color: var(--color-background); color: var(--color-text); }
+/* Text. */
+a { color: var(--wp--preset--color--secondary); line-height: 1.2; text-decoration: underline; text-decoration-thickness: .0625em !important; text-underline-offset: .15em; }
+:root :where(a:hover) { color: var(--wp--preset--color--primary); text-decoration: none; }
+h1, h2, h3, h4, h5, h6 { color: var(--wp--preset--color--secondary); font-family: var(--font-headings); font-size: var(--size-text); font-weight: 400; line-height: 1.125; }
+h1 { font-size: var(--size-title); letter-spacing: 0.1rem; line-height: 1; text-transform: uppercase; }
+h2 { line-height: 1; }
+:root :where(.wp-block-heading) { padding-top: var(--wp--preset--spacing--20); }
+:root :where(.wp-block-post-title) { box-sizing: border-box; font-family: var(--font-text); font-size: var(--size-text); line-height: 1.4; overflow-wrap: anywhere; word-break: normal; }
+:root :where(.wp-block-site-title) { box-sizing: border-box; font-size: var(--wp--preset--font-size--small); letter-spacing: var(--title-spacing); line-height: 1; }
+:root :where(.wp-block-site-title a) { color: inherit; font: inherit; letter-spacing: inherit; text-decoration: none; }
+:root :where(.wp-block-site-title a:hover) { text-decoration: underline; }
+.wp-block-post-terms { box-sizing: border-box; line-height: 1.4; }
+.has-small-font-size { font-size: var(--wp--preset--font-size--small); }
+
+/* Text and pictures written in the editor: the content of a page or a dish. */
+.wp-block-post-content { display: flow-root; }
+.wp-block-post-content :where(img) { box-sizing: border-box; filter: var(--wp--preset--duotone--default); height: auto; max-width: 100%; vertical-align: bottom; }
+.wp-block-post-content :where(figure) { margin-inline: 0; }
+.wp-block-post-content :where(figcaption) { margin-bottom: 1em; margin-top: .5em; }
+.wp-block-post-content :where(h2, h3, h4, h5, h6) { padding-top: var(--wp--preset--spacing--20); }
+.wp-block-post-content :where(ul, ol) { box-sizing: border-box; padding-left: var(--wp--preset--spacing--70); }
+.wp-block-post-content :where(blockquote) { border: solid var(--wp--preset--color--primary); border-width: 0 0 0 1px; margin-inline: 0; padding-left: var(--wp--preset--spacing--50); }
+.wp-block-post-content :where(hr) { border: 0 solid; border-bottom-width: 1px; color: var(--wp--preset--color--foreground); }
+.wp-block-post-content :where(pre) { border: 2px solid var(--wp--preset--color--foreground); border-radius: 0.25rem; box-sizing: border-box; font-family: var(--font-code, monospace); overflow-x: auto; padding: var(--wp--preset--spacing--50); }
+.wp-block-post-content :where(table) { border-collapse: collapse; width: 100%; }
+.wp-block-post-content :where(td, th) { border: 1px solid; padding: .5em; }
+
+/* Buttons. */
+:where(.wp-element-button) { cursor: pointer; }
+:root :where(.wp-element-button) { background-color: var(--wp--preset--color--secondary); border-radius: var(--corners); border-width: 0; color: var(--wp--preset--color--background); font: inherit; letter-spacing: inherit; padding: calc(0.667em + 2px) calc(1.333em + 2px); text-decoration: none; text-transform: inherit; }
+:root :where(.wp-element-button:hover) { background-color: var(--wp--preset--color--secondary); color: var(--wp--preset--color--background); }
+:root :where(.wp-element-button:focus) { background-color: var(--wp--preset--color--primary); color: var(--wp--preset--color--background); outline: 1px dotted var(--wp--preset--color--primary); outline-offset: 2px; }
+:root :where(.wp-element-button:active) { background-color: var(--wp--preset--color--primary); color: var(--wp--preset--color--background); }
+
+/* For screen readers. */
+.screen-reader-text { border: 0; clip-path: inset(50%); height: 1px; margin: -1px; overflow: hidden; overflow-wrap: normal !important; padding: 0; position: absolute; width: 1px; word-break: normal !important; }
+.skip-link.screen-reader-text { position: absolute !important; }
+.skip-link.screen-reader-text:focus { background-color: #eee; clip-path: none; color: #444; display: block; font-size: 1em; height: auto; left: 5px; line-height: normal; padding: 15px 23px 14px; text-decoration: none; top: 5px; width: auto; z-index: 100000; }

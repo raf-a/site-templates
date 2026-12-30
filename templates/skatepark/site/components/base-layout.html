@@ -1,17 +1,25 @@
 <!doctype html>
-<html sb:bind:lang="{page.lang}" sb:props="title:text, description:text?, image:media?">
+<html sb:bind:lang="{page.lang}" sb:props="title:text?, description:text?, layout:select(sections|page|post|plain)=sections">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title sb:text="{title} · {site.title}"></title>
+    <title sb:if="title" sb:text="{title} – {site.title}"></title>
+    <title sb:else sb:text="{site.title} – {site.tagline}"></title>
     <meta name="description" sb:if="description" sb:bind:content="{description}">
-    <meta property="og:title" sb:bind:content="{title} · {site.title}">
-    <meta property="og:image" sb:if="image" sb:bind:content="{image}">
+    <link rel="preload" href="/assets/fonts/red-hat-display/red-hat-display-regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/red-hat-display/red-hat-display-700.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/assets/css/main.css">
   </head>
   <body>
-    <site-header></site-header>
-    <main><slot></slot></main>
-    <site-footer></site-footer>
+    <a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+    <div class="wp-site-blocks">
+      <site-header></site-header>
+      <slot name="heading"></slot>
+      <main id="content" class="is-layout-constrained" sb:if="layout == 'plain'"><slot></slot></main>
+      <main id="content" class="is-layout-flow" sb:bind:data-layout="{layout}" sb:else><slot></slot></main>
+      <slot name="after"></slot>
+      <site-footer></site-footer>
+    </div>
+    <picture-tones></picture-tones>
   </body>
 </html>

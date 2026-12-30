@@ -1,0 +1,14 @@
+<template sb:props="title:text, picture:media?, alt:text?, post:text, count:number=0" sb:scoped>
+  <div class="wp-block-columns alignwide is-layout-flex">
+    <div class="wp-block-column is-top is-main is-layout-flow">
+      <div class="words is-layout-constrained">
+        <h1 class="wp-block-post-title alignwide" sb:text="{title}"></h1>
+        <slot name="text"></slot>
+        <figure class="large" sb:if="picture"><img sb:bind:src="{picture}" sb:bind:alt="{alt | default: ''}" sizes="(max-width: 781px) 100vw, 740px"></figure>
+      </div>
+      <slot></slot>
+    </div>
+    <div class="wp-block-column is-top is-gap"></div>
+    <div class="wp-block-column is-top"><post-comments sb:bind:post="{post}" sb:bind:count="{count}"></post-comments></div>
+  </div>
+</template>

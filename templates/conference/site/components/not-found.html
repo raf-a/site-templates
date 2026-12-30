@@ -1,0 +1,12 @@
+<template sb:props="sign:text, title:text, text:text, placeholder:text=Search" sb:scoped>
+  <div class="alignwide">
+    <div class="title is-layout-flex is-stacked">
+      <p class="sign" aria-hidden="true" sb:text="{sign}"></p>
+      <h1 id="oops-that-page-can-t-be-found" class="wp-block-heading has-x-large-font-size" sb:text="{title}"></h1>
+    </div>
+    <div class="words is-layout-flex is-stacked">
+      <p sb:html="{text}"></p>
+      <search-form sb:bind:placeholder="{placeholder}"></search-form>
+    </div>
+  </div>
+</template>

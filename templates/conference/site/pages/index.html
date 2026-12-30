@@ -1,14 +1,23 @@
-<base-layout title="Three days on design in the north" description="Three days of talks, workshops and long walks in Reykjavík." image="/assets/img/audience.webp">
-  <summit-hero title="Three days on design in the north" text="Harbor Hall, Reykjavík, September 9 to 11" picture="/assets/img/audience.webp"></summit-hero>
-  <section><p class="label">The summit</p><p class="big">Twenty speakers, one stage and no parallel sessions, so everybody hears the same things and has something to talk about at dinner.</p></section>
-  <section class="program"><ul sb:list>
-    <li><program-card title="Talks" text="Each is twenty minutes long, and followed by a break of the same length." picture="/assets/img/speaker.webp" alt="Speaker seen between two listeners" link="/program/"></program-card></li>
-    <li><program-card title="Hall" text="White walls, a glass roof and very good chairs." picture="/assets/img/hall.webp" alt="High white hall with a glass ceiling" link="/program/"></program-card></li>
-    <li><program-card title="Evenings" text="Open studios on the first night, a concert on the second." picture="/assets/img/night.webp" alt="Tower block at night" link="/program/"></program-card></li>
-  </ul></section>
-  <place-block title="Come early, and take the road out of town" picture="/assets/img/road.webp" alt="Road toward a snowy mountain" button="See the program" link="/program/">
-    <p>The day before the first talk, a bus takes everyone who wants it out of the city. Bring a coat, even in September.</p><p>We are back in time for soup. The bus is part of your ticket, and so is the soup.</p>
-  </place-block>
-  <section class="sponsors"><p class="label">With the help of</p><ul sb:list><li>halfmoon</li><li>Otter &amp; Co</li><li>NORTHLIGHT</li><li>paperweight</li><li>Sundial</li></ul></section>
-  <ticket-band title="Reserve your ticket" text="There are 400 seats. The first hundred cost half, and students always pay half." button="Write to register" sb:bind:link="mailto:{site.email}" picture="/assets/img/speaker.webp"></ticket-band>
+<base-layout layout="home">
+  <home-hero title="Acme Corp Design Summit at Reykjavík" picture="/assets/img/audience.jpg"></home-hero>
+  <section class="home-section is-wide-set has-global-padding is-layout-constrained">
+    <home-intro label="Acme Corp Design Summit 2024" text="We are thrilled to invite you to a week-long journey into design innovation and creativity. Reykjavík, the capital of Iceland, with its enchanting blend of natural wonders and artistic vibrancy, is the perfect canvas for this global gathering of designers, thinkers, and visionaries."></home-intro>
+    <div class="wp-block-columns alignwide is-layout-flex">
+      <topic-card sb:for="p in pages(pick:'speakers organizers attendees')" sb:bind:title="{p.title}" sb:bind:text="{p.heading}" sb:bind:picture="{p.picture}" sb:bind:link="{p.url}"></topic-card>
+    </div>
+    <place-block link="/location/"></place-block>
+  </section>
+  <section class="home-section has-global-padding is-layout-constrained">
+    <section-heading title="Sponsors" link-label="All sponsors" link="/sponsors/"></section-heading>
+    <div class="alignwide is-layout-flex is-spread">
+      <sponsor-logo sb:for="s in sponsors(sort:place)" sb:bind:name="{s.name}" sb:bind:logo="{s.logo}" sb:bind:url="{s.url}"></sponsor-logo>
+    </div>
+  </section>
+  <section class="home-section has-global-padding is-layout-constrained">
+    <section-heading title="News" link-label="Go to blog" link="/news/"></section-heading>
+    <ul class="post-grid alignwide">
+      <news-teaser sb:for="p in posts(sort:-date, limit:3)" sb:bind:title="{p.title}" sb:bind:text="{p.excerpt}" sb:bind:url="{p.url}"></news-teaser>
+    </ul>
+  </section>
+  <ticket-band title="Reserve your tickets today." sb:bind:text="Join the {site.title} for a transformative experience that will elevate and inspire your work. Save your spots, and prepare for an unforgettable experience!" button="Register now" picture="/assets/img/speaker.jpg"></ticket-band>
 </base-layout>

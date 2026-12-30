@@ -1,0 +1,4 @@
+.who.who { flex: 0 1 25%; padding-right: 2em; padding-top: 3em; }
+.who p { font-weight: 500; text-align: right; }
+.words { font-size: calc(var(--wp--preset--font-size--x-large) * 1.34); font-weight: 600; line-height: 1.15; margin: 0; }
+@media (max-width: 781px) { .who.who { flex-grow: 1; } }

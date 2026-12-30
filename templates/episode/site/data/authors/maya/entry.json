@@ -1,0 +1,21 @@
+{
+  "name": "Maya Ellis",
+  "picture": "/assets/img/maya.jpg",
+  "bio": "Maya used to design signs for train stations. Now they ask other people how things get made, and still can’t walk past a badly spaced letter.",
+  "place": "Lisbon",
+  "website": "https://example.com/",
+  "social": [
+    {
+      "network": "x",
+      "url": "https://x.com/example"
+    },
+    {
+      "network": "facebook",
+      "url": "https://www.facebook.com/example"
+    },
+    {
+      "network": "instagram",
+      "url": "https://www.instagram.com/example"
+    }
+  ]
+}

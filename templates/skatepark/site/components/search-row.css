@@ -1,0 +1,4 @@
+h3 { font-size: var(--wp--preset--font-size--x-large); font-weight: 800; line-height: 1.2; margin-block: 1em; }
+.excerpt { box-sizing: border-box; padding-bottom: 2em; }
+.excerpt p { margin: 0; }
+hr { margin-block: var(--wp--style--block-gap) 0; }

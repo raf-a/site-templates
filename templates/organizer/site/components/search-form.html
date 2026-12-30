@@ -1,5 +1,5 @@
-<template sb:props="label:text=Search" sb:scoped>
-  <form role="search" method="get" action="/search/">
+<template sb:props="label:text=Search, results-title:text?" sb:scoped>
+  <form sb:bind:data-results-title="{results-title}" role="search" method="get" action="/search/">
     <label class="screen-reader-text" for="search-words" sb:text="{label}"></label>
     <div class="field">
       <input id="search-words" type="search" name="s" required>

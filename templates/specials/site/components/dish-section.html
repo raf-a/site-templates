@@ -1,0 +1,9 @@
+<template sb:props="title:text, translation:text?, anchor:text" sb:scoped>
+  <section class="alignwide" sb:bind:aria-labelledby="{anchor}">
+    <div class="heading">
+      <h1 class="wp-block-heading" sb:if="translation" sb:html="{translation}"></h1>
+      <h1 class="wp-block-heading" sb:bind:id="{anchor}" sb:html="{title}"></h1>
+    </div>
+    <ul><slot></slot></ul>
+  </section>
+</template>

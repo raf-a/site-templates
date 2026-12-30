@@ -1,0 +1,7 @@
+<template sb:props="title:text, topic:text?, look:select(title|archive)=title" sb:scoped>
+  <div sb:bind:data-look="{look}">
+    <h1 sb:if="topic"><span sb:text="{title}: "></span><span sb:text="{topic}"></span></h1>
+    <h1 sb:else sb:html="{title}"></h1>
+    <slot></slot>
+  </div>
+</template>

@@ -1,0 +1,6 @@
+<template sb:props="name:text, logo:media, url:url?" sb:scoped>
+  <figure class="sponsor-logo">
+    <a sb:if="url" sb:bind:href="{url}"><img sb:bind:src="{logo}" sb:bind:alt="{name}" width="241" height="121"></a>
+    <img sb:else sb:bind:src="{logo}" sb:bind:alt="{name}" width="241" height="121">
+  </figure>
+</template>

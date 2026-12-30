@@ -1,0 +1,6 @@
+<base-layout kind="archive" sb:bind:title="{site.title}">
+  <page-heading sb:bind:title="{site.all_title}"></page-heading>
+  <episode-list>
+    <episode-row sb:for="e in episodes(sort:-date)" sb:bind:title="{e.title}" sb:bind:url="{e.url}" sb:bind:date="{e.date}" sb:bind:text="{e.excerpt}" sb:bind:picture="{e.picture}" sb:bind:picture-alt="{e.picture_alt}"></episode-row>
+  </episode-list>
+</base-layout>

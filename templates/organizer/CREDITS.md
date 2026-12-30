@@ -6,8 +6,8 @@ Design: [Organizer](https://github.com/Automattic/themes/tree/trunk/organizer) b
 
 The theme has no picture files. The posters in its screenshot are the work of others and the theme doesn't say whose, so none of them is here. These stand in their place.
 
-- `assets/img/works/`: six drawings made with code for this conversion (Claude, by Anthropic), in the place, size and tones of the posters in the screenshot. GPL-2.0-or-later, as the rest. Their letters are outlines of Golos Text and Libre Baskerville.
-- `assets/img/desk.svg`: drawn the same way, for the page Info. GPL-2.0-or-later.
+- `assets/img/works/`: six drawings made with code for this conversion (Claude, by Anthropic), in the place, size, tones and manner of the posters in the screenshot, each a composition of its own. GPL-2.0-or-later, as the rest. Their letters are drawn with code too, not set in a font.
+- `assets/img/desk.svg`: drawn with code too, for the page Info. GPL-2.0-or-later.
 
 ## Fonts
 

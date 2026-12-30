@@ -1,7 +1,0 @@
-<template sb:props="title:text, date:text?, text:text?, link:url?" sb:scoped>
-  <article class="news-card">
-    <h3 sb:html="{title}"></h3>
-    <p sb:if="text" sb:text="{text}"></p>
-    <p class="foot"><a sb:if="link" sb:bind:href="{link}" sb:bind:aria-label="{title}">Read it</a> <span sb:if="date" sb:text="{date}"></span></p>
-  </article>
-</template>

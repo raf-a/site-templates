@@ -1,0 +1,15 @@
+<template sb:scoped>
+  <ul class="items">
+    <li sb:for="item in site.menu">
+      <a sb:if="item.url == page.url" aria-current="page" sb:bind:href="{item.url}" sb:text="{item.label}"></a>
+      <a sb:else sb:bind:href="{item.url}" sb:text="{item.label}"></a>
+      <button class="toggle" type="button" aria-expanded="false" sb:if="item.children" sb:bind:aria-label="{item.label} submenu"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" focusable="false"><path d="M1.50002 4L6.00002 8L10.5 4" stroke-width="1.5"></path></svg></button>
+      <ul class="submenu" sb:if="item.children">
+        <li sb:for="child in item.children">
+          <a sb:if="child.url == page.url" aria-current="page" sb:bind:href="{child.url}" sb:text="{child.label}"></a>
+          <a sb:else sb:bind:href="{child.url}" sb:text="{child.label}"></a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</template>

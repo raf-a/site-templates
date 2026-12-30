@@ -1,0 +1,9 @@
+<template sb:props="label:text=Search, field:text=search-words, button:select(beside|inside)=beside" sb:scoped>
+  <form role="search" method="get" action="/search/" sb:bind:data-button="{button}">
+    <label class="screen-reader-text" sb:bind:for="{field}" sb:text="{label}"></label>
+    <div class="line">
+      <input sb:bind:id="{field}" type="search" name="s" required>
+      <button class="wp-element-button" type="submit" sb:bind:aria-label="{label}" sb:text="{label}"></button>
+    </div>
+  </form>
+</template>

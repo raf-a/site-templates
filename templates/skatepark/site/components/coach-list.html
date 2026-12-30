@@ -1,0 +1,7 @@
+<template sb:props="title:text, button:text?, link:url?" sb:scoped>
+  <div class="coach-list alignwide is-layout-flow">
+    <div class="label"><hr class="wp-block-separator"><h4 id="visiting-coaches" sb:text="{title}"></h4></div>
+    <h2><slot></slot></h2>
+    <div class="action" sb:if="button"><a class="wp-element-button" sb:bind:href="{link}" sb:text="{button}"></a></div>
+  </div>
+</template>

@@ -1,0 +1,19 @@
+{
+  "kind": "collection",
+  "label": "Topics",
+  "fields": {
+    "name": {
+      "type": "text",
+      "label": "Name",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "label": "Description"
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture"
+    }
+  }
+}

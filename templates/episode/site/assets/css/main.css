@@ -1,114 +1,581 @@
+/* Episode, by the Ghost Foundation (MIT). The styles of the theme and of the cards of Ghost (MIT), cut into this file and one per component. */
 @font-face {
-  font-family: "Mona Sans";
-  font-style: normal;
-  font-weight: 200 900;
-  font-display: swap;
-  src: url("/assets/fonts/mona-sans/mona-sans-latin-ext-wght-normal.woff2") format("woff2");
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    font-family: "Mona Sans";
+    font-weight: 200 900;
+    font-stretch: 80% 125%;
+    font-display: swap;
+    src: url("/assets/fonts/mona-sans/Mona-Sans.woff2") format("woff2");
 }
-@font-face {
-  font-family: "Mona Sans";
-  font-style: normal;
-  font-weight: 200 900;
-  font-display: swap;
-  src: url("/assets/fonts/mona-sans/mona-sans-latin-wght-normal.woff2") format("woff2");
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
+
 :root {
-  /* @group Colors */
-  --color-background: #ffffff;
-  --color-text: #15171a;
-  --color-accent: #15171a; /* @text --color-accent-text */
-  --color-accent-text: #ffffff;
-  --color-surface: #f3f3f4; /* @text --color-text */
-  --color-line: #d0d1d1;
-  /* @group Fonts */
-  --font-headings: "Mona Sans", system-ui, sans-serif;
-  --font-text: "Mona Sans", system-ui, sans-serif;
-  /* @group Shape */
-  --corners: 0px; /* @options Square=0px | Soft=8px | Round=20px */
-  --space: 5rem; /* @label Spacing @range 2 10 0.5 */
-  --width: 60rem; /* @label Page width @range 50 100 5 */
-  --gutter: clamp(1.25rem, 4vw, 3rem); /* @hidden */
-  font-family: var(--font-text);
-  color: var(--color-text);
-  background: var(--color-background);
-}
-*, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; line-height: 1.5; overflow-wrap: break-word; }
-h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
-h1, h2, h3 { font-family: var(--font-headings); font-weight: 600; line-height: 1.1; text-wrap: balance; }
-ul, ol { padding: 0; list-style: none; }
-/* Pictures get their width and height from the file. Without height: auto, one made narrower by CSS would look squashed. */
-img { display: block; max-width: 100%; height: auto; }
-a { color: inherit; text-underline-offset: 0.2em; }
-:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
-
-/* Every section runs over the full width, and its content keeps to the page width. */
-.site-header, .site-footer, main > section, main > article { padding-inline: max(var(--gutter), (100% - var(--width)) / 2); }
-main > section, main > article { padding-block: var(--space); }
-
-.button { display: inline-block; padding: 0.75rem 1.5rem; border-radius: var(--corners); background: var(--color-accent); color: var(--color-accent-text); font-weight: 600; text-decoration: none; }
-.button:hover { text-decoration: underline; }
-.site-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 2rem; padding-inline: var(--gutter); padding-block: 1.25rem; background: var(--color-text); color: var(--color-background); }
-.site-name { font-size: 1.35rem; font-weight: 800; letter-spacing: -0.02em; text-decoration: none; }
-.site-header nav, .site-footer nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; font-weight: 500; }
-.site-header nav a, .site-footer a { text-decoration: none; }
-.site-header nav a:hover, .site-header nav a[aria-current="page"], .site-footer a:hover { text-decoration: underline; }
-.site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; padding-block: 2.5rem; }
-
-/* Formatted text: the body of an entry. */
-.prose { max-width: 42rem; }
-.prose > * + * { margin-top: 1.25em; }
-.prose h2, .prose h3 { margin-top: 2em; }
-.prose ul { padding-left: 1.2em; list-style: disc; }
-.prose ol { padding-left: 1.4em; list-style: decimal; }
-
-/* The parts of this site. */
-body { font-size: 1.0625rem; }
-h1, h2, h3 { font-weight: 800; letter-spacing: -0.02em; }
-.section-title { margin-bottom: 1.5rem; padding-bottom: 1.25rem; border-bottom: 4px solid var(--color-text); font-size: 1.5rem; }
-.page-name { margin-bottom: 3rem; font-size: clamp(2.25rem, 5vw, 3.75rem); }
-.more { margin-top: 2rem; font-weight: 700; }
-main > article.notes { display: grid; gap: 1.5rem; }
-.notes h1 { font-size: clamp(2.25rem, 5vw, 3.75rem); }
-.notes .prose { font-size: 1.2rem; }
-.notes .button { justify-self: start; }
-.when { font-weight: 600; }
-
-/* What the sections with other colors read to follow the site. */
-:root {
-  --site-background: var(--color-background);
-  --site-text: var(--color-text);
-  --site-accent: var(--color-accent);
-  --site-accent-text: var(--color-accent-text);
-  --site-surface: var(--color-surface);
-  --site-line: var(--color-line);
+    /* @group Colors */
+    --background-color: #ebebeb; /* @label Page background @text --color-darker-gray */
+    --color-darker-gray: #15171a; /* @label Text and thick lines */
+    --ghost-accent-color: #ff1a75; /* @label Accent: buttons and links @text --color-white */
+    --color-white: #fff; /* @label Text on buttons and pictures */
+    --color-band: #15171a; /* @label Band with the podcast apps @text --color-band-text */
+    --color-band-text: #fff; /* @label Text on that band */
+    --color-secondary-text: rgba(0, 0, 0, 0.4); /* @label Quiet text */
+    --color-border: rgba(0, 0, 0, 0.08); /* @label Fields and thin lines */
+    /* @group Fonts */
+    --font-sans: "Mona Sans", sans-serif; /* @label Font */
+    /* @group Shape */
+    --line-width: 4px; /* @label Thick lines @range 0 10 1 */
+    --page-width: 960px; /* @label Page width @range 640 1400 20 */
+    --content-width: 720px; /* @label Width of an episode's text @range 480 960 20 */
+    --picture-width: 260px; /* @label Pictures in the list @range 120 400 10 */
+    --color-primary-text: var(--color-darker-gray); /* @hidden */
+    --color-line: var(--color-darker-gray); /* @hidden */
+    --color-lighter-gray: #f6f6f6; /* @hidden */
+    --color-light-gray: #e6e6e6; /* @hidden */
+    --color-mid-gray: #ccc; /* @hidden */
+    --color-black: #000; /* @hidden */
+    --gap: clamp(2rem, 1.82vw + 1.27rem, 3.6rem); /* @hidden */
+    --head-nav-gap: 28px; /* @hidden */
+    --header-spacing: 80px; /* @hidden */
 }
 
-[data-colors=soft] {
-  --color-background: color-mix(in oklab, var(--site-background) 94%, var(--site-text));
-  --color-text: var(--site-text);
-  --color-accent: var(--site-accent);
-  --color-accent-text: var(--site-accent-text);
-  --color-surface: var(--site-background);
-  --color-line: color-mix(in oklab, var(--site-background) 80%, var(--site-text));
+/* A dark page background: a script in the head of each page measures it. */
+:root.has-light-text {
+    --color-secondary-text: rgba(255, 255, 255, 0.64);
+    --color-lighter-gray: rgba(0, 0, 0, 0.1);
+    --color-darker-gray: #fff;
+    --color-border: rgba(255, 255, 255, 0.2);
+    --color-line: rgba(255, 255, 255, 0.3);
 }
-[data-colors=contrast] {
-  --color-background: var(--site-text);
-  --color-text: var(--site-background);
-  --color-accent: var(--site-background);
-  --color-accent-text: var(--site-text);
-  --color-surface: color-mix(in oklab, var(--site-text) 90%, var(--site-background));
-  --color-line: color-mix(in oklab, var(--site-text) 70%, var(--site-background));
+
+/* Box sizing rules */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
 }
-[data-colors=accent] {
-  --color-background: var(--site-accent);
-  --color-text: var(--site-accent-text);
-  --color-accent: var(--site-accent-text);
-  --color-accent-text: var(--site-accent);
-  --color-surface: color-mix(in oklab, var(--site-accent) 90%, var(--site-accent-text));
-  --color-line: color-mix(in oklab, var(--site-accent) 65%, var(--site-accent-text));
+
+/* Remove default margin */
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+figure,
+blockquote,
+dl,
+dd {
+    margin: 0;
 }
-[data-colors] { background-color: var(--color-background); color: var(--color-text); }
+
+/* Remove list styles on ul, ol elements with a list role, which suggests default styling will be removed */
+ul[role="list"],
+ol[role="list"] {
+    list-style: none;
+}
+
+/* Set core root defaults */
+html:focus-within {
+    scroll-behavior: smooth;
+}
+
+/* Set core body defaults */
+body {
+    min-height: 100vh;
+    line-height: 1.5;
+    text-rendering: optimizespeed;
+}
+a:not([class]) {
+    text-decoration-skip-ink: auto;
+}
+
+/* Make images easier to work with */
+img,
+picture {
+    display: block;
+    max-width: 100%;
+}
+
+/* Inherit fonts for inputs and buttons */
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+/* Remove all animations and transitions for people that prefer not to see them */
+@media (prefers-reduced-motion: reduce) {
+    html:focus-within {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-family: var(--font-sans);
+    font-size: 1.6rem;
+    line-height: 1.6;
+    color: var(--color-primary-text);
+    background-color: var(--color-white);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+    height: auto;
+}
+
+a {
+    color: var(--color-darker-gray);
+    text-decoration: none;
+}
+
+a:hover {
+    opacity: 0.8;
+}
+
+sub, sup {
+    line-height: 1;
+}
+
+:is(h1, h2, h3, h4, h5, h6) {
+    font-family: var(--font-sans);
+    line-height: 1.2;
+    color: var(--color-darker-gray);
+    letter-spacing: -0.01em;
+}
+
+.gh-site {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.gh-main {
+    flex-grow: 1;
+}
+
+.gh-outer {
+    padding-right: var(--gap);
+    padding-left: var(--gap);
+}
+
+.gh-outer .gh-outer {
+    padding-right: 0;
+    padding-left: 0;
+}
+
+.gh-inner {
+    width: 100%;
+    max-width: var(--container-width);
+    margin: 0 auto;
+}
+
+.gh-inner .gh-inner {
+    max-width: unset;
+    margin: unset;
+}
+
+/* Canvas creates a multi-column, centered grid which the post
+is laid out on top of. Canvas just defines the grid, we don't
+use it for applying any other styles. */
+
+.gh-canvas {
+    --container-width: 1200px;
+    --main: min(var(--content-width), 100% - var(--gap) * 2);
+    --wide: minmax(0, calc((var(--container-width) - var(--content-width)) / 2));
+    --full: minmax(var(--gap), 1fr);
+
+    display: grid;
+    grid-template-columns:
+        [full-start] var(--full)
+        [wide-start] var(--wide)
+        [main-start] var(--main) [main-end]
+        var(--wide) [wide-end]
+        var(--full) [full-end];
+}
+
+.gh-canvas > * {
+    grid-column: main;
+}
+
+.kg-width-wide {
+    grid-column: wide;
+}
+
+.gh-btn {
+    display: inline-flex;
+    gap: 0.4em;
+    align-items: center;
+    justify-content: center;
+    padding: calc(0.75em * var(--multiplier, 1)) calc(1.15em * var(--multiplier, 1));
+    font-size: 1.6rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--color-white);
+    letter-spacing: inherit;
+    cursor: pointer;
+    background-color: var(--color-darker-gray);
+    border: 0;
+    border-radius: 100px;
+}
+
+.gh-btn:hover {
+    opacity: 0.95;
+}
+
+.gh-primary-btn {
+    background-color: var(--ghost-accent-color);
+}
+
+.gh-icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    color: var(--color-darker-gray);
+    cursor: pointer;
+    background-color: transparent;
+    border: 0;
+    outline: none;
+}
+
+.gh-icon-btn svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* The text of an episode or a page, and the parts around it. The text itself stands in .gh-body, which takes no box, so that its
+paragraphs lie on the same grid as the player, the gallery and the transcript. */
+
+.gh-content {
+    margin-top: 48px;
+    font-size: 1.8rem;
+    letter-spacing: 0;
+    word-break: break-word;
+}
+
+.gh-body {
+    display: contents;
+}
+
+.gh-body > * {
+    grid-column: main;
+}
+
+/* Default vertical spacing */
+:is(.gh-content, .gh-body) > * + * {
+    margin-top: 1.6em;
+    margin-bottom: 0;
+}
+
+/* Headings: a larger margin before, a small one after */
+.gh-body > :is(h1, h2, h3, h4, h5, h6) {
+    margin: 0;
+}
+
+.gh-body > :is(h1, h2, h3, h4, h5, h6):not(:first-child) {
+    margin-top: 1.6em;
+}
+
+.gh-body > :is(h1, h2, h3, h4, h5, h6) + * {
+    margin-top: 1em;
+}
+
+/* A larger margin before and after lines, quotes and embeds */
+.gh-body > :is(hr, blockquote, iframe) {
+    position: relative;
+    margin-top: 3.2em !important;
+}
+
+.gh-body > :is(hr, blockquote, iframe) + * {
+    margin-top: 3.2em !important;
+}
+
+.gh-content h2 {
+    font-size: calc(1.8em * var(--font-multiplier, 1));
+}
+
+.gh-content h3 {
+    font-size: calc(1.2em * var(--font-multiplier, 1));
+}
+
+.gh-content a {
+    color: var(--ghost-accent-color);
+    text-decoration: underline;
+    word-break: break-word;
+}
+
+.gh-content .kg-callout-card .kg-callout-text,
+.gh-content .kg-toggle-card .kg-toggle-content > ol,
+.gh-content .kg-toggle-card .kg-toggle-content > ul,
+.gh-content .kg-toggle-card .kg-toggle-content > p {
+    font-size: 0.95em;
+}
+
+.gh-content ul,
+.gh-content ol,
+.gh-content dl {
+    padding-left: 2.8rem;
+}
+
+.gh-content :is(li + li, li :is(ul, ol)) {
+    margin-top: 0.8rem;
+}
+
+.gh-content ol ol li {
+    list-style-type: lower-alpha;
+}
+
+.gh-content ol ol ol li {
+    list-style-type: lower-roman;
+}
+
+.gh-content hr {
+    width: 100%;
+    height: 1px;
+    background-color: var(--color-light-gray);
+    border: 0;
+}
+
+@media (max-width: 767px) {
+    .gh-content {
+        margin-top: 3.2rem;
+        font-size: 1.7rem;
+    }
+}
+
+/* A larger margin before and after pictures, tables and cards, except below a heading */
+
+.gh-body > :not(figure, table, h1, h2, h3, h4, h5, h6) + :is(figure, table) {
+    margin-top: 2em;
+}
+
+.gh-body > :is(figure, table) + :not(figure, table) {
+    margin-top: 2em;
+}
+
+.gh-content > * + .gh-body > :first-child {
+    margin-top: 2em;
+}
+
+.gh-content > .gh-body + * {
+    margin-top: 2em;
+}
+
+.gh-content > .gh-body:has(> :is(figure, table):last-child) + * {
+    margin-top: 1.6em;
+}
+
+.gh-content > picture-gallery {
+    display: block;
+    grid-column: wide;
+}
+
+.gh-content > .gh-body:not(:has(> :is(figure, table):last-child)) + picture-gallery {
+    margin-top: 4em;
+}
+
+.gh-content > :is(episode-player, episode-transcript) {
+    display: block;
+}
+
+.gh-body > figure img {
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.gh-body > figure img,
+.kg-gallery-image img,
+.gh-feature-image {
+    cursor: pointer;
+}
+
+.gh-body > iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: 0;
+}
+
+.kg-card.kg-toggle-card .kg-toggle-heading-text {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.kg-callout-card.kg-card {
+    border-radius: 0.25em;
+}
+
+blockquote:not([class]) {
+    padding-left: 2rem;
+    border-left: 4px solid var(--ghost-accent-color);
+}
+
+.kg-bookmark-card a.kg-bookmark-container,
+.kg-bookmark-card a.kg-bookmark-container:hover,
+.kg-audio-card {
+    background: var(--background-color, #fff) !important;
+    color: var(--color-darker-gray, #222) !important;
+    opacity: 1;
+}
+
+.kg-bookmark-card .kg-bookmark-container {
+    border-radius: 0.25em !important;
+}
+
+.kg-bookmark-card .kg-bookmark-content {
+    padding: 1.15em;
+}
+
+.kg-bookmark-card .kg-bookmark-title {
+    font-size: 0.9em;
+}
+
+.kg-bookmark-card .kg-bookmark-description {
+    max-height: none;
+    margin-top: 0.3em;
+    font-size: 0.8em;
+}
+
+.kg-bookmark-card .kg-bookmark-metadata {
+    font-size: 0.8em;
+}
+
+.kg-bookmark-card .kg-bookmark-thumbnail img {
+    border-radius: 0 0.2em 0.2em 0;
+}
+
+.has-light-text .kg-audio-card button {
+    color: #fff;
+}
+
+.has-light-text .kg-audio-card .kg-audio-volume-slider {
+    color: rgb(255 255 255 / 0.3)
+}
+
+figcaption {
+    margin-top: 12px;
+    font-size: calc(1.4rem * var(--font-multiplier, 1));
+    text-align: center;
+}
+
+figcaption a {
+    color: var(--ghost-accent-color);
+    text-decoration: underline;
+}
+
+body {
+    font-variation-settings: "wdth" 110;
+    background-color: var(--background-color);
+}
+
+.is-font-narrow {
+    font-variation-settings: "wdth" 100;
+}
+
+.gh-inner {
+    --container-width: var(--page-width);
+}
+
+:is(h1, h2, h3, h4, h5, h6) {
+    font-variation-settings: "wdth" 125;
+    font-weight: 800;
+}
+
+.is-font-narrow :is(h1, h2, h3, h4, h5, h6) {
+    font-variation-settings: "wdth" 80;
+    font-weight: 600;
+}
+
+.gh-btn {
+    --multiplier: 1.2;
+
+    border-radius: 0;
+}
+
+.is-font-narrow .gh-btn {
+    --multiplier: 0.85;
+
+    font-size: 1.9rem;
+    font-variation-settings: "wdth" 80;
+}
+
+/* The heading of a list, a topic or an author */
+.gh-archive {
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+
+.gh-archive-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+}
+
+.gh-archive-header {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.gh-archive-title {
+    font-size: calc(3.6rem * var(--font-multiplier, 1));
+}
+
+.gh-archive-description {
+    font-size: calc(1.7rem * var(--font-multiplier, 1));
+}
+
+@media (max-width: 767px) {
+    .gh-archive-inner {
+        grid-template-columns: 1fr;
+    }
+
+    .gh-archive-title {
+        font-size: calc(2.2rem*var(--font-multiplier, 1));
+    }
+}
+
+.gh-archive {
+    margin-bottom: 48px;
+}
+
+.gh-podcast-service-list + .gh-archive {
+    margin-top: clamp(6.4rem, 4.09vw + 4.76rem, 10rem);
+}
+
+.is-font-narrow .kg-card.kg-toggle-card .kg-toggle-heading-text {
+    font-weight: 600;
+}
+
+/* While the menu, a dialog or the search is open */
+html.gh-navigation-open {
+    overflow: hidden;
+}
+
+.gh-navigation-open body {
+    position: fixed;
+    top: var(--gh-navigation-scroll-top);
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+}
+
+html.has-dialog-open body {
+    overflow: hidden;
+}

@@ -1,26 +1,36 @@
 {
   "title": "Skatepark",
+  "tagline": "A rad skateboarding summercamp in LA",
   "menu": [
     {
-      "label": "Park",
+      "label": "Home",
       "url": "/"
     },
     {
-      "label": "Join in",
-      "url": "/join/"
+      "label": "About",
+      "url": "/about/"
+    },
+    {
+      "label": "FAQs",
+      "url": "/faqs/"
+    },
+    {
+      "label": "Contact",
+      "url": "/contact/"
     }
   ],
   "social": [
     {
-      "label": "Instagram",
-      "url": "https://www.instagram.com/"
+      "service": "Twitter",
+      "url": "https://twitter.com/"
     },
     {
-      "label": "YouTube",
-      "url": "https://www.youtube.com/"
+      "service": "Facebook",
+      "url": "https://facebook.com/"
+    },
+    {
+      "service": "Instagram",
+      "url": "https://instagram.com/"
     }
-  ],
-  "email": "hello@example.com",
-  "address": "Under the bridge, 40 Dock Road",
-  "hours": "Wednesday to Sunday, 14:00 until dark"
+  ]
 }

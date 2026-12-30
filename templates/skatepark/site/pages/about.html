@@ -1,0 +1,24 @@
+<base-layout layout="page" title="About">
+  <page-heading slot="heading" title="About" picture="true"></page-heading>
+  <featured-picture picture="/assets/img/skateboard-sideways.jpg" alt="A skateboard laying on its side on top of concrete."></featured-picture>
+  <div class="wp-block-post-content is-layout-constrained">
+    <text-with-quote sb:for="q in quotes(pick:'jane-doe')" sb:bind:quote="{q.text}" sb:bind:name="{q.name}" sb:bind:age="{q.age}">
+      <titled-text title="Why come to Skatepark?">
+        <p>Skateboarding can teach people discipline, patience, and resiliency. It’s a great sport for kids with a lot of energy! We’ll help build up some structure and support in your life, all while you meet new people and have a ton of fun learning how to skateboard.</p>
+        <p>Skateboarding is a social sport! Come hang out and meet some new friends to cheer you on while you skate. We have a strict no-bullying policy and maintain a supportive environment for all camp attendees. Plus, you’ll work 1:1 with our team of coaches to learn how to skate.</p>
+      </titled-text>
+    </text-with-quote>
+    <framed-story title="Why Camp?" picture="/assets/img/skateboard-sideways.jpg" alt="A skateboard laying on its side on top of concrete.">
+      <p>Skateboarding can teach people discipline, patience, and resiliency. It’s a great sport for kids with a lot of energy! We’ll help build up some structure and support in your life, all while you meet new people and have a ton of fun learning how to skateboard. Just think of all the cool tricks you’ll learn!</p>
+      <titled-text slot="first" title="Discipline">
+        <p>Skateboarding can teach people discipline, patience, and resiliency. It’s a great sport for kids with a lot of energy! We’ll help build up some structure and support in your life, and you’ll have fun.</p>
+      </titled-text>
+      <titled-text slot="second" title="Friendship">
+        <p>Skateboarding is a social sport! Come hang out and meet some new friends to cheer you on while you skate. We have a strict no-bullying policy and maintain a supportive environment.</p>
+      </titled-text>
+      <titled-text slot="third" title="Mentoring">
+        <p>Work 1:1 with our team of coaches to learn how to skate. They'll be your mentors and guides while you're at camp. Plus, many of our older campers will mentor the younger skaters.</p>
+      </titled-text>
+    </framed-story>
+  </div>
+</base-layout>

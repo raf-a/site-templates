@@ -1,0 +1,17 @@
+{
+  "name": "Jonas Berg",
+  "picture": "/assets/img/jonas.jpg",
+  "bio": "Jonas builds furniture on weekdays and records on Fridays. The creak you hear in every episode is a chair of their own making.",
+  "place": "Gothenburg",
+  "website": "https://example.com/",
+  "social": [
+    {
+      "network": "x",
+      "url": "https://x.com/example"
+    },
+    {
+      "network": "instagram",
+      "url": "https://www.instagram.com/example"
+    }
+  ]
+}

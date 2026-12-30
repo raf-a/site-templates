@@ -1,5 +1,5 @@
-<template sb:props="label:text=Search, button:select(word|icon)=word" sb:scoped>
-  <form role="search" method="get" action="/search/">
+<template sb:props="label:text=Search, button:select(word|icon)=word, tab-title:text?" sb:scoped>
+  <form role="search" method="get" action="/search/" sb:bind:data-tab-title="{tab-title}">
     <label class="screen-reader-text" for="search-words" sb:text="{label}"></label>
     <div class="field">
       <input id="search-words" type="search" name="s" required>

@@ -1,0 +1,26 @@
+.author-template .gh-archive-image {
+    width: 88px;
+    margin-bottom: 8px;
+}
+
+.gh-archive-image img {
+    border-radius: 50%;
+}
+
+.gh-archive-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 8px;
+    font-size: 1.5rem;
+}
+
+.gh-archive-social {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.gh-archive-social a:has(svg) {
+    font-size: 0;
+}

@@ -1,0 +1,246 @@
+member-dialog {
+    display: contents;
+}
+
+.gh-portal-logged-out-form-container {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+:is(.gh-portal-signup-header, .gh-portal-signin-header) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 32px;
+    margin-bottom: 32px;
+}
+
+:is(.gh-portal-signup-header, .gh-portal-signin-header) .gh-portal-main-title {
+    margin-top: 12px;
+}
+
+.gh-portal-signup {
+    animation: 0.5s ease-in-out portal-fade;
+}
+
+.gh-portal-input-labelcontainer {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.gh-portal-input-label {
+    margin-bottom: 2px;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #333;
+    letter-spacing: 0;
+}
+
+.gh-portal .gh-portal-input-labelcontainer p {
+    margin: 0;
+    font-size: 1.3rem;
+    line-height: 1.6em;
+    color: var(--portal-error);
+    letter-spacing: 0.35px;
+}
+
+.gh-portal-input {
+    display: block;
+    width: 100%;
+    height: 44px;
+    padding: 0 12px;
+    margin-bottom: 16px;
+    font-family: inherit;
+    font-size: 1.5rem;
+    line-height: normal;
+    color: inherit;
+    letter-spacing: 0.2px;
+    appearance: none;
+    background: none;
+    border: 1px solid #e1e1e1;
+    border-radius: 6px;
+    transition: border-color 0.25s ease-in-out;
+}
+
+.gh-portal-input:focus {
+    border-color: #aeaeae;
+}
+
+.gh-portal-input::placeholder {
+    color: #aeaeae;
+}
+
+.gh-portal-input[aria-invalid="true"] {
+    border-color: var(--portal-error);
+}
+
+.signin .gh-portal-input {
+    margin-bottom: 12px;
+}
+
+.gh-portal .gh-portal-btn-main {
+    width: 100%;
+    border: 0;
+}
+
+.gh-portal .gh-portal-btn-primary {
+    color: var(--color-white);
+    background-color: var(--ghost-accent-color);
+}
+
+.gh-portal .gh-portal-btn-primary:is(:hover, :focus) {
+    opacity: 0.92;
+}
+
+.gh-portal-signin-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+    padding-top: 12px;
+}
+
+.gh-portal-signup-message {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    margin-top: 4px;
+    font-size: 1.5rem;
+    color: #515151;
+}
+
+.gh-portal .gh-portal-btn-link {
+    min-width: 0;
+    height: auto;
+    padding: 0;
+    margin-bottom: -1px;
+    margin-inline-start: 4px;
+    font-size: 1.4rem;
+    font-weight: 600;
+    line-height: 1;
+    color: var(--ghost-accent-color);
+    background: none;
+    border: 0;
+}
+
+.gh-portal .gh-portal-btn-link:hover {
+    opacity: 0.85;
+}
+
+.signin {
+    padding-bottom: 4px;
+}
+
+.gh-portal-inbox-notification {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.gh-portal-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 12px;
+}
+
+.gh-portal-icon-envelope {
+    box-sizing: content-box;
+    width: 44px;
+    margin: 12px 0 10px;
+    color: var(--ghost-accent-color);
+}
+
+.gh-portal .gh-portal-header .gh-portal-main-title {
+    font-size: 28px;
+    letter-spacing: -0.021em;
+}
+
+.gh-portal .gh-portal-inbox-notification p {
+    max-width: 420px;
+    margin-bottom: 20px;
+    font-size: 15px;
+    line-height: 1.5em;
+    text-align: center;
+}
+
+.gh-portal-notification {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 3;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    width: 100%;
+    max-width: 380px;
+    padding: 16px;
+    color: var(--portal-title);
+    background: #fff;
+    border-radius: 7px;
+    box-shadow: 0 0 1px 0 rgba(0, 0, 0, 0.3), 0 51px 40px 0 rgba(0, 0, 0, 0.05), 0 15.375px 12.059px 0 rgba(0, 0, 0, 0.03), 0 6.386px 5.009px 0 rgba(0, 0, 0, 0.03), 0 2.31px 1.812px 0 rgba(0, 0, 0, 0.02);
+    animation: portal-slide 0.55s cubic-bezier(0.215, 0.61, 0.355, 1);
+}
+
+.gh-portal .gh-portal-notification p {
+    flex-grow: 1;
+    font-size: 1.4rem;
+    line-height: 1.5em;
+    letter-spacing: 0.2px;
+}
+
+.gh-portal-notification-icon {
+    width: 18px;
+    min-width: 18px;
+    height: 18px;
+    margin-top: 2px;
+    color: var(--portal-error);
+}
+
+@media (max-width: 1440px) {
+    .gh-portal-input,
+    .gh-portal .gh-portal-btn-main {
+        height: 42px;
+    }
+}
+
+@media (max-width: 480px) {
+    .gh-portal .gh-portal-header .gh-portal-main-title {
+        font-size: 26px;
+        letter-spacing: -0.02em;
+    }
+
+    .gh-portal-notification {
+        left: 12px;
+        max-width: calc(100% - 24px);
+    }
+}
+
+@media (max-width: 390px) {
+    :is(.gh-portal-signup-header, .gh-portal-signin-header) {
+        padding-bottom: 16px;
+    }
+}
+
+@media (hover: none) {
+    .gh-portal-input {
+        font-size: 16px;
+    }
+}
+
+@keyframes portal-slide {
+    0% {
+        transform: translateX(380px);
+    }
+
+    60% {
+        transform: translateX(-6px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}

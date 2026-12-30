@@ -1,0 +1,5 @@
+:host { --framed-picture-space: 150px; /* @label Space over the frame @range 0 240 10 */ border: var(--line) solid var(--wp--preset--color--primary); box-sizing: border-box; margin-top: var(--framed-picture-space) !important; padding: 4%; }
+.wp-block-columns > * { flex: 1 1 0; min-width: 0; }
+figure { margin-top: calc(40px + 2 * var(--wp--style--block-gap)); }
+.text { margin-top: calc(5px + 2 * var(--wp--style--block-gap)); }
+@media (max-width: 781px) { .wp-block-columns > * { flex-basis: 100%; } }

@@ -1,0 +1,6 @@
+<base-layout sb:page-for="c in categories()" layout="archive" sb:bind:title="{c.title}">
+  <archive-title kind="Category" sb:bind:title="{c.title}"></archive-title>
+  <ul class="post-grid alignwide">
+    <news-card sb:for="p in posts(where: p.category.slug == c.slug, sort:-date)" sb:bind:title="{p.title}" sb:bind:text="{p.excerpt}" sb:bind:picture="{p.picture}" sb:bind:date="{p.date}" sb:bind:url="{p.url}"></news-card>
+  </ul>
+</base-layout>

@@ -1,0 +1,23 @@
+{
+  "kind": "collection",
+  "label": "Pages",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "excerpt": {
+      "type": "text",
+      "label": "Short text below the title"
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture"
+    },
+    "body": {
+      "type": "html",
+      "label": "Text"
+    }
+  }
+}

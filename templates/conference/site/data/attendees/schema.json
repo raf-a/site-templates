@@ -1,0 +1,16 @@
+{
+  "kind": "collection",
+  "label": "Attendees",
+  "fields": {
+    "name": {
+      "type": "text",
+      "label": "Name",
+      "required": true
+    },
+    "city": {
+      "type": "text",
+      "label": "City",
+      "required": true
+    }
+  }
+}

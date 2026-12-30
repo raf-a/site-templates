@@ -1,0 +1,5 @@
+<template sb:props="title:text, picture:boolean=false, post:boolean=false" sb:scoped>
+  <div class="page-heading is-layout-constrained" sb:bind:data-picture="{picture}" sb:bind:data-post="{post}">
+    <h1 class="alignwide wp-block-post-title" sb:text="{title}"></h1>
+  </div>
+</template>

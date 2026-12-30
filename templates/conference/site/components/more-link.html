@@ -1,0 +1,4 @@
+<template sb:props="label:text, url:url?" sb:scoped>
+  <a class="more-link" sb:if="url" sb:bind:href="{url}"><span class="words" sb:text="{label}"></span><span class="arrow" aria-hidden="true"></span></a>
+  <span class="more-link" sb:else><span class="words" sb:text="{label}"></span><span class="arrow" aria-hidden="true"></span></span>
+</template>

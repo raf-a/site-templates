@@ -1,0 +1,8 @@
+:host { border: solid; border-width: var(--line) var(--line) 0; }
+.words, .price { padding: var(--wp--preset--spacing--20) var(--wp--preset--spacing--50); }
+.words { align-self: flex-start; flex-basis: 89%; }
+.price { flex-basis: 10%; }
+.stripe { background-color: var(--wp--preset--color--tertiary); border-left: var(--line) solid; flex-basis: 1%; }
+h2, p { margin: 0; }
+:host[data-look=list] p { line-height: 1.4; }
+:host[data-look=list] .price { text-align: left; }

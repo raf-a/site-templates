@@ -1,0 +1,18 @@
+<template sb:props="url:url, date:date, author:text?, about:text?, category:text?, category-url:url?, tag:text?, tag-url:url?" sb:scoped>
+  <div class="post-end is-layout-constrained">
+    <div class="wp-block-columns alignwide">
+      <div class="author wp-block-column is-layout-flow">
+        <hr class="wp-block-separator">
+        <div class="words" sb:if="author"><p sb:text="{author}"></p><p class="about" sb:if="about" sb:text="{about}"></p></div>
+      </div>
+      <div class="wp-block-column is-layout-flow">
+        <hr class="wp-block-separator">
+        <div class="meta is-layout-flow">
+          <div><a sb:bind:href="{url}"><time sb:bind:datetime="{date | date:'iso'}" sb:text="{date | date:'long'}"></time></a></div>
+          <div sb:if="category"><a rel="tag" sb:bind:href="{category-url}" sb:text="{category}"></a></div>
+          <div sb:if="tag"><a rel="tag" sb:bind:href="{tag-url}" sb:text="{tag}"></a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>

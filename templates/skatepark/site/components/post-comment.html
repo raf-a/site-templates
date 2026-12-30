@@ -1,0 +1,10 @@
+<template sb:props="name:text, date:date, time:text?, text:text, slug:text, reply:boolean=true, says:text=says:" sb:scoped>
+  <article class="post-comment">
+    <footer>
+      <div><img src="/assets/img/visitor.svg" alt="" width="32" height="32"> <b sb:text="{name}"></b> <span sb:text="{says}"></span></div>
+      <div><a sb:bind:href="#comment-{slug}"><time sb:bind:datetime="{date | date:'iso'}"><span sb:text="{date | date:'long'}"></span><span sb:if="time" sb:text=" at {time}"></span></time></a></div>
+    </footer>
+    <div><p sb:text="{text}"></p></div>
+    <div sb:if="reply"><a rel="nofollow" class="comment-reply-link" href="#respond" sb:bind:data-comment="{slug}" sb:bind:aria-label="Reply to {name}">Reply</a></div>
+  </article>
+</template>

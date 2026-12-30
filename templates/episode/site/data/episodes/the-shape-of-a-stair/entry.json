@@ -1,0 +1,36 @@
+{
+  "title": "The shape of a stair",
+  "date": "2026-12-22",
+  "excerpt": "A staircase is the one part of a building that everybody measures with their feet. We follow one from the first pencil line to the last coat of oil.",
+  "picture": "/assets/img/art-gallery.jpg",
+  "picture_alt": "A person walks down a wide spiral staircase of wood",
+  "topic": "architecture",
+  "author": "maya",
+  "audio": "/assets/audio/episode.mp3",
+  "note": "Listen with headphones. We recorded the walk with a microphone on each shoe.",
+  "note_emoji": "🎧",
+  "gallery": [
+    {
+      "picture": "/assets/img/museum.jpg",
+      "alt": "A narrow hall with white walls and light from above"
+    },
+    {
+      "picture": "/assets/img/green-staircase.jpg",
+      "alt": "A bright green stair wall under a white sky"
+    },
+    {
+      "picture": "/assets/img/windows.jpg",
+      "alt": "Rows of windows with blinds in a white wall"
+    }
+  ],
+  "gallery_caption": "Three stairs that came up in the conversation.",
+  "links": [
+    {
+      "title": "A hundred stairs, measured and drawn",
+      "description": "The survey our guest keeps on the desk: one stair a page, with every rise and run written beside it.",
+      "url": "https://example.com/stairs/",
+      "site": "example.com",
+      "picture": "/assets/img/windows.jpg"
+    }
+  ]
+}

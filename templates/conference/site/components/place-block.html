@@ -1,6 +1,15 @@
-<template sb:props="title:text, picture:media, alt:text?, button:text?, link:url?" sb:scoped>
-  <section class="place-block">
-    <img sb:bind:src="{picture}" sb:bind:alt="{alt}">
-    <div><h2 sb:html="{title}"></h2><div class="columns"><slot></slot></div><a class="button" sb:if="button" sb:bind:href="{link}" sb:text="{button}"></a></div>
-  </section>
+<template sb:props="link-label:text=Discover the location, link:url?" sb:scoped>
+  <div class="place-block wp-block-columns alignwide is-layout-flex">
+    <div class="wp-block-column is-top is-third"><img class="framed" sb:bind:src="{site.place_picture}" sb:bind:alt="{site.place_picture_alt | default: ''}" sizes="(max-width: 781px) 100vw, 33vw"></div>
+    <div class="wp-block-column is-top">
+      <div class="words is-layout-flex is-stacked">
+        <h2 class="wp-block-heading has-x-large-font-size" sb:html="{site.place_title}"></h2>
+        <div class="wp-block-columns is-layout-flex">
+          <div class="wp-block-column"><p sb:html="{site.place_text}"></p></div>
+          <div class="wp-block-column" sb:if="site.place_text_more"><p sb:html="{site.place_text_more}"></p></div>
+        </div>
+        <div class="is-layout-flex"><a class="wp-block-button__link wp-element-button" sb:bind:href="{link}" sb:text="{link-label}"></a></div>
+      </div>
+    </div>
+  </div>
 </template>

@@ -1,0 +1,10 @@
+<template sb:props="title:text, text:text?, picture:media?, date:date, url:url, more:text=More ↗" sb:scoped>
+  <li sb:bind:data-date="{date | date:'iso'}">
+    <figure sb:if="picture"><a sb:bind:href="{url}"><img class="framed" sb:bind:src="{picture}" sb:bind:alt="{title}" sizes="(max-width: 600px) 100vw, 33vw"></a></figure>
+    <div class="words is-layout-flex is-stacked">
+      <h2 class="wp-block-post-title"><a sb:bind:href="{url}" sb:text="{title}"></a></h2>
+      <div class="excerpt"><p class="text" sb:text="{text}"></p></div>
+    </div>
+    <a class="more" sb:bind:href="{url}"><span sb:text="{more}"></span><span class="screen-reader-text" sb:text=": {title}"></span></a>
+  </li>
+</template>

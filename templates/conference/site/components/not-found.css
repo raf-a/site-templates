@@ -1,0 +1,5 @@
+:host { box-sizing: border-box; min-height: min(40vh, 30rem); }
+:host > * { max-width: var(--wp--style--global--content-size); }
+:host > * + * { margin-block-start: var(--wp--preset--spacing--60); }
+.title { gap: 0; }
+.sign { color: var(--wp--preset--color--contrast); font-family: var(--font-headings); font-size: var(--wp--preset--font-size--x-large); font-weight: var(--weight-headings); letter-spacing: var(--tracking-title); line-height: 1.2; }

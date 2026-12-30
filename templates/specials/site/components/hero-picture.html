@@ -1,0 +1,8 @@
+<template sb:props="image:media, alt:text?, title:text?" sb:scoped>
+  <div class="has-global-padding">
+    <div class="picture alignwide">
+      <img sb:bind:src="{image}" sb:bind:alt="{alt | default:''}" sizes="max(640px, min(100vw, 1200px))">
+      <p sb:if="title" sb:html="{title}"></p>
+    </div>
+  </div>
+</template>

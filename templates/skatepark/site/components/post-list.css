@@ -1,0 +1,10 @@
+:host { display: block; max-width: var(--wp--style--global--wide-size) !important; }
+.post-list > h5 { margin-block: calc(var(--wp--custom--gap--vertical) * 3) var(--wp--custom--gap--vertical); }
+ul { box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 1.25em; list-style: none; margin: 0; max-width: 100%; padding: 0; }
+ul > li { margin: 0; width: 100%; }
+@media (min-width: 600px) { ul > li { width: calc(33.33333% - 0.83333em); } }
+nav { box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 0.5em; justify-content: space-between; margin-top: var(--wp--style--block-gap); }
+[data-space=large] nav { margin-top: calc(70px + 2 * var(--wp--style--block-gap)); }
+nav a { text-decoration-line: none; }
+nav a:hover { text-decoration-line: underline; }
+.next { margin-left: auto; }

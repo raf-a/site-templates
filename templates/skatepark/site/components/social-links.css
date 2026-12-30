@@ -1,0 +1,7 @@
+:host { --social-links-size: 24px; /* @label Size of the icons @range 16 48 2 */ --social-links-gap: 0.5em; /* @label Space between them @options Small=0.5em | Large=1.2em */ align-items: center; box-sizing: border-box; display: flex; flex-wrap: wrap; font-size: var(--social-links-size); gap: var(--social-links-gap); list-style: none; padding: 0; }
+li { display: inline-block; height: auto; }
+a { align-items: center; color: currentColor; display: flex; line-height: 0; text-decoration: none; }
+.icon { display: contents; }
+svg { fill: currentColor; height: 1em; width: 1em; }
+@media not (prefers-reduced-motion) { li { transition: transform 0.1s; } }
+li:hover { transform: scale(1.1); }

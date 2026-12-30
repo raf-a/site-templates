@@ -1,0 +1,6 @@
+<template sb:props="title:text, text:text?" sb:scoped>
+  <div class="is-layout-flex is-stacked">
+    <h3 class="wp-block-heading" sb:text="{title}"></h3>
+    <p sb:if="text" sb:text="{text}"></p>
+  </div>
+</template>

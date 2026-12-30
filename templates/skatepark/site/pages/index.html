@@ -1,12 +1,20 @@
-<base-layout title="Skateboarding for everyone" description="Lessons, boards to borrow and a concrete bowl, for every age." image="/assets/img/bowl.webp">
-  <section class="opening"><h1>A bowl, a borrowed board and someone who shows you how</h1></section>
-  <wide-picture picture="/assets/img/bowl.webp" alt="Skater in a concrete bowl, palm trees behind"></wide-picture>
-  <section class="news"><h2 class="label">Latest</h2>
-    <ul><li sb:for="n in news(order: 'summer-camp new-ramp girls-night')"><news-card sb:bind:title="{n.title}" sb:bind:date="{n.day}" sb:bind:text="{n.summary}" sb:bind:link="{n.url}"></news-card></li></ul>
-  </section>
-  <framed-box picture="/assets/img/shoes.webp" alt="Feet on a skateboard" foot="Falling is part of it. We teach that first, with pads on, and it is the lesson people laugh about most.">
-    <div><h2 class="label">Learn to skate</h2><p>From six to seventy-six. Boards, helmets and pads are here, in every size, and cost nothing to borrow.</p></div>
-    <div><h2 class="label">Make new friends</h2><p>Nobody skates alone on a Wednesday. Come once and there will be someone who knows your name.</p></div>
-  </framed-box>
-  <section class="names"><div><h2 class="label">Coaches</h2></div><p class="list">Steph Harper. Buddy Sellers. Mehmet Farrow. Bob Lopez. Tye Barclay. Lily Rivera.</p><a class="button" href="/join/">Join in</a></section>
+<base-layout>
+  <div class="is-layout-constrained">
+    <home-opening title="Empowering at-risk youth through skateboarding" picture="/assets/img/skatepark.jpg" alt="A skateboarder does a grab trick in a bowl-shaped skate park. In the background is a watching crowd, palm trees, and the ocean."></home-opening>
+    <post-list title="Latest posts" per-page="3" space="large">
+      <post-card sb:for="p in posts(sort:-date)" spacing="home" sb:bind:title="{p.title}" sb:bind:url="{p.url}" sb:bind:date="{p.date}" sb:bind:text="{p.body}" sb:bind:picture="{p.picture}"></post-card>
+    </post-list>
+    <framed-picture picture="/assets/img/riding-skateboard.webp" alt="Close-up of a person riding a skateboard, focusing on their feet and the board. One foot is on the board, while the other foot is up, in motion. A skatepark is blurred in the background.">
+      <titled-text slot="columns" title="Learn to skate">
+        <p><span sb:text="{site.title}"></span> <span>welcomes youth of all ages and experience levels. Whether you’ve never been on a board before, or you can already do tricks, there’s a place for you and something to learn.</span></p>
+      </titled-text>
+      <titled-text slot="columns" title="Make new friends">
+        <p>Skateboarding is a social sport! Come hang out and meet some new friends to cheer you on while you skate. We have a strict no-bullying policy and maintain a supportive environment.</p>
+      </titled-text>
+      <p>Skateboarding can teach people discipline, patience, and resiliency. It’s a great sport for kids with a lot of energy! We’ll help build up some structure and support in your life, all while you meet new people and have a ton of fun learning how to skateboard.</p>
+    </framed-picture>
+    <coach-list title="Visiting Coaches" button="See All Faculty">
+      <span sb:for="c in coaches(order:'steph-harper buddy-sellers mehmet-farrow bob-lopez tammy-habich tye-barclay kaden-price lily-rivera chris-wright sammy-sanchez')"><span sb:text="{c.name}"></span><span>.</span></span>
+    </coach-list>
+  </div>
 </base-layout>

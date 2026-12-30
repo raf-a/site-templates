@@ -39,21 +39,21 @@
 /* The style variations of the theme. data-colors gives the colors to one section;
    data-style, chosen in Content > Site, gives them to the whole site. */
 [data-colors=mint],
-[data-style=mint] {
+[data-style=Mint] {
   --wp--preset--color--base: #99ff99;
   --wp--preset--color--contrast: #00000a;
   --wp--preset--color--primary: #00000a;
   --wp--preset--color--secondary: #ffffff;
 }
 [data-colors=salmon],
-[data-style=salmon] {
+[data-style=Salmon] {
   --wp--preset--color--base: #f5a3ab;
   --wp--preset--color--contrast: #00000a;
   --wp--preset--color--primary: #00000a;
   --wp--preset--color--secondary: #ffffff;
 }
 [data-colors=snow],
-[data-style=snow] {
+[data-style=Snow] {
   --wp--preset--color--base: #fbfbf4;
   --wp--preset--color--contrast: #00000a;
   --wp--preset--color--primary: #00000a;

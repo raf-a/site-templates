@@ -1,0 +1,12 @@
+<template sb:props="title:text, url:url, text:text?, site:text?, picture:media?">
+  <figure class="kg-card kg-bookmark-card">
+    <a class="kg-bookmark-container" sb:bind:href="{url}">
+      <div class="kg-bookmark-content">
+        <div class="kg-bookmark-title" sb:text="{title}"></div>
+        <div class="kg-bookmark-description" sb:if="text" sb:text="{text}"></div>
+        <div class="kg-bookmark-metadata" sb:if="site"><span class="kg-bookmark-author" sb:text="{site}"></span></div>
+      </div>
+      <div class="kg-bookmark-thumbnail" sb:if="picture"><img sb:bind:src="{picture}" alt="" sizes="360px"></div>
+    </a>
+  </figure>
+</template>

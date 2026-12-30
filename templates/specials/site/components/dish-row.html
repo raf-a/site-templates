@@ -1,0 +1,15 @@
+<template sb:props="title:text, text:text?, price:text?, price-url:url?, look:select(menu|list)=menu" sb:scoped>
+  <li class="wp-block-columns" sb:bind:data-look="{look}">
+    <div class="words wp-block-column">
+      <h2 class="wp-block-heading" sb:if="look == 'menu'" sb:html="{title}"></h2>
+      <h2 class="wp-block-post-title" sb:else sb:html="{title}"></h2>
+      <p sb:if="text" sb:html="{text}"></p>
+      <slot></slot>
+    </div>
+    <div class="price wp-block-column">
+      <p sb:if="price and price-url"><a rel="tag" sb:bind:href="{price-url}" sb:text="{price}"></a></p>
+      <p sb:else sb:text="{price}"></p>
+    </div>
+    <div class="stripe wp-block-column"></div>
+  </li>
+</template>

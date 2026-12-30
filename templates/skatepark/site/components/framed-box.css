@@ -1,5 +1,0 @@
-:host { --inside: 3rem; /* @label Space inside @range 1 5 0.5 */ }
-.box { display: grid; gap: 2.5rem; padding: clamp(1.25rem, 4vw, var(--inside)); border: var(--border) solid var(--color-line); border-radius: var(--corners); }
-.box > :nth-child(2):not(p) { --tone-dark: var(--color-text); --tone-light: var(--color-background); }
-.columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr)); gap: 2rem 3rem; }
-.foot { max-width: 40rem; margin-inline: auto; }

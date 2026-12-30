@@ -1,0 +1,8 @@
+:host { --coach-list-space: 100px; /* @label Space over the names @range 0 240 10 */ box-sizing: border-box; margin-top: var(--coach-list-space) !important; }
+.label { width: fit-content; }
+hr { margin-block: 0; }
+h4 { margin-block: 1em 0; }
+.action { display: flex; }
+.action > a { background: none; border: 2px solid currentColor; box-sizing: border-box; color: currentColor; display: inline-block; overflow-wrap: anywhere; padding: 0.667em 1.33em; text-align: center; }
+@media (min-width: 782px) { h2, .action { max-width: calc(75% - 0.125em); } }
+@media (max-width: 781px) { :host { padding-bottom: var(--wp--style--block-gap); } }

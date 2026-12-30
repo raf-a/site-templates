@@ -1,0 +1,12 @@
+<template sb:props="title:text, text:text?, picture:media?, alt:text?, link-label:text=Find details, link:url?" sb:scoped>
+  <div class="topic-card wp-block-column is-layout-flow">
+    <figure sb:if="picture"><img class="framed" sb:bind:src="{picture}" sb:bind:alt="{alt | default: ''}" sizes="(max-width: 781px) 100vw, 33vw"></figure>
+    <div class="words is-layout-flex is-stacked">
+      <div class="text is-layout-flex is-stacked">
+        <h2 class="wp-block-heading" sb:text="{title}"></h2>
+        <p sb:if="text" sb:html="{text}"></p>
+      </div>
+      <more-link sb:bind:label="{link-label}" sb:bind:url="{link}"></more-link>
+    </div>
+  </div>
+</template>

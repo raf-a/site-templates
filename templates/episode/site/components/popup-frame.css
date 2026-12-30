@@ -1,0 +1,236 @@
+/* The dialogs of Ghost's Portal (MIT): sign up, sign in, share. */
+.gh-portal {
+    --portal-text: #3d3d3d;
+    --portal-title: #1d1d1d;
+    --portal-line: #eaeaea;
+    --portal-error: #f02525;
+
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    max-height: none;
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+    font-size: 1.6rem;
+    font-weight: 400;
+    font-variation-settings: normal;
+    line-height: 1.6em;
+    color: var(--portal-text);
+    background: none;
+    border: 0;
+}
+
+.gh-portal::backdrop {
+    background: none;
+}
+
+.gh-portal [hidden] {
+    display: none !important;
+}
+
+.gh-portal :is(h2, h3, p) {
+    padding: 0;
+    margin: 0;
+    font-family: inherit;
+    font-variation-settings: normal;
+}
+
+.gh-portal a:hover {
+    opacity: 1;
+}
+
+.gh-portal :is(button, a, input):focus-visible {
+    outline: 2px solid var(--ghost-accent-color);
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+.gh-portal input.gh-portal-input:focus-visible {
+    outline: none;
+    border-radius: 6px;
+}
+
+.gh-portal-popup-background {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(315deg, rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.1) 100%);
+    backdrop-filter: blur(2px);
+    animation: 0.2s portal-fade;
+}
+
+.gh-portal-popup-wrapper {
+    position: relative;
+    height: 100%;
+    padding: 5vmin 0 0;
+    overflow: auto;
+    scrollbar-width: none;
+}
+
+.gh-portal-popup-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    width: 500px;
+    padding: 32px;
+    margin: 0 auto 40px;
+    font-size: 1.5rem;
+    letter-spacing: 0;
+    text-align: start;
+    text-rendering: optimizelegibility;
+    background: #fff;
+    border-radius: 10px;
+    outline: none;
+    box-shadow: 0 3.8px 2.2px rgba(0, 0, 0, 0.028), 0 9.2px 5.3px rgba(0, 0, 0, 0.04), 0 17.3px 10px rgba(0, 0, 0, 0.05), 0 30.8px 17.9px rgba(0, 0, 0, 0.06), 0 57.7px 33.4px rgba(0, 0, 0, 0.072), 0 138px 80px rgba(0, 0, 0, 0.1);
+    animation: 0.25s ease-in-out portal-popup;
+}
+
+.gh-portal-closeicon-container {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    z-index: 2;
+    padding: 0;
+    color: var(--ghost-accent-color);
+    cursor: pointer;
+    background: none;
+    border: 0;
+}
+
+.gh-portal-closeicon {
+    box-sizing: content-box;
+    display: block;
+    width: 20px;
+    height: 20px;
+    padding: 12px;
+}
+
+.gh-portal-closeicon path {
+    fill: none;
+    stroke: currentcolor;
+    stroke-width: 1.2px;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.gh-portal .gh-portal-main-title {
+    font-size: 35px;
+    font-weight: 700;
+    line-height: 1.1em;
+    color: var(--portal-title);
+    text-align: center;
+    text-wrap: pretty;
+    letter-spacing: -0.022em;
+}
+
+.gh-portal-content {
+    position: relative;
+}
+
+.gh-portal-btn {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 80px;
+    height: 44px;
+    padding: 0 1.8rem;
+    font-family: inherit;
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 1em;
+    color: var(--portal-title);
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+    letter-spacing: 0.2px;
+    cursor: pointer;
+    user-select: none;
+    background: #fff;
+    border: 1px solid var(--portal-line);
+    border-radius: 6px;
+    transition: 0.25s;
+}
+
+.gh-portal-btn:hover {
+    border-color: #dcdcdc;
+}
+
+.gh-portal-btn:disabled {
+    cursor: auto;
+    opacity: 0.5;
+}
+
+@media (max-width: 1440px) {
+    .gh-portal-popup-container {
+        width: 480px;
+    }
+
+    .gh-portal .gh-portal-main-title {
+        font-size: 32px;
+    }
+}
+
+@media (min-width: 480px) and (max-height: 880px) {
+    .gh-portal-popup-wrapper {
+        padding-top: 4vmin;
+    }
+}
+
+@media (max-width: 480px) {
+    .gh-portal-popup-background {
+        animation: none;
+    }
+
+    .gh-portal-popup-wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 0;
+        background: #fff;
+    }
+
+    .gh-portal-popup-container {
+        width: 100%;
+        padding: 28px;
+        border-radius: 0;
+        box-shadow: none;
+        animation-name: portal-fade;
+    }
+
+    .gh-portal .gh-portal-main-title {
+        font-size: 30px;
+        letter-spacing: -0.021em;
+    }
+}
+
+@keyframes portal-fade {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes portal-popup {
+    0% {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    1% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

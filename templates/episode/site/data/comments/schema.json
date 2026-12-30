@@ -1,0 +1,36 @@
+{
+  "kind": "collection",
+  "label": "Comments",
+  "fields": {
+    "name": {
+      "type": "text",
+      "label": "Name",
+      "required": true
+    },
+    "about": {
+      "type": "text",
+      "label": "What this person does"
+    },
+    "date": {
+      "type": "date",
+      "label": "Date",
+      "required": true
+    },
+    "episode": {
+      "type": "reference",
+      "label": "Episode",
+      "to": "episodes",
+      "required": true
+    },
+    "reply_to": {
+      "type": "reference",
+      "label": "Reply to (a comment that is no reply itself)",
+      "to": "comments"
+    },
+    "text": {
+      "type": "text",
+      "label": "Comment",
+      "required": true
+    }
+  }
+}

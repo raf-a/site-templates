@@ -1,0 +1,114 @@
+{
+  "kind": "single",
+  "label": "Words of the search, the share dialog and the comments",
+  "fields": {
+    "search": {
+      "type": "text",
+      "label": "Search button"
+    },
+    "menu": {
+      "type": "text",
+      "label": "Menu button on a phone"
+    },
+    "more": {
+      "type": "text",
+      "label": "Button for the menu items that don't fit"
+    },
+    "search_field": {
+      "type": "text",
+      "label": "Search field"
+    },
+    "search_cancel": {
+      "type": "text",
+      "label": "Search, cancel"
+    },
+    "search_clear": {
+      "type": "text",
+      "label": "Search, clear"
+    },
+    "search_none": {
+      "type": "text",
+      "label": "Search, nothing found"
+    },
+    "search_more": {
+      "type": "text",
+      "label": "Search, show more"
+    },
+    "found_authors": {
+      "type": "text",
+      "label": "Search, heading of the authors"
+    },
+    "found_topics": {
+      "type": "text",
+      "label": "Search, heading of the topics"
+    },
+    "found_episodes": {
+      "type": "text",
+      "label": "Search, heading of the episodes"
+    },
+    "share": {
+      "type": "text",
+      "label": "Share button and heading"
+    },
+    "copy_link": {
+      "type": "text",
+      "label": "Share, copy the link"
+    },
+    "copied": {
+      "type": "text",
+      "label": "Share, link copied"
+    },
+    "email": {
+      "type": "text",
+      "label": "Share, by email"
+    },
+    "more_options": {
+      "type": "text",
+      "label": "Share, more networks"
+    },
+    "comment": {
+      "type": "text",
+      "label": "Comments, one"
+    },
+    "comments": {
+      "type": "text",
+      "label": "Comments, several"
+    },
+    "sort_by": {
+      "type": "text",
+      "label": "Comments, sort by"
+    },
+    "best": {
+      "type": "text",
+      "label": "Comments, best first"
+    },
+    "newest": {
+      "type": "text",
+      "label": "Comments, newest first"
+    },
+    "oldest": {
+      "type": "text",
+      "label": "Comments, oldest first"
+    },
+    "like": {
+      "type": "text",
+      "label": "Comments, like"
+    },
+    "dislike": {
+      "type": "text",
+      "label": "Comments, dislike"
+    },
+    "reply": {
+      "type": "text",
+      "label": "Comments, reply"
+    },
+    "transcript": {
+      "type": "text",
+      "label": "Transcript, heading"
+    },
+    "open_transcript": {
+      "type": "text",
+      "label": "Transcript, name of the button"
+    }
+  }
+}

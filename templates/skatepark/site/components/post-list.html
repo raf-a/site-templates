@@ -1,0 +1,10 @@
+<template sb:props="title:text?, per-page:number=10, previous:text=Previous Page, next:text=Next Page, space:select(small|large)=small" sb:scoped>
+  <div class="post-list" sb:bind:data-per-page="{per-page}" sb:bind:data-space="{space}">
+    <h5 sb:if="title" sb:text="{title}"></h5>
+    <ul><slot></slot></ul>
+    <nav aria-label="Pagination">
+      <a class="previous" href="/" sb:text="{previous}"></a>
+      <a class="next" href="/" sb:text="{next}"></a>
+    </nav>
+  </div>
+</template>

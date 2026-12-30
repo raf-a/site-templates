@@ -1,0 +1,6 @@
+<template sb:props="title:text, picture:media, alt:text?" sb:scoped>
+  <div class="home-opening wp-block-group alignfull is-layout-constrained">
+    <h1 class="alignwide" sb:text="{title}"></h1>
+    <figure class="wp-block-image alignfull"><img sb:bind:src="{picture}" sb:bind:alt="{alt | default: ''}" sizes="100vw"></figure>
+  </div>
+</template>

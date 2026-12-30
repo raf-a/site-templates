@@ -1,0 +1,11 @@
+{
+  "kind": "collection",
+  "label": "Coaches",
+  "fields": {
+    "name": {
+      "type": "text",
+      "label": "Name",
+      "required": true
+    }
+  }
+}

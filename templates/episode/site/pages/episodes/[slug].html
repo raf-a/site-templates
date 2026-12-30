@@ -1,4 +1,18 @@
-<base-layout sb:page-for="e in episodes()" sb:bind:title="{e.title}" sb:bind:description="{e.summary}">
-  <article class="notes"><p class="when" sb:text="{e.number}, {e.day}, {e.length}"></p><h1 sb:html="{e.title}"></h1><a class="button" sb:if="e.listen" sb:bind:href="{e.listen}">Listen</a><div class="prose" sb:html="{e.body}"></div></article>
-  <listen-bar></listen-bar>
+<base-layout sb:page-for="e in episodes()" kind="post" sb:bind:title="{e.title}" sb:bind:description="{e.excerpt}" sb:bind:image="{e.picture}">
+  <article class="gh-article">
+    <article-heading sb:bind:title="{e.title}" sb:bind:date="{e.date}" sb:bind:text="{e.excerpt}"></article-heading>
+    <section class="gh-content gh-canvas">
+      <episode-player sb:if="e.audio" sb:bind:audio="{e.audio}" sb:bind:title="{e.title}" sb:bind:picture="{e.picture}"></episode-player>
+      <div class="gh-body" sb:if="e.body" sb:html="{e.body}"></div>
+      <episode-note sb:if="e.note" sb:bind:text="{e.note}" sb:bind:emoji="{e.note_emoji}"></episode-note>
+      <picture-gallery sb:if="e.gallery" sb:bind:caption="{e.gallery_caption}">
+        <div class="kg-gallery-image" sb:for="g in e.gallery"><img sb:bind:src="{g.picture}" sb:bind:alt="{g.alt | default: ''}" loading="lazy" sizes="(min-width: 720px) 720px, 100vw"></div>
+      </picture-gallery>
+      <link-card sb:for="l in e.links" sb:bind:title="{l.title}" sb:bind:url="{l.url}" sb:bind:text="{l.description}" sb:bind:site="{l.site}" sb:bind:picture="{l.picture}"></link-card>
+      <episode-transcript sb:if="e.transcript" sb:bind:text="{e.transcript}"></episode-transcript>
+    </section>
+    <share-button sb:bind:title="{e.title}" sb:bind:text="{e.excerpt}" sb:bind:picture="{e.picture}" sb:bind:by="{e.author.name}"></share-button>
+    <episode-comments sb:if="site.comments" sb:bind:episode="{e.slug}"></episode-comments>
+  </article>
+  <signup-band sb:if="site.members" sb:bind:title="{site.signup_text}"></signup-band>
 </base-layout>

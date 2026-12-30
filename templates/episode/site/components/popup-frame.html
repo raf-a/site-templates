@@ -1,0 +1,9 @@
+<template sb:props="kind:text">
+  <div class="gh-portal-popup-background" data-close></div>
+  <div class="gh-portal-popup-wrapper" data-close>
+    <div sb:bind:class="gh-portal-popup-container {kind}" tabindex="-1">
+      <button type="button" class="gh-portal-closeicon-container" sb:bind:aria-label="{membership.close}" data-close><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" class="gh-portal-closeicon"><path class="a" d="M.75 23.249l22.5-22.5M23.25 23.249L.75.749"></path></svg></button>
+      <slot></slot>
+    </div>
+  </div>
+</template>

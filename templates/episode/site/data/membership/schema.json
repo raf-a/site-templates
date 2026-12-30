@@ -1,0 +1,114 @@
+{
+  "kind": "single",
+  "label": "Membership",
+  "fields": {
+    "signup_address": {
+      "type": "url",
+      "label": "Address that receives the sign-ups"
+    },
+    "signin_address": {
+      "type": "url",
+      "label": "Address that receives the sign-ins"
+    },
+    "signin_link": {
+      "type": "text",
+      "label": "Header, link to sign in"
+    },
+    "subscribe_button": {
+      "type": "text",
+      "label": "Header and band, button to subscribe"
+    },
+    "signup_button": {
+      "type": "text",
+      "label": "Sign-up, button"
+    },
+    "name_label": {
+      "type": "text",
+      "label": "Sign-up, label of the name"
+    },
+    "name_example": {
+      "type": "text",
+      "label": "Sign-up, example of a name"
+    },
+    "email_label": {
+      "type": "text",
+      "label": "Label of the email address"
+    },
+    "email_example": {
+      "type": "text",
+      "label": "Example of an email address"
+    },
+    "name_missing": {
+      "type": "text",
+      "label": "When the name is empty"
+    },
+    "email_missing": {
+      "type": "text",
+      "label": "When the email address is empty"
+    },
+    "email_wrong": {
+      "type": "text",
+      "label": "When the email address is wrong"
+    },
+    "has_account": {
+      "type": "text",
+      "label": "Question below the sign-up"
+    },
+    "signin_title": {
+      "type": "text",
+      "label": "Sign-in, heading"
+    },
+    "signin_button": {
+      "type": "text",
+      "label": "Sign-in, button"
+    },
+    "no_account": {
+      "type": "text",
+      "label": "Question below the sign-in"
+    },
+    "sent_title": {
+      "type": "text",
+      "label": "After sending, heading"
+    },
+    "sent_signup": {
+      "type": "text",
+      "label": "After a sign-up, text"
+    },
+    "sent_signin": {
+      "type": "text",
+      "label": "After a sign-in, text"
+    },
+    "sent_close": {
+      "type": "text",
+      "label": "After either, button that closes"
+    },
+    "signup_failed": {
+      "type": "text",
+      "label": "When the sign-up fails"
+    },
+    "signin_failed": {
+      "type": "text",
+      "label": "When the sign-in fails"
+    },
+    "close": {
+      "type": "text",
+      "label": "Name of the close button"
+    },
+    "comments_title": {
+      "type": "text",
+      "label": "Comments, heading of the invitation"
+    },
+    "comments_first_title": {
+      "type": "text",
+      "label": "Comments, heading when there is none"
+    },
+    "comments_text": {
+      "type": "text",
+      "label": "Comments, text of the invitation"
+    },
+    "comments_button": {
+      "type": "text",
+      "label": "Comments, button"
+    }
+  }
+}

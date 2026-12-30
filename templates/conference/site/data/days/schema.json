@@ -1,0 +1,15 @@
+{
+  "kind": "collection",
+  "label": "Days",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Day, as the schedule shows it",
+      "required": true
+    },
+    "place": {
+      "type": "number",
+      "label": "Place in the week"
+    }
+  }
+}

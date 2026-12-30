@@ -1,0 +1,5 @@
+/* A post without columns: the text, a large picture, and the comments under it. */
+:host > * + * { margin-block-start: var(--wp--preset--spacing--50); }
+.words { align-items: flex-start; flex-direction: column; }
+.large { margin-inline: 0; margin-bottom: 0; }
+.large img { box-sizing: border-box; height: auto; max-width: 100%; object-fit: cover; vertical-align: bottom; width: 100%; }

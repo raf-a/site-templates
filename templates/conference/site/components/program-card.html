@@ -1,8 +1,0 @@
-<template sb:props="title:text, text:text?, picture:media, alt:text?, link:url?" sb:scoped>
-  <article class="program-card">
-    <img sb:bind:src="{picture}" sb:bind:alt="{alt}">
-    <h2 sb:html="{title}"></h2>
-    <p sb:if="text" sb:text="{text}"></p>
-    <a sb:if="link" sb:bind:href="{link}" sb:bind:aria-label="{title}">Find details →</a>
-  </article>
-</template>

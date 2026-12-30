@@ -1,0 +1,6 @@
+<base-layout sb:page-for="d in dishes()" sb:bind:title="{d.title}">
+  <page-article sb:bind:title="{d.title}" sb:bind:price="{d.price}" sb:bind:price-url="{d.url}price/">
+    <p sb:if="d.text" sb:html="{d.text}"></p>
+    <div class="is-layout-flow" sb:if="d.body" sb:html="{d.body}"></div>
+  </page-article>
+</base-layout>

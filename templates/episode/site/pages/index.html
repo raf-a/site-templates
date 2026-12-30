@@ -1,6 +1,10 @@
-<base-layout title="A podcast about making things" description="Every week, one person explains how they make the thing they make." image="/assets/img/mountain.webp">
-  <show-cover title="Every week, one person explains how they make the thing they make" text="New on Tuesdays, before breakfast" picture="/assets/img/mountain.webp" alt="Snowy mountain in evening light"></show-cover>
-  <listen-bar></listen-bar>
-  <section><h2 class="section-title">Latest episodes</h2><div><episode-row sb:for="e in episodes(limit: 3, order: 'the-bell the-map the-bread the-wig the-bridge')" sb:bind:title="{e.title}" sb:bind:number="{e.number}" sb:bind:day="{e.day}" sb:bind:length="{e.length}" sb:bind:text="{e.summary}" sb:bind:link="{e.url}"></episode-row></div><p class="more"><a href="/episodes/">All episodes</a></p></section>
-  <section><write-band title="Know somebody who makes something odd?" text="Half of our guests were suggested by a listener." button="Write to us"></write-band></section>
+<base-layout kind="home" sb:bind:title="{site.title}" sb:bind:image="{site.cover}">
+  <home-cover sb:bind:title="{site.primary_header}" sb:bind:text="{site.secondary_header}" sb:bind:picture="{site.cover}" sb:bind:picture-alt="{site.title}"></home-cover>
+  <listen-links></listen-links>
+  <page-heading sb:bind:title="{site.latest_title}"></page-heading>
+  <episode-list>
+    <episode-row sb:for="e in episodes(sort:-date, limit:3)" sb:bind:title="{e.title}" sb:bind:url="{e.url}" sb:bind:date="{e.date}" sb:bind:text="{e.excerpt}" sb:bind:picture="{e.picture}" sb:bind:picture-alt="{e.picture_alt}"></episode-row>
+  </episode-list>
+  <more-link sb:bind:label="{site.all_link}" url="/episodes/"></more-link>
+  <signup-band sb:if="site.members" sb:bind:title="{site.signup_text}"></signup-band>
 </base-layout>

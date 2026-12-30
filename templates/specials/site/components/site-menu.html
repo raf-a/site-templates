@@ -1,0 +1,8 @@
+<template sb:scoped>
+  <nav aria-label="Main">
+    <ul>
+      <li sb:for="s in sections(sort:order)"><a sb:if="s.menu_label" sb:bind:href="/#{s.slug}"><span sb:text="{s.menu_label}"></span></a><a sb:else sb:bind:href="/#{s.slug}"><span sb:text="{s.title}"></span></a></li>
+      <li sb:for="item in site.menu"><a sb:bind:href="{item.url}"><span sb:text="{item.label}"></span></a></li>
+    </ul>
+  </nav>
+</template>

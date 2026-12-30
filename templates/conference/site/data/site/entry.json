@@ -2,23 +2,71 @@
   "title": "Conference",
   "menu": [
     {
-      "label": "Summit",
-      "url": "/"
+      "label": "Info",
+      "url": "/info/",
+      "children": [
+        {
+          "label": "Speakers",
+          "url": "/speakers/"
+        },
+        {
+          "label": "Organizers",
+          "url": "/organizers/"
+        },
+        {
+          "label": "Attendees",
+          "url": "/attendees/"
+        },
+        {
+          "label": "Location",
+          "url": "/location/"
+        }
+      ]
     },
     {
-      "label": "Program",
-      "url": "/program/"
+      "label": "News",
+      "url": "/news/"
+    },
+    {
+      "label": "Schedule",
+      "url": "/schedule/"
+    },
+    {
+      "label": "Sponsors",
+      "url": "/sponsors/"
     }
   ],
   "social": [
     {
-      "label": "Instagram",
-      "url": "https://www.instagram.com/"
+      "label": "Tumblr",
+      "network": "tumblr"
     },
     {
-      "label": "LinkedIn",
-      "url": "https://www.linkedin.com/"
+      "label": "Facebook",
+      "network": "facebook"
+    },
+    {
+      "label": "Instagram",
+      "network": "instagram"
+    },
+    {
+      "label": "X",
+      "network": "x"
     }
   ],
-  "email": "hello@example.com"
+  "tagline": "A week-long journey into design",
+  "logo": "/assets/img/logo.svg",
+  "style": "default",
+  "venue": "The International Conference Centre",
+  "city": "Reykjavík, Iceland",
+  "place_title": "The International ConfCentr in Reykjavík, Iceland",
+  "place_text": "Embark on this adventure as we relocate the Acme Corp Design Summit 2024 to the mesmerizing Iceland. Nestled in the heart of this stunning island nation, Reykjavík offers a truly unique setting for our global gathering.",
+  "place_text_more": "Known for its landscapes, geothermal wonders, and artistic spirit, Reykjavík is a place where creativity and innovation flourish amidst breathtaking natural beauty, and it is the perfect location to our conference.",
+  "place_picture": "/assets/img/road.jpg",
+  "news_title": "News",
+  "news_all": "View all",
+  "news_address": "/news/",
+  "about_title": "About",
+  "about": "Ready to immerse yourself in the world of design and inspiration? Don't miss your chance to participate in the Acme Corp Design Summit 2024 in the captivating city of Reykjavík, Iceland. Join us for a week of groundbreaking talks, hands-on workshops, and unforgettable experiences.",
+  "pages_title": "All pages"
 }

@@ -6,6 +6,10 @@
       "type": "text",
       "label": "Site title"
     },
+    "tagline": {
+      "type": "text",
+      "label": "Tagline"
+    },
     "menu": {
       "type": "list",
       "label": "Menu",
@@ -24,9 +28,17 @@
       "type": "list",
       "label": "Social links",
       "fields": {
-        "label": {
-          "type": "text",
-          "label": "Label"
+        "service": {
+          "type": "select",
+          "label": "Service",
+          "options": [
+            "Facebook",
+            "Instagram",
+            "TikTok",
+            "Twitter",
+            "X",
+            "YouTube"
+          ]
         },
         "url": {
           "type": "url",
@@ -34,17 +46,13 @@
         }
       }
     },
-    "email": {
-      "type": "text",
-      "label": "Email"
+    "footer_note": {
+      "type": "html",
+      "label": "Last line of the footer"
     },
-    "address": {
-      "type": "text",
-      "label": "Address"
-    },
-    "hours": {
-      "type": "text",
-      "label": "Hours"
+    "comments_address": {
+      "type": "url",
+      "label": "Address that receives the comments"
     }
   }
 }

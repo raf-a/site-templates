@@ -1,0 +1,7 @@
+:host { --framed-story-space: 60px; /* @label Space over the frame @range 0 240 10 */ border: var(--line) solid; box-sizing: border-box; margin-top: var(--framed-story-space) !important; padding: 4%; }
+h3, hr { margin-block: 0; }
+.opening > .title { flex: 0 1 33.33%; }
+.opening > .story { flex: 0 1 66.66%; }
+figure { margin-block: calc(40px + 2 * var(--wp--style--block-gap)) calc(40px + var(--wp--style--block-gap)); }
+.first { padding-bottom: calc(40px + var(--wp--style--block-gap)); }
+@media (max-width: 781px) { .opening > .title, .opening > .story { flex-grow: 1; } }

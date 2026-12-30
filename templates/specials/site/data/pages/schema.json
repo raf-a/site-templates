@@ -1,0 +1,31 @@
+{
+  "kind": "collection",
+  "label": "Pages",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "show_tagline": {
+      "type": "boolean",
+      "label": "Begins with the tagline of the site"
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture"
+    },
+    "picture_alt": {
+      "type": "text",
+      "label": "Picture in words"
+    },
+    "show_contact": {
+      "type": "boolean",
+      "label": "Shows the phone and address of the site"
+    },
+    "body": {
+      "type": "html",
+      "label": "Text"
+    }
+  }
+}

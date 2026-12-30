@@ -1,0 +1,42 @@
+{
+  "kind": "collection",
+  "label": "Pages",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "date": {
+      "type": "date",
+      "label": "Date",
+      "required": true
+    },
+    "heading": {
+      "type": "text",
+      "label": "Heading, also on the home page"
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture on the home page"
+    },
+    "show": {
+      "type": "select",
+      "label": "What the page shows under its text",
+      "options": [
+        "text",
+        "speakers",
+        "teams",
+        "attendees",
+        "schedule",
+        "sponsors",
+        "place"
+      ],
+      "required": true
+    },
+    "body": {
+      "type": "html",
+      "label": "Text"
+    }
+  }
+}

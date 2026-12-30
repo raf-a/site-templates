@@ -1,0 +1,7 @@
+<base-layout sb:page-for="p in pages()" kind="page" sb:bind:title="{p.title}" sb:bind:description="{p.excerpt}" sb:bind:image="{p.picture}">
+  <article class="gh-article">
+    <article-heading sb:bind:title="{p.title}" sb:bind:text="{p.excerpt}" sb:bind:picture="{p.picture}"></article-heading>
+    <section class="gh-content gh-canvas"><div class="gh-body" sb:if="p.body" sb:html="{p.body}"></div></section>
+    <share-button sb:bind:title="{p.title}" sb:bind:text="{p.excerpt}" sb:bind:picture="{p.picture}"></share-button>
+  </article>
+</base-layout>

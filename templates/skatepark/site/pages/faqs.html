@@ -1,0 +1,7 @@
+<base-layout layout="page" title="FAQs">
+  <page-heading slot="heading" title="FAQs"></page-heading>
+  <div class="wp-block-post-content is-layout-constrained">
+    <question-answer sb:for="q in questions(order:'know-how-to-skate own-board safety')" sb:bind:question="{q.question}" sb:bind:answer="{q.answer}"></question-answer>
+    <big-quote sb:for="q in quotes(pick:'jane-doe')" sb:bind:quote="{q.text}" sb:bind:name="{q.name}"></big-quote>
+  </div>
+</base-layout>

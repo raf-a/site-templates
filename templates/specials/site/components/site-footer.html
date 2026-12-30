@@ -1,10 +1,29 @@
-<template>
-  <footer class="site-footer">
-    <div>
-      <p class="big-name" sb:text="{site.title}"></p>
-      <p sb:text="{site.address}"></p>
-      <p sb:text="{site.hours}"></p>
-      <a class="button" sb:bind:href="tel:{site.phone}" sb:text="Book: {site.phone}"></a>
+<template sb:scoped>
+  <footer class="has-global-padding">
+    <div class="box alignwide">
+      <div class="row wp-block-columns is-not-stacked-on-mobile">
+        <div class="stripe wp-block-column"></div>
+        <div class="words wp-block-column">
+          <h1 class="name wp-block-site-title"><a href="/" rel="home" sb:text="{site.title}"></a></h1>
+          <div class="facts is-layout-flex">
+            <div class="contact">
+              <p sb:if="site.tagline" sb:html="{site.tagline}"></p>
+              <p sb:if="site.contact" sb:html="{site.contact}"></p>
+            </div>
+            <div class="end is-layout-flex">
+              <div class="links is-layout-flex is-nowrap">
+                <p><span aria-hidden="true">↑</span> <a href="#" target="_blank" rel="noreferrer noopener">Back to top</a></p>
+                <p sb:if="site.footer_note">·</p>
+                <p sb:if="site.footer_note" sb:html="{site.footer_note}"></p>
+              </div>
+              <ul class="social is-layout-flex">
+                <li sb:for="item in site.social" sb:bind:class="wp-social-link wp-social-link-{item.icon}"><a sb:bind:href="{item.url}"><social-icon sb:bind:name="{item.icon}"></social-icon><span sb:text="{item.label}"></span></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="stripe wp-block-column"></div>
+      </div>
     </div>
   </footer>
 </template>

@@ -1,0 +1,9 @@
+<template sb:props="title:text, price:text?, price-url:url?" sb:scoped>
+  <article class="has-global-padding">
+    <div class="alignwide">
+      <h1 class="wp-block-post-title" sb:html="{title}"></h1>
+      <div class="wp-block-post-content is-layout-flow"><slot></slot></div>
+      <div class="price" sb:if="price"><a rel="tag" sb:bind:href="{price-url}" sb:text="{price}"></a></div>
+    </div>
+  </article>
+</template>

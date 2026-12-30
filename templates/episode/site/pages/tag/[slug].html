@@ -1,0 +1,6 @@
+<base-layout sb:page-for="t in topics()" kind="tag" sb:bind:title="{t.name} - {site.title}" sb:bind:description="{t.description}">
+  <page-heading sb:bind:title="{t.name}" sb:bind:text="{t.description}" sb:bind:picture="{t.picture}"></page-heading>
+  <episode-list>
+    <episode-row sb:for="e in episodes(where: e.topic.slug == t.slug, sort:-date)" sb:bind:title="{e.title}" sb:bind:url="{e.url}" sb:bind:date="{e.date}" sb:bind:text="{e.excerpt}" sb:bind:picture="{e.picture}" sb:bind:picture-alt="{e.picture_alt}"></episode-row>
+  </episode-list>
+</base-layout>

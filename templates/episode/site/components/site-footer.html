@@ -1,8 +1,17 @@
 <template>
-  <footer class="site-footer">
-    <p sb:text="© {site.title}"></p>
-    <nav aria-label="Social">
-      <a sb:for="item in site.social" sb:bind:href="{item.url}" sb:text="{item.label}"></a>
-    </nav>
+  <footer class="gh-foot gh-outer">
+    <div class="gh-foot-inner gh-inner">
+      <div class="gh-foot-center">
+        <div class="gh-social-links">
+          <a sb:for="account in site.social" sb:bind:href="{account.url}" target="_blank" rel="noopener"><social-icon sb:bind:network="{account.network}"></social-icon></a>
+        </div>
+        <nav class="gh-foot-menu">
+          <ul class="nav">
+            <li sb:for="item in site.footer_menu"><a sb:bind:href="{item.url}" sb:text="{item.label}"></a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="gh-copyright"><span sb:text="{site.title}"></span> <span sb:if="site.footer_text" sb:html="{site.footer_text}"></span></div>
+    </div>
   </footer>
 </template>

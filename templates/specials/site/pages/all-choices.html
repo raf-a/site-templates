@@ -1,0 +1,15 @@
+<base-layout sb:bind:title="{site.list_title}">
+  <div class="has-global-padding">
+    <div class="alignwide">
+      <list-heading sb:bind:title="{site.list_title}"></list-heading>
+      <dish-list>
+        <ul sb:for="s in sections(sort:order)">
+          <dish-row look="list" sb:for="d in dishes(where: d.section.slug == s.slug, sort:order)" sb:bind:title="{d.title}" sb:bind:text="{d.text}" sb:bind:price="{d.price}" sb:bind:price-url="{d.url}price/"></dish-row>
+        </ul>
+        <ul>
+          <dish-row look="list" sb:for="d in dishes(where: not d.section, sort:order)" sb:bind:title="{d.title}" sb:bind:text="{d.text}" sb:bind:price="{d.price}" sb:bind:price-url="{d.url}price/"></dish-row>
+        </ul>
+      </dish-list>
+    </div>
+  </div>
+</base-layout>

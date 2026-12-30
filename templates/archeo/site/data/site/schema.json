@@ -25,10 +25,6 @@
         "date": {
           "type": "date",
           "label": "Date in the search (without it, the page is not found there)"
-        },
-        "text": {
-          "type": "text",
-          "label": "Text in the search"
         }
       }
     },

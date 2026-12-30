@@ -6,6 +6,24 @@
       "type": "text",
       "label": "Site title"
     },
+    "tagline": {
+      "type": "text",
+      "label": "Tagline"
+    },
+    "logo": {
+      "type": "media",
+      "label": "Logo"
+    },
+    "style": {
+      "type": "select",
+      "label": "Style: colors and fonts",
+      "options": [
+        "default",
+        "cobalt",
+        "jade",
+        "ruby"
+      ]
+    },
     "menu": {
       "type": "list",
       "label": "Menu",
@@ -17,12 +35,82 @@
         "url": {
           "type": "url",
           "label": "Link"
+        },
+        "children": {
+          "type": "list",
+          "label": "Pages under it",
+          "fields": {
+            "label": {
+              "type": "text",
+              "label": "Label"
+            },
+            "url": {
+              "type": "url",
+              "label": "Link"
+            }
+          }
         }
       }
     },
+    "venue": {
+      "type": "text",
+      "label": "Venue"
+    },
+    "city": {
+      "type": "text",
+      "label": "City"
+    },
+    "place_title": {
+      "type": "text",
+      "label": "Location, title"
+    },
+    "place_text": {
+      "type": "text",
+      "label": "Location, text"
+    },
+    "place_text_more": {
+      "type": "text",
+      "label": "Location, second text"
+    },
+    "place_picture": {
+      "type": "media",
+      "label": "Location, picture"
+    },
+    "place_picture_alt": {
+      "type": "text",
+      "label": "Location, description of the picture"
+    },
+    "news_title": {
+      "type": "text",
+      "label": "Footer, title over the news"
+    },
+    "news_all": {
+      "type": "text",
+      "label": "Footer, link to all news"
+    },
+    "news_address": {
+      "type": "url",
+      "label": "Address of all news"
+    },
+    "about_title": {
+      "type": "text",
+      "label": "Footer, title over the text"
+    },
+    "about": {
+      "type": "text",
+      "label": "Footer, text"
+    },
+    "pages_title": {
+      "type": "text",
+      "label": "Footer, title over the menu"
+    },
+    "footer_note": {
+      "type": "text",
+      "label": "Footer, last line"
+    },
     "social": {
       "type": "list",
-      "label": "Social links",
+      "label": "Social networks",
       "fields": {
         "label": {
           "type": "text",
@@ -31,12 +119,33 @@
         "url": {
           "type": "url",
           "label": "Link"
+        },
+        "network": {
+          "type": "select",
+          "label": "Icon",
+          "options": [
+            "tumblr",
+            "facebook",
+            "instagram",
+            "x",
+            "bluesky",
+            "flickr",
+            "github",
+            "linkedin",
+            "mastodon",
+            "meetup",
+            "threads",
+            "tiktok",
+            "vimeo",
+            "whatsapp",
+            "youtube"
+          ]
         }
       }
     },
-    "email": {
-      "type": "text",
-      "label": "Email"
+    "comments_address": {
+      "type": "url",
+      "label": "Address that receives the comments"
     }
   }
 }

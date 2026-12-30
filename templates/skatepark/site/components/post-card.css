@@ -1,0 +1,11 @@
+:host > div { padding-top: 30px; }
+figure { margin-top: calc(2 * var(--wp--style--block-gap)); position: relative; }
+figure a { display: block; height: 100%; }
+h2 { font-size: var(--wp--custom--font-sizes--normal); font-weight: 700; margin-block: calc(2 * var(--wp--style--block-gap)) 1em; }
+.excerpt { box-sizing: border-box; }
+.excerpt p { margin-block: 0; }
+.excerpt .more { margin-top: var(--wp--style--block-gap); }
+.more a { display: inline-block; font-weight: 500; }
+.date { font-size: 16px; font-weight: 500; }
+:host[data-spacing=archive] h2 { margin-block: var(--wp--style--block-gap) calc(0.5 * var(--wp--custom--gap--vertical)); }
+:host[data-spacing=archive] .excerpt { margin-block: calc(0.5 * var(--wp--custom--gap--vertical)); }

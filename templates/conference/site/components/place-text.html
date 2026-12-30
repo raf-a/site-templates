@@ -1,0 +1,8 @@
+<template sb:scoped>
+  <div class="is-layout-flow">
+    <h2 class="wp-block-heading" sb:html="{site.place_title}"></h2>
+    <p sb:html="{site.place_text}"></p>
+    <p sb:if="site.place_text_more" sb:html="{site.place_text_more}"></p>
+    <figure sb:if="site.place_picture"><img class="framed" sb:bind:src="{site.place_picture}" sb:bind:alt="{site.place_picture_alt | default: ''}" sizes="(max-width: 1200px) 100vw, 1200px"></figure>
+  </div>
+</template>

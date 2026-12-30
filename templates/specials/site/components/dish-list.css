@@ -1,0 +1,3 @@
+:host { border-bottom: var(--line-end) solid; margin-bottom: calc(1rem + 2 * var(--wp--preset--spacing--30)); padding-bottom: 2px; }
+:host::after { border-bottom: var(--line) solid; content: ""; display: block; }
+ul { list-style: none; margin: 0; padding: 0; }

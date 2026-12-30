@@ -1,0 +1,7 @@
+<template sb:props="date:date, url:url, category:text, category-url:url, tag:text?, tag-url:url?" sb:scoped>
+  <div class="post-meta alignwide is-layout-flex">
+    <div><a sb:bind:href="{url}"><time sb:bind:datetime="{date | date:'iso'}" sb:text="{date | date:'long'}"></time></a></div>
+    <div><span class="before">— </span><a rel="tag" sb:bind:href="{category-url}" sb:text="{category}"></a></div>
+    <div sb:if="tag"><span class="before">· </span><a rel="tag" sb:bind:href="{tag-url}" sb:text="{tag}"></a></div>
+  </div>
+</template>

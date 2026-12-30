@@ -1,0 +1,8 @@
+<template sb:props="title:text, day:text" sb:scoped>
+  <section class="is-layout-flow">
+    <h2 class="wp-block-heading" sb:text="{title}"></h2>
+    <figure><table><tbody>
+      <tr sb:for="s in sessions(where: s.day.slug == day, sort:place)"><td sb:text="{s.time}"></td><td sb:text="{s.title}"></td><td sb:text="{s.speaker.name}"></td></tr>
+    </tbody></table></figure>
+  </section>
+</template>

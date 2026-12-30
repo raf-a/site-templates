@@ -1,6 +1,32 @@
-<template>
-  <footer class="site-footer" data-colors="contrast">
-    <p>Organized by the people who came last year. Questions: <a sb:bind:href="mailto:{site.email}" sb:text="{site.email}"></a></p>
-    <nav aria-label="Social"><a sb:for="item in site.social" sb:bind:href="{item.url}" sb:text="{item.label}"></a></nav>
+<template sb:props="look:select(light|dark)=light" sb:scoped>
+  <footer class="has-global-padding is-layout-constrained" sb:bind:data-look="{look}">
+    <footer-news sb:if="look == 'light'"></footer-news>
+    <div class="about alignwide">
+      <div class="wp-block-columns is-layout-flex">
+        <div class="wp-block-column is-top is-main">
+          <div class="part is-layout-flex is-stacked">
+            <p class="about-title label" sb:text="{site.about_title}"></p>
+            <p sb:html="{site.about}"></p>
+          </div>
+        </div>
+        <div class="wp-block-column is-top is-gap"></div>
+        <div class="wp-block-column is-top">
+          <div class="part is-layout-flex is-stacked">
+            <p class="pages-title label" sb:text="{site.pages_title}"></p>
+            <nav class="is-layout-flex" sb:bind:aria-label="{site.pages_title}"><menu-list></menu-list></nav>
+          </div>
+        </div>
+      </div>
+      <div class="wp-block-columns is-layout-flex">
+        <div class="note wp-block-column is-middle is-main"><p class="has-x-small-font-size" sb:if="site.footer_note" sb:html="{site.footer_note}"></p></div>
+        <div class="wp-block-column is-middle is-gap"></div>
+        <div class="wp-block-column is-middle">
+          <div class="is-layout-flex is-spread">
+            <social-links></social-links>
+            <a class="name is-layout-flex" href="/" rel="home"><span class="title" sb:text="{site.title}"></span><span class="arrow" aria-hidden="true"></span></a>
+          </div>
+        </div>
+      </div>
+    </div>
   </footer>
 </template>

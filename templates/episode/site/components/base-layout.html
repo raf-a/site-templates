@@ -1,17 +1,46 @@
 <!doctype html>
-<html sb:bind:lang="{page.lang}" sb:props="title:text, description:text?, image:media?">
+<html sb:bind:lang="{page.lang}" sb:props="title:text, description:text?, image:media?, kind:select(home|archive|post|page|tag|author)=page">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title sb:text="{title} · {site.title}"></title>
-    <meta name="description" sb:if="description" sb:bind:content="{description}">
-    <meta property="og:title" sb:bind:content="{title} · {site.title}">
-    <meta property="og:image" sb:if="image" sb:bind:content="{image}">
+    <title sb:text="{title}"></title>
     <link rel="stylesheet" href="/assets/css/main.css">
+    <link rel="preload" as="image" sb:if="kind == 'home' and site.cover" sb:bind:href="{site.cover}">
+    <script>
+      // White text on a dark page background, after https://gomakethings.com/dynamically-changing-the-text-color-based-on-background-color-contrast-with-vanilla-js/
+      (() => {
+        const root = document.documentElement
+        const color = getComputedStyle(root).getPropertyValue("--background-color").trim()
+        const short = /^#(.)(.)(.).?$/.exec(color)
+        const long = /^#(..)(..)(..)/.exec(color)
+        const [r, g, b] = short ? short.slice(1).map((c) => parseInt(c + c, 16)) : long ? long.slice(1).map((c) => parseInt(c, 16)) : (color.match(/[\d.]+/g) ?? [255, 255, 255]).map(Number)
+        root.classList.add((r * 299 + g * 587 + b * 114) / 1000 >= 128 ? "has-dark-text" : "has-light-text")
+      })()
+    </script>
+    <meta name="description" sb:if="description" sb:bind:content="{description}">
+    <meta name="description" sb:else sb:bind:content="{site.description}">
+    <link rel="canonical" sb:bind:href="{page.url}">
+    <meta property="og:site_name" sb:bind:content="{site.title}">
+    <meta property="og:type" content="website">
+    <meta property="og:title" sb:bind:content="{title}">
+    <meta property="og:description" sb:if="description" sb:bind:content="{description}">
+    <meta property="og:description" sb:else sb:bind:content="{site.description}">
+    <meta property="og:url" sb:bind:content="{page.url}">
+    <meta property="og:image" sb:if="image" sb:bind:content="{image}">
+    <meta name="twitter:card" content="summary_large_image">
+    <script defer src="/assets/js/photoswipe.min.js" sb:if="kind == 'post' or kind == 'page'"></script>
+    <script defer src="/assets/js/photoswipe-ui-default.min.js" sb:if="kind == 'post' or kind == 'page'"></script>
   </head>
-  <body>
-    <site-header></site-header>
-    <main><slot></slot></main>
-    <site-footer></site-footer>
+  <body sb:bind:class="{kind}-template is-font-{site.typography}">
+    <div class="gh-site">
+      <site-header sb:if="site.cover and kind == 'home'" look="transparent"></site-header>
+      <site-header sb:if="site.cover and kind != 'home'" look="wide"></site-header>
+      <site-header sb:if="not site.cover" look="narrow"></site-header>
+      <main class="gh-main"><slot></slot></main>
+      <site-footer></site-footer>
+    </div>
+    <picture-lightbox sb:if="kind == 'post' or kind == 'page'"></picture-lightbox>
+    <member-dialog sb:if="site.members"></member-dialog>
+    <site-search></site-search>
   </body>
 </html>

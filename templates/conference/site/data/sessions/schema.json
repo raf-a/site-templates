@@ -1,0 +1,39 @@
+{
+  "kind": "collection",
+  "label": "Sessions",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "kind": {
+      "type": "select",
+      "label": "Kind",
+      "options": [
+        "talk",
+        "workshop"
+      ],
+      "required": true
+    },
+    "day": {
+      "type": "reference",
+      "label": "Day",
+      "to": "days",
+      "required": true
+    },
+    "time": {
+      "type": "text",
+      "label": "Time"
+    },
+    "speaker": {
+      "type": "reference",
+      "label": "Speaker",
+      "to": "speakers"
+    },
+    "place": {
+      "type": "number",
+      "label": "Place in the day"
+    }
+  }
+}

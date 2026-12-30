@@ -1,0 +1,15 @@
+{
+  "kind": "collection",
+  "label": "Questions",
+  "fields": {
+    "question": {
+      "type": "text",
+      "label": "Question",
+      "required": true
+    },
+    "answer": {
+      "type": "html",
+      "label": "Answer"
+    }
+  }
+}

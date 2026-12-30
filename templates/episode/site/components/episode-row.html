@@ -1,3 +1,12 @@
-<template sb:props="title:text, number:text?, day:text?, length:text?, text:text?, link:url?" sb:scoped>
-  <article class="episode-row"><p class="meta"><span sb:if="number" sb:text="{number}"></span> <span sb:if="day" sb:text="{day}"></span> <span sb:if="length" sb:text="{length}"></span></p><h3><a sb:bind:href="{link}" sb:html="{title}"></a></h3><p sb:if="text" sb:text="{text}"></p></article>
+<template sb:props="title:text, url:url, date:date, text:text?, picture:media?, picture-alt:text?">
+  <article class="gh-list-item">
+    <a class="gh-list-item-inner" sb:bind:href="{url}">
+      <figure class="gh-list-item-image" sb:if="picture"><img sb:if="picture-alt" sb:bind:src="{picture}" sb:bind:alt="{picture-alt}" sizes="(max-width: 767px) 170vw, 440px"><img sb:else sb:bind:src="{picture}" sb:bind:alt="{title}" sizes="(max-width: 767px) 170vw, 440px"></figure>
+      <div class="gh-list-item-content" sb:bind:data-link="{site.episode_link}">
+        <h3 class="gh-list-item-title" sb:text="{title}"></h3>
+        <p class="gh-list-item-excerpt" sb:if="text" sb:html="{text}"></p>
+        <time class="gh-list-item-published-at" sb:bind:datetime="{date | date:'iso'}" sb:text="{date | date:'short'}"></time>
+      </div>
+    </a>
+  </article>
 </template>

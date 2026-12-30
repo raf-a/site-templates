@@ -1,0 +1,5 @@
+.top { padding-block: 60px; }
+h3 { font-size: 14px; }
+.capitals { text-transform: uppercase; }
+nav ul { align-items: flex-start; display: flex; flex-direction: column; gap: var(--wp--custom--gap--horizontal); list-style: none; margin: 0; padding: 0; }
+.note { padding-bottom: 30px; text-align: center; }

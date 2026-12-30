@@ -1,0 +1,8 @@
+<template sb:props="title:text, date:date?, text:text?, picture:media?">
+  <header class="gh-article-header gh-canvas">
+    <span class="gh-article-meta" sb:if="date"><time class="gh-article-meta-date" sb:bind:datetime="{date | date:'iso'}" sb:text="{date | date:'short'}"></time></span>
+    <h1 class="gh-article-title" sb:text="{title}"></h1>
+    <p class="gh-article-excerpt" sb:if="text" sb:html="{text}"></p>
+    <figure class="gh-article-image kg-width-wide" sb:if="picture"><img class="gh-feature-image" sb:bind:src="{picture}" sb:bind:alt="{title}" sizes="(max-width: 1200px) 100vw, 1200px"></figure>
+  </header>
+</template>

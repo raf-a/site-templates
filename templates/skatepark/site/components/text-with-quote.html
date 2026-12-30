@@ -1,0 +1,11 @@
+<template sb:props="quote:text, name:text, age:number?" sb:scoped>
+  <div class="text-with-quote wp-block-columns alignwide">
+    <div class="empty wp-block-column"></div>
+    <div class="text wp-block-column"><slot></slot></div>
+    <div class="quote wp-block-column is-layout-flow">
+      <hr class="wp-block-separator">
+      <p class="words" sb:text="{quote}"></p>
+      <p class="who"><span>– </span><span sb:text="{name}"></span><span sb:if="age"><span>, </span><span sb:text="{age}"></span></span></p>
+    </div>
+  </div>
+</template>

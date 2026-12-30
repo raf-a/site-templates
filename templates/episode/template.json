@@ -1,8 +1,8 @@
 {
   "name": "Episode",
   "category": "Music & podcast",
-  "description": "A podcast with a view: a wide landscape, where to listen, and every episode in a list.",
-  "author": "Ghost",
+  "description": "A podcast with a wide cover, links to where people listen, an audio player on every episode, comments, search, and a sign-up.",
+  "author": "Ghost Foundation",
   "license": "MIT",
   "source": "https://github.com/TryGhost/Themes/tree/main/packages/episode"
 }

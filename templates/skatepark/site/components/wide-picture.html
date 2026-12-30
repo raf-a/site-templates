@@ -1,3 +1,9 @@
-<template sb:props="picture:media, alt:text?" sb:scoped>
-  <section class="wide-picture"><two-tone-picture sb:bind:picture="{picture}" sb:bind:alt="{alt}"></two-tone-picture></section>
+<template sb:props="picture:media, alt:text?, caption:text?" sb:scoped>
+  <div class="wide-picture wp-block-group alignfull is-layout-constrained">
+    <figure class="wp-block-image alignfull"><img sb:bind:src="{picture}" sb:bind:alt="{alt | default: ''}" sizes="100vw"></figure>
+    <div class="caption alignwide" sb:if="caption">
+      <hr class="wp-block-separator">
+      <p class="has-small-font-size" sb:text="{caption}"></p>
+    </div>
+  </div>
 </template>

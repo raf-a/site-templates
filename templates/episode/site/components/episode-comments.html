@@ -1,0 +1,42 @@
+<template sb:props="episode:text">
+  <div class="gh-article-comments gh-canvas">
+    <h2 class="gh-article-comments-title" sb:for="any in comments(where: any.episode.slug == episode, limit:1)" sb:bind:data-one="{words.comment}" sb:bind:data-several="{words.comments}" sb:text="{words.comments}"></h2>
+    <div class="comments-box">
+      <section class="comments-invitation" sb:if="site.members">
+        <h3 sb:for="any in comments(where: any.episode.slug == episode, limit:1)" sb:text="{membership.comments_title}"></h3>
+        <h3 class="is-first" sb:empty sb:text="{membership.comments_first_title}"></h3>
+        <p sb:html="{membership.comments_text}"></p>
+      <button type="button" class="comments-signup" data-portal="signup" sb:text="{membership.comments_button}"></button>
+      <div class="comments-signin"><span sb:text="{membership.has_account}"></span> <button type="button" data-portal="signin" sb:text="{membership.signin_title}"></button></div>
+      </section>
+      <div class="comments-sort" sb:for="any in comments(where: any.episode.slug == episode, limit:1)">
+        <span sb:text="{words.sort_by}"></span>
+        <div class="comments-sort-choice">
+          <button type="button" class="comments-sort-open" aria-haspopup="menu" aria-expanded="false"><span sb:text="{words.best}"></span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M23.25,7.311,12.53,18.03a.749.749,0,0,1-1.06,0L.75,7.311" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+          <div class="comments-sort-menu" role="menu" hidden>
+            <button type="button" role="menuitem" data-sort="best" sb:text="{words.best}"></button>
+            <button type="button" role="menuitem" data-sort="newest" sb:text="{words.newest}"></button>
+            <button type="button" role="menuitem" data-sort="oldest" sb:text="{words.oldest}"></button>
+          </div>
+        </div>
+      </div>
+      <div class="comments-list">
+        <div class="comments-thread" sb:for="c in comments(where: c.episode.slug == episode and not c.reply_to, sort:-date)">
+          <episode-comment sb:bind:name="{c.name}" sb:bind:about="{c.about}" sb:bind:date="{c.date}" sb:bind:text="{c.text}" sb:bind:slug="{c.slug}"></episode-comment>
+          <div class="comments-replies" sb:for="any in comments(where: any.reply_to.slug == c.slug, limit:1)">
+            <episode-comment sb:for="r in comments(where: r.reply_to.slug == c.slug, sort:date)" reply sb:bind:name="{r.name}" sb:bind:about="{r.about}" sb:bind:date="{r.date}" sb:bind:text="{r.text}" sb:bind:slug="{r.slug}"></episode-comment>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <dialog class="comments-dialog" sb:if="site.members" sb:bind:aria-label="{membership.comments_title}">
+    <section class="comments-invitation">
+      <h2 class="is-first" sb:text="{membership.comments_title}"></h2>
+      <p sb:html="{membership.comments_text}"></p>
+    <button type="button" class="comments-signup" data-portal="signup" sb:text="{membership.comments_button}"></button>
+    <div class="comments-signin"><span sb:text="{membership.has_account}"></span> <button type="button" data-portal="signin" sb:text="{membership.signin_title}"></button></div>
+      <button type="button" class="comments-close" sb:bind:aria-label="{membership.close}"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M.75 23.249l22.5-22.5M23.25 23.249L.75.749"></path></svg></button>
+    </section>
+  </dialog>
+</template>

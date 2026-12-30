@@ -1,18 +1,24 @@
 {
   "title": "Specials",
-  "menu": [
+  "tagline": "Discover authentic Chinese cuisine, crafted for food lovers.",
+  "logo": "/assets/img/logo.svg",
+  "style": "default",
+  "quote": "“Enjoy yourself. It’s later than you think.” Chinese proverb",
+  "menu": [],
+  "contact": {
+    "html": "<strong>Book via Phone</strong> +(39) 1111-123456.<br>785 15th St, New York, NY 01234"
+  },
+  "list_title": "All choices",
+  "social": [
     {
-      "label": "Menu",
-      "url": "/"
+      "label": "Tumblr",
+      "url": "#",
+      "icon": "tumblr"
     },
     {
-      "label": "Visit",
-      "url": "/visit/"
+      "label": "Instagram",
+      "url": "#",
+      "icon": "instagram"
     }
-  ],
-  "social": [],
-  "motto": "The pot is never empty",
-  "phone": "555 0100",
-  "address": "785 Lantern Street",
-  "hours": "Tuesday to Sunday, 18:00 to 23:00"
+  ]
 }

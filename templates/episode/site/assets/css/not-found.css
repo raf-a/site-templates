@@ -1,0 +1,62 @@
+/* The page Ghost shows for an address that leads nowhere (MIT). */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+  font-size: 62.5%;
+  line-height: 1.65;
+  letter-spacing: 0.2px;
+  background: #fff;
+}
+
+body {
+  height: 100%;
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.error-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8vw;
+}
+
+.error-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 15px 15px calc(4rem + 15px);
+}
+
+.error-code {
+  margin: 0;
+  font-size: 10vw;
+  font-weight: 600;
+  line-height: 0.9em;
+  letter-spacing: -0.4vw;
+  color: #c5d2d9;
+  text-indent: -1px;
+}
+
+.error-description {
+  margin: 0;
+  font-size: 2.3rem;
+  font-weight: 300;
+  line-height: 1.3em;
+  color: #54666d;
+  text-indent: -1px;
+}
+
+.error-link {
+  margin: 8px 0;
+  font-size: 1.4rem;
+  line-height: 1;
+  color: #5ba4e5;
+  text-decoration: none;
+}

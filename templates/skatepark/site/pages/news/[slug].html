@@ -1,5 +1,0 @@
-<base-layout sb:page-for="n in news()" sb:bind:title="{n.title}" sb:bind:description="{n.summary}">
-  <section class="opening"><p class="label" sb:text="{n.day}"></p><h1 sb:html="{n.title}"></h1></section>
-  <wide-picture sb:bind:picture="{n.picture}" sb:bind:alt="{n.alt}"></wide-picture>
-  <section><div class="prose" sb:html="{n.body}"></div></section>
-</base-layout>

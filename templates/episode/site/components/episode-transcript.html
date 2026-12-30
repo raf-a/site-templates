@@ -1,0 +1,9 @@
+<template sb:props="text:text">
+  <div class="kg-card kg-toggle-card" data-kg-toggle-state="open">
+    <div class="kg-toggle-heading">
+      <h4 class="kg-toggle-heading-text" sb:text="{words.transcript}"></h4>
+      <button type="button" class="kg-toggle-card-icon" sb:bind:aria-label="{words.open_transcript}" aria-expanded="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M23.25,7.311,12.53,18.03a.749.749,0,0,1-1.06,0L.75,7.311"></path></svg></button>
+    </div>
+    <div class="kg-toggle-content" sb:html="{text}"></div>
+  </div>
+</template>

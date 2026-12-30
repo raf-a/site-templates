@@ -1,0 +1,47 @@
+{
+  "kind": "collection",
+  "label": "Posts",
+  "fields": {
+    "title": {
+      "type": "text",
+      "label": "Title",
+      "required": true
+    },
+    "date": {
+      "type": "date",
+      "label": "Date",
+      "required": true
+    },
+    "author": {
+      "type": "reference",
+      "label": "Author",
+      "to": "authors"
+    },
+    "category": {
+      "type": "reference",
+      "label": "Category",
+      "to": "categories"
+    },
+    "tag": {
+      "type": "reference",
+      "label": "Tag",
+      "to": "tags"
+    },
+    "picture": {
+      "type": "media",
+      "label": "Picture"
+    },
+    "picture_alt": {
+      "type": "text",
+      "label": "What the picture shows"
+    },
+    "comment_count": {
+      "type": "number",
+      "label": "Number in the heading of the comments (the comments show without it)"
+    },
+    "body": {
+      "type": "html",
+      "label": "Text"
+    }
+  }
+}

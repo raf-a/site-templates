@@ -1,0 +1,138 @@
+home-cover {
+    display: contents;
+}
+
+.gh-header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: clamp(8rem, 13.64vw + 2.55rem, 20rem);
+    padding-bottom: clamp(8rem, 13.64vw + 2.55rem, 20rem);
+}
+
+.gh-header-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 920px;
+    margin: 0 auto;
+    text-align: center;
+    word-break: break-word;
+}
+
+.gh-header-primary {
+    font-size: calc(clamp(3rem, 2.05vw + 3rem, 6rem) * var(--font-multiplier, 1));
+    line-height: 1.2;
+}
+
+.gh-header-secondary {
+    font-size: calc(2.4rem * var(--font-multiplier, 1));
+}
+
+.gh-header-primary + .gh-header-secondary {
+    margin-top: 20px;
+}
+
+/* Without a cover picture the words keep to the width of the page */
+.gh-header:not(.has-background-image) {
+    width: 100%;
+    max-width: var(--container-width, 1200px);
+    margin: 0 auto;
+}
+
+/* With background image or color */
+
+.gh-header[class*="has-background"] {
+    position: relative;
+    margin-bottom: 80px;
+}
+
+.gh-header[class*="has-background"] .gh-header-content {
+    position: relative;
+    z-index: 20;
+}
+
+.gh-header[class*="has-background"] :is(.gh-header-primary, .gh-header-secondary) {
+    color: var(--color-white);
+}
+
+/* With background image */
+
+.gh-header.has-background-image::before {
+    position: absolute;
+    inset: 0;
+    z-index: 10;
+    content: "";
+    background-color: #15171a;
+    opacity: 0.5;
+}
+
+.gh-header.has-background-image .gh-header-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.gh-header {
+    justify-content: flex-end;
+    margin-bottom: 0 !important;
+    border: 0 !important;
+}
+
+.gh-header.has-background-image {
+    min-height: var(--header-height, calc(min(100vh, 144rem) - var(--services-height, 177px)));
+    padding-bottom: clamp(3.2rem, 3.64vw + 1.75rem, 6.4rem);
+}
+
+.gh-header.has-background-image::before {
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), transparent, rgba(0, 0, 0, 0.6));
+    opacity: 1;
+}
+
+.gh-header-inner {
+    max-width: unset;
+    padding: 0 5vw;
+}
+
+.gh-header-inner .gh-header-secondary {
+    max-width: 840px;
+}
+
+.gh-header-content {
+    max-width: unset;
+    word-break: break-word;
+}
+
+.gh-header-primary {
+    font-size: calc(clamp(3rem, min(5.4vh, 7.776rem) + 1.2rem, 7.2rem) * var(--font-multiplier, 1));
+    line-height: 1.1;
+}
+
+.is-font-narrow .gh-header-primary {
+    --font-multiplier: 1.3;
+
+    font-weight: 600;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+}
+
+@media (max-width: 767px) {
+    .gh-header.has-background-image {
+        min-height: unset;
+        aspect-ratio: 1;
+    }
+
+    .gh-header-primary {
+        font-size: calc(2.8rem*var(--font-multiplier, 1));
+    }
+
+    .gh-header-secondary {
+        --font-multiplier: 0.65;
+    }
+
+    .gh-header-primary + .gh-header-secondary {
+        margin-top: 12px;
+    }
+}

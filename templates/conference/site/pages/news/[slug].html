@@ -1,0 +1,10 @@
+<base-layout sb:page-for="p in posts()" sb:bind:title="{p.title}" sb:bind:description="{p.excerpt}">
+  <post-single sb:if="p.layout == 'one-column'" sb:bind:title="{p.title}" sb:bind:picture="{p.picture}" sb:bind:alt="{p.picture_alt}" sb:bind:post="{p.slug}" sb:bind:count="{p.comment_count}">
+    <div slot="text" class="wp-block-post-content is-layout-constrained" sb:html="{p.body}"></div>
+    <post-meta sb:bind:date="{p.date}" sb:bind:url="{p.url}" sb:bind:category="{p.category.title}" sb:bind:category-url="{p.category.url}" sb:bind:tag="{p.tag.title}" sb:bind:tag-url="{p.tag.url}"></post-meta>
+  </post-single>
+  <post-columns sb:else sb:bind:title="{p.title}" sb:bind:picture="{p.picture}" sb:bind:alt="{p.picture_alt}" sb:bind:post="{p.slug}" sb:bind:count="{p.comment_count}">
+    <div slot="text" class="wp-block-post-content alignwide is-layout-constrained" sb:html="{p.body}"></div>
+    <post-meta sb:bind:date="{p.date}" sb:bind:url="{p.url}" sb:bind:category="{p.category.title}" sb:bind:category-url="{p.category.url}" sb:bind:tag="{p.tag.title}" sb:bind:tag-url="{p.tag.url}"></post-meta>
+  </post-columns>
+</base-layout>

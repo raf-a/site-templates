@@ -1,0 +1,8 @@
+<template sb:props="title:text, text:text?, url:url" sb:scoped>
+  <li>
+    <div class="is-layout-flex is-stacked">
+      <h2 class="wp-block-post-title"><a sb:bind:href="{url}" sb:text="{title}"></a></h2>
+      <p sb:if="text" sb:text="{text}"></p>
+    </div>
+  </li>
+</template>

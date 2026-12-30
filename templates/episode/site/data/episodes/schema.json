@@ -7,29 +7,96 @@
       "label": "Title",
       "required": true
     },
-    "number": {
-      "type": "text",
-      "label": "Number"
+    "date": {
+      "type": "date",
+      "label": "Date",
+      "required": true
     },
-    "day": {
+    "excerpt": {
       "type": "text",
-      "label": "Day"
+      "label": "Short text, in the lists and below the title"
     },
-    "length": {
+    "picture": {
+      "type": "media",
+      "label": "Picture"
+    },
+    "picture_alt": {
       "type": "text",
-      "label": "Length"
+      "label": "What the picture shows"
     },
-    "listen": {
-      "type": "url",
-      "label": "Link to listen"
+    "topic": {
+      "type": "reference",
+      "label": "Topic",
+      "to": "topics"
     },
-    "summary": {
-      "type": "text",
-      "label": "Summary"
+    "author": {
+      "type": "reference",
+      "label": "Author",
+      "to": "authors"
+    },
+    "audio": {
+      "type": "media",
+      "label": "Audio file"
     },
     "body": {
       "type": "html",
-      "label": "Notes"
+      "label": "Text"
+    },
+    "note": {
+      "type": "text",
+      "label": "Note in a box"
+    },
+    "note_emoji": {
+      "type": "text",
+      "label": "Emoji of the note"
+    },
+    "gallery": {
+      "type": "list",
+      "label": "Gallery",
+      "fields": {
+        "picture": {
+          "type": "media",
+          "label": "Picture"
+        },
+        "alt": {
+          "type": "text",
+          "label": "What it shows"
+        }
+      }
+    },
+    "gallery_caption": {
+      "type": "text",
+      "label": "Caption of the gallery"
+    },
+    "links": {
+      "type": "list",
+      "label": "Links with a preview",
+      "fields": {
+        "title": {
+          "type": "text",
+          "label": "Title"
+        },
+        "description": {
+          "type": "text",
+          "label": "Description"
+        },
+        "url": {
+          "type": "url",
+          "label": "Link"
+        },
+        "site": {
+          "type": "text",
+          "label": "Name of the site"
+        },
+        "picture": {
+          "type": "media",
+          "label": "Picture"
+        }
+      }
+    },
+    "transcript": {
+      "type": "html",
+      "label": "Transcript"
     }
   }
 }

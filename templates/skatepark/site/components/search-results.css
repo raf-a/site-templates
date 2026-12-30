@@ -1,0 +1,3 @@
+:host { display: block; }
+ul { list-style: none; margin: 0; padding: 45px 0 0; }
+li[hidden] { display: none; }

@@ -1,0 +1,47 @@
+<template>
+  <dialog class="gh-portal" sb:bind:aria-label="{membership.signup_button}">
+    <popup-frame kind="signup">
+      <div class="gh-portal-content signup" data-page="signup">
+        <header class="gh-portal-signup-header"><h2 class="gh-portal-main-title" sb:text="{site.title}"></h2></header>
+        <form class="gh-portal-signup" method="post" sb:bind:action="{membership.signup_address | default: ''}" sb:bind:data-failed="{membership.signup_failed}" novalidate>
+          <div class="gh-portal-logged-out-form-container">
+            <section class="gh-portal-input-section">
+              <div class="gh-portal-input-labelcontainer"><label class="gh-portal-input-label" for="signup-name" sb:text="{membership.name_label}"></label><p hidden data-error sb:bind:data-missing="{membership.name_missing}"></p></div>
+              <input id="signup-name" class="gh-portal-input" type="text" name="name" autocomplete="name" sb:bind:placeholder="{membership.name_example}" required>
+            </section>
+            <section class="gh-portal-input-section">
+              <div class="gh-portal-input-labelcontainer"><label class="gh-portal-input-label" for="signup-email" sb:text="{membership.email_label}"></label><p hidden data-error sb:bind:data-missing="{membership.email_missing}" sb:bind:data-wrong="{membership.email_wrong}"></p></div>
+              <input id="signup-email" class="gh-portal-input" type="email" name="email" autocomplete="email" sb:bind:placeholder="{membership.email_example}" required>
+            </section>
+            <button type="submit" class="gh-portal-btn gh-portal-btn-main gh-portal-btn-primary" sb:text="{membership.signup_button}"></button>
+            <div class="gh-portal-signup-message"><div sb:text="{membership.has_account}"></div><button type="button" class="gh-portal-btn gh-portal-btn-link" data-portal="signin" sb:text="{membership.signin_title}"></button></div>
+          </div>
+        </form>
+      </div>
+      <div class="gh-portal-logged-out-form-container" data-page="signin" hidden>
+        <div class="gh-portal-content signin">
+          <header class="gh-portal-signin-header"><h2 class="gh-portal-main-title" sb:text="{membership.signin_title}"></h2></header>
+          <form method="post" sb:bind:action="{membership.signin_address | default: ''}" sb:bind:data-failed="{membership.signin_failed}" novalidate>
+            <section class="gh-portal-input-section">
+              <div class="gh-portal-input-labelcontainer"><label class="gh-portal-input-label" for="signin-email" sb:text="{membership.email_label}"></label><p hidden data-error sb:bind:data-missing="{membership.email_missing}" sb:bind:data-wrong="{membership.email_wrong}"></p></div>
+              <input id="signin-email" class="gh-portal-input" type="email" name="email" autocomplete="email" sb:bind:placeholder="{membership.email_example}" required>
+            </section>
+            <footer class="gh-portal-signin-footer">
+              <button type="submit" class="gh-portal-btn gh-portal-btn-main gh-portal-btn-primary" sb:text="{membership.signin_button}"></button>
+              <div class="gh-portal-signup-message"><div sb:text="{membership.no_account}"></div><button type="button" class="gh-portal-btn gh-portal-btn-link" data-portal="signup" sb:text="{membership.signup_button}"></button></div>
+            </footer>
+          </form>
+        </div>
+      </div>
+      <div class="gh-portal-content" data-page="sent" hidden>
+        <section class="gh-portal-inbox-notification">
+          <header class="gh-portal-header"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="gh-portal-icon gh-portal-icon-envelope"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg><h2 class="gh-portal-main-title" sb:text="{membership.sent_title}"></h2></header>
+          <p data-sent="signup" sb:html="{membership.sent_signup}"></p>
+          <p data-sent="signin" sb:html="{membership.sent_signin}"></p>
+        </section>
+        <button type="button" class="gh-portal-btn gh-portal-btn-main gh-portal-btn-primary" data-close sb:text="{membership.sent_close}"></button>
+      </div>
+    </popup-frame>
+    <div class="gh-portal-notification" role="alert" hidden><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" class="gh-portal-notification-icon error"><path fill="currentColor" d="M23.25,23.235a.75.75,0,0,0,.661-1.105l-11.25-21a.782.782,0,0,0-1.322,0l-11.25,21A.75.75,0,0,0,.75,23.235ZM12,20.485a1.5,1.5,0,1,1,1.5-1.5A1.5,1.5,0,0,1,12,20.485Zm0-12.25a1,1,0,0,1,1,1V14.7a1,1,0,0,1-2,0V9.235A1,1,0,0,1,12,8.235Z"></path></svg><p></p></div>
+  </dialog>
+</template>

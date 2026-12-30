@@ -1,0 +1,5 @@
+:host { display: block; }
+.respond { box-sizing: border-box; }
+h3 small { font-size: smaller; }
+input:not([type=hidden]), textarea { background-color: var(--wp--preset--color--background); border: var(--line) solid var(--wp--preset--color--primary); border-radius: var(--corners); color: var(--wp--preset--color--primary); }
+.send button { box-sizing: border-box; display: inline-block; line-height: inherit; overflow-wrap: anywhere; padding: calc(0.667em + 2px) calc(1.333em + 2px); text-align: center; }

@@ -1,0 +1,7 @@
+<template sb:props="name:text, role:text?, slug:text" sb:scoped>
+  <div class="is-layout-flex is-stacked">
+    <h3 class="wp-block-heading" sb:text="{name}"></h3>
+    <p sb:if="role" sb:text="{role}"></p>
+    <p sb:for="s in sessions(where: s.speaker.slug == slug and s.kind == 'talk', sort:place)"><em sb:text="{s.title}"></em></p>
+  </div>
+</template>

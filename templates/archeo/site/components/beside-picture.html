@@ -1,6 +1,6 @@
 <template sb:props="picture:media, alt:text?, credit:text?" sb:scoped>
   <section class="beside-picture wp-block-columns alignfull is-layout-flex">
-    <div class="wp-block-column is-third"><div class="words"><slot name="title"></slot></div></div>
+    <div class="wp-block-column is-third"><div class="words" data-excerpt="off"><slot name="title"></slot></div></div>
     <div class="wp-block-column is-two-thirds is-layout-flow">
       <div class="picture"><img sb:bind:src="{picture}" sb:bind:alt="{alt | default: ''}" sizes="(max-width: 781px) max(92vw, 56rem), 62vw" loading="lazy"></div>
       <p class="credit has-small-font-size" sb:if="credit" sb:html="{credit}"></p>

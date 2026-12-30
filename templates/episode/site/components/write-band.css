@@ -1,3 +1,0 @@
-:host { --rule: 4px; /* @label Lines @range 0 8 1 */ }
-:host { display: grid; justify-items: center; gap: 1.25rem; padding-block: 4.5rem; border-block: var(--rule) solid var(--color-text); text-align: center; }
-h2 { max-width: 20ch; font-size: clamp(2rem, 4.4vw, 3.25rem); }

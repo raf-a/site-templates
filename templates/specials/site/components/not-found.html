@@ -1,0 +1,12 @@
+<template sb:props="title:text, first-line:text, second-line:text?" sb:scoped>
+  <div class="has-global-padding">
+    <div class="box alignwide">
+      <div class="message">
+        <h1 class="wp-block-heading" sb:html="{title}"></h1>
+        <p sb:html="{first-line}"></p>
+        <p sb:if="second-line" sb:html="{second-line}"></p>
+        <search-form></search-form>
+      </div>
+    </div>
+  </div>
+</template>

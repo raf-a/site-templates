@@ -1,0 +1,29 @@
+{
+  "signin_link": "Sign in",
+  "subscribe_button": "Subscribe",
+  "signup_button": "Sign up",
+  "name_label": "Name",
+  "name_example": "Jamie Larson",
+  "email_label": "Email",
+  "email_example": "jamie@example.com",
+  "name_missing": "Enter your name",
+  "email_missing": "Enter your email address",
+  "email_wrong": "Invalid email address",
+  "has_account": "Already a member?",
+  "signin_title": "Sign in",
+  "signin_button": "Continue",
+  "no_account": "Don't have an account?",
+  "sent_title": "Now check your email!",
+  "sent_signup": "To complete signup, click the confirmation link in your inbox. If it doesn't arrive within 3 minutes, check your spam folder!",
+  "sent_signin": "If you have an account, a login link has been sent to your inbox. If it doesn't arrive in 3 minutes, be sure to check your spam folder.",
+  "sent_close": "Close",
+  "signup_failed": "Failed to sign up, please try again",
+  "signin_failed": "Failed to send magic link email",
+  "close": "Close popup",
+  "comments_title": "Join the discussion",
+  "comments_first_title": "Start the conversation",
+  "comments_text": {
+    "html": "Become a member of <strong>Episode</strong> to start commenting."
+  },
+  "comments_button": "Sign up now"
+}

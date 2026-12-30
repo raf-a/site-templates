@@ -1,0 +1,14 @@
+<template sb:props="title:text, url:url, date:date, text:text, picture:media?, spacing:select(home|archive)=home, more:text=Continue reading" sb:scoped>
+  <li class="post-card" sb:bind:data-spacing="{spacing}">
+    <div class="is-layout-flow">
+      <hr class="wp-block-separator">
+      <figure class="wp-block-post-featured-image" sb:if="picture"><a sb:bind:href="{url}"><img sb:bind:src="{picture}" sb:bind:alt="{title}" sizes="(min-width: 1160px) 370px, (min-width: 600px) 31vw, 92vw"></a></figure>
+      <h2 class="wp-block-post-title"><a sb:bind:href="{url}" sb:text="{title}"></a></h2>
+      <div class="excerpt">
+        <p sb:text="{text | truncate:280}"></p>
+        <p class="more"><a sb:bind:href="{url}" sb:text="{more}"></a></p>
+      </div>
+      <div class="date"><a sb:bind:href="{url}"><time sb:bind:datetime="{date | date:'iso'}" sb:text="{date | date:'long'}"></time></a></div>
+    </div>
+  </li>
+</template>

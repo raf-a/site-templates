@@ -1,9 +1,18 @@
-<template sb:props="title:text, text:text?, button:text?, link:url?, picture:media" sb:scoped>
-  <section class="ticket-band">
-    <div class="frame">
-      <two-tone-picture sb:bind:picture="{picture}"></two-tone-picture>
-      <h2 data-over-picture sb:html="{title}"></h2>
-      <div class="card"><p sb:if="text" sb:html="{text}"></p><a class="button" sb:if="button" sb:bind:href="{link}" sb:text="{button}"></a></div>
+<template sb:props="title:text, text:text, button:text, link:url?, picture:media, alt:text?" sb:scoped>
+  <section class="has-global-padding is-layout-constrained">
+    <div class="wp-block-cover alignwide">
+      <img class="wp-block-cover__image-background" sb:bind:src="{picture}" sb:bind:alt="{alt | default: ''}" sizes="max(100vw, 75vh)">
+      <div class="wp-block-cover__inner-container is-layout-constrained">
+        <div class="wp-block-columns alignwide is-layout-flex">
+          <div class="wp-block-column is-middle is-third"><h2 class="wp-block-heading has-x-large-font-size" sb:html="{title}"></h2></div>
+          <div class="wp-block-column is-middle">
+            <div class="panel is-layout-flex is-stacked">
+              <h3 class="wp-block-heading" sb:html="{text}"></h3>
+              <div class="is-layout-flex"><a class="wp-block-button__link wp-element-button" sb:bind:href="{link}" sb:text="{button}"></a></div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 </template>

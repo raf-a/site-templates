@@ -1,6 +1,14 @@
-<template>
-  <header class="site-header">
-    <div><a href="/" sb:text="{site.title}"></a><p sb:text="{site.motto}"></p></div>
-    <div><nav aria-label="Main"><a sb:for="item in site.menu" sb:bind:href="{item.url}" sb:text="{item.label}"></a></nav></div>
+<template sb:scoped>
+  <header class="has-global-padding">
+    <div class="frame alignwide">
+      <div class="top is-layout-flex">
+        <div class="brand is-layout-flex is-nowrap">
+          <div class="logo" sb:if="site.logo"><a href="/" rel="home"><img sb:bind:src="{site.logo}" sb:bind:alt="{site.title}" width="48" height="48"></a></div>
+          <h1 class="wp-block-site-title"><a href="/" rel="home" sb:text="{site.title}"></a></h1>
+        </div>
+        <div class="quote"><p class="has-small-font-size" sb:if="site.quote" sb:html="{site.quote}"></p></div>
+      </div>
+      <site-menu></site-menu>
+    </div>
   </header>
 </template>

@@ -1,0 +1,277 @@
+share-button {
+    display: contents;
+}
+
+.gh-meta-share {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.gh-button-share {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0.5em 1.2em;
+    font-size: 1.5rem;
+    font-weight: 600;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    border-radius: 999px;
+    color: rgba(0, 0, 0, 0.85);
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    white-space: nowrap;
+    text-decoration: none;
+}
+
+.gh-button-share:hover {
+    border-color: rgba(0, 0, 0, 0.5);
+    opacity: 1;
+}
+
+.gh-button-share svg {
+    width: 20px;
+    height: 20px;
+    margin-top: -2px;
+    margin-right: -4px;
+}
+
+.gh-meta-share {
+    margin-top: 24px;
+}
+
+.gh-button-share {
+    font-size: 1.6rem;
+}
+
+.has-light-text .gh-button-share {
+    color: rgba(255, 255, 255, 0.85);
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+.has-light-text .gh-button-share:hover {
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* The share dialog of Ghost's Portal */
+.gh-portal .gh-portal-share-header {
+    margin-bottom: 20px;
+}
+
+.gh-portal .gh-portal-share-header .gh-portal-main-title {
+    font-size: 2.1rem;
+    font-weight: 600;
+    text-align: left;
+}
+
+.gh-portal .gh-portal-popup-container.share .gh-portal-closeicon-container {
+    top: 20px;
+}
+
+.gh-portal-share-preview {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--portal-line);
+    border-radius: 12px;
+}
+
+.gh-portal-share-preview-image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    background: #fbfbfb;
+    border-radius: 12px 12px 0 0;
+}
+
+.gh-portal-share-preview-content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px;
+}
+
+.gh-portal .gh-portal-share-preview-title {
+    font-size: 1.9rem;
+    font-weight: 600;
+    line-height: 1.35;
+    color: var(--portal-title);
+    text-wrap: pretty;
+    letter-spacing: -0.018em;
+}
+
+.gh-portal .gh-portal-share-preview-excerpt {
+    display: -webkit-box;
+    margin-top: -8px;
+    overflow: hidden;
+    font-size: 1.5rem;
+    line-height: 1.45;
+    color: #7f7f7f;
+    text-wrap: pretty;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+}
+
+.gh-portal-share-preview-footer {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    min-height: 18px;
+    margin-top: -6px;
+}
+
+.gh-portal-share-preview-meta {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+    min-width: 0;
+    overflow: hidden;
+    font-size: 1.35rem;
+    line-height: 1.3;
+    color: #474747;
+    white-space: nowrap;
+}
+
+.gh-portal-share-preview-site {
+    font-weight: 500;
+}
+
+.gh-portal .gh-portal-share-actions {
+    position: relative;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.gh-portal .gh-portal-share-action {
+    min-width: 0;
+    max-width: 70px;
+    padding: 0 16px;
+    color: var(--portal-text);
+    border-radius: 8px;
+}
+
+.gh-portal .gh-portal-share-action.copy {
+    flex: 1 0 auto;
+    gap: 8px;
+    justify-content: center;
+    width: auto;
+    max-width: none;
+    padding: 0 14px;
+    color: var(--color-white);
+    background: var(--ghost-accent-color);
+    border: 0;
+}
+
+.gh-portal-share-label {
+    font-size: 1.4rem;
+    line-height: 1;
+}
+
+.gh-portal-share-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    line-height: 0;
+}
+
+.gh-portal-share-icon svg {
+    width: 20px;
+    height: 20px;
+}
+
+.gh-portal-share-icon.x svg {
+    width: 16px;
+    height: 16px;
+}
+
+.gh-portal-share-more {
+    position: relative;
+}
+
+.gh-portal-share-more-menu {
+    position: absolute;
+    right: 0;
+    bottom: calc(100% + 8px);
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    min-width: 180px;
+    padding: 6px;
+    background: #fff;
+    border: 1px solid var(--portal-line);
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    animation: 0.18s ease-out portal-share-menu;
+}
+
+.gh-portal-share-more-item {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    height: 36px;
+    padding: 0 10px;
+    font-size: 1.4rem;
+    font-weight: 500;
+    line-height: 1;
+    color: #333;
+    border-radius: 6px;
+}
+
+.gh-portal-share-more-item:hover {
+    background: #fbfbfb;
+}
+
+.gh-portal-share-more-item-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    height: 16px;
+    line-height: 0;
+}
+
+.gh-portal-share-more-item-icon svg {
+    width: 16px;
+    height: 16px;
+}
+
+@media (max-width: 480px) {
+    .gh-portal .gh-portal-popup-container.share {
+        flex: 1 0 auto;
+        margin-bottom: 0;
+    }
+}
+
+@media (max-width: 420px) {
+    .gh-portal .gh-portal-share-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .gh-portal .gh-portal-share-action {
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: none;
+    }
+
+    .gh-portal-share-more-menu {
+        left: 0;
+    }
+}
+
+@keyframes portal-share-menu {
+    0% {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

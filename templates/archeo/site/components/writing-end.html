@@ -1,4 +1,4 @@
-<template sb:props="date:date, slug:text, category:text?, category-url:url?, tag:text?, tag-url:url?" sb:scoped>
+<template sb:props="date:date, slug:text, category:text?, category-url:url?, tag:text?, tag-url:url?, previous:text=Previous Post, next:text=Next Post" sb:scoped>
   <div class="writing-end wp-block-group is-dark has-global-padding is-layout-constrained">
     <div class="terms wp-block-group is-layout-flex has-small-font-size">
       <p sb:if="category">Categories:</p>
@@ -11,15 +11,15 @@
         <hr>
         <!-- Same order as the lists: the newest day first, and writings of one day by their address, from A to Z. -->
         <div class="link">
-          <a rel="prev" sb:for="w in writings(where: w.date == date and w.slug > slug, sort:slug, limit:1)" sb:bind:href="{w.url}">Previous Post</a>
-          <span sb:empty><a rel="prev" sb:for="w in writings(where: w.date < date, sort:-date, limit:1)" sb:bind:href="{w.url}">Previous Post</a></span>
+          <a rel="prev" sb:for="w in writings(where: w.date == date and w.slug > slug, sort:slug, limit:1)" sb:bind:href="{w.url}" sb:text="{previous}"></a>
+          <span sb:empty><a rel="prev" sb:for="w in writings(where: w.date < date, sort:-date, limit:1)" sb:bind:href="{w.url}" sb:text="{previous}"></a></span>
         </div>
       </div>
       <div class="wp-block-column is-layout-flow">
         <hr>
         <div class="link next">
-          <a rel="next" sb:for="w in writings(where: w.date == date and w.slug < slug, sort:-slug, limit:1)" sb:bind:href="{w.url}">Next Post</a>
-          <span sb:empty><span sb:for="day in writings(where: day.date > date, sort:date, limit:1)"><a rel="next" sb:for="w in writings(where: w.date == day.date, sort:-slug, limit:1)" sb:bind:href="{w.url}">Next Post</a></span></span>
+          <a rel="next" sb:for="w in writings(where: w.date == date and w.slug < slug, sort:-slug, limit:1)" sb:bind:href="{w.url}" sb:text="{next}"></a>
+          <span sb:empty><span sb:for="day in writings(where: day.date > date, sort:date, limit:1)"><a rel="next" sb:for="w in writings(where: w.date == day.date, sort:-slug, limit:1)" sb:bind:href="{w.url}" sb:text="{next}"></a></span></span>
         </div>
       </div>
     </div>

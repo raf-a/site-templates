@@ -1,0 +1,8 @@
+<base-layout sb:page-for="c in categories()" sb:bind:title="{c.title}">
+  <list-heading kind="Category:" sb:bind:name="{c.title}"></list-heading>
+  <div class="is-layout-constrained">
+    <post-list>
+      <post-card sb:for="p in posts(where: p.category.slug == c.slug, sort:-date)" spacing="archive" sb:bind:title="{p.title}" sb:bind:url="{p.url}" sb:bind:date="{p.date}" sb:bind:text="{p.body}" sb:bind:picture="{p.picture}"></post-card>
+    </post-list>
+  </div>
+</base-layout>

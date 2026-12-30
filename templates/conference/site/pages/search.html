@@ -1,0 +1,13 @@
+<base-layout layout="list" title="Search Results">
+  <div class="search-heading alignwide is-layout-flex is-spread">
+    <h1 class="has-primary-color">Search</h1>
+    <search-form look="button" tab-title="Search Results for “…”"></search-form>
+  </div>
+  <div class="alignwide" data-search-results>
+    <ul class="post-grid">
+      <news-card sb:for="p in posts(sort:-date)" sb:bind:title="{p.title}" sb:bind:text="{p.excerpt}" sb:bind:picture="{p.picture}" sb:bind:date="{p.date}" sb:bind:url="{p.url}"></news-card>
+      <news-card sb:for="p in pages(sort:-date)" sb:bind:title="{p.title}" sb:bind:date="{p.date}" sb:bind:url="{p.url}"></news-card>
+    </ul>
+    <p class="nothing" hidden>Sorry, but nothing matched your search terms. Please try again with some different keywords.</p>
+  </div>
+</base-layout>

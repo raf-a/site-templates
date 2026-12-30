@@ -26,10 +26,10 @@
       "type": "select",
       "label": "Style: colors",
       "options": [
-        "default",
-        "mint",
-        "salmon",
-        "snow"
+        "Default",
+        "Mint",
+        "Salmon",
+        "Snow"
       ]
     },
     "menu": {
@@ -54,11 +54,37 @@
           "type": "select",
           "label": "Icon",
           "options": [
-            "tumblr",
-            "mastodon",
-            "deviantart",
+            "instagram",
             "behance",
-            "linkedin"
+            "bluesky",
+            "deviantart",
+            "discord",
+            "dribbble",
+            "etsy",
+            "facebook",
+            "feed",
+            "flickr",
+            "github",
+            "goodreads",
+            "linkedin",
+            "mail",
+            "mastodon",
+            "medium",
+            "patreon",
+            "pinterest",
+            "reddit",
+            "soundcloud",
+            "spotify",
+            "telegram",
+            "threads",
+            "tiktok",
+            "tumblr",
+            "twitch",
+            "vimeo",
+            "whatsapp",
+            "x",
+            "youtube",
+            "chain"
           ]
         },
         "label": {

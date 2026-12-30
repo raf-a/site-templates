@@ -6,6 +6,35 @@
       "type": "text",
       "label": "Site title"
     },
+    "description": {
+      "type": "text",
+      "label": "Description, for search engines"
+    },
+    "logo": {
+      "type": "media",
+      "label": "Logo (the title shows without one)"
+    },
+    "cover": {
+      "type": "media",
+      "label": "Cover picture of the home page"
+    },
+    "typography": {
+      "type": "select",
+      "label": "Typography",
+      "options": [
+        "wide",
+        "narrow"
+      ]
+    },
+    "navigation_layout": {
+      "type": "select",
+      "label": "Header",
+      "options": [
+        "left-logo",
+        "middle-logo",
+        "stacked"
+      ]
+    },
     "menu": {
       "type": "list",
       "label": "Menu",
@@ -20,13 +49,91 @@
         }
       }
     },
+    "primary_header": {
+      "type": "text",
+      "label": "Home page, first line"
+    },
+    "secondary_header": {
+      "type": "text",
+      "label": "Home page, second line"
+    },
+    "listen_label": {
+      "type": "text",
+      "label": "Words above the name of each podcast app"
+    },
+    "listen_links": {
+      "type": "list",
+      "label": "Podcast apps",
+      "fields": {
+        "app": {
+          "type": "select",
+          "label": "Logo",
+          "options": [
+            "apple",
+            "spotify",
+            "youtube-music"
+          ]
+        },
+        "name": {
+          "type": "text",
+          "label": "Name"
+        },
+        "url": {
+          "type": "url",
+          "label": "Link"
+        }
+      }
+    },
+    "latest_title": {
+      "type": "text",
+      "label": "Heading of the list on the home page"
+    },
+    "all_title": {
+      "type": "text",
+      "label": "Heading of the page with all episodes"
+    },
+    "all_link": {
+      "type": "text",
+      "label": "Link to all episodes"
+    },
+    "episode_link": {
+      "type": "text",
+      "label": "Button of each episode in a list"
+    },
+    "members": {
+      "type": "boolean",
+      "label": "Visitors can sign up and sign in"
+    },
+    "signup_text": {
+      "type": "text",
+      "label": "Sign-up band, heading"
+    },
+    "signup_example": {
+      "type": "text",
+      "label": "Sign-up band, example address"
+    },
+    "comments": {
+      "type": "boolean",
+      "label": "Comments below each episode"
+    },
     "social": {
       "type": "list",
       "label": "Social links",
       "fields": {
-        "label": {
-          "type": "text",
-          "label": "Label"
+        "network": {
+          "type": "select",
+          "label": "Network",
+          "options": [
+            "x",
+            "facebook",
+            "linkedin",
+            "bluesky",
+            "threads",
+            "mastodon",
+            "tiktok",
+            "youtube",
+            "instagram"
+          ]
         },
         "url": {
           "type": "url",
@@ -34,13 +141,9 @@
         }
       }
     },
-    "email": {
-      "type": "text",
-      "label": "Email"
-    },
-    "listen": {
+    "footer_menu": {
       "type": "list",
-      "label": "Where to listen",
+      "label": "Footer menu",
       "fields": {
         "label": {
           "type": "text",
@@ -51,6 +154,10 @@
           "label": "Link"
         }
       }
+    },
+    "footer_text": {
+      "type": "text",
+      "label": "Footer text, after the site title"
     }
   }
 }

@@ -1,0 +1,8 @@
+<base-layout layout="plain" title="Search Results">
+  <search-form></search-form>
+  <search-results>
+    <search-row sb:for="p in posts(sort:-date)" sb:bind:title="{p.title}" sb:bind:url="{p.url}" sb:bind:text="{p.body}"></search-row>
+    <!-- The pages of the menu. The script takes the beginning of their text from the page itself. -->
+    <search-row sb:for="item in site.menu" sb:if="item.url != '/'" sb:bind:title="{item.label}" sb:bind:url="{item.url}"></search-row>
+  </search-results>
+</base-layout>

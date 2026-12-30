@@ -1,0 +1,5 @@
+:host { border: solid; border-width: 0 var(--line); padding: calc(8 * var(--vh)) var(--wp--preset--spacing--50) calc(2 * var(--vh)); }
+:host[data-look=archive] { padding-bottom: calc(4 * var(--vh)); }
+h1 { margin: 0; }
+:host[data-look=title] h1 { padding-top: var(--wp--preset--spacing--20); }
+form { margin-top: calc(2 * var(--vh)); }

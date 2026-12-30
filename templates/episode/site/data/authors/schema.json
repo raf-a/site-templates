@@ -1,0 +1,52 @@
+{
+  "kind": "collection",
+  "label": "Authors",
+  "fields": {
+    "name": {
+      "type": "text",
+      "label": "Name",
+      "required": true
+    },
+    "picture": {
+      "type": "media",
+      "label": "Portrait"
+    },
+    "bio": {
+      "type": "text",
+      "label": "Biography"
+    },
+    "place": {
+      "type": "text",
+      "label": "Place"
+    },
+    "website": {
+      "type": "url",
+      "label": "Website"
+    },
+    "social": {
+      "type": "list",
+      "label": "Social links",
+      "fields": {
+        "network": {
+          "type": "select",
+          "label": "Network",
+          "options": [
+            "x",
+            "facebook",
+            "linkedin",
+            "bluesky",
+            "threads",
+            "mastodon",
+            "tiktok",
+            "youtube",
+            "instagram"
+          ]
+        },
+        "url": {
+          "type": "url",
+          "label": "Link"
+        }
+      }
+    }
+  }
+}

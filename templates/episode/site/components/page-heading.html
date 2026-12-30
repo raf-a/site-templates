@@ -1,0 +1,11 @@
+<template sb:props="title:text, text:text?, picture:media?">
+  <section class="gh-archive gh-outer">
+    <div class="gh-archive-inner gh-inner">
+      <header class="gh-archive-header">
+        <h1 class="gh-archive-title" sb:text="{title}"></h1>
+        <p class="gh-archive-description" sb:if="text" sb:html="{text}"></p>
+      </header>
+      <figure class="gh-archive-image" sb:if="picture"><img sb:bind:src="{picture}" alt="" sizes="(max-width: 767px) 100vw, 456px"></figure>
+    </div>
+  </section>
+</template>

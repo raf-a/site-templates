@@ -1,0 +1,8 @@
+<base-layout sb:page-for="a in authors()" kind="author" sb:bind:title="{a.name} - {site.title}" sb:bind:description="{a.bio}" sb:bind:image="{a.picture}">
+  <author-heading sb:bind:name="{a.name}" sb:bind:picture="{a.picture}" sb:bind:bio="{a.bio}" sb:bind:place="{a.place}" sb:bind:website="{a.website}">
+    <a sb:for="account in a.social" sb:bind:href="{account.url}" target="_blank" rel="noopener"><social-icon sb:bind:network="{account.network}"></social-icon></a>
+  </author-heading>
+  <episode-list>
+    <episode-row sb:for="e in episodes(where: e.author.slug == a.slug, sort:-date)" sb:bind:title="{e.title}" sb:bind:url="{e.url}" sb:bind:date="{e.date}" sb:bind:text="{e.excerpt}" sb:bind:picture="{e.picture}" sb:bind:picture-alt="{e.picture_alt}"></episode-row>
+  </episode-list>
+</base-layout>

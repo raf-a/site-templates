@@ -1,4 +1,4 @@
-// On the search page, keeps the works and pages that have every word looked for in their title or text, in the order of WordPress:
+// On the search page, keeps the works and pages that have every word and every "phrase in quotes" looked for in their title or text, in the order of WordPress:
 // words in the title first, then the order of the list, the newest first. Without words, all of them stay.
 customElements.define(
   "search-form",
@@ -8,9 +8,13 @@ customElements.define(
       const words = new URLSearchParams(location.search).get("s")?.trim() ?? ""
       if (!list || !words) return
       this.querySelector("input").value = words
-      document.title = document.title.replace(/^.*(?= – )/, () => `Search Results for “${words}”`)
+      // The title of the tab comes from the page. Its "…" stands for the words.
+      const title = this.querySelector("form").dataset.resultsTitle
+      if (title) document.title = document.title.replace(/^.*(?= – )/, () => title.replace("…", () => words))
       const all = words.toLowerCase()
-      const wanted = all.split(/\s+/)
+      // As WordPress cuts them: a phrase in quotes is one, and a quote left open runs to the end.
+      const cut = (all.match(/".*?("|$)|((?<=[\t ",+])|^)[^\t ",+]+/g) ?? []).map((term) => term.replace(/^["\s]+|["\s]+$/g, "")).filter(Boolean)
+      const wanted = cut.length ? cut : [all]
       const place = (title, text) => {
         if (title.includes(all)) return 0
         if (wanted.every((word) => title.includes(word))) return 1

@@ -1,0 +1,9 @@
+<template sb:props="quote:text, name:text" sb:scoped>
+  <div class="big-quote wp-block-columns alignwide">
+    <div class="who wp-block-column is-layout-flow">
+      <hr class="wp-block-separator">
+      <p sb:text="{name}"></p>
+    </div>
+    <div class="wp-block-column"><p class="words" sb:text="{quote}"></p></div>
+  </div>
+</template>

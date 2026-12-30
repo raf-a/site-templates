@@ -1,8 +1,31 @@
-<template>
-  <footer class="site-footer">
-    <p sb:text="© {site.title}"></p>
-    <nav aria-label="Social">
-      <a sb:for="item in site.social" sb:bind:href="{item.url}" sb:text="{item.label}"></a>
-    </nav>
+<template sb:scoped>
+  <footer>
+    <div class="is-layout-constrained">
+      <div class="top alignwide">
+        <div class="wp-block-columns">
+          <div class="wp-block-column is-layout-flow">
+            <h1 class="wp-block-site-title"><a href="/" rel="home" sb:text="{site.title}"></a></h1>
+            <p class="has-small-font-size" sb:text="{site.tagline}"></p>
+            <social-links></social-links>
+          </div>
+          <div class="wp-block-column is-layout-flow">
+            <h3>More info</h3>
+            <nav class="wp-block-navigation" aria-label="Footer">
+              <ul>
+                <li sb:for="item in site.menu">
+                  <a sb:if="item.url == page.url" aria-current="page" sb:bind:href="{item.url}" sb:text="{item.label}"></a>
+                  <a sb:else sb:bind:href="{item.url}" sb:text="{item.label}"></a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+          <div class="wp-block-column is-layout-flow">
+            <h3 class="capitals">Search</h3>
+            <search-form field="footer-search" button="inside"></search-form>
+          </div>
+        </div>
+      </div>
+      <p class="note" sb:if="site.footer_note" sb:html="{site.footer_note}"></p>
+    </div>
   </footer>
 </template>

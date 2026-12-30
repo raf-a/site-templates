@@ -1,0 +1,24 @@
+{
+  "kind": "collection",
+  "label": "Sponsors",
+  "fields": {
+    "name": {
+      "type": "text",
+      "label": "Name",
+      "required": true
+    },
+    "logo": {
+      "type": "media",
+      "label": "Logo",
+      "required": true
+    },
+    "url": {
+      "type": "url",
+      "label": "Website"
+    },
+    "place": {
+      "type": "number",
+      "label": "Place in the list"
+    }
+  }
+}

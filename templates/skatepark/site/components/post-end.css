@@ -1,0 +1,8 @@
+:host { padding-block: 5em; }
+.author.author { flex: 0 1 58%; }
+.words { font-size: var(--wp--preset--font-size--small); font-weight: 600; }
+.words p { margin-block: 0; }
+.words .about { font-size: 0.7em; margin-block: 1em 0.7em; }
+.meta > div { font-size: var(--wp--custom--font-sizes--x-small); font-weight: 500; }
+.meta a:hover { text-decoration-line: none; }
+@media (max-width: 781px) { .author.author { flex-grow: 1; } }
