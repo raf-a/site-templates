@@ -76,197 +76,197 @@
       "sha256": "bce48500424444e02a5e7199f10b5221c91bd75ccb7fee94e95a6716b69ca9df"
     },
     {
-      "path": "components/author-card.css",
+      "path": "components/author-card/component.css",
       "bytes": 301,
       "sha256": "90cf46ffedac18f2b8b82693e6341e0fb97b1895614fdce7581b45d0aa4fa1c4"
     },
     {
-      "path": "components/author-card.html",
+      "path": "components/author-card/component.html",
       "bytes": 368,
       "sha256": "1ab78624ea54aa765d73cbbebcd77ffed945163d7922e0d4f5ed2f272fc40725"
     },
     {
-      "path": "components/base-layout.html",
+      "path": "components/base-layout/component.html",
       "bytes": 1012,
       "sha256": "bf7f28a676fa61698725c02752923609fb2139268da6cf64828f77f655c5a1d1"
     },
     {
-      "path": "components/book-cell.css",
+      "path": "components/book-cell/component.css",
       "bytes": 236,
       "sha256": "c5fce7f1cea3d0c9f282ce4853d7a983f6e20c5fb154f000b015ae5c39d4e279"
     },
     {
-      "path": "components/book-cell.html",
+      "path": "components/book-cell/component.html",
       "bytes": 810,
       "sha256": "02a52ef3faefbea8fbb56d1a1f1e4c4eb8a4f8aeca095bbf8436f8037b99b0ae"
     },
     {
-      "path": "components/book-comment.css",
+      "path": "components/book-comment/component.css",
       "bytes": 334,
       "sha256": "eb8a4307983752c18b3a66aff4f5c666bb2a37b0eddadc6e3d50cbcb1c23cb9f"
     },
     {
-      "path": "components/book-comment.html",
+      "path": "components/book-comment/component.html",
       "bytes": 853,
       "sha256": "eeceb01dc83d1937e4d7985bfeb19b6bf797e111657357813d2f15033b05c84e"
     },
     {
-      "path": "components/book-comments.css",
+      "path": "components/book-comments/component.css",
       "bytes": 1280,
       "sha256": "6f1d5f696e8735e90a3cc3edd3e99b9d09a117b26b47cc0d1ebb09b1c53f9103"
     },
     {
-      "path": "components/book-comments.html",
+      "path": "components/book-comments/component.html",
       "bytes": 4459,
       "sha256": "ca97dc730c9bc24a6534524af2e0d2f552db184d2ac27df6b8a5adbd8a6c91ef"
     },
     {
-      "path": "components/book-comments.js",
+      "path": "components/book-comments/component.js",
       "bytes": 2226,
       "sha256": "7d7c0f2ae3aa2ffac41780c8c93dcc5fba5fe21352d9ccc35ac2a25de8260b6a"
     },
     {
-      "path": "components/book-entry.css",
+      "path": "components/book-entry/component.css",
       "bytes": 356,
       "sha256": "b1ec3c1768b4f9cf672b06dfea3ce5a4460b5a4d7e9bb84d982693acd71ce1f4"
     },
     {
-      "path": "components/book-entry.html",
+      "path": "components/book-entry/component.html",
       "bytes": 1115,
       "sha256": "d98cd60b8173ddc8c4022c2fda64300dac76ab91a665a9be8def75981e9520ad"
     },
     {
-      "path": "components/book-list.css",
+      "path": "components/book-list/component.css",
       "bytes": 276,
       "sha256": "cb8c334b50cdd6943d029cf27956ca6cd6845ea3b812286900146be43ac72ada"
     },
     {
-      "path": "components/book-list.html",
+      "path": "components/book-list/component.html",
       "bytes": 159,
       "sha256": "2292c9f400769a8c53eabe7b700804a5b492294e06f113cb8a4df5d1927f80d1"
     },
     {
-      "path": "components/book-shelf.css",
+      "path": "components/book-shelf/component.css",
       "bytes": 412,
       "sha256": "2e18822ce76a0cc7e1943b770f0e2f461be6eb9e88b12f1038a052474ae39da7"
     },
     {
-      "path": "components/book-shelf.html",
+      "path": "components/book-shelf/component.html",
       "bytes": 438,
       "sha256": "6a8eb584909aac67db0a35fb3204d9f764de3c79191a5189ee0459e3d9f141cc"
     },
     {
-      "path": "components/home-header.css",
+      "path": "components/home-header/component.css",
       "bytes": 990,
       "sha256": "3cead7c7d3bffa9158904b6019313c07776bc619ea428d51bf63626477210dc8"
     },
     {
-      "path": "components/home-header.html",
+      "path": "components/home-header/component.html",
       "bytes": 877,
       "sha256": "91a53c2b48965f26903c7cfdc9c4334fb2db3d8f47208e74b942f562dcb3bc3e"
     },
     {
-      "path": "components/not-found.css",
+      "path": "components/not-found/component.css",
       "bytes": 163,
       "sha256": "c02c7bbc16a5a66cb8386982f1c807bc96c8a3b0a80903d57e406f73246739f0"
     },
     {
-      "path": "components/not-found.html",
+      "path": "components/not-found/component.html",
       "bytes": 266,
       "sha256": "2fc3431de70254b348027834035e38ed12793798e187105fee74bd29f8f87ecd"
     },
     {
-      "path": "components/page-header.css",
+      "path": "components/page-header/component.css",
       "bytes": 157,
       "sha256": "2a3f32381f598aea890b7bf8673f46a489c68e38b30b8449ef8d41e793871988"
     },
     {
-      "path": "components/page-header.html",
+      "path": "components/page-header/component.html",
       "bytes": 307,
       "sha256": "5e53087587dae11cb64ed4f4198a1694d7e487bae8da137132c40643d375c455"
     },
     {
-      "path": "components/page-heading.css",
+      "path": "components/page-heading/component.css",
       "bytes": 474,
       "sha256": "170a751304953a72484b6108b257a472c91f139a478c237f6c47b82d0a42004c"
     },
     {
-      "path": "components/page-heading.html",
+      "path": "components/page-heading/component.html",
       "bytes": 1079,
       "sha256": "74e021c4bdcd44ba89d2759310af9fd33bc8e821bb2c54ad9b79318e265d44d4"
     },
     {
-      "path": "components/related-book.css",
+      "path": "components/related-book/component.css",
       "bytes": 395,
       "sha256": "bed2639e3cbabfa27f2d741826c47c288b9cd0edc0a247f4133cd4b6fecaf797"
     },
     {
-      "path": "components/related-book.html",
+      "path": "components/related-book/component.html",
       "bytes": 533,
       "sha256": "7469ab47ea5ef763627dd10299e260d50102345ac07602ce7e1d9fc475d72c82"
     },
     {
-      "path": "components/related-books.css",
+      "path": "components/related-books/component.css",
       "bytes": 114,
       "sha256": "e51929d1889f7973fc5b131fcf2b54356fed1ff45e60412e1d3b8232fbb76763"
     },
     {
-      "path": "components/related-books.html",
+      "path": "components/related-books/component.html",
       "bytes": 856,
       "sha256": "bdc109cf6ec053bac175f3a8c5e63bd7f492480decf3109a6688c0655dee37d4"
     },
     {
-      "path": "components/search-form.css",
+      "path": "components/search-form/component.css",
       "bytes": 936,
       "sha256": "4fc13ee353791fb3cada17156a813173fdcb40f3ef42fef8a18935d463515e1a"
     },
     {
-      "path": "components/search-form.html",
+      "path": "components/search-form/component.html",
       "bytes": 790,
       "sha256": "9840c3634549cf6da1c7bd3ef3bfd864558850fe9f02cd32891c066d106194d5"
     },
     {
-      "path": "components/search-form.js",
+      "path": "components/search-form/component.js",
       "bytes": 2697,
       "sha256": "d718eb68790a782cce5c06818a11eb39555cdc9ca486935d4d7ad4d747f5e019"
     },
     {
-      "path": "components/site-footer.css",
+      "path": "components/site-footer/component.css",
       "bytes": 423,
       "sha256": "e525f2d2386000178a9e3695d7b934149d012a1bc0c10baedfa6bb39c9057ba0"
     },
     {
-      "path": "components/site-footer.html",
+      "path": "components/site-footer/component.html",
       "bytes": 383,
       "sha256": "70b4554019f334415b28b63ee0858e17d883dc6cef2aaaf4dbd9375e67427856"
     },
     {
-      "path": "components/site-links.css",
+      "path": "components/site-links/component.css",
       "bytes": 497,
       "sha256": "76278f6fc71cad36fb2e36775faf48aa4dce504695c726c87ee4b8c1fcdd8b0b"
     },
     {
-      "path": "components/site-links.html",
+      "path": "components/site-links/component.html",
       "bytes": 1072,
       "sha256": "4c47d5a1261adcd4a9379f2b8d20ccf4245ad33f869058476fbe83f160874571"
     },
     {
-      "path": "components/site-logo.css",
+      "path": "components/site-logo/component.css",
       "bytes": 266,
       "sha256": "d9a57c5fe2145f527d2ce737fbcf106f65e02cb3c7f746c77812b748b602d7a3"
     },
     {
-      "path": "components/site-logo.html",
+      "path": "components/site-logo/component.html",
       "bytes": 334,
       "sha256": "2d880e85d61408a39edd92fa8b25a8393a5a16562c95aab2a48aeb4ad7b5ac67"
     },
     {
-      "path": "components/with-sidebar.css",
+      "path": "components/with-sidebar/component.css",
       "bytes": 157,
       "sha256": "22ee3f58c067f0c2be6952e89e0a353174607b4e23e46780c77ad9b1387e27aa"
     },
     {
-      "path": "components/with-sidebar.html",
+      "path": "components/with-sidebar/component.html",
       "bytes": 284,
       "sha256": "8c5e8178997c220c1dc1e1e0bab8cbfe99584d9c974509c0e2e9c1a12171abf5"
     },
@@ -551,32 +551,32 @@
       "sha256": "8dea307f63c40536e44380cb27e7d9fe4ddb8e6a20a244a1977e55962563df49"
     },
     {
-      "path": "pages/[slug].html",
+      "path": "pages/[slug]/page.html",
       "bytes": 308,
       "sha256": "5072a8e9a98c248032e244201b6f2d16a67a3b6bd85faf4ddc60e4135b41b29e"
     },
     {
-      "path": "pages/books/[slug].html",
+      "path": "pages/books/[slug]/page.html",
       "bytes": 828,
       "sha256": "449dce175d976d8d4373ffd7ce92c4b06036fc10bedca165653f0a154d3260ef"
     },
     {
-      "path": "pages/category/[slug].html",
+      "path": "pages/category/[slug]/page.html",
       "bytes": 504,
       "sha256": "f95c01fa1568fdaf4488d68c0ed90f35e5928c5ea3bd122bad0a3ea9495ceaff"
     },
     {
-      "path": "pages/index.html",
+      "path": "pages/page.html",
       "bytes": 3282,
       "sha256": "a4c01cb1e22bfc5274b4b5a91f6722f7a57af1bc0393334e849e2cac1cd1e4c7"
     },
     {
-      "path": "pages/search.html",
+      "path": "pages/search/page.html",
       "bytes": 826,
       "sha256": "b7fda668aeac47416743d4e9b9d5cfe06690034506adda77fca6b6aac4d19a9c"
     },
     {
-      "path": "pages/tag/[slug].html",
+      "path": "pages/tag/[slug]/page.html",
       "bytes": 488,
       "sha256": "507a26107d729ec63a9b7ba9c8466cc70814767832875f71fca89129064bffb0"
     }

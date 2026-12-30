@@ -1,0 +1,13 @@
+<template sb:props="picture:media, alt:text?, title:text, sale:text?">
+  <div class="wp-block-woocommerce-product-image-gallery">
+    <span class="onsale" sb:if="sale">Sale!</span>
+    <div class="woocommerce-product-gallery images">
+      <!-- Hidden before it is first drawn, for the fade of component.js. The editor and a browser without scripts always show it. -->
+      <script>document.currentScript.parentElement.classList.add("is-arriving")</script>
+      <template><a href="#" class="woocommerce-product-gallery__trigger" aria-label="View full-screen picture">🔍</a></template>
+      <div class="woocommerce-product-gallery__wrapper">
+        <div class="woocommerce-product-gallery__image"><a sb:bind:href="{picture}"><img sb:bind:src="{picture}" sb:bind:alt="{alt | default: ''}" sb:bind:title="{title}"></a></div>
+      </div>
+    </div>
+  </div>
+</template>

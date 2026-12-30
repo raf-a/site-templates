@@ -19,7 +19,7 @@ The README of the original says: “The bundled projects, people, and product sc
 
 ## Icons and styles
 
-- `components/svg-icon.html`: icons of [Lucide](https://lucide.dev/), ISC License, and [Bootstrap Icons](https://icons.getbootstrap.com/), MIT. Their notices are below.
+- `components/svg-icon/component.html`: icons of [Lucide](https://lucide.dev/), ISC License, and [Bootstrap Icons](https://icons.getbootstrap.com/), MIT. Their notices are below.
 - `assets/css/main.css`: contains the reset and utilities of [Tailwind CSS](https://tailwindcss.com/) 4, MIT, Copyright (c) Tailwind Labs, Inc.
 
 ### Lucide

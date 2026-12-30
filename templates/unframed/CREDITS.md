@@ -6,7 +6,7 @@ Design: [Unframed](https://github.com/xocothemes/unframed) by Andrei Alba, MIT. 
 
 - `assets/img/photos/`: 51 photographs by [Simone Hutsch](https://unsplash.com/@heysupersimi), [Unsplash License](https://unsplash.com/license). The LICENSE and the README of the original name the photographer and the license. Made again from the original's own files: WebP, 2000 pixels on the long side.
 - `assets/img/og-image.png`: the original's own picture for social networks, MIT, Andrei Alba, with photographs by Simone Hutsch, Unsplash License.
-- `public/favicon.svg`, `public/icon-192.png`, `public/icon-512.png`, `public/apple-touch-icon.png` and the mark in `components/site-wordmark.html`: the original's own mark.
+- `public/favicon.svg`, `public/icon-192.png`, `public/icon-512.png`, `public/apple-touch-icon.png` and the mark in `components/site-wordmark/component.html`: the original's own mark.
 
 ## Fonts
 
