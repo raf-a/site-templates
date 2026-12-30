@@ -1,5 +1,6 @@
 // Keeps the dishes and pages that have every word looked for in their name or text, in the order of WordPress: words in the name first,
 // then the order of the menu. Without words, all of them stay. Words in quotes are looked for together.
+// Capitals and accents make no difference, as in WordPress.
 customElements.define(
   "search-results",
   class extends HTMLElement {
@@ -12,14 +13,14 @@ customElements.define(
       this.querySelector("input[type=search]").value = words
       document.title = `${put(root.dataset.tab)} – ${root.dataset.site}`
 
-      const whole = words.replaceAll('"', "").toLowerCase()
-      const wanted = [...words.toLowerCase().matchAll(/"([^"]+)"|[^\s"]+/g)].map((m) => m[1] ?? m[0])
+      const whole = words.replaceAll('"', "").toLowerCase().normalize("NFD").replace(/\p{M}/gu, "")
+      const wanted = [...words.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "").matchAll(/"([^"]+)"|[^\s",+]+/g)].map((m) => m[1] ?? m[0])
       const [list, ...others] = this.querySelectorAll("ul:not(li ul)")
       const plain = (html) => new DOMParser().parseFromString(html, "text/html").body.textContent
       const rows = [...this.querySelectorAll("ul > li")].filter((row) => row.dataset.look).map((row) => {
-        const title = row.querySelector("h2").textContent.toLowerCase()
+        const title = row.querySelector("h2").textContent.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "")
         const more = [...row.querySelectorAll("[data-more]")].map((el) => plain(el.dataset.more))
-        const text = [row.firstElementChild.textContent, ...more].join(" ").replace(/\s+/g, " ").toLowerCase()
+        const text = [row.firstElementChild.textContent, ...more].join(" ").replace(/\s+/g, " ").toLowerCase().normalize("NFD").replace(/\p{M}/gu, "")
         return { row, title, text }
       })
       const place = ({ title, text }) => {

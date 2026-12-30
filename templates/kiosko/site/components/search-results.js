@@ -1,18 +1,19 @@
 // Keeps the entries that have every word looked for, in the order of WordPress: the words in the title first, then the newest.
 // The address names the words: /search/?s=word. A phrase in "quotes" is looked for as one.
+// Capitals and accents make no difference, as in WordPress.
 customElements.define(
   "search-results",
   class extends HTMLElement {
     connectedCallback() {
       const words = new URLSearchParams(location.search).get("s")?.trim() ?? ""
-      const plain = words.toLowerCase()
-      const wanted = [...plain.matchAll(/"([^"]+)"|(\S+)/g)].map((m) => m[1] ?? m[2])
+      const plain = words.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "")
+      const wanted = [...plain.matchAll(/"([^"]+)"|([^\s",+]+)/g)].map((m) => m[1] ?? m[2])
       const list = this.querySelector("[data-results] ul")
       const rows = [...list.children].map((row) => {
         const full = row.querySelector("template[data-full]")?.content
-        const title = row.querySelector("h2, h3").textContent.toLowerCase()
+        const title = row.querySelector("h2, h3").textContent.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "")
         // What a text says also counts the pictures in it.
-        const text = `${title} ${full?.textContent ?? ""} ${[...(full?.querySelectorAll("img") ?? [])].map((img) => img.alt).join(" ")}`.toLowerCase().replace(/\s+/g, " ")
+        const text = `${title} ${full?.textContent ?? ""} ${[...(full?.querySelectorAll("img") ?? [])].map((img) => img.alt).join(" ")}`.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "").replace(/\s+/g, " ")
         return { row, title, text, date: row.dataset.date }
       })
       const place = ({ title, text }) => {

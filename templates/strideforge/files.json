@@ -67,13 +67,13 @@
     },
     {
       "path": "components/condition-links.css",
-      "bytes": 299,
-      "sha256": "b18b0ede83358ce4b2768665ca70097964bacd75d345c1b8abcb0b5c142c21f1"
+      "bytes": 284,
+      "sha256": "2babe48666c0ef18e19e8a7522cb682873924a4541679bea979f07fcbc040947"
     },
     {
       "path": "components/condition-links.html",
-      "bytes": 264,
-      "sha256": "9e7470667d9c647deefef7c785a87e42d3aedf9cd14bba36ce0fab7154bf02f8"
+      "bytes": 312,
+      "sha256": "54b48a366f3cfe9a82f259cd1086a9d1a83c477c3db881e1a9f8ba7f9ba8dad3"
     },
     {
       "path": "components/contact-form.css",
@@ -207,8 +207,8 @@
     },
     {
       "path": "components/price-table.html",
-      "bytes": 593,
-      "sha256": "c5580180c5b275bcd0f0c3ed4da6090cd08797fc12dae5f6609857bccda879d7"
+      "bytes": 619,
+      "sha256": "47b0f5fe848213516d580d4ab8209c6bc6822929c96ba0e12719b8ce63f29931"
     },
     {
       "path": "components/proof-fact.css",

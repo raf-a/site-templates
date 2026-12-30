@@ -1,6 +1,7 @@
 // On the search page, keeps the posts and pages that have every word looked for in their title or text, and every phrase in quotes
 // as it is written. In the order of WordPress:
 // words in the title first, then the newest. Without words, all of them stay.
+// Capitals and accents make no difference, as in WordPress.
 customElements.define(
   "search-form",
   class extends HTMLElement {
@@ -12,8 +13,8 @@ customElements.define(
       // The page has two of these fields: the first one does the search.
       if (document.querySelector("search-form") !== this) return
       // Curly quotes count too: a phone writes them. A quote that is never closed goes on to the end, as in WordPress.
-      const plain = (text) => text.toLowerCase().replace(/\s+/g, " ")
-      const wanted = [...plain(words).replace(/[“”„]/g, '"').matchAll(/"([^"]*)"?|[^\s"]+/g)].map(([word, phrase]) => (phrase ?? word).trim()).filter(Boolean)
+      const plain = (text) => text.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "").replace(/\s+/g, " ")
+      const wanted = [...plain(words).replace(/[“”„]/g, '"').matchAll(/"([^"]*)"?|[^\s",+]+/g)].map(([word, phrase]) => (phrase ?? word).trim()).filter(Boolean)
       const rows = [...list.children].map((row) => ({ row, date: row.querySelector("time").dateTime, title: plain(row.querySelector("h2").textContent), text: plain(`${row.textContent} ${row.dataset.text ?? ""}`) }))
       const order = () => {
         const place = ({ title, text }) => {

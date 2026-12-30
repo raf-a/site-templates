@@ -1,6 +1,6 @@
-<template sb:props="heading:text, heading-with-words:text, nothing:text" sb:scoped>
+<template sb:props="heading:text, heading-with-words:text, nothing:text, tab-title:text=Search Results for “…”" sb:scoped>
   <div class="top wp-block-group is-layout-constrained">
-    <h1 sb:bind:data-with-words="{heading-with-words}" sb:text="{heading}"></h1>
+    <h1 sb:bind:data-with-words="{heading-with-words}" sb:bind:data-tab-title="{tab-title}" sb:text="{heading}"></h1>
     <search-form></search-form>
   </div>
   <div class="results is-layout-flow">

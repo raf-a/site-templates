@@ -17,7 +17,8 @@
     },
     "picture": {
       "type": "media",
-      "label": "Picture"
+      "label": "Picture",
+      "required": true
     },
     "alt": {
       "type": "text",

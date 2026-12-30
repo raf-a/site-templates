@@ -277,8 +277,8 @@
     },
     {
       "path": "components/search-form.js",
-      "bytes": 3073,
-      "sha256": "94ab950715a773654a56e3946a39d6794c20463f38342d7f5c0e18aa42ed4e72"
+      "bytes": 3176,
+      "sha256": "d91473e86dfb56aaf83967743c76535dfc2edb67e88c26dd30635d92ae4ada83"
     },
     {
       "path": "components/side-column.css",

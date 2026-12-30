@@ -292,8 +292,8 @@
     },
     {
       "path": "components/search-results.js",
-      "bytes": 2924,
-      "sha256": "8b2749d45b45f2db662586177ab9584c237a7a232edd18a3614c19170594d36c"
+      "bytes": 3187,
+      "sha256": "a48a1892bd98abc852281f4aaa00629d5c13671e6a5df1d25f35188f28080ec4"
     },
     {
       "path": "components/search-row.css",

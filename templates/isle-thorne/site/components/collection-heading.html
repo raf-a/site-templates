@@ -7,7 +7,7 @@
       <span sb:else sb:text="{name}"></span>
     </h2>
     <!-- How many pieces: the place, from 0, of the last item in a list with one piece of another collection added. With one collection: the highest place. -->
-    <p class="shrink-0 lg:col-start-4"><span sb:for="other in products(where: other.collection.slug != collection, limit: 1)"><span sb:for="piece in products(where: piece.collection.slug == collection or piece.slug == other.slug)" sb:if="$last"><span sb:if="$index == 1">1 piece</span><span sb:else sb:text="{$index} pieces"></span></span></span><span sb:empty><span sb:for="piece in products(sort: -order, limit: 1)"><span sb:if="piece.order == 1">1 piece</span><span sb:else sb:text="{piece.order} pieces"></span></span></span></p>
+    <p class="shrink-0 lg:col-start-4"><span sb:for="other in products(where: other.collection.slug != collection, limit: 1)"><span sb:for="piece in products(where: piece.collection.slug == collection or piece.slug == other.slug)" sb:if="$last"><span sb:if="$index == 1">1 piece</span><span sb:else><span sb:text="{$index}"></span> <span>pieces</span></span></span></span><span sb:empty><span sb:for="piece in products(sort: -order, limit: 1)"><span sb:if="piece.order == 1">1 piece</span><span sb:else><span sb:text="{piece.order}"></span> <span>pieces</span></span></span></span></p>
     <p class="max-lg:hidden lg:col-span-5 lg:col-start-6" sb:text="{materials}"></p>
   </div>
 </template>

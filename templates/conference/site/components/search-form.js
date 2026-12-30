@@ -71,7 +71,7 @@ customElements.define(
       const list = document.querySelector("[data-search-results] ul")
       if (!list) return
       const words = new URLSearchParams(location.search).get("s")?.trim() ?? ""
-      const wanted = [...plain(words).matchAll(/"([^"]+)"|[^\s"]+/g)].map(([word, phrase]) => phrase ?? word)
+      const wanted = [...plain(words).matchAll(/"([^"]+)"|[^\s",+]+/g)].map(([word, phrase]) => phrase ?? word)
       const rows = [...list.children].map((row) => ({ row, date: row.dataset.date, title: plain(row.querySelector("h2").textContent), text: plain(row.textContent) }))
       const place = ({ title, text }) => {
         if (!wanted.length) return 0

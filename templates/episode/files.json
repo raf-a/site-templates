@@ -372,8 +372,8 @@
     },
     {
       "path": "components/site-header.html",
-      "bytes": 4072,
-      "sha256": "3294f75b1d17262a6fa76aaf7a2e21ae49af063829014307d45505b82b76b3f3"
+      "bytes": 4102,
+      "sha256": "c7ee5d4972490d81277ce11a57e1e22d2f021dbd0bae9f7be29289a92b1f006c"
     },
     {
       "path": "components/site-header.js",

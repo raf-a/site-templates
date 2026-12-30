@@ -13,7 +13,8 @@
     },
     "picture": {
       "type": "media",
-      "label": "Picture on the home page"
+      "label": "Picture on the home page",
+      "required": true
     },
     "alt": {
       "type": "text",
@@ -21,7 +22,8 @@
     },
     "menu-picture": {
       "type": "media",
-      "label": "Picture in the menu"
+      "label": "Picture in the menu",
+      "required": true
     },
     "position": {
       "type": "number",

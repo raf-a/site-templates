@@ -4,7 +4,7 @@
     <form class="card flex flex-col gap-3 bg-black" method="post" sb:bind:action="{action}" target="_blank" data-astro-reload data-newsletter-form>
       <h2 id="newsletter-title">Newsletter</h2>
       <p class="text-copy font-normal">Be the first to discover new collections and stories from the studio, a few times a year.</p>
-      <label class="flex flex-col gap-1">Email address <input type="email" sb:bind:name="{field}" required autocomplete="email" class="h-8 rounded-sm bg-white px-2 text-black"></label>
+      <label class="flex flex-col gap-1"><span>Email address</span> <input type="email" sb:bind:name="{field}" required autocomplete="email" class="h-8 rounded-sm bg-white px-2 text-black"></label>
       <button type="submit" class="h-8 rounded-sm bg-brand">Subscribe</button>
     </form>
     <p class="card mt-1 bg-white text-black empty:hidden" role="status" sb:bind:data-note="{note}" data-thanks="Thank you. The sign-up continues in the new tab." data-newsletter-status></p>

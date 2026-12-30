@@ -1,7 +1,7 @@
 <template sb:props="product:text, title:text, button:text">
   <div class="wp-block-add-to-cart-form wc-block-add-to-cart-form">
     <form class="cart" sb:bind:data-product="{product}" sb:bind:data-title="{title}">
-      <div class="quantity"><label class="screen-reader-text" for="quantity" sb:text="{title} quantity"></label><input type="number" id="quantity" class="input-text qty text" name="quantity" value="1" aria-label="Product quantity" size="4" min="1" step="1" inputmode="numeric" autocomplete="off" required></div>
+      <div class="quantity"><label class="screen-reader-text" for="quantity" ><span sb:text="{title}"></span> <span>quantity</span></label><input type="number" id="quantity" class="input-text qty text" name="quantity" value="1" aria-label="Product quantity" size="4" min="1" step="1" inputmode="numeric" autocomplete="off" required></div>
       <button type="submit" class="single_add_to_cart_button button alt wp-element-button" sb:text="{button}"></button>
     </form>
   </div>

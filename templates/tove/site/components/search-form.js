@@ -1,5 +1,6 @@
 // On the search page, keeps the posts and pages that have every word looked for in their title or text, in the order of WordPress:
 // words in the title first, then the newest. Without words, all of them stay.
+// Capitals and accents make no difference, as in WordPress.
 customElements.define(
   "search-form",
   class extends HTMLElement {
@@ -7,12 +8,12 @@ customElements.define(
       const list = document.querySelector("[data-search-results] ul")
       if (!list) return
       const words = new URLSearchParams(location.search).get("s")?.trim() ?? ""
-      const wanted = words.toLowerCase().split(/\s+/).filter(Boolean)
-      const rows = [...list.children].map((row) => ({ row, date: row.querySelector("time").dateTime, title: row.querySelector("h2").textContent.toLowerCase(), text: row.textContent.toLowerCase() }))
+      const wanted = [...words.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "").matchAll(/"([^"]+)"|[^\s",+]+/g)].map(([word, phrase]) => phrase ?? word)
+      const rows = [...list.children].map((row) => ({ row, date: row.querySelector("time").dateTime, title: row.querySelector("h2").textContent.toLowerCase().normalize("NFD").replace(/\p{M}/gu, ""), text: row.textContent.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "") }))
       const order = () => {
         const place = ({ title, text }) => {
           if (!words) return 0
-          const all = words.toLowerCase()
+          const all = words.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "")
           if (title.includes(all)) return 0
           if (wanted.every((word) => title.includes(word))) return 1
           if (wanted.some((word) => title.includes(word))) return 2
@@ -41,7 +42,7 @@ customElements.define(
           // A list of posts on a page is not the text of the page.
           for (const list of content?.querySelectorAll(".wp-block-post-template") ?? []) list.remove()
           const pictures = [...(content?.querySelectorAll("img") ?? [])].map((picture) => picture.alt)
-          found.text = `${found.title} ${content?.textContent ?? ""} ${pictures.join(" ")}`.toLowerCase()
+          found.text = `${found.title} ${content?.textContent ?? ""} ${pictures.join(" ")}`.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "")
           found.row.hidden = !has(found)
         }),
       )

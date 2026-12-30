@@ -2,8 +2,8 @@
   <article class="grid-site px-3 pt-16 lg:pt-20">
     <!-- Credits: date first on phones, last (at the photo's right edge) from 1024px. -->
     <p class="whitespace-nowrap lg:col-start-9 lg:row-start-1 lg:justify-self-end"><time sb:bind:datetime="{story.date | date:'iso'}" sb:text="{story.year}, {story.month}"></time></p>
-    <p class="lg:col-span-2 lg:col-start-4 lg:row-start-1" sb:text="Words: {story.words}"></p>
-    <p class="col-start-2 mt-2 lg:col-span-3 lg:col-start-6 lg:row-start-1 lg:mt-0" sb:text="Photo: {story.photo}"></p>
+    <p class="lg:col-span-2 lg:col-start-4 lg:row-start-1"><span>Words:</span> <span sb:text="{story.words}"></span></p>
+    <p class="col-start-2 mt-2 lg:col-span-3 lg:col-start-6 lg:row-start-1 lg:mt-0"><span>Photo:</span> <span sb:text="{story.photo}"></span></p>
     <img sb:bind:src="{story.cover}" sb:bind:alt="{story.cover_alt | default: ''}" sizes="(width >= 64rem) 50vw, 100vw" loading="eager" fetchpriority="high" decoding="async" class="col-span-2 mt-5 aspect-4/3 w-full rounded-sm object-cover lg:col-span-6 lg:col-start-4">
     <!-- As wide as the photo above it, at most. -->
     <h1 class="col-span-2 mt-5 text-heading lg:col-span-6 lg:col-start-4 lg:mt-6" sb:text="{story.title}"></h1>

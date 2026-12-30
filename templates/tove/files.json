@@ -447,8 +447,8 @@
     },
     {
       "path": "components/search-form.js",
-      "bytes": 2920,
-      "sha256": "1b9bd7002ae3ea93a90709910057d68796bbe6a23c41f81a870ce4945278b5f4"
+      "bytes": 3230,
+      "sha256": "f549596b88dcacc21195f1db9ad9821680d6d06c04121461fcac79b4e9b9be98"
     },
     {
       "path": "components/site-credit.css",

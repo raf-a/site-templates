@@ -177,8 +177,8 @@
     },
     {
       "path": "components/search-form.js",
-      "bytes": 2694,
-      "sha256": "6915843d0d137f8bf33a223feda083c64496be61fcef5df3ed4500822eef789d"
+      "bytes": 2964,
+      "sha256": "0e6e4ecbe6b49a8fb123ca13f00635583c345ed19540a4dc7f584ad3d7a04476"
     },
     {
       "path": "components/service-list.css",

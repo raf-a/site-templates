@@ -7,7 +7,7 @@
   </div>
   <product-bar slot="fixed" sb:bind:product="{product.slug}">
     <product-panel label="Description"><div sb:html="{product.body}"></div></product-panel>
-    <product-panel label="Measurements"><p sb:text="Width {product.width} cm, depth {product.depth} cm, height {product.height} cm."></p></product-panel>
+    <product-panel label="Measurements"><p><span>Width</span> <span sb:text="{product.width}"></span> <span>cm, depth</span> <span sb:text="{product.depth}"></span> <span>cm, height</span> <span sb:text="{product.height}"></span> <span>cm.</span></p></product-panel>
     <product-panel label="Process"><p sb:text="{product.collection.process}"></p></product-panel>
     <product-panel label="Shipping"><p sb:text="{site.shipping}"></p></product-panel>
   </product-bar>

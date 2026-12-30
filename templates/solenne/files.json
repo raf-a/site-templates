@@ -1232,8 +1232,8 @@
     },
     {
       "path": "data/gallery/schema.json",
-      "bytes": 1022,
-      "sha256": "ecb27e740e4982532b2b5a9136b5bcf6a11f7baac0391259c28def34a92eff88"
+      "bytes": 1046,
+      "sha256": "d936d854dc1c4c7328d1068d3ff2a595be6183636442be7bdcdcdbbb86d34090"
     },
     {
       "path": "data/gallery/seasonal-refill/entry.json",
@@ -1352,8 +1352,8 @@
     },
     {
       "path": "data/objects/schema.json",
-      "bytes": 898,
-      "sha256": "db80ec540929ad000d6089441b80b4c484ad16e5a594fa21260df2eee3c251f0"
+      "bytes": 922,
+      "sha256": "cad811fcb94c499741c4646cd011690fd5e2844ea23ed664235a53d58e8d6db1"
     },
     {
       "path": "data/objects/snuffer/entry.json",
@@ -1392,8 +1392,8 @@
     },
     {
       "path": "data/principles/schema.json",
-      "bytes": 592,
-      "sha256": "266285e0bd9624a1e4ab9304ee13d706a3ec837ae4e83492e1ee6130d9bb35b3"
+      "bytes": 616,
+      "sha256": "cb9498e949079532c28d55a18a4a8e47f5bee4d6867d7d208e82691d39dba6f2"
     },
     {
       "path": "data/principles/sizes-follow-the-room/entry.json",
@@ -1427,8 +1427,8 @@
     },
     {
       "path": "data/product-lines/schema.json",
-      "bytes": 560,
-      "sha256": "afc1b0cc5acdebd8ca593b2d7e2db4906e75d77e6a19a34ce73626dc2d302992"
+      "bytes": 608,
+      "sha256": "eeb82d3a7eef8e7bdb3a1ca8cd94deec69af55156af92d147512752bc74580be"
     },
     {
       "path": "data/project-sizes/large/entry.json",
@@ -1597,8 +1597,8 @@
     },
     {
       "path": "data/projects/schema.json",
-      "bytes": 2189,
-      "sha256": "e767e177a7701f7eac74c78e1da7bb51b1aff53e62ebe98b7c9a07ebeaf1fc66"
+      "bytes": 2237,
+      "sha256": "6bd6318dcf896c7c7a6594af806810b0c46dc6436fec94cd373d479ff02847fd"
     },
     {
       "path": "data/projects/studio-showroom/entry.json",
@@ -1817,8 +1817,8 @@
     },
     {
       "path": "data/scenes/schema.json",
-      "bytes": 548,
-      "sha256": "a109f9d963ce1530dd26ee538e641de65cac835f36d622fcf1a6c3fc59fae57e"
+      "bytes": 572,
+      "sha256": "8a8f76e183a577b7dc86c1ca92ac79009c26479bd855ec0875e4dc0035ccc4e4"
     },
     {
       "path": "data/scenes/spa/entry.json",
@@ -1857,8 +1857,8 @@
     },
     {
       "path": "data/scent-sets/schema.json",
-      "bytes": 627,
-      "sha256": "121c5e2e319d4e1f23cec6df23ef04f87a94a7e2d3f38d0827ef98aa99d620bd"
+      "bytes": 651,
+      "sha256": "9c0b3cae29b94469efe9f6c92898c068b5eeb27399d79c826945cf2202fb7920"
     },
     {
       "path": "data/scents/black-fig/entry.json",
@@ -2032,8 +2032,8 @@
     },
     {
       "path": "data/tenets/schema.json",
-      "bytes": 517,
-      "sha256": "15d7a10fe7356aa5358041b8b3dd5b2b38ba2789a0a4134eff80f8bc5c8843e3"
+      "bytes": 541,
+      "sha256": "9cf37b4315bb416dccca0f5ecd6e0acc9dc3a92ef6783225b7a5cd500e89ff03"
     },
     {
       "path": "data/tenets/small/entry.json",
@@ -2047,13 +2047,13 @@
     },
     {
       "path": "pages/about.html",
-      "bytes": 2464,
-      "sha256": "2ab87a7dd27959bde553d9bcc2abe51b1e2587937ffa328c44ad6a2c94188f8f"
+      "bytes": 2477,
+      "sha256": "85d2c16ffede547e48994969b4c6a5b929f0d457e5a0e934a4281d1ba6a4bebb"
     },
     {
       "path": "pages/candles.html",
-      "bytes": 12287,
-      "sha256": "8a2d9d7937dcc9bb9868b6d4b9100f2e57f554b11059ca9f8472ac058d3b76fc"
+      "bytes": 12313,
+      "sha256": "cff985683587f90f5862785876fa625dd2f4a5c7e0782d87320184e4cdb70d46"
     },
     {
       "path": "pages/catalogue.html",
@@ -2092,13 +2092,13 @@
     },
     {
       "path": "pages/index.html",
-      "bytes": 6233,
-      "sha256": "b489744e22af0bb5443a5ddd5613dfab998f6b4e37bd9658465e4e6b0e0e12a4"
+      "bytes": 6246,
+      "sha256": "905664d3d40ed6a1f9523c5ad2811602b25f9506565b761e8576529183f69b2a"
     },
     {
       "path": "pages/legal.html",
-      "bytes": 3197,
-      "sha256": "cb489bb565afbe3eebf7fd365f079604b41a57e4a40a839d324cc1a9d19dbe7e"
+      "bytes": 3275,
+      "sha256": "9dc86eced393e776ec41b5ff54a3459aaf12820b2e80082d4aa97228ed888d9c"
     },
     {
       "path": "pages/manufacturing.html",

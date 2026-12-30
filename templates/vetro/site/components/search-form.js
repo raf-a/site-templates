@@ -1,5 +1,6 @@
 // On the search page, keeps the projects and pages that have every word looked for in their title or text, in the order of WordPress:
 // words in the title first, then the newest. Words in quotes are looked for together. Without words, all of them stay.
+// Capitals and accents make no difference, as in WordPress.
 customElements.define(
   "search-form",
   class extends HTMLElement {
@@ -8,9 +9,9 @@ customElements.define(
       if (!results) return
       const list = results.querySelector("ul")
       const words = new URLSearchParams(location.search).get("s")?.trim() ?? ""
-      const all = words.replaceAll('"', "").toLowerCase()
-      const wanted = [...words.toLowerCase().matchAll(/"([^"]+)"|[^\s"]+/g)].map((found) => found[1] ?? found[0])
-      const rows = [...list.children].map((row) => ({ row, date: row.dataset.date, title: row.querySelector("h2").textContent.toLowerCase(), text: "" }))
+      const all = words.replaceAll('"', "").toLowerCase().normalize("NFD").replace(/\p{M}/gu, "")
+      const wanted = [...words.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "").matchAll(/"([^"]+)"|[^\s",+]+/g)].map((found) => found[1] ?? found[0])
+      const rows = [...list.children].map((row) => ({ row, date: row.dataset.date, title: row.querySelector("h2").textContent.toLowerCase().normalize("NFD").replace(/\p{M}/gu, ""), text: "" }))
       const place = ({ title, text }) => {
         if (!wanted.length || title.includes(all)) return 0
         if (wanted.every((word) => title.includes(word))) return 1
@@ -33,7 +34,7 @@ customElements.define(
           // A row shows no text. The page itself has it.
           const answer = await fetch(found.row.querySelector("a").href).catch(() => null)
           const page = answer?.ok ? new DOMParser().parseFromString(await answer.text(), "text/html") : undefined
-          found.text = [found.title, ...[...(page?.querySelectorAll(".wp-block-post-content, .excerpt") ?? [])].map((part) => part.textContent)].join(" ").replace(/\s+/g, " ").toLowerCase()
+          found.text = [found.title, ...[...(page?.querySelectorAll(".wp-block-post-content, .excerpt") ?? [])].map((part) => part.textContent)].join(" ").replace(/\s+/g, " ").toLowerCase().normalize("NFD").replace(/\p{M}/gu, "")
           found.row.hidden = !wanted.every((word) => found.text.includes(word))
         }),
       )

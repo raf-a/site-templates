@@ -22,7 +22,7 @@
       "source": "https://github.com/Automattic/themes/tree/trunk/massimo",
       "pages": 6,
       "files": 104,
-      "bytes": 2421858,
+      "bytes": 2422302,
       "preview": "templates/massimo/preview.webp",
       "page": "templates/massimo/page.webp"
     },
@@ -36,7 +36,7 @@
       "source": "https://github.com/FANzR-arch/modular-showroom",
       "pages": 17,
       "files": 429,
-      "bytes": 9318848,
+      "bytes": 9319218,
       "preview": "templates/solenne/preview.webp",
       "page": "templates/solenne/page.webp"
     },
@@ -50,7 +50,7 @@
       "source": "https://github.com/Automattic/themes/tree/trunk/organizer",
       "pages": 5,
       "files": 75,
-      "bytes": 2932405,
+      "bytes": 2932586,
       "preview": "templates/organizer/preview.webp",
       "page": "templates/organizer/page.webp"
     },
@@ -64,7 +64,7 @@
       "source": "https://github.com/Automattic/themes/tree/trunk/luxus",
       "pages": 5,
       "files": 89,
-      "bytes": 1940830,
+      "bytes": 1941100,
       "preview": "templates/luxus/preview.webp",
       "page": "templates/luxus/page.webp"
     },
@@ -92,7 +92,7 @@
       "source": "https://github.com/Automattic/themes/tree/trunk/miko",
       "pages": 6,
       "files": 95,
-      "bytes": 2518777,
+      "bytes": 2519098,
       "preview": "templates/miko/preview.webp",
       "page": "templates/miko/page.webp"
     },
@@ -106,7 +106,7 @@
       "source": "https://github.com/andersnoren/tove",
       "pages": 14,
       "files": 193,
-      "bytes": 464152,
+      "bytes": 464462,
       "preview": "templates/tove/preview.webp",
       "page": "templates/tove/page.webp"
     },
@@ -120,7 +120,7 @@
       "source": "https://github.com/codrops/isle-thorne-collective",
       "pages": 6,
       "files": 240,
-      "bytes": 5594085,
+      "bytes": 5594341,
       "preview": "templates/isle-thorne/preview.webp",
       "page": "templates/isle-thorne/page.webp"
     },
@@ -134,7 +134,7 @@
       "source": "https://github.com/Automattic/themes/tree/trunk/vetro",
       "pages": 7,
       "files": 102,
-      "bytes": 1907380,
+      "bytes": 1907603,
       "preview": "templates/vetro/preview.webp",
       "page": "templates/vetro/page.webp"
     },
@@ -148,7 +148,7 @@
       "source": "https://github.com/Automattic/themes/tree/trunk/rainfall",
       "pages": 5,
       "files": 106,
-      "bytes": 677646,
+      "bytes": 677749,
       "preview": "templates/rainfall/preview.webp",
       "page": "templates/rainfall/page.webp"
     },
@@ -162,7 +162,7 @@
       "source": "https://github.com/sukumarwp/free-business-website-templates/tree/main/templates/physio",
       "pages": 18,
       "files": 136,
-      "bytes": 325708,
+      "bytes": 325767,
       "preview": "templates/strideforge/preview.webp",
       "page": "templates/strideforge/page.webp"
     },
@@ -176,7 +176,7 @@
       "source": "https://github.com/Automattic/themes/tree/trunk/vows",
       "pages": 5,
       "files": 63,
-      "bytes": 2067454,
+      "bytes": 2067555,
       "preview": "templates/vows/preview.webp",
       "page": "templates/vows/page.webp"
     },
@@ -190,7 +190,7 @@
       "source": "https://github.com/Automattic/themes/tree/trunk/kiosko",
       "pages": 18,
       "files": 235,
-      "bytes": 1004827,
+      "bytes": 1005067,
       "preview": "templates/kiosko/preview.webp",
       "page": "templates/kiosko/page.webp"
     },
@@ -218,7 +218,7 @@
       "source": "https://github.com/Automattic/themes/tree/trunk/retrato",
       "pages": 6,
       "files": 116,
-      "bytes": 804397,
+      "bytes": 804620,
       "preview": "templates/retrato/preview.webp",
       "page": "templates/retrato/page.webp"
     },
@@ -232,7 +232,7 @@
       "source": "https://github.com/Automattic/themes/tree/trunk/conference",
       "pages": 7,
       "files": 191,
-      "bytes": 2916849,
+      "bytes": 2917178,
       "preview": "templates/conference/preview.webp",
       "page": "templates/conference/page.webp"
     },
@@ -246,7 +246,7 @@
       "source": "https://github.com/Automattic/themes/tree/trunk/specials",
       "pages": 7,
       "files": 102,
-      "bytes": 2937105,
+      "bytes": 2937888,
       "preview": "templates/specials/preview.webp",
       "page": "templates/specials/page.webp"
     },
@@ -274,7 +274,7 @@
       "source": "https://github.com/Automattic/themes/tree/trunk/skatepark",
       "pages": 8,
       "files": 133,
-      "bytes": 676925,
+      "bytes": 677188,
       "preview": "templates/skatepark/preview.webp",
       "page": "templates/skatepark/page.webp"
     },
@@ -288,7 +288,7 @@
       "source": "https://github.com/TryGhost/Themes/tree/main/packages/episode",
       "pages": 6,
       "files": 129,
-      "bytes": 3059046,
+      "bytes": 3059076,
       "preview": "templates/episode/preview.webp",
       "page": "templates/episode/page.webp"
     }

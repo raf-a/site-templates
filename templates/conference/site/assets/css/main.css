@@ -70,6 +70,8 @@
   --wp--preset--color--primary: #0d1e26;
   --wp--preset--color--secondary: #d5d6dd;
   --wp--preset--color--tertiary: #0d1e2612;
+  --picture-dark: var(--wp--preset--color--primary);
+  --picture-light: var(--wp--preset--color--secondary);
   --wp--preset--duotone--default: url(#wp-duotone-cobalt);
 }
 [data-colors=jade],
@@ -79,6 +81,8 @@
   --wp--preset--color--primary: #082b14;
   --wp--preset--color--secondary: #ccffb2;
   --wp--preset--color--tertiary: #0b420012;
+  --picture-dark: var(--wp--preset--color--primary);
+  --picture-light: var(--wp--preset--color--secondary);
   --wp--preset--duotone--default: url(#wp-duotone-jade);
 }
 [data-colors=ruby],
@@ -88,6 +92,8 @@
   --wp--preset--color--primary: #4c0117;
   --wp--preset--color--secondary: #f08a75;
   --wp--preset--color--tertiary: #f08a751a;
+  --picture-dark: var(--wp--preset--color--primary);
+  --picture-light: var(--wp--preset--color--secondary);
   --wp--preset--duotone--default: url(#wp-duotone-ruby);
 }
 [data-style=cobalt] {

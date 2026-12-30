@@ -9,6 +9,7 @@ const parse = (all) => {
   return { several: parts.length > 1, wanted: used.filter((term) => !term.startsWith("-")), unwanted: used.filter((term) => term.startsWith("-")).map((term) => term.slice(1)) }
 }
 
+// Capitals and accents make no difference, as in WordPress.
 customElements.define(
   "search-results",
   class extends HTMLElement {
@@ -19,10 +20,10 @@ customElements.define(
       const heading = this.querySelector("h1")
       this.querySelector("input").value = words
       heading.textContent = `${heading.dataset.withWords} “${words}”`
-      document.title = document.title.replace(/^.*(?= – )/, (title) => `${title} for “${words}”`)
-      const all = words.toLowerCase()
+      document.title = document.title.replace(/^.*(?= – )/, () => heading.dataset.tabTitle.replace("…", () => words))
+      const all = words.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "")
       const { several, wanted, unwanted } = parse(all)
-      const rows = [...list.children].map((row) => ({ row, date: row.querySelector("time").dateTime, title: row.querySelector("h2").textContent.toLowerCase(), text: `${row.querySelector("h2").textContent} ${row.querySelector(".words").textContent}`.toLowerCase() }))
+      const rows = [...list.children].map((row) => ({ row, date: row.querySelector("time").dateTime, title: row.querySelector("h2").textContent.toLowerCase().normalize("NFD").replace(/\p{M}/gu, ""), text: `${row.querySelector("h2").textContent} ${row.querySelector(".words").textContent}`.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "") }))
       const has = ({ text }) => wanted.every((word) => text.includes(word)) && !unwanted.some((word) => text.includes(word))
       await Promise.all(
         rows.map(async (found) => {
@@ -32,7 +33,7 @@ customElements.define(
           const answer = await fetch(found.row.querySelector("a").href).catch(() => null)
           if (!answer?.ok) return
           const page = new DOMParser().parseFromString(await answer.text(), "text/html")
-          found.text = `${found.title} ${page.querySelector(".written")?.textContent.toLowerCase() ?? ""}`
+          found.text = `${found.title} ${page.querySelector(".written")?.textContent.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "") ?? ""}`
           found.row.hidden = !has(found)
         }),
       )

@@ -537,8 +537,8 @@
     },
     {
       "path": "components/collection-heading.html",
-      "bytes": 1358,
-      "sha256": "aa2d34baf71ab5b8a83454951984508efa7ef77413e926056c3dc42cad8c33ed"
+      "bytes": 1410,
+      "sha256": "3e56283a3032bfc36289c3be58804c624d3c1309a224d85d855fed3edb58ddb6"
     },
     {
       "path": "components/collection-row.html",
@@ -557,8 +557,8 @@
     },
     {
       "path": "components/newsletter-dialog.html",
-      "bytes": 1178,
-      "sha256": "08ebf891f3def705eea07869be4794145f758077b2fb2df4a2915acb7be03c34"
+      "bytes": 1191,
+      "sha256": "31b3912c670cf0d3edaf5cb39aa431959ef5808cab0703a8438ec4183a51c7f0"
     },
     {
       "path": "components/newsletter-dialog.js",
@@ -607,8 +607,8 @@
     },
     {
       "path": "components/product-heading.html",
-      "bytes": 351,
-      "sha256": "b48a4c28532008a78b8a903bdf83d327fddb53e0b6b491855cd4c9e7ac31e08e"
+      "bytes": 377,
+      "sha256": "f2d36d0afa811ab9b35d713bc79be1f7641048872542be4acef32a4d35378534"
     },
     {
       "path": "components/product-panel.html",
@@ -1172,8 +1172,8 @@
     },
     {
       "path": "pages/journal/[slug].html",
-      "bytes": 2529,
-      "sha256": "fe1af9009da69e23fcf6699e25844757829b28822eeb9ce2e43cd846be971503"
+      "bytes": 2581,
+      "sha256": "ed99639185022cca5441d3fdf7b29f6f075658575b5496771f78ff01dcf15f58"
     },
     {
       "path": "pages/journal/index.html",
@@ -1182,8 +1182,8 @@
     },
     {
       "path": "pages/shop/[slug].html",
-      "bytes": 1480,
-      "sha256": "9d11ce530ab12e30583b8fdf1c2db41abede367e39b7a843d7cbfa68424168c3"
+      "bytes": 1593,
+      "sha256": "201efb81cbf37ed18d9e05b64a646899617b192027a07ba115e6842e95636ade"
     },
     {
       "path": "pages/shop/index.html",

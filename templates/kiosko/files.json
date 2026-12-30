@@ -167,8 +167,8 @@
     },
     {
       "path": "components/add-to-cart.html",
-      "bytes": 679,
-      "sha256": "bf0755ae35e9130c960823aecd8247fd5d57e348c0dd30648e05ead2200eb276"
+      "bytes": 706,
+      "sha256": "6fc19e4c3e7f3a59efad2c897dd02a4b9e269f66e4e514681f072b4de4e935e5"
     },
     {
       "path": "components/add-to-cart.js",
@@ -562,8 +562,8 @@
     },
     {
       "path": "components/product-reviews.html",
-      "bytes": 3809,
-      "sha256": "650dac8d54ac0e7a45085c8bb49e655eeb63307a93547c09a6693af15c95d02b"
+      "bytes": 3835,
+      "sha256": "18f3b5b427152cf3c22bbb173fc5dc2ae6920df0d2c4efd651307e4c8fba1651"
     },
     {
       "path": "components/product-reviews.js",
@@ -647,8 +647,8 @@
     },
     {
       "path": "components/search-results.js",
-      "bytes": 2169,
-      "sha256": "b04c39a0c54f455827b7c529139484523acfa20b62bd5f2a0405a87f8b9aa1d5"
+      "bytes": 2356,
+      "sha256": "99502fd7fd1ca2f58fba910b80cfc15ee31f6b5b27084c2e62472152b8f93758"
     },
     {
       "path": "components/shop-breadcrumb.css",
