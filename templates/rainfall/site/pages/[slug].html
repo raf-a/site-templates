@@ -4,7 +4,7 @@
   <entry-columns kind="page" sb:bind:layout="{p.layout | default: 'standard'}" sb:bind:image="{p.image}" sb:bind:alt="{p.alt}">
     <div class="prose wp-block-post-content is-layout-flow" sb:if="p.body" sb:html="{p.body}"></div>
     <div class="wp-block-post-content is-layout-constrained" sb:if="p.sections == 'about'">
-      <quote-cover quote="&quot;Every year about the end of the rains and before the strength of the sun had come upon us, we'd notice the city glow.&quot;" name="John Thompson" image="/assets/img/umbrella.jpg" background="/assets/img/tower.webp"></quote-cover>
+      <quote-cover quote="&quot;Every year about the end of the rains and before the strength of the sun had come upon us, we'd notice the city glow.&quot;" name="John Thompson" image="/assets/img/umbrella.jpg" background="/assets/img/road.jpg"></quote-cover>
       <voice-list title="The People's Voices">
         <voice-card sb:for="v in voices(order: 'noah sam selma lily fatimah')" sb:bind:quote="{v.quote}" sb:bind:name="{v.name}" sb:bind:image="{v.image}"></voice-card>
       </voice-list>

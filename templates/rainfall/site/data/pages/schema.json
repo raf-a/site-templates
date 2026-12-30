@@ -14,7 +14,7 @@
     },
     "day": {
       "type": "text",
-      "label": "Date as the search shows it"
+      "label": "Short date, such as Nov 18. Change it with the date."
     },
     "layout": {
       "type": "select",

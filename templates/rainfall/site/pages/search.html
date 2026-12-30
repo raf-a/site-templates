@@ -1,5 +1,5 @@
 <base-layout kind="search" title="Search Results">
-  <archive-heading slot="band" title="Search results" search="true"><search-form></search-form></archive-heading>
+  <archive-heading slot="band" title="Search results" search="true" found-title="Search results for: “…”" tab-title="Search Results for “…”"><search-form style="--search-form-line: var(--site-white)"></search-form></archive-heading>
   <div data-search-results>
     <post-list>
       <post-row sb:for="p in posts(sort:-date)" sb:bind:title="{p.title}" sb:bind:date="{p.date}" sb:bind:day="{p.day}" sb:bind:text="{p.excerpt}" sb:bind:url="{p.url}" sb:bind:image="{p.image}"></post-row>

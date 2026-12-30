@@ -1,10 +1,14 @@
-<template sb:props="post:text, post-title:text, count:number=0" sb:scoped>
+<template sb:props="post:text, post-title:text" sb:scoped>
   <div class="wp-block-columns is-layout-flex">
     <div class="wp-block-column">
       <div class="comments">
         <div class="thread">
-          <h2 id="comments" sb:if="count > 1" sb:text="{count} responses to “{post-title}”"></h2>
-          <h2 id="comments" sb:if="count == 1" sb:text="One response to “{post-title}”"></h2>
+          <!-- The heading counts by itself: one tick for each comment, added up in the stylesheet, and written as text by the script. -->
+          <h2 id="comments" sb:for="first in comments(where: first.post.slug == post, limit:1)">
+            <span class="tick" sb:for="c in comments(where: c.post.slug == post)"></span>
+            <span class="count" sb:for="second in comments(where: second.post.slug == post, offset:1, limit:1)"></span>
+            <span sb:for="second in comments(where: second.post.slug == post, offset:1, limit:1)">responses to “</span><span sb:empty>One response to “</span><span sb:text="{post-title}"></span><span>”</span>
+          </h2>
           <!-- The first loop of each list only asks whether there is a comment. Five levels, and no Reply on the last. -->
           <ol sb:for="first in comments(where: first.post.slug == post and not first.reply_to, limit:1)">
             <li sb:for="a in comments(where: a.post.slug == post and not a.reply_to, sort:date)" sb:bind:id="comment-{a.slug}">
@@ -41,7 +45,7 @@
             <p><label for="email">Email <span>*</span></label> <input id="email" name="email" type="email" size="30" maxlength="100" aria-describedby="email-notes" autocomplete="email" required></p>
             <p><label for="url">Website</label> <input id="url" name="url" type="url" size="30" maxlength="200" autocomplete="url"></p>
             <p class="consent"><input id="remember" name="remember" type="checkbox" value="yes"> <label for="remember">Save my name, email, and website in this browser for the next time I comment.</label></p>
-            <p><input type="submit" class="wp-element-button" value="Post Comment"><input type="hidden" name="post" sb:bind:value="{post}"><input type="hidden" name="reply_to" value=""></p>
+            <p><button type="submit" class="wp-element-button">Post Comment</button><input type="hidden" name="post" sb:bind:value="{post}"><input type="hidden" name="reply_to" value=""></p>
           </form>
         </div>
       </div>

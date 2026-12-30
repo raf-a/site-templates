@@ -14,7 +14,7 @@
     },
     "day": {
       "type": "text",
-      "label": "Date as the lists show it"
+      "label": "Short date, such as Nov 18. Change it with the date."
     },
     "category": {
       "type": "reference",
@@ -41,10 +41,6 @@
     "excerpt": {
       "type": "text",
       "label": "Text in the lists"
-    },
-    "comment_count": {
-      "type": "number",
-      "label": "Number in the heading of the comments (the comments show without it)"
     },
     "body": {
       "type": "html",

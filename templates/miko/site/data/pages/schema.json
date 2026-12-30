@@ -18,7 +18,7 @@
     },
     "shows_posts": {
       "type": "boolean",
-      "label": "Show the ten latest posts below the text"
+      "label": "Show the posts below the text"
     }
   }
 }

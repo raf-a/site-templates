@@ -25,9 +25,11 @@ customElements.define(
         list.append(...rows.map(({ row }) => row))
       }
       if (!words) return order()
-      const heading = document.querySelector("[data-search] h1")
-      heading.textContent = `${heading.textContent} for: “${words}”`
-      document.title = document.title.replace(/^.*(?= – )/, () => `Search Results for “${words}”`)
+      // The page has the words of the heading and of the tab, with "…" where the words looked for go.
+      const band = document.querySelector("[data-search]")
+      const { foundTitle, tabTitle } = band.dataset
+      if (foundTitle) band.querySelector("h1").textContent = foundTitle.replace("…", () => words)
+      if (tabTitle) document.title = document.title.replace(/^.*(?= – )/, () => tabTitle.replace("…", () => words))
       const has = (found) => wanted.every((word) => found.text.includes(word))
       await Promise.all(
         rows.map(async (found) => {

@@ -5,5 +5,5 @@
     <entry-neighbors slot="after" set="posts" sb:if="p.layout == 'black-header' or p.layout == 'no-sidebar'" sb:bind:date="{p.date}" sb:bind:slug="{p.slug}" wrap="false"></entry-neighbors>
     <entry-neighbors slot="after" set="posts" sb:else sb:bind:date="{p.date}" sb:bind:slug="{p.slug}"></entry-neighbors>
   </entry-columns>
-  <post-comments slot="end" sb:if="p.layout != 'black-header' and p.layout != 'no-sidebar'" sb:bind:post="{p.slug}" sb:bind:post-title="{p.title}" sb:bind:count="{p.comment_count}"></post-comments>
+  <post-comments slot="end" sb:if="p.layout != 'black-header' and p.layout != 'no-sidebar'" sb:bind:post="{p.slug}" sb:bind:post-title="{p.title}"></post-comments>
 </base-layout>

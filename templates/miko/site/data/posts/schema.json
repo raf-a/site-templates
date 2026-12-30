@@ -51,10 +51,6 @@
       "type": "reference",
       "label": "Third tag",
       "to": "tags"
-    },
-    "comment_count": {
-      "type": "number",
-      "label": "Number in the heading of the comments (the comments show without it)"
     }
   }
 }

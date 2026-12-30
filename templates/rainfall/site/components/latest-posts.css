@@ -1,5 +1,7 @@
+:host { --latest-posts-line: var(--wp--preset--color--black); /* @label Line above the small posts */ }
 .wp-block-columns { align-items: flex-start; }
 .wp-block-column { align-self: flex-start; width: 100%; }
-.more { display: grid; gap: var(--wp--style--block-gap); grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: calc(2 * var(--wp--preset--spacing--100)); }
+.more { display: grid; gap: var(--wp--style--block-gap); grid-template-columns: repeat(2, minmax(0, 1fr)); }
+hr { border: 0 solid var(--latest-posts-line); border-bottom-width: 1px; margin: var(--wp--preset--spacing--100) 0; }
 @media (max-width: 600px) { .more { grid-template-columns: 1fr; } }
 .wp-block-column:first-child { padding-bottom: var(--wp--style--block-gap); }
