@@ -10,7 +10,7 @@ Design: [Luxus](https://github.com/Automattic/themes/tree/trunk/luxus) by Automa
 
 ## Icons
 
-- WhatsApp, Instagram and Facebook in `components/social-links.html`: from WordPress, GPL-2.0-or-later. The marks belong to their owners.
+- WhatsApp, Instagram and Facebook in `components/social-links/component.html`: from WordPress, GPL-2.0-or-later. The marks belong to their owners.
 
 ## Fonts
 

@@ -1,5 +1,5 @@
 // The cart and the catalog, for the scripts of the components. The cart is kept in this browser (localStorage): no server is needed until
-// an order is sent. Names, prices and coupons come from the page (components/shop-data.html), so they are always the current ones.
+// an order is sent. Names, prices and coupons come from the page (components/shop-data/component.html), so they are always the current ones.
 ;(() => {
   const KEY = "kiosko-cart"
   const cents = (price) => Math.round(Number.parseFloat(String(price).replace(",", "")) * 100)

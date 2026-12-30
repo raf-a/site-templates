@@ -516,177 +516,177 @@
       "sha256": "f0a839895bfa0642c000ce8706fc685bdd874207d63614f80299315132bb95ce"
     },
     {
-      "path": "components/arrow-circle.html",
+      "path": "components/arrow-circle/component.html",
       "bytes": 1250,
       "sha256": "7257d62c88d0dd2e33e5a177f7eb2b30e1119a9a65cfd950844f06ae44e74a1a"
     },
     {
-      "path": "components/art-photo.html",
+      "path": "components/art-photo/component.html",
       "bytes": 615,
       "sha256": "50bdef7cfa8f6bbef50d136a447f96fc18fcd9f2bc00bdfe2fd5579459a18337"
     },
     {
-      "path": "components/base-layout.html",
+      "path": "components/base-layout/component.html",
       "bytes": 3696,
       "sha256": "2fec0e9d658150bb91967c2fdbb6071bbc80ea4829abef2cee0c83eabce3c868"
     },
     {
-      "path": "components/collection-grid.html",
+      "path": "components/collection-grid/component.html",
       "bytes": 756,
       "sha256": "886c76b323fabff418892bd005b014b6705fbee443b1969b8afbc6b052e405be"
     },
     {
-      "path": "components/collection-heading.html",
+      "path": "components/collection-heading/component.html",
       "bytes": 1410,
       "sha256": "3e56283a3032bfc36289c3be58804c624d3c1309a224d85d855fed3edb58ddb6"
     },
     {
-      "path": "components/collection-row.html",
+      "path": "components/collection-row/component.html",
       "bytes": 456,
       "sha256": "b695ca50a6972842d41645aaf4f0648c9008a960539169d33d709379cf8d0aed"
     },
     {
-      "path": "components/hero-photo.html",
+      "path": "components/hero-photo/component.html",
       "bytes": 471,
       "sha256": "7d16f8cac078c64329933e5dc633e7454a0b98ad1ee35c73423b63ed456ad948"
     },
     {
-      "path": "components/latest-story.html",
+      "path": "components/latest-story/component.html",
       "bytes": 913,
       "sha256": "04766e7388319afd2351cdd2495fe94011c33462295a46f3e20b070a5f724c76"
     },
     {
-      "path": "components/newsletter-dialog.html",
+      "path": "components/newsletter-dialog/component.html",
       "bytes": 1191,
       "sha256": "31b3912c670cf0d3edaf5cb39aa431959ef5808cab0703a8438ec4183a51c7f0"
     },
     {
-      "path": "components/newsletter-dialog.js",
+      "path": "components/newsletter-dialog/component.js",
       "bytes": 2156,
       "sha256": "79a66ec2f26c8474f0705798534f4f5d29c8d9337df6080885b7071fb6a4ef36"
     },
     {
-      "path": "components/number-badge.html",
+      "path": "components/number-badge/component.html",
       "bytes": 309,
       "sha256": "08c68cb9dc64ffef695495db495c7f3d9b2380b78518cdbc4ea7c2a092cffe58"
     },
     {
-      "path": "components/phone-menu.html",
+      "path": "components/phone-menu/component.html",
       "bytes": 839,
       "sha256": "94450a41ae53ade6df548bb50eb51ce503e0619809b11965d37e990c75503f38"
     },
     {
-      "path": "components/phone-menu.js",
+      "path": "components/phone-menu/component.js",
       "bytes": 2984,
       "sha256": "c76134ac3b9209c0ccb6dc805b2b3ba75c061dfb42f5a9c4e0233ea70ab975d6"
     },
     {
-      "path": "components/photo-link.html",
+      "path": "components/photo-link/component.html",
       "bytes": 569,
       "sha256": "756be01310b9545d5f715cf91d1be63d7f47e0f357f1aff5961926de4d5e6c38"
     },
     {
-      "path": "components/product-bar.html",
+      "path": "components/product-bar/component.html",
       "bytes": 393,
       "sha256": "d73affaa97a0f2153396d652a0e96042589b837e4cafe83b64c730f0a4a2499b"
     },
     {
-      "path": "components/product-facts.html",
+      "path": "components/product-facts/component.html",
       "bytes": 519,
       "sha256": "9f2de94c05e6f5e3bffa8bf9ede58b033bc6fdb8c356b53e120da6ef29f5a5da"
     },
     {
-      "path": "components/product-gallery.html",
+      "path": "components/product-gallery/component.html",
       "bytes": 3447,
       "sha256": "94f444f61c728fe332c71b0e3bdb1d773782bd8f9f3fe61f0a944dd1f9c6384e"
     },
     {
-      "path": "components/product-gallery.js",
+      "path": "components/product-gallery/component.js",
       "bytes": 3022,
       "sha256": "add7bf865bd58d86df2999f2465fbe053c97263d3e1b5aae349c64adca612289"
     },
     {
-      "path": "components/product-heading.html",
+      "path": "components/product-heading/component.html",
       "bytes": 377,
       "sha256": "f2d36d0afa811ab9b35d713bc79be1f7641048872542be4acef32a4d35378534"
     },
     {
-      "path": "components/product-panel.html",
+      "path": "components/product-panel/component.html",
       "bytes": 650,
       "sha256": "0f3b4e23cbc9937ac028ee662e9b6054ff9d331e40b478acedd8d9e1bed89c7d"
     },
     {
-      "path": "components/product-row.html",
+      "path": "components/product-row/component.html",
       "bytes": 917,
       "sha256": "43004f9f5416905755d1fe7fb82e2ea8169252ed472dfe772f6f6bcc1bd6668c"
     },
     {
-      "path": "components/product-row.js",
+      "path": "components/product-row/component.js",
       "bytes": 1699,
       "sha256": "27a1cb02c2ff3a40ec146c32c03391b94fbbb615579ab3c6cb6396781f505ad4"
     },
     {
-      "path": "components/product-tile.html",
+      "path": "components/product-tile/component.html",
       "bytes": 506,
       "sha256": "e89649b8e556134a23f640f0f6cdbb55380bbeef3564fa4d891ae521bc134976"
     },
     {
-      "path": "components/red-list.css",
+      "path": "components/red-list/component.css",
       "bytes": 201,
       "sha256": "2741fe240e203341676677d83bbb22949c4bb0e09945888ed8483810e296dda0"
     },
     {
-      "path": "components/red-list.html",
+      "path": "components/red-list/component.html",
       "bytes": 519,
       "sha256": "2f33e8d6d5e6515f581288b93d770ac7b937fd0a2a859923a6e37afd3e32fbca"
     },
     {
-      "path": "components/share-link.html",
+      "path": "components/share-link/component.html",
       "bytes": 332,
       "sha256": "7402d6e7248fb6f856843e5095f23226cfd15dd8ff5581488613223562fbb933"
     },
     {
-      "path": "components/shopping-cart.html",
+      "path": "components/shopping-cart/component.html",
       "bytes": 3121,
       "sha256": "b8398acb0780e1dad5c6d39a346e4f789a6ebf7b6c13a492f89b9526809c6719"
     },
     {
-      "path": "components/shopping-cart.js",
+      "path": "components/shopping-cart/component.js",
       "bytes": 6372,
       "sha256": "91a11b26c4dc0881361d3c5627079e0ad7551b4b9e8c9412f18fed1cc4644aad"
     },
     {
-      "path": "components/site-footer.html",
+      "path": "components/site-footer/component.html",
       "bytes": 613,
       "sha256": "e524fc0bd4900cf89c939eb892a9495ef9f8fb5dd947d7845589297cf81025cd"
     },
     {
-      "path": "components/site-header.html",
+      "path": "components/site-header/component.html",
       "bytes": 2187,
       "sha256": "29d0d604bcd1147bc3b588c3c6ddf73ecdbfd6ff2bc58bf9f5dc41d727ed5f73"
     },
     {
-      "path": "components/stories-of-year.css",
+      "path": "components/stories-of-year/component.css",
       "bytes": 142,
       "sha256": "8b84dc660141614043749240ea2bd6294dd0ae841feb96ebd4b164a5cfd36bbb"
     },
     {
-      "path": "components/stories-of-year.html",
+      "path": "components/stories-of-year/component.html",
       "bytes": 840,
       "sha256": "8bf4ecc16dd996e3656b503e24d67c8cc180138c16efec98b420d58f31efb1ad"
     },
     {
-      "path": "components/story-card.html",
+      "path": "components/story-card/component.html",
       "bytes": 543,
       "sha256": "5f6a04e12f0fabe3010ac70c1a7eb6b58adb75345172c8a97ea16edd259c3072"
     },
     {
-      "path": "components/story-row.html",
+      "path": "components/story-row/component.html",
       "bytes": 708,
       "sha256": "94718b6d41908b57870e9e68ea1974fce5866a520c6f70e05744dd7d5aa32327"
     },
     {
-      "path": "components/transition-layer.html",
+      "path": "components/transition-layer/component.html",
       "bytes": 1003,
       "sha256": "d7f9167542f19836fce93b0dfa4d4869248cd5134a6129d816730db376a6f3d4"
     },
@@ -1161,32 +1161,32 @@
       "sha256": "e287e826f059d1a9a6386148186f9d900a2a455c464e39a2dbc53973e212904a"
     },
     {
-      "path": "pages/about.html",
+      "path": "pages/about/page.html",
       "bytes": 1544,
       "sha256": "b04d3ce9ed847e7b239cca8095c66bf9fac2f3ae6958c6a2497e2e8eb3151f23"
     },
     {
-      "path": "pages/index.html",
-      "bytes": 1432,
-      "sha256": "f7a9c687dc3c80cdeda0c6b8b148f86bfeb0532fff4ebc3537f5413a75e15ceb"
-    },
-    {
-      "path": "pages/journal/[slug].html",
+      "path": "pages/journal/[slug]/page.html",
       "bytes": 2581,
       "sha256": "ed99639185022cca5441d3fdf7b29f6f075658575b5496771f78ff01dcf15f58"
     },
     {
-      "path": "pages/journal/index.html",
+      "path": "pages/journal/page.html",
       "bytes": 875,
       "sha256": "22d4262ce776611a4b73a2584e969b55d563bb8a0af76cc335970af45cd6b45d"
     },
     {
-      "path": "pages/shop/[slug].html",
+      "path": "pages/page.html",
+      "bytes": 1432,
+      "sha256": "f7a9c687dc3c80cdeda0c6b8b148f86bfeb0532fff4ebc3537f5413a75e15ceb"
+    },
+    {
+      "path": "pages/shop/[slug]/page.html",
       "bytes": 1593,
       "sha256": "201efb81cbf37ed18d9e05b64a646899617b192027a07ba115e6842e95636ade"
     },
     {
-      "path": "pages/shop/index.html",
+      "path": "pages/shop/page.html",
       "bytes": 496,
       "sha256": "8ee6329967a53375afeab6f48b7ed73b792cb2732f270249fe75f82f4d251d20"
     },
