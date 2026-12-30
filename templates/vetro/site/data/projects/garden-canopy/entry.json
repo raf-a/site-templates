@@ -1,10 +1,10 @@
 {
-  "title": "Open Lattice",
+  "title": "Garden Canopy",
   "date": "2022-12-01",
   "featured": true,
-  "picture": "/assets/img/open-lattice.jpg",
-  "picture_alt": "A white facade of slanted openings that rises toward the sky",
-  "excerpt": "A facade that works as a sunshade and lets the daylight in.",
+  "picture": "/assets/img/garden-canopy.jpg",
+  "picture_alt": "Steel trees with wide, branching crowns, seen from below",
+  "excerpt": "Steel crowns that give shade and collect the rain for the garden below.",
   "categories": [
     {
       "category": "architecture"

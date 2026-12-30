@@ -36,6 +36,11 @@
       "sha256": "44c0f31ccba5dc8574436e541c502e04be66b2118fc7758be6ce43e97184ee02"
     },
     {
+      "path": "assets/img/garden-canopy.jpg",
+      "bytes": 846109,
+      "sha256": "8d7f8ba85cb7f83b7ba986f56ca021b2f75bd84dad356ea05824d26f73f479ee"
+    },
+    {
       "path": "assets/img/green-wall.webp",
       "bytes": 249360,
       "sha256": "044e72c1ece83999a92fb880e935bde3f272cc0fd5e8d2c0e480662f3de79e17"
@@ -51,24 +56,19 @@
       "sha256": "99639d08984605a70deefa2178b06cc11f93b5d09c262617a2f8ecf80f5145fe"
     },
     {
-      "path": "assets/img/open-lattice.jpg",
-      "bytes": 325687,
-      "sha256": "15dd2d0e3f4aa677b8338f131cda2e8726bd1faf963213784f281e3961bce8bc"
-    },
-    {
       "path": "assets/img/quiet-windows.webp",
       "bytes": 126244,
       "sha256": "a8b72c3a34a4ac883406005c0fab343d64894c978b3dda1b6bb00eed01e9409e"
     },
     {
-      "path": "assets/img/spiral-stair.webp",
-      "bytes": 118230,
-      "sha256": "7b7ef1992e6ddc642b746e3f1136f971c09420664653b40d122c21ccdeacf82c"
-    },
-    {
       "path": "assets/img/visitor.svg",
       "bytes": 239,
       "sha256": "e3102eaf95321be403598e633ac7d07c440bd8b99a3832adf1ac345b530cc8aa"
+    },
+    {
+      "path": "assets/img/woven-skylight.jpg",
+      "bytes": 450421,
+      "sha256": "e966b99a18c14576fd59053d28b7b23108b4ce83d020b5c8ecc557b726137385"
     },
     {
       "path": "components/base-layout.html",
@@ -366,6 +366,16 @@
       "sha256": "c3ee056c0d70d0b57deb0d1bf262dac7f678bdb3243aeccf179611e4a80f7214"
     },
     {
+      "path": "data/projects/garden-canopy/body.html",
+      "bytes": 185,
+      "sha256": "da7521ac817b0bce823810e41553901ed6c5ca826a2932fd8ace91ed22814062"
+    },
+    {
+      "path": "data/projects/garden-canopy/entry.json",
+      "bytes": 485,
+      "sha256": "a6a2d5bdf423cff47f6f3bffb813cec05f31e08e78f670b09010b565a18c598a"
+    },
+    {
       "path": "data/projects/green-wall/body.html",
       "bytes": 112,
       "sha256": "77dc7fa9f8d44dba2d689266a7714aad82937c367ef09763990bfeac171740c9"
@@ -396,16 +406,6 @@
       "sha256": "8cf8a93b1b4590c197c0081f81ac10beb151086aa80ba509b85f095910f6873c"
     },
     {
-      "path": "data/projects/open-lattice/body.html",
-      "bytes": 180,
-      "sha256": "45809a474c8af1acd022001290752ff47ffcfa8d799da425df576fb1f0e94d45"
-    },
-    {
-      "path": "data/projects/open-lattice/entry.json",
-      "bytes": 475,
-      "sha256": "6eb43785f61e383dd9051f457cc4ddb6662a28e9c1d8c9f1521a7a16cd4f5298"
-    },
-    {
       "path": "data/projects/quiet-windows/body.html",
       "bytes": 110,
       "sha256": "0acf5718a9e6036affdf89391fb083080853d0dfcd6a1c62bb5b9f49e677a008"
@@ -421,14 +421,14 @@
       "sha256": "b5fad850283ca98486de50cdb2a4218ea0688c0dd52b82f342c7aaad7d7fd847"
     },
     {
-      "path": "data/projects/spiral-stair/body.html",
-      "bytes": 188,
-      "sha256": "8c9094bd65ebb84778bdde825fdb96a323620172efab90b5508fc3004d5cb009"
+      "path": "data/projects/woven-skylight/body.html",
+      "bytes": 192,
+      "sha256": "30b02770274c967078e6729011eb08e769b972a29145189087b31d08717136b4"
     },
     {
-      "path": "data/projects/spiral-stair/entry.json",
-      "bytes": 415,
-      "sha256": "becdeccd83146698c35b3d22ba5c55f8d26a815b4449ac0c6a694285c0bcb428"
+      "path": "data/projects/woven-skylight/entry.json",
+      "bytes": 421,
+      "sha256": "b2b32ca53c448900df929b648efa7765d830c31d5736e2db82d8cff7920aae0e"
     },
     {
       "path": "data/site/entry.json",

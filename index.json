@@ -50,7 +50,7 @@
       "source": "https://github.com/Automattic/themes/tree/trunk/organizer",
       "pages": 5,
       "files": 75,
-      "bytes": 2932586,
+      "bytes": 2065342,
       "preview": "templates/organizer/preview.webp",
       "page": "templates/organizer/page.webp"
     },
@@ -134,7 +134,7 @@
       "source": "https://github.com/Automattic/themes/tree/trunk/vetro",
       "pages": 7,
       "files": 102,
-      "bytes": 1907603,
+      "bytes": 2760241,
       "preview": "templates/vetro/preview.webp",
       "page": "templates/vetro/page.webp"
     },

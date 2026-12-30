@@ -1,0 +1,18 @@
+{
+  "title": "Woven Skylight",
+  "date": "2022-11-17",
+  "featured": true,
+  "picture": "/assets/img/woven-skylight.jpg",
+  "picture_alt": "Bright metal strips woven around a round opening, seen from below",
+  "excerpt": "A roof opening wide enough to light a whole square, over the entrance of a hall.",
+  "categories": [
+    {
+      "category": "interiors"
+    }
+  ],
+  "tags": [
+    {
+      "tag": "metal"
+    }
+  ]
+}

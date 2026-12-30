@@ -42,33 +42,33 @@
     },
     {
       "path": "assets/img/works/america.webp",
-      "bytes": 550898,
-      "sha256": "3bed3c18d5d643e6113fd96351d0f33226eac82260754580ea690a2b1fd90510"
+      "bytes": 357568,
+      "sha256": "c99e69e56fed7e24fb709768e7a5b12df103b4cfb3a4f7a5d6288ff49d13d927"
     },
     {
       "path": "assets/img/works/devoured-by-gravity.webp",
-      "bytes": 632444,
-      "sha256": "512a0ba356daab234f0ee6dacc6489b06fa7406f34ee99ec37c14c6737fe80f1"
+      "bytes": 458068,
+      "sha256": "cc2218276f00343c4c2a75e198d70e058410c15604689ed499322df1d83761c1"
     },
     {
       "path": "assets/img/works/dont-overexpose.webp",
-      "bytes": 247080,
-      "sha256": "50352df9ed813d2785b3d75a808ebdcc72154d1f5b42e46ec5a20ae333da28e4"
+      "bytes": 163658,
+      "sha256": "f0d11be092723aa9cd2ea4a519408a5085d4dbedf5ba5bed0d5cb6cc8553819f"
     },
     {
       "path": "assets/img/works/iby-1972.webp",
-      "bytes": 485494,
-      "sha256": "91821a9db60348616a4da4593893f9ad032dbda51825f1425e53bc0eb9defcb2"
+      "bytes": 220538,
+      "sha256": "cbc39895dab00f298f74e3b037703a4e87dc7eb625c1c0457975b716c4efe11e"
     },
     {
       "path": "assets/img/works/loss-and-grief.webp",
-      "bytes": 283104,
-      "sha256": "ed6cc557d0bc4a321e764c153f4ed2e6146e8e2ae2104de255818cd2b301a431"
+      "bytes": 243290,
+      "sha256": "8920804a0da2009e4a91ae9ce18d71b3b4b38f6d49544e66a2777e056ca609ab"
     },
     {
       "path": "assets/img/works/stoic-tiger.webp",
-      "bytes": 199842,
-      "sha256": "4bb9b64d1a0ed9c20ea98c316a2b727026ce35895b8ceceda898d2c3f4f952ea"
+      "bytes": 88444,
+      "sha256": "6b6500007618f09e2090fcc1fc090ad6e0ebd8de3e966a4911aa8857ccd708b5"
     },
     {
       "path": "components/base-layout.html",
@@ -282,13 +282,13 @@
     },
     {
       "path": "data/works/america/body.html",
-      "bytes": 218,
-      "sha256": "a4cd0dcb07acd8852a52669f8b07c0677aa0d2bd893895d13b4fbba3e509195f"
+      "bytes": 233,
+      "sha256": "154b98387f23c71ef7c88fa902739cbf0b8068b3cc9b4cd9079cfc8f5cc0aa09"
     },
     {
       "path": "data/works/america/entry.json",
-      "bytes": 259,
-      "sha256": "84e75ad9c57d9e37d4a89875c089d2b18329d98a82ba4b46040ecde8752dd785"
+      "bytes": 301,
+      "sha256": "d41d6d5e363c55ab26092a45b900297267ae68f7144eeab78a03e3553111ad1b"
     },
     {
       "path": "data/works/devoured-by-gravity/body.html",
@@ -297,18 +297,18 @@
     },
     {
       "path": "data/works/devoured-by-gravity/entry.json",
-      "bytes": 263,
-      "sha256": "ee2ef81b62a638b9d5feb6a9ff0fdaae886b9566635b06d5cdadea59c56da2a1"
+      "bytes": 270,
+      "sha256": "ce60119759189c8606b00681e81d89af479f64d915f8cad24bfe8699c81e3f8f"
     },
     {
       "path": "data/works/dont-overexpose-classified-information/body.html",
-      "bytes": 206,
-      "sha256": "5d6ffa50aeb6b126a02b33bcef2e867e3109b6a18ee9739211162ba81901059f"
+      "bytes": 200,
+      "sha256": "83ae71a20ee10b50e60d6384934f66f4d08f2d29744ffb9c29a00c8abf9655e1"
     },
     {
       "path": "data/works/dont-overexpose-classified-information/entry.json",
-      "bytes": 280,
-      "sha256": "80d1615bea5273194203e20d5bcb0eeeaa47545d4a3adc55b7842fa825bac668"
+      "bytes": 278,
+      "sha256": "a4709ced3c93940e56ac808718b118ca01b151a73e6b8326b11060613d144c13"
     },
     {
       "path": "data/works/iby-1972/body.html",
@@ -322,8 +322,8 @@
     },
     {
       "path": "data/works/loss-and-grief/body.html",
-      "bytes": 237,
-      "sha256": "a42060fb30ad9843048a76e4c3cdb3dfc3cfe1f9bfc4b7798dec00c72ee1f31b"
+      "bytes": 233,
+      "sha256": "803ef801bedf7ed26143c0d10bb1269ae3b1f306c4ae62fce24d9d588f3f06f2"
     },
     {
       "path": "data/works/loss-and-grief/entry.json",
