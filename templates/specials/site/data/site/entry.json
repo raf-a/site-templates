@@ -9,6 +9,10 @@
     "html": "<strong>Book via Phone</strong> +(39) 1111-123456.<br>785 15th St, New York, NY 01234"
   },
   "list_title": "All choices",
+  "per_page": 10,
+  "previous_page": "Prev",
+  "next_page": "Next",
+  "page_title": "Page %",
   "social": [
     {
       "label": "Tumblr",

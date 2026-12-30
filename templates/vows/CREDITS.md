@@ -4,7 +4,7 @@ Design: [Vows](https://github.com/Automattic/themes/tree/trunk/vows) by Automatt
 
 ## Pictures
 
-Both are the files of the theme, unchanged, and the theme is released under GPL-2.0-or-later.
+`veil.jpg` is the file of the theme, unchanged, and the theme is released under GPL-2.0-or-later.
 
 - `assets/img/veil.jpg`: a veil with beads. **Made with AI**: the theme's readme says "All images used in the templates were generated with AI using Midjourney."
 - `assets/img/paper.png`: the grain of the paper, drawn for this template with a script, after the grain of the theme (diagonal grooves, four pixels apart, equally strong). The file of the theme is "Groovepaper" by Isaac, whose license we could not confirm.

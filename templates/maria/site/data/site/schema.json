@@ -60,7 +60,7 @@
     },
     "action_url": {
       "type": "url",
-      "label": "Link of the header button"
+      "label": "Link of the header button. Empty: the email"
     },
     "resume_pdf": {
       "type": "url",

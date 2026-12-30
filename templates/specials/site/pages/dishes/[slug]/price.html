@@ -1,7 +1,7 @@
 <base-layout sb:page-for="d in dishes(where: d.price)" sb:bind:title="{d.price}">
   <div class="has-global-padding">
     <div class="alignwide">
-      <list-heading look="archive" title="Tag" sb:bind:topic="{d.price}"></list-heading>
+      <list-heading look="archive" title="Tag:" sb:bind:topic="{d.price}"></list-heading>
       <dish-list>
         <ul sb:for="s in sections(sort:order)">
           <dish-row look="list" sb:for="e in dishes(where: e.section.slug == s.slug and e.price == d.price, sort:order)" sb:bind:title="{e.title}" sb:bind:text="{e.text}" sb:bind:price="{e.price}" sb:bind:price-url="{e.url}price/"></dish-row>

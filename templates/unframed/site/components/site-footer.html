@@ -1,7 +1,7 @@
 <template>
   <footer class="site-footer">
     <div class="wrap site-footer-inner">
-      <p sb:text="© {site.copyright} {site.title}. All rights reserved."></p>
+      <p><span>©</span> <span sb:text="{site.copyright}"></span> <span sb:text="{site.title}"></span><span>. All rights reserved.</span></p>
       <ul class="site-footer-links">
         <li sb:for="link in site.social"><a sb:bind:href="{link.url}" rel="me noopener" sb:text="{link.label}"></a></li>
         <li><a href="/privacy/">Privacy</a></li>

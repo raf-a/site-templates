@@ -12,7 +12,7 @@
       </nav>
       <div class="ml-auto flex items-center gap-1.5 md:ml-2">
         <theme-toggle></theme-toggle>
-        <a class="btn btn-primary btn-sm ml-1 hidden sm:inline-flex" sb:bind:href="{site.action_url}" sb:text="{site.action_label}"></a>
+        <a class="btn btn-primary btn-sm ml-1 hidden sm:inline-flex" sb:if="site.action_url" sb:bind:href="{site.action_url}" sb:text="{site.action_label}"></a><a class="btn btn-primary btn-sm ml-1 hidden sm:inline-flex" sb:else sb:bind:href="mailto:{site.email}" sb:text="{site.action_label}"></a>
         <button type="button" class="grid size-10 place-items-center rounded-full hover:bg-sunken md:hidden" commandfor="mobile-nav" command="show-modal" aria-haspopup="dialog" aria-label="Menu">
           <svg-icon name="menu" look="size-5"></svg-icon>
         </button>
@@ -35,7 +35,7 @@
         </ul>
       </nav>
       <div class="shell mt-8">
-        <a class="btn btn-primary w-full" sb:bind:href="{site.action_url}" sb:text="{site.action_label}"></a>
+        <a class="btn btn-primary w-full" sb:if="site.action_url" sb:bind:href="{site.action_url}" sb:text="{site.action_label}"></a><a class="btn btn-primary w-full" sb:else sb:bind:href="mailto:{site.email}" sb:text="{site.action_label}"></a>
       </div>
     </dialog>
   </header>

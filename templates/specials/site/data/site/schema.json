@@ -52,6 +52,22 @@
       "type": "text",
       "label": "Title of the list of all dishes"
     },
+    "per_page": {
+      "type": "number",
+      "label": "Lists, dishes on one page (empty: all)"
+    },
+    "previous_page": {
+      "type": "text",
+      "label": "Lists, link to the page before"
+    },
+    "next_page": {
+      "type": "text",
+      "label": "Lists, link to the next page"
+    },
+    "page_title": {
+      "type": "text",
+      "label": "Lists, page in the title of the tab (% is the number)"
+    },
     "footer_note": {
       "type": "text",
       "label": "Footer, after “Back to top”"

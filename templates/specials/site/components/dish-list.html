@@ -1,3 +1,6 @@
 <template sb:scoped>
-  <div class="dish-list"><slot></slot></div>
+  <div class="dish-list">
+    <div class="rows"><slot></slot></div>
+    <list-pages sb:bind:size="{site.per_page}"></list-pages>
+  </div>
 </template>

@@ -1,6 +1,6 @@
 :host { gap: 2em var(--wp--preset--spacing--30); margin-bottom: 1.75em; }
 .wp-block-column.picture { flex: 0 1 40px; line-height: 0; }
-.picture img { border-radius: 20px; box-sizing: border-box; filter: var(--wp--preset--duotone--default); }
+.picture img { border-radius: 20px; box-sizing: border-box; filter: url(#wp-duotone-default); }
 .date { margin-top: 0; }
 .date a { color: var(--wp--preset--color--secondary); }
 .reply { font-size: var(--wp--preset--font-size--small); font-weight: 600; letter-spacing: 0.05rem; text-transform: uppercase; }

@@ -220,7 +220,7 @@ h4, h5 { text-transform: uppercase; }
 .wp-block-post-content figcaption { text-align: center; }
 .wp-block-post-content :where(ul, ol) { box-sizing: border-box; padding-left: var(--wp--style--block-gap); }
 .wp-block-post-content blockquote { border: solid var(--wp--preset--color--contrast); border-width: 0 0 0 1px; box-sizing: border-box; font-style: italic; padding-left: var(--wp--style--block-gap); }
-.wp-block-post-content hr { border: solid currentColor; border-width: 0 0 1px; max-width: 10rem; width: 100%; }
+.wp-block-post-content hr { color: var(--wp--preset--color--contrast); border: solid currentColor; border-width: 0 0 1px; max-width: 10rem; width: 100%; }
 .wp-block-post-content pre { border: 1px solid; box-sizing: border-box; font-family: monospace; font-size: var(--wp--preset--font-size--small); line-height: 1.25; padding: var(--wp--preset--spacing--30); white-space: pre-wrap; }
 .wp-block-post-content table { border-collapse: collapse; width: 100%; }
 .wp-block-post-content :where(td, th) { border: 1px solid; padding: 0.5em; }

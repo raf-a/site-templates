@@ -17,7 +17,7 @@
     },
     "section": {
       "type": "reference",
-      "label": "Section",
+      "label": "Section (a dish without one is not on the home page)",
       "to": "sections"
     },
     "order": {
