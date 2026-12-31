@@ -9,7 +9,7 @@
   box-sizing: border-box;
   font-size: 1em;
   height: 1.5em;
-  margin: 0 1em 0 0;
+  margin-block: 0; margin-inline: 0 1em;
   min-height: 1.5em;
   min-width: 1.5em;
   overflow: hidden;
@@ -25,7 +25,7 @@
 .wc-block-components-checkbox .wc-block-components-checkbox__mark {
   fill: #000;
   height: 1.125em;
-  margin-left: 0.1875em;
+  margin-inline-start: 0.1875em;
   margin-top: 0.0625em;
   pointer-events: none;
   position: absolute;

@@ -76,14 +76,14 @@ body {
   -moz-osx-font-smoothing: grayscale;
   -webkit-font-smoothing: antialiased;
 }
-.has-global-padding { padding-right: var(--wp--custom--spacing--outer); padding-left: var(--wp--custom--spacing--outer); }
-.has-global-padding > .alignfull { margin-right: calc(var(--wp--custom--spacing--outer) * -1); margin-left: calc(var(--wp--custom--spacing--outer) * -1); }
+.has-global-padding { padding-inline-end: var(--wp--custom--spacing--outer); padding-inline-start: var(--wp--custom--spacing--outer); }
+.has-global-padding > .alignfull { margin-inline-end: calc(var(--wp--custom--spacing--outer) * -1); margin-inline-start: calc(var(--wp--custom--spacing--outer) * -1); }
 :where(.wp-site-blocks) > * { margin-block-start: 1.5rem; margin-block-end: 0; }
 :where(.wp-site-blocks) > :first-child { margin-block-start: 0; }
 :root :where(.is-layout-flow, .is-layout-constrained) > * { margin-block-start: var(--wp--style--block-gap); margin-block-end: 0; }
 :root :where(.is-layout-flow, .is-layout-constrained) > :first-child { margin-block-start: 0; }
 .has-no-gap > *, .has-no-gap > * + * { margin-block-start: 0; margin-block-end: 0; }
-.is-layout-constrained > :where(:not(.alignfull)) { max-width: var(--wp--style--global--content-size); margin-left: auto !important; margin-right: auto !important; }
+.is-layout-constrained > :where(:not(.alignfull)) { max-width: var(--wp--style--global--content-size); margin-inline-start: auto !important; margin-inline-end: auto !important; }
 .is-layout-constrained > .alignwide { max-width: var(--wp--style--global--wide-size); }
 :root :where(.is-layout-flex) { gap: 1.5rem; }
 body .is-layout-flex { display: flex; }
@@ -137,7 +137,7 @@ h6 { font-size: 1rem; letter-spacing: 1px; line-height: 1.4; text-transform: upp
 /* For screen readers. */
 .screen-reader-text { border: 0; clip-path: inset(50%); height: 1px; margin: -1px; overflow: hidden; overflow-wrap: normal !important; padding: 0; position: absolute; width: 1px; word-break: normal !important; }
 .skip-link.screen-reader-text { position: absolute !important; }
-.skip-link.screen-reader-text:focus { background-color: #eee; clip-path: none; color: #444; display: block; font-size: 1em; height: auto; left: 5px; line-height: normal; padding: 15px 23px 14px; text-decoration: none; top: 5px; width: auto; z-index: 100000; }
+.skip-link.screen-reader-text:focus { background-color: #eee; clip-path: none; color: #444; display: block; font-size: 1em; height: auto; inset-inline-start: 5px; line-height: normal; padding: 15px 23px 14px; text-decoration: none; top: 5px; width: auto; z-index: 100000; }
 
 /* While the menu is open, the page behind it stays still. */
 html.has-modal-open { overflow: hidden; }

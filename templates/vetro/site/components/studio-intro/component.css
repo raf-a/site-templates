@@ -1,6 +1,6 @@
 /* The spaces are those of the theme: 24px of WordPress above and below its empty blocks of 32px and 90px. */
 :host { padding-bottom: 90px; }
-h1 { margin-top: 0; text-align: left; }
+h1 { margin-top: 0; text-align: start; }
 .wp-block-columns { margin-block-start: 80px; }
 .wp-block-columns > .wp-block-column { flex: 0 1 100%; }
 .text { font-size: var(--wp--preset--font-size--small); line-height: 1.4; }

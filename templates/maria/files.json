@@ -7,8 +7,8 @@
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 35411,
-      "sha256": "9430c65bfa608667f2947a9089cc85b38c7ff0f203b64d28ac3f635a59681d7d"
+      "bytes": 35640,
+      "sha256": "d19190377c0adab5b17bbfaa2e83771d65dd315756b763c4484e3870966d731a"
     },
     {
       "path": "assets/fonts/hanken-grotesk/OFL.txt",
@@ -172,8 +172,8 @@
     },
     {
       "path": "components/cookie-consent/component.css",
-      "bytes": 797,
-      "sha256": "023a639de5dd6c411a65775ab21084871cfe800b03a7b455a0e0199f55080ce5"
+      "bytes": 881,
+      "sha256": "6f40ace9cd63df7497d3b55056c0fcff02dda8c787bdcc58b9c4cfa0f2a6a4dc"
     },
     {
       "path": "components/cookie-consent/component.html",
@@ -312,8 +312,8 @@
     },
     {
       "path": "components/svg-icon/component.html",
-      "bytes": 11350,
-      "sha256": "1fad68a1d724d171ca94394f5edf928cc80701c4bd52a13ef128686157116c65"
+      "bytes": 11377,
+      "sha256": "7e625b6a31c6b0d7241b1a09b3ab973a09f335a41caf3230d950e4fc380b82e5"
     },
     {
       "path": "components/testimonial-card/component.html",

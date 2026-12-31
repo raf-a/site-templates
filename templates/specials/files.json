@@ -7,8 +7,8 @@
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 18784,
-      "sha256": "7e5343db52718f970bd780f6e02d76db489accf51397a0fd90c3cbc6347d9395"
+      "bytes": 18866,
+      "sha256": "3be9ff4918bc782a933333a00322ef5566551b2b41e231164d40512564b338b2"
     },
     {
       "path": "assets/fonts/OFL.txt",
@@ -142,8 +142,8 @@
     },
     {
       "path": "components/dish-row/component.css",
-      "bytes": 469,
-      "sha256": "3468feb3ca4019d586fa91fbce0476c9100ca9171e474b27ac191ac268a9846d"
+      "bytes": 478,
+      "sha256": "f9e8975c7074365e5e189b313f8b48734d2fdef5afb2affc0f0879335322ade0"
     },
     {
       "path": "components/dish-row/component.html",
@@ -182,8 +182,8 @@
     },
     {
       "path": "components/list-pages/component.css",
-      "bytes": 319,
-      "sha256": "5f734636b9f4c0d67a6a1d7e028edb818de5aa76486a5abd6b58355f25eb7ec5"
+      "bytes": 324,
+      "sha256": "ca4224bbfb27cdbcfca6bc9c2fcc04ff04a6676ad000720a13f6caa7dafd8214"
     },
     {
       "path": "components/list-pages/component.html",
@@ -197,8 +197,8 @@
     },
     {
       "path": "components/not-found/component.css",
-      "bytes": 389,
-      "sha256": "9f7746505f22730e9bf8f22c94711f64496ee342bb00d2e062ce65981d2d6911"
+      "bytes": 390,
+      "sha256": "4cae9d2cb96cbc5069d6634e412b39ee9f5b85e550d22f9a4b141d945c9e7e43"
     },
     {
       "path": "components/not-found/component.html",
@@ -217,8 +217,8 @@
     },
     {
       "path": "components/picture-tints/component.css",
-      "bytes": 212,
-      "sha256": "172df6e512d9f2d00bfed2dfe630e674794332c79d0b195a392f30a30f78f2aa"
+      "bytes": 226,
+      "sha256": "2a441deb72d56562035da18350351bc0fa61831e59cf72f9a9f843ac5c1ff8b4"
     },
     {
       "path": "components/picture-tints/component.html",
@@ -227,8 +227,8 @@
     },
     {
       "path": "components/search-form/component.css",
-      "bytes": 792,
-      "sha256": "e651cfb7c0a07f92e99568f5184daa246e94678c7263b9e6b6d6dae769f850a8"
+      "bytes": 800,
+      "sha256": "267b08edea2a4390256d830f5981c4d2bd5f4b66aafdb9a02bafe78791885f9b"
     },
     {
       "path": "components/search-form/component.html",
@@ -252,8 +252,8 @@
     },
     {
       "path": "components/site-footer/component.css",
-      "bytes": 1756,
-      "sha256": "10f411525f3f4a33f348454d11b165c06982301b0e290f53afae07cdd05fd1b1"
+      "bytes": 1771,
+      "sha256": "1e21c46bb95f3db895469deb5e85b95ee6669710eaf3d2ca4b1989fae59aa7b1"
     },
     {
       "path": "components/site-footer/component.html",

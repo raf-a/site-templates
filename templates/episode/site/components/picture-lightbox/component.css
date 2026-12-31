@@ -494,3 +494,11 @@ picture-lightbox {
 .pswp--minimal--dark .pswp__top-bar {
     background: none;
 }
+
+.pswp {
+    direction: ltr;
+}
+
+.pswp__caption__center {
+    unicode-bidi: plaintext;
+}

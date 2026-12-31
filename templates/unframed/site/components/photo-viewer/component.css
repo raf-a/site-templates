@@ -69,12 +69,12 @@ photo-viewer {
 .viewer-button {
   min-width: 2.75rem;
   height: var(--header-height);
-  text-align: left;
+  text-align: start;
   transition: opacity 0.2s;
 }
 
 .viewer-button:last-child {
-  text-align: right;
+  text-align: end;
 }
 
 @media (hover: hover) {

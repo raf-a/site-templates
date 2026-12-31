@@ -9,7 +9,7 @@
   font-weight: 600;
   padding: 0.25em 0.75em;
   position: absolute;
-  right: 4px;
+  inset-inline-end: 4px;
   text-align: center;
   text-transform: uppercase;
   top: 4px;

@@ -7,8 +7,8 @@
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 14906,
-      "sha256": "d703fc7b16ee078e9cb40f8db0ceed3c78768cbf6a1d2f739e92479f5a8263c0"
+      "bytes": 15001,
+      "sha256": "3a00c05ecb2d3e112305fc0379bd1448b7bbc65352aba325b9d8fc85f9975b43"
     },
     {
       "path": "assets/fonts/OFL.txt",
@@ -147,8 +147,8 @@
     },
     {
       "path": "components/post-comments/component.css",
-      "bytes": 1579,
-      "sha256": "2673f1ac9d2db8467637cf4fc0e6b01ae7677bb9c570813db71132b8bb6b9062"
+      "bytes": 1595,
+      "sha256": "a978f82942543e396d477aae727fd6f9d1f34244bf9bd5cd3c54e12a1eb49a98"
     },
     {
       "path": "components/post-comments/component.html",
@@ -212,8 +212,8 @@
     },
     {
       "path": "components/search-form/component.css",
-      "bytes": 655,
-      "sha256": "c8f2f0a71695f0cb4d0632cd34e0364d49f793125e552181f339af4d0e86df7f"
+      "bytes": 676,
+      "sha256": "37ebf39eb34e43e754452a8e96d267425c4d40aeb4097ae84d5c37e894158c93"
     },
     {
       "path": "components/search-form/component.html",

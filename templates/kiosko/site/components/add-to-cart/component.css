@@ -1,5 +1,5 @@
 .woocommerce div.product form.cart div.quantity { display: inline-block; float: none; vertical-align: middle; }
-.woocommerce div.product form.cart div.quantity .qty { margin-right: 0.5rem; }
+.woocommerce div.product form.cart div.quantity .qty { margin-inline-end: 0.5rem; }
 .woocommerce div.product form.cart button.single_add_to_cart_button,
 .woocommerce div.product form.cart button[name="add-to-cart"] { display: inline-block; float: none; margin-top: 0; margin-bottom: 0; vertical-align: middle; }
 .woocommerce .quantity input[type="number"] { width: 3em; }
@@ -18,7 +18,7 @@
 }
 .wc-block-add-to-cart-form { width: unset; }
 .wc-block-add-to-cart-form .input-text { font-size: var(--wp--preset--font-size--small); padding: 0.9rem 1.1rem; }
-.wc-block-add-to-cart-form .quantity { display: inline-block; float: none; margin-right: 4px; vertical-align: middle; }
-.wc-block-add-to-cart-form .quantity .qty { margin-right: 0.5rem; text-align: center; width: 3.631em; }
+.wc-block-add-to-cart-form .quantity { display: inline-block; float: none; margin-inline-end: 4px; vertical-align: middle; }
+.wc-block-add-to-cart-form .quantity .qty { margin-inline-end: 0.5rem; text-align: center; width: 3.631em; }
 /* own */
 add-to-cart { display: block; }

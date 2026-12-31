@@ -6,5 +6,6 @@ list-pages { display: contents; }
 /* Without numbers, one link stands at each end. */
 .wp-block-query-pagination:not(:has(.wp-block-query-pagination-numbers)) { justify-content: space-between; }
 .wp-block-query-pagination:not(:has(.wp-block-query-pagination-numbers)) > .wp-block-query-pagination-next { margin-inline-start: auto; }
-.wp-block-query-pagination-previous-arrow { display: inline-block; margin-right: 1ch; }
-.wp-block-query-pagination-next-arrow { display: inline-block; margin-left: 1ch; }
+.wp-block-query-pagination-previous-arrow { display: inline-block; margin-inline-end: 1ch; }
+.wp-block-query-pagination-next-arrow { display: inline-block; margin-inline-start: 1ch; }
+:is(.wp-block-query-pagination-previous-arrow, .wp-block-query-pagination-next-arrow):where(:dir(rtl)) { scale: -1 1; }

@@ -20,7 +20,7 @@
   .wc-block-cart .wc-block-cart__submit-container--sticky { display: none; }
 }
 @media (max-width: 782px) {
-  .wc-block-cart .wc-block-cart__submit-container--sticky { background: #fff; bottom: 0; box-sizing: border-box; left: 0; padding: 16px; position: fixed; width: 100%; z-index: 9999; }
+  .wc-block-cart .wc-block-cart__submit-container--sticky { background: #fff; bottom: 0; box-sizing: border-box; inset-inline-start: 0; padding: 16px; position: fixed; width: 100%; z-index: 9999; }
   .wc-block-cart .wc-block-cart__submit-container--sticky::before {
     box-shadow: currentcolor 0 -10px 20px 10px;
     color: rgba(204, 204, 204, 0.3);
@@ -46,7 +46,7 @@
 }
 .wp-block-separator { border-width: 2px medium medium; border-style: solid none none; border-color: currentcolor; }
 :root :where(.wp-block-separator.is-style-dots) { height: auto; line-height: 1; text-align: center; }
-:root :where(.wp-block-separator.is-style-dots)::before { color: currentcolor; content: "···"; font-family: serif; font-size: 1.5em; letter-spacing: 2em; padding-left: 2em; }
+:root :where(.wp-block-separator.is-style-dots)::before { color: currentcolor; content: "···"; font-family: serif; font-size: 1.5em; letter-spacing: 2em; padding-inline-start: 2em; }
 .wp-block-separator.is-style-dots { background: none !important; border: none !important; }
 /* own */
 shopping-cart { display: block; }

@@ -15,6 +15,7 @@ customElements.define(
       const status = gallery.querySelector("[data-gallery-status]")
       const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)")
       const say = (text, index) => text.replace("%", index + 1).replace("$", slides.length)
+      const rtl = () => getComputedStyle(this).direction === "rtl"
       let current = 0
 
       /** Shows photo `index`, wrapping around at both ends. */
@@ -32,9 +33,11 @@ customElements.define(
       const revealThumb = (thumb) => {
         const box = thumb.getBoundingClientRect()
         const view = row.getBoundingClientRect()
-        // The row runs to the screen's edge, past its 12px right padding.
-        const right = view.right - parseFloat(getComputedStyle(row).paddingRight)
-        const offset = box.left < view.left ? box.left - view.left : Math.max(0, box.right - right)
+        // The row runs to the screen's edge, past its 12px padding at the end.
+        const end = parseFloat(getComputedStyle(row).paddingInlineEnd)
+        const left = view.left + (rtl() ? end : 0)
+        const right = view.right - (rtl() ? 0 : end)
+        const offset = box.left < left ? box.left - left : Math.max(0, box.right - right)
         if (offset) row.scrollBy({ left: offset, behavior: reducedMotion.matches ? "auto" : "smooth" })
       }
 
@@ -54,7 +57,7 @@ customElements.define(
         const step = { ArrowLeft: -1, ArrowRight: 1 }[event.key]
         if (!step) return
         event.preventDefault()
-        show(current + step)
+        show(current + (rtl() ? -step : step))
         if (row.contains(document.activeElement)) thumbs[current].focus({ preventScroll: true })
       }
       gallery.addEventListener("keydown", onKey)

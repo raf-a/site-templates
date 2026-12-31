@@ -1,3 +1,4 @@
 :host { display: inline-flex; gap: 8px; align-items: center; font-size: 15px; font-weight: 500; border-bottom: 1px solid currentColor; padding-bottom: 3px; }
 .arr { transition: transform .3s var(--ease); }
+.arr:where(:dir(rtl)) { scale: -1 1; }
 :host:hover .arr { transform: translateX(4px); }

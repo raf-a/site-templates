@@ -7,8 +7,8 @@
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 8881,
-      "sha256": "2272bfe2abeaccc45a928b26de215730f7783acc136be8941ebfbc577446f4bb"
+      "bytes": 8934,
+      "sha256": "c7451f8d927e429901a20c014c8485a92ab779fd64f7cc283690d0d7013e55a2"
     },
     {
       "path": "assets/fonts/OFL.txt",
@@ -92,8 +92,8 @@
     },
     {
       "path": "components/not-found/component.css",
-      "bytes": 257,
-      "sha256": "9a47bd8fe7107bd89c176a88faa0838c0b32e8e130b0b2a1934e609e249b5eb5"
+      "bytes": 259,
+      "sha256": "d0445c0ba9a197a7e515ac8fb25bd7fbe6f0f7dbf64736af7aaba48e1c01d847"
     },
     {
       "path": "components/not-found/component.html",
@@ -102,8 +102,8 @@
     },
     {
       "path": "components/picture-tones/component.css",
-      "bytes": 212,
-      "sha256": "668436f9c937262ba90a317926d2ab099b1202f6f53a2762592cf6a941b1d48b"
+      "bytes": 226,
+      "sha256": "f8325c54422d6b2572856e89ccff0a388745bfce5da4364b3e86a95eff23a0d5"
     },
     {
       "path": "components/picture-tones/component.html",
@@ -132,8 +132,8 @@
     },
     {
       "path": "components/project-comments/component.css",
-      "bytes": 1585,
-      "sha256": "e1a81b8e48d1abf12f4a2ba27a16d7d2d47829782b208594a5df16c2fd09464d"
+      "bytes": 1619,
+      "sha256": "0eca040ee0f5e08c16e8431ce231874358195f10c34ddcf7af338f556fc7885f"
     },
     {
       "path": "components/project-comments/component.html",
@@ -157,8 +157,8 @@
     },
     {
       "path": "components/project-heading/component.css",
-      "bytes": 400,
-      "sha256": "b98bddd865bd795164aaf8b290edb915703abdb25ab72c77d3aa1dd2f0f5d644"
+      "bytes": 405,
+      "sha256": "691c774eedbfe23c600c89f1f085b719f33af65c9375f73ebbb8c76ec84e402c"
     },
     {
       "path": "components/project-heading/component.html",
@@ -167,8 +167,8 @@
     },
     {
       "path": "components/project-index/component.css",
-      "bytes": 54,
-      "sha256": "a3df05c6c599f5a8990b9cba30567a027ef4f57518f3bb300630a1a0bc7e0187"
+      "bytes": 59,
+      "sha256": "843bfcbbb4ab395c3dab2916623fe58276b59e4c74abd62d4fab0f0c84ecfa05"
     },
     {
       "path": "components/project-index/component.html",
@@ -187,8 +187,8 @@
     },
     {
       "path": "components/project-row/component.css",
-      "bytes": 270,
-      "sha256": "8e6a5769264eac1125901b0044b6e500a1aa474d5696ed9cdb0f886c8e19688b"
+      "bytes": 271,
+      "sha256": "9e18a5ad6fce30a3e840d94c2f30edbcdc1f26339642b66ad7339f51f19ca716"
     },
     {
       "path": "components/project-row/component.html",
@@ -207,8 +207,8 @@
     },
     {
       "path": "components/search-form/component.css",
-      "bytes": 1041,
-      "sha256": "ca1d187c3b1439e2895df86dc77495d56fcabb2c3e14c56d5db85d4242e6327b"
+      "bytes": 1049,
+      "sha256": "7fc389bc9d2c13ec1f25f32059aaebcbfe6112e54f1d420ee3ce0c4bc9048f9b"
     },
     {
       "path": "components/search-form/component.html",
@@ -232,8 +232,8 @@
     },
     {
       "path": "components/search-results/component.css",
-      "bytes": 540,
-      "sha256": "bbfbc93ad726fb32a7c03fee4b46f7c9590cbade7b86f7e175b8aea1b9072a76"
+      "bytes": 545,
+      "sha256": "ffabeab2788db166a56684f6894de651397f7dea44ce9c8d0a1d5df481377767"
     },
     {
       "path": "components/search-results/component.html",
@@ -242,8 +242,8 @@
     },
     {
       "path": "components/site-footer/component.css",
-      "bytes": 549,
-      "sha256": "885a5e12c86da5e2aa3ecc2c1ac5bd694593e4ada6e03ee5cc0d555b8a8d064e"
+      "bytes": 562,
+      "sha256": "ddc7838d17dc90e209784f47939ddd87b96c4816ec1f42b4da6b56070609824b"
     },
     {
       "path": "components/site-footer/component.html",
@@ -262,8 +262,8 @@
     },
     {
       "path": "components/site-menu/component.css",
-      "bytes": 2622,
-      "sha256": "9a74031f2f61b57bb7340f3fa7629381fa3221417eea5bf9d06fe990dd1750b0"
+      "bytes": 2633,
+      "sha256": "55df99ee9967b4aadc2ed22d353d04ec0790ee9bb5f4f82f531126e44b490885"
     },
     {
       "path": "components/site-menu/component.html",
@@ -277,8 +277,8 @@
     },
     {
       "path": "components/studio-intro/component.css",
-      "bytes": 932,
-      "sha256": "967488b953971de0d94e0d70efef18d87ee1f09fcaa433b97dad0081d93bca4c"
+      "bytes": 933,
+      "sha256": "65c3f6f6869be987a50a0e040d2cb8bcf86cfff272da5f8043cb03d53d4822ce"
     },
     {
       "path": "components/studio-intro/component.html",

@@ -1,4 +1,4 @@
-img { border-radius: 1.5em; display: block; float: left; height: 2.5em; margin-right: 0.75em; margin-top: 0.5em; width: 2.5em; }
+img { border-radius: 1.5em; display: block; float: inline-start; height: 2.5em; margin-inline-end: 0.75em; margin-top: 0.5em; width: 2.5em; }
 b { font-weight: 400; }
 p { line-height: 1.8; }
 footer, .reply { font-size: 0.875em; }

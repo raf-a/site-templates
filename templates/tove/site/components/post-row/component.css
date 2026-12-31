@@ -4,4 +4,4 @@
 .picture img { height: 150px; }
 h2 { margin-block: 0; }
 hr { margin-block: 0; }
-:host:not([data-with-picture]) .date { text-align: right; }
+:host:not([data-with-picture]) .date { text-align: end; }

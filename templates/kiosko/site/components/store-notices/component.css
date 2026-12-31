@@ -1,9 +1,9 @@
 .woocommerce.wc-block-store-notices.alignwide { max-width: var(--wp--style--global--wide-size); }
-.wc-block-components-notice-banner > .wc-block-components-notice-banner__content:last-child { padding-right: 0; }
+.wc-block-components-notice-banner > .wc-block-components-notice-banner__content:last-child { padding-inline-end: 0; }
 .wc-block-components-notice-banner > .wc-block-components-notice-banner__content .wc-forward {
   appearance: none;
   border: 0;
-  float: right;
+  float: inline-end;
   margin: 0;
   opacity: 0.6;
   text-decoration-line: underline;

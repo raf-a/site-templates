@@ -3,13 +3,13 @@
 .row { border: var(--line) solid; }
 .stripe { background-color: var(--wp--preset--color--tertiary); flex-basis: 1%; }
 .words { border: solid; border-width: 0 var(--line); flex-basis: 98%; padding: calc(var(--wp--preset--spacing--20) + 2 * var(--vh)) var(--wp--preset--spacing--50) calc(var(--wp--preset--spacing--20) + 4 * var(--vh)); }
-.name { font-family: var(--font-name); font-size: 6.5vw; letter-spacing: -0.3rem; margin: 0; text-align: left; }
+.name { font-family: var(--font-name); font-size: 6.5vw; letter-spacing: -0.3rem; margin: 0; text-align: start; }
 .facts { gap: var(--wp--preset--spacing--50); margin-top: 1rem; }
 .contact { display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; }
 p { margin: 0; }
 .end { flex-grow: 1; gap: var(--wp--preset--spacing--50); justify-content: space-between; }
 /* The least width keeps the networks on the right of the second line. */
-.links { gap: var(--wp--preset--spacing--30); text-align: left; }
+.links { gap: var(--wp--preset--spacing--30); text-align: start; }
 @media (min-width: 480px) { .links { min-width: 20em; } }
 .social { font-size: 24px; list-style: none; margin: 0; padding: 0; text-indent: 0; }
 .social li { background-color: var(--wp--preset--color--primary); border-radius: 9999px; color: var(--wp--preset--color--background); display: inline-block; }
@@ -17,4 +17,4 @@ p { margin: 0; }
 .social li:hover { transform: scale(1.1); }
 .social a, .social a:hover { align-items: center; color: currentColor; display: flex; line-height: 0; min-height: 1em; padding: .25em; text-decoration: none; }
 .social svg { fill: currentColor; height: 1em; width: 1em; }
-.social span { font-size: .65em; margin-left: .5em; margin-right: .5em; }
+.social span { font-size: .65em; margin-inline-start: .5em; margin-inline-end: .5em; }

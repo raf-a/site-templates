@@ -1,7 +1,7 @@
 <template sb:props="section:text?" sb:scoped>
   <header class="hdr"><div class="wrap in">
     <a class="logo" href="/" sb:bind:aria-label="{site.title} home" sb:text="{site.wordmark}"></a>
-    <nav class="nav" aria-label="Main" sb:bind:data-section="{section}">
+    <nav class="nav" aria-label="Main" sb:bind:data-section="{section | address}">
       <button type="button" aria-expanded="false" data-mega>Products</button>
       <a sb:for="link in site.menu" sb:bind:href="{link.url}"><span class="on" sb:if="link.url == section" sb:text="{link.label}"></span><span sb:else sb:text="{link.label}"></span></a>
     </nav>

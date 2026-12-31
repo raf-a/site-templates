@@ -135,7 +135,7 @@ episode-comments {
 }
 
 .comments-signin span {
-    margin-right: 0.4rem;
+    margin-inline-end: 0.4rem;
     font-size: 15px;
 }
 
@@ -181,7 +181,7 @@ episode-comments {
 
 .comments-sort-menu {
     position: absolute;
-    left: -1.6rem;
+    inset-inline-start: -1.6rem;
     width: 14.4rem;
     padding: 0.4rem 0;
     margin-top: 0.6rem;
@@ -197,7 +197,7 @@ episode-comments {
     font-size: 1.4rem;
     font-weight: 500;
     color: rgb(82, 82, 82);
-    text-align: left;
+    text-align: start;
 }
 
 .comments-box .comments-sort-menu button:hover {
@@ -228,7 +228,7 @@ episode-comments {
     flex: none;
     flex-direction: column;
     align-items: center;
-    margin-right: 0.8rem;
+    margin-inline-end: 0.8rem;
 }
 
 .comment-avatar {
@@ -257,9 +257,9 @@ episode-comments {
 .episode-comment:has(+ .comments-replies) .comment-side::after {
     flex-grow: 1;
     align-self: flex-start;
-    margin-left: 1.6rem;
+    margin-inline-start: 1.6rem;
     content: "";
-    border-left: 1px solid var(--comment-line);
+    border-inline-start: 1px solid var(--comment-line);
 }
 
 .episode-comment:has(+ .comments-replies) .comment-main {
@@ -267,20 +267,20 @@ episode-comments {
 }
 
 .comments-replies {
-    margin-left: 3.2rem;
+    margin-inline-start: 3.2rem;
 }
 
 .comments-replies .episode-comment::before {
     position: absolute;
     top: 0;
-    left: -1.6rem;
+    inset-inline-start: -1.6rem;
     width: 1.2rem;
     height: 1.6rem;
     pointer-events: none;
     content: "";
     border-bottom: 1px solid var(--comment-line);
-    border-left: 1px solid var(--comment-line);
-    border-bottom-left-radius: 12px 16px;
+    border-inline-start: 1px solid var(--comment-line);
+    border-end-start-radius: 12px 16px;
 }
 
 .comment-main {
@@ -303,7 +303,7 @@ episode-comments {
 }
 
 .comment-facts {
-    padding-right: 1.6rem;
+    padding-inline-end: 1.6rem;
     font-size: 1.3rem;
     line-height: 1.375;
     color: var(--comment-quiet);
@@ -325,7 +325,7 @@ episode-comments {
 }
 
 .comment-text {
-    padding-right: 1.6rem;
+    padding-inline-end: 1.6rem;
     margin-bottom: 0.8rem;
     font-size: 1.5rem;
     line-height: 1.5;
@@ -389,8 +389,8 @@ episode-comments {
 .comments-dialog .comments-close {
     position: absolute;
     top: 3.6rem;
-    right: 3.2rem;
-    padding: 4px 0 4px 4px;
+    inset-inline-end: 3.2rem;
+    padding-block: 4px; padding-inline: 4px 0;
     opacity: 0.3;
     transition: opacity 0.1s ease-out;
 }
@@ -418,7 +418,7 @@ episode-comments {
     }
 
     .comment-side {
-        margin-right: 1.2rem;
+        margin-inline-end: 1.2rem;
     }
 
     .comments-thread:has(.comments-replies) {
@@ -430,13 +430,13 @@ episode-comments {
     }
 
     .comments-replies {
-        margin-left: 3.6rem;
+        margin-inline-start: 3.6rem;
     }
 
     .comments-replies .episode-comment::before {
-        left: -2rem;
+        inset-inline-start: -2rem;
         width: 1.6rem;
-        border-bottom-left-radius: 16px;
+        border-end-start-radius: 16px;
     }
 
     .comments-box .comment-main h4,
@@ -476,7 +476,7 @@ episode-comments {
 
     .comments-dialog .comments-close {
         top: 2rem;
-        right: 2.4rem;
+        inset-inline-end: 2.4rem;
     }
 }
 

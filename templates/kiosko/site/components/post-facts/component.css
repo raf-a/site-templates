@@ -4,5 +4,3 @@
 :root :where(.wp-block-post-date) { color: var(--wp--preset--color--contrast); font-size: var(--wp--preset--font-size--small); }
 :root :where(.wp-block-post-date a:where(:not(.wp-element-button))) { color: var(--wp--preset--color--primary); text-decoration: none; }
 :root :where(.wp-block-post-date a:where(:not(.wp-element-button)):hover) { color: var(--wp--preset--color--contrast); text-decoration: underline; }
-.wp-block-post-author-name,
-.wp-block-post-date,

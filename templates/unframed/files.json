@@ -7,8 +7,8 @@
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 10459,
-      "sha256": "b92ed16c1869c800f0e115320cf5a311e90c22d2bd84aacb5d201777569ca222"
+      "bytes": 10473,
+      "sha256": "3ad7e9550eb7ab986dffdcf8a63f03094ed4e262c6e9d6747c1a2ff34d5bcc68"
     },
     {
       "path": "assets/fonts/overused-grotesk/OFL.txt",
@@ -342,8 +342,8 @@
     },
     {
       "path": "components/photo-viewer/component.css",
-      "bytes": 2251,
-      "sha256": "75946c0d93a9e201caa790c6b17d141aea58e45b30b97037d8fb96dc34444a65"
+      "bytes": 2250,
+      "sha256": "e13ce0de4f7237b9591196da1295c435edad88cf0eed5cba95760075fd8776ea"
     },
     {
       "path": "components/photo-viewer/component.html",
@@ -352,8 +352,8 @@
     },
     {
       "path": "components/photo-viewer/component.js",
-      "bytes": 11373,
-      "sha256": "f6eab7ed8100890431383b297fc8005d8f934e054b57202a9240f21ca5238c21"
+      "bytes": 11573,
+      "sha256": "714705e0400e2e320c9027d3710e6b638acf6fa6066630bd2c5bb42a4358730a"
     },
     {
       "path": "components/photo-wall/component.css",
@@ -367,8 +367,8 @@
     },
     {
       "path": "components/photo-wall/component.js",
-      "bytes": 12522,
-      "sha256": "ee162cc6aa51f3ce3368f4ce6266f6f67506e429a81bd700029998e4f416108d"
+      "bytes": 12710,
+      "sha256": "f24be51dd74970e4ec80eaccc4bee770ea79707ec2039bd786ad277dae4a3194"
     },
     {
       "path": "components/site-footer/component.css",
@@ -397,8 +397,8 @@
     },
     {
       "path": "components/site-menu/component.css",
-      "bytes": 2656,
-      "sha256": "24701572d370483fd6b33711eae61a599842020fa08db7259f946f2e256dcc76"
+      "bytes": 2661,
+      "sha256": "f91db629944be4680e09a3ca0b09bfa314d1486970268330facbd40263a02f6a"
     },
     {
       "path": "components/site-menu/component.html",

@@ -7,6 +7,6 @@
 }
 /* The decorative lines behind the dome. */
 :host::before { background-color: var(--salon-dome-rays); content: ""; height: 100%; left: 0; mask: url("/assets/img/rays.svg") no-repeat center / cover; position: absolute; right: 0; top: 0; z-index: -1; }
-.dome { align-items: center; background-color: var(--salon-dome-color); border-top-left-radius: 1000px; border-top-right-radius: 1000px; color: var(--salon-dome-text); display: flex; flex-flow: column wrap; gap: var(--wp--preset--spacing--20); justify-content: flex-end; min-height: var(--salon-dome-height); padding: 0 var(--wp--preset--spacing--50) var(--wp--preset--spacing--40); }
+.dome { align-items: center; background-color: var(--salon-dome-color); border-start-start-radius: 1000px; border-start-end-radius: 1000px; color: var(--salon-dome-text); display: flex; flex-flow: column wrap; gap: var(--wp--preset--spacing--20); justify-content: flex-end; min-height: var(--salon-dome-height); padding: 0 var(--wp--preset--spacing--50) var(--wp--preset--spacing--40); }
 .dome h1 { margin: 0; }
 @media screen and (max-width: 640px) { .dome { min-height: 12rem; } }

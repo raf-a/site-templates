@@ -4,7 +4,7 @@
   --site-menu-text: #000000; /* @label Text on a phone */
   display: contents;
 }
-nav { --submenu-left: auto; --submenu-right: 0; font-size: var(--wp--preset--font-size--x-small); font-weight: 700; gap: var(--wp--preset--spacing--40); justify-content: flex-end; letter-spacing: 0.01rem; position: relative; }
+nav { --submenu-start: auto; --submenu-end: 0; font-size: var(--wp--preset--font-size--x-small); font-weight: 700; gap: var(--wp--preset--spacing--40); justify-content: flex-end; letter-spacing: 0.01rem; position: relative; }
 .open, .close { background: none; border: none; color: currentColor; cursor: pointer; font-family: inherit; font-size: inherit; font-weight: inherit; margin: 0; padding: 0; vertical-align: middle; }
 .open svg, .close svg { fill: currentColor; display: block; height: 24px; pointer-events: none; width: 24px; }
 .open { display: flex; }
@@ -13,7 +13,7 @@ nav { --submenu-left: auto; --submenu-right: 0; font-size: var(--wp--preset--fon
 .frame:focus { outline: none; }
 .dialog { gap: inherit; position: relative; }
 .content { align-items: center; display: flex; flex-flow: row wrap; gap: inherit; justify-content: flex-end; }
-.close { position: absolute; right: 0; top: 0; z-index: 2; }
+.close { position: absolute; inset-inline-end: 0; top: 0; z-index: 2; }
 @media (min-width: 600px) {
   .open { display: none; }
   .wp-block-navigation__responsive-container:not(.is-menu-open) { display: block; position: relative; width: 100%; }

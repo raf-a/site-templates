@@ -7,8 +7,8 @@
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 37831,
-      "sha256": "af8b93e51649d1b95a73362d002137181c963ce644fe61e913147aac41d177fa"
+      "bytes": 38455,
+      "sha256": "79527798f97626ee8819c22e40714791bdf116890da2cfdf8e715d4532123631"
     },
     {
       "path": "assets/fonts/instrument-sans/OFL.txt",
@@ -517,8 +517,8 @@
     },
     {
       "path": "components/arrow-circle/component.html",
-      "bytes": 1250,
-      "sha256": "7257d62c88d0dd2e33e5a177f7eb2b30e1119a9a65cfd950844f06ae44e74a1a"
+      "bytes": 1268,
+      "sha256": "efcaa705e3858d965c7b257e707110bf4be9734fea9d468bc3a0e0d2a85087ab"
     },
     {
       "path": "components/art-photo/component.html",
@@ -547,8 +547,8 @@
     },
     {
       "path": "components/hero-photo/component.html",
-      "bytes": 471,
-      "sha256": "7d16f8cac078c64329933e5dc633e7454a0b98ad1ee35c73423b63ed456ad948"
+      "bytes": 493,
+      "sha256": "35ec9699ffd5164ed2422d6596f4b2781bd8b4a01737a78e23d2a1227d14f979"
     },
     {
       "path": "components/latest-story/component.html",
@@ -602,8 +602,8 @@
     },
     {
       "path": "components/product-gallery/component.js",
-      "bytes": 3022,
-      "sha256": "add7bf865bd58d86df2999f2465fbe053c97263d3e1b5aae349c64adca612289"
+      "bytes": 3195,
+      "sha256": "75146d0f3e0c51d4e7b3617d29948759a4cae7a00bb642963aede4d8db5d1b3b"
     },
     {
       "path": "components/product-heading/component.html",
@@ -622,8 +622,8 @@
     },
     {
       "path": "components/product-row/component.js",
-      "bytes": 1699,
-      "sha256": "27a1cb02c2ff3a40ec146c32c03391b94fbbb615579ab3c6cb6396781f505ad4"
+      "bytes": 1765,
+      "sha256": "1655d51debe2b4fcdfb77ec2d445cbf84a35e18761012df2e77b254e829d4647"
     },
     {
       "path": "components/product-tile/component.html",
@@ -647,8 +647,8 @@
     },
     {
       "path": "components/shopping-cart/component.html",
-      "bytes": 3121,
-      "sha256": "b8398acb0780e1dad5c6d39a346e4f789a6ebf7b6c13a492f89b9526809c6719"
+      "bytes": 3131,
+      "sha256": "76390bc39addf7df28fd3a49be779e6b8a7d8a66daf5eb9f86c79efe8e024ce9"
     },
     {
       "path": "components/shopping-cart/component.js",

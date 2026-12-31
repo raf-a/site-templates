@@ -29,7 +29,7 @@
     </template>
     <!-- Every product, for the lines of the cart. Pictures in here are only loaded once they are in the cart. -->
     <template data-cart-catalog>
-      <img sb:for="product in products()" sb:bind:src="{product.picture}" alt="" sizes="100px" sb:bind:data-id="{product.slug}" sb:bind:data-title="{product.title}" sb:bind:data-price="{product.price}" sb:bind:data-href="{product.url}">
+      <img sb:for="product in products()" sb:bind:src="{product.picture}" alt="" sizes="100px" sb:bind:data-id="{product.slug}" sb:bind:data-title="{product.title}" sb:bind:data-price="{product.price}" sb:bind:data-href="{product.url | address}">
     </template>
   </dialog>
 </template>

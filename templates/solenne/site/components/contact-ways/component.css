@@ -1,8 +1,8 @@
 .ways { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); }
-.ways > div { padding: 32px 32px 0 0; display: grid; gap: 14px; align-content: start; }
-.ways > div + div { border-left: 1px solid var(--line); padding-left: 32px; }
+.ways > div { padding-block: 32px 0; padding-inline: 0 32px; display: grid; gap: 14px; align-content: start; }
+.ways > div + div { border-inline-start: 1px solid var(--line); padding-inline-start: 32px; }
 .ways > div > b { font-size: 13px; color: var(--ink3); font-weight: 500; }
 @media (max-width: 760px) {
   .ways { grid-template-columns: 1fr; }
-  .ways > div + div { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); margin-top: 28px; }
+  .ways > div + div { border-inline-start: 0; padding-inline-start: 0; border-top: 1px solid var(--line); margin-top: 28px; }
 }

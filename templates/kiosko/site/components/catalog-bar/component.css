@@ -1,7 +1,7 @@
 .woocommerce .woocommerce-result-count,
-[data-area] .woocommerce-result-count { float: left; }
+[data-area] .woocommerce-result-count { float: inline-start; }
 .woocommerce .woocommerce-ordering,
-[data-area] .woocommerce-ordering { float: right; }
+[data-area] .woocommerce-ordering { float: inline-end; }
 .woocommerce .woocommerce-result-count { margin-top: 0; }
 .woocommerce select.orderby { font-size: var(--wp--preset--font-size--medium); }
 .woocommerce.wc-block-product-results-count .woocommerce-result-count { float: none; font-size: inherit; margin: auto; }

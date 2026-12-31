@@ -10,7 +10,7 @@ site-menu {
   justify-self: end;
   width: 2.75rem;
   height: var(--header-height);
-  margin-right: -0.75rem;
+  margin-inline-end: -0.75rem;
 }
 
 @media (max-width: 39.99rem) {

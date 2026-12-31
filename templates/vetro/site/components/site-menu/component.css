@@ -11,7 +11,7 @@ button svg { fill: currentColor; display: block; height: 24px; pointer-events: n
 .wp-block-navigation__responsive-container { bottom: 0; display: none; left: 0; position: fixed; right: 0; top: 0; }
 .items { align-items: center; display: flex; flex-flow: row wrap; gap: 40px; justify-content: flex-end; list-style: none; margin: 0; padding: 0; }
 .dialog { position: relative; }
-.close { position: absolute; right: 0; top: 0; z-index: 2; }
+.close { position: absolute; inset-inline-end: 0; top: 0; z-index: 2; }
 li { align-items: center; display: flex; padding: 0; position: relative; }
 li a { color: inherit; display: block; overflow-wrap: break-word; text-decoration: none; z-index: 1; }
 li a:hover, li a:focus { text-decoration: underline; text-decoration-style: dashed; }

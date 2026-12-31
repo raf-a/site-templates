@@ -1,5 +1,5 @@
 :host { border-bottom: var(--line-rows) solid; gap: 0; }
-.wp-block-column { flex: 0 1 33.33%; border: 0 solid; border-left-width: var(--line-columns); border-right-width: var(--line-columns); }
-.first { border-left-width: 0; }
-.second:last-child, .third { border-right-width: 0; }
-:host[data-layout=wide-first] .first { flex-basis: 66.8%; border-left: var(--line-columns) solid var(--wp--preset--color--base); }
+.wp-block-column { flex: 0 1 33.33%; border: 0 solid; border-inline-start-width: var(--line-columns); border-inline-end-width: var(--line-columns); }
+.first { border-inline-start-width: 0; }
+.second:last-child, .third { border-inline-end-width: 0; }
+:host[data-layout=wide-first] .first { flex-basis: 66.8%; border-inline-start: var(--line-columns) solid var(--wp--preset--color--base); }

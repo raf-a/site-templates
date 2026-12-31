@@ -100,12 +100,14 @@ customElements.define(
         const pickAnchor = (seen, count, focus) => {
           const width = wall.offsetWidth
           const next = deal(ratios, count)
+          const rtl = getComputedStyle(wall).direction === "rtl"
           const x = focus?.x ?? window.innerWidth / 2
           const y = focus?.y ?? window.innerHeight * 0.4
           const cost = ({ index, box }) => {
             const column = next.findIndex(({ items }) => items.includes(index))
             const middle = box.left + box.width / 2
-            const travel = Math.abs(((column + 0.5) / count) * width - middle)
+            const share = (column + 0.5) / count
+            const travel = Math.abs((rtl ? 1 - share : share) * width - middle)
             return travel + 0.4 * Math.hypot(middle - x, box.top + box.height / 2 - y)
           }
           return seen.reduce((best, item) => (cost(item) < cost(best) ? item : best))
@@ -291,7 +293,7 @@ customElements.define(
           frame = 0
           pending
             .map((tile) => ({ tile, box: tile.getBoundingClientRect() }))
-            .sort((a, b) => Math.round(a.box.top - b.box.top) || a.box.left - b.box.left)
+            .sort((a, b) => Math.round(a.box.top - b.box.top) || (getComputedStyle(wall).direction === "rtl" ? b.box.left - a.box.left : a.box.left - b.box.left))
             .forEach(({ tile }, order) => {
               tile.style.setProperty("--reveal-delay", `${Math.min(order, 12) * 45}ms`)
               tile.classList.add("is-in")

@@ -68,6 +68,7 @@
 }
 
 .kg-audio-player {
+  direction: ltr;
   display: flex;
   flex-grow: 1;
   align-items: center;
@@ -102,7 +103,7 @@
 .kg-audio-pause-icon {
   position: relative;
   bottom: 1px;
-  padding: 0px 4px 0 0;
+  padding-block: 0px 0; padding-inline: 0 4px;
   font-size: 0;
   background: transparent;
 }
@@ -136,14 +137,14 @@
   font-size: 12.5px;
   font-weight: 600;
   line-height: 1em;
-  text-align: left;
+  text-align: start;
   background: transparent;
   white-space: nowrap;
 }
 
 @media (max-width: 640px) {
   .kg-audio-playback-rate {
-    padding-left: 8px;
+    padding-inline-start: 8px;
   }
 }
 
@@ -159,7 +160,7 @@
 @media (max-width: 640px) {
   .kg-audio-mute-icon,
   .kg-audio-unmute-icon {
-    margin-left: auto;
+    margin-inline-start: auto;
   }
 }
 
@@ -183,7 +184,7 @@
 .kg-audio-seek-slider::before {
   content: '';
   position: absolute;
-  left: 0;
+  inset-inline-start: 0;
   width: var(--seek-before-width) !important;
   height: 4px;
   cursor: pointer;
@@ -194,7 +195,7 @@
 .kg-audio-volume-slider::before {
   content: '';
   position: absolute;
-  left: 0;
+  inset-inline-start: 0;
   width: var(--volume-before-width) !important;
   height: 4px;
   cursor: pointer;

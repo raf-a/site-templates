@@ -1,5 +1,5 @@
 :host { padding-top: 8rem; padding-bottom: 8rem; }
-.words { flex: 0 1 66.66%; font-size: clamp(1.301rem, 1.301rem + ((1vw - 0.2rem) * 1.453), 2.1rem); font-weight: 600; text-align: left; }
+.words { flex: 0 1 66.66%; font-size: clamp(1.301rem, 1.301rem + ((1vw - 0.2rem) * 1.453), 2.1rem); font-weight: 600; text-align: start; }
 .note { align-self: flex-end; flex: 0 1 33.33%; width: 100%; }
 .note p { margin: 0; }
 /* On a phone the columns stand under each other: one without a text takes no room. */

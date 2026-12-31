@@ -7,8 +7,8 @@
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 11655,
-      "sha256": "4452d0ff3ed1bb94499061f032856f6be2eeebf43e8e4c98e992441a5d76e306"
+      "bytes": 11715,
+      "sha256": "fa6c9cb61fba21df336e4cabe3632b0fb5321d6bbd89865638aa854e62132bbe"
     },
     {
       "path": "assets/img/fatimah.png",
@@ -142,8 +142,8 @@
     },
     {
       "path": "components/issue-cover/component.css",
-      "bytes": 410,
-      "sha256": "d808bfc5f795c90afbf9bad3fd6b87b2d7ffc6b1cea6fffbf2e1150dbe4a97b2"
+      "bytes": 435,
+      "sha256": "a2260ff715e308b82d08645cbe4ca41408ea6ba607a743d03a81ddf01caed0db"
     },
     {
       "path": "components/issue-cover/component.html",
@@ -182,8 +182,8 @@
     },
     {
       "path": "components/page-heading/component.css",
-      "bytes": 79,
-      "sha256": "1e018714742d977ebab09b6d17f538bae9c0ecc7c09703f8d992c99a9ba1cadc"
+      "bytes": 77,
+      "sha256": "828be3fef56f59874f5b8777ade5fff11849101e3b6c9dc90bc9bf39850ddacf"
     },
     {
       "path": "components/page-heading/component.html",
@@ -192,8 +192,8 @@
     },
     {
       "path": "components/picture-tints/component.css",
-      "bytes": 92,
-      "sha256": "e1fd925789e6da9f2ec12df8a9ff0b86e7a5b3d51298a5e14ffa34282a8edaaf"
+      "bytes": 106,
+      "sha256": "b0b144e1254b6657aef3e345158ecca528dfa4db779e6c4ddf6316904281f86d"
     },
     {
       "path": "components/picture-tints/component.html",
@@ -212,8 +212,8 @@
     },
     {
       "path": "components/post-comments/component.css",
-      "bytes": 1830,
-      "sha256": "cf067a65f75490a6657afb95a45f8c6ba053b0f62bd90d2ccc62e745bf0585a9"
+      "bytes": 1846,
+      "sha256": "15ce2d4e540ea1e06f89390236c762efd0dee529112d79279958cbd44d57a32b"
     },
     {
       "path": "components/post-comments/component.html",
@@ -257,8 +257,8 @@
     },
     {
       "path": "components/quote-cover/component.css",
-      "bytes": 959,
-      "sha256": "6e6da068b98a9d1ecc53d417260b341754fff98ff9a40f3b6cd53a3a3cf8481d"
+      "bytes": 972,
+      "sha256": "8cd5f7d02b2182f1c607fc9fa5ade75ef6eac67afc6f0a3adeb277fb86459671"
     },
     {
       "path": "components/quote-cover/component.html",
@@ -267,8 +267,8 @@
     },
     {
       "path": "components/search-form/component.css",
-      "bytes": 675,
-      "sha256": "807b894a70d3f7cb144dae5bec6e9a253a497d51c1bcd4e09185c3b386cb6dd8"
+      "bytes": 683,
+      "sha256": "1cdb9478bf2e763f665a49c3964e992978178ec9e591e707e6dd694e2363c0e5"
     },
     {
       "path": "components/search-form/component.html",
@@ -292,8 +292,8 @@
     },
     {
       "path": "components/site-footer/component.css",
-      "bytes": 818,
-      "sha256": "505989065020fe83e8a0161ddfc2416b4c377906fe793bbbb538e8da7b519de3"
+      "bytes": 819,
+      "sha256": "68238a40af42db9027f19d41ab518997d7f483e09bbcfccf3b516bbb9c3e5f74"
     },
     {
       "path": "components/site-footer/component.html",
@@ -312,8 +312,8 @@
     },
     {
       "path": "components/site-menu/component.css",
-      "bytes": 2958,
-      "sha256": "c28567cd93de3fb0f0876d58be93cb75decb88391f8789c8ef06dcced8f5146c"
+      "bytes": 2982,
+      "sha256": "5e621664cfdea800fd1a46f8fa5a162dd03921e8fd82108545dfd8c336d94d10"
     },
     {
       "path": "components/site-menu/component.html",

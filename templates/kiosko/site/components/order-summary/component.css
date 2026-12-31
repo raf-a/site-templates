@@ -4,9 +4,9 @@
   height: auto;
   line-height: 1;
   margin: 0.375em 0 0;
-  padding: 0.375em 32px 0 0;
+  padding-block: 0.375em 0; padding-inline: 0 32px;
   position: relative;
-  text-align: left;
+  text-align: start;
   vertical-align: baseline;
   width: 100%;
   word-break: break-word;
@@ -24,9 +24,9 @@
   text-decoration: inherit;
   text-transform: inherit;
 }
-.wc-block-components-panel__button > .wc-block-components-panel__button-icon { fill: currentcolor; position: absolute; right: 0; top: 50%; transform: translateY(-50%); width: auto; }
+.wc-block-components-panel__button > .wc-block-components-panel__button-icon { fill: currentcolor; position: absolute; inset-inline-end: 0; top: 50%; transform: translateY(-50%); width: auto; }
 @container (min-width: 701px) {
-  .is-sized .wc-block-components-sidebar .wc-block-components-panel { padding-left: 16px; padding-right: 16px; }
+  .is-sized .wc-block-components-sidebar .wc-block-components-panel { padding-inline-start: 16px; padding-inline-end: 16px; }
 }
 .wc-block-components-order-summary .wc-block-components-panel__button { margin-top: 0; padding-top: 0; }
 .wc-block-components-order-summary .wc-block-components-panel__content { margin-bottom: 0; }
@@ -62,16 +62,17 @@
   min-width: 20px;
   padding: 0 0.4em;
   position: absolute;
-  right: 0;
+  inset-inline-end: 0;
   top: 0;
   transform: translate(50%, -50%);
   white-space: nowrap;
   z-index: 1;
 }
-.wc-block-components-order-summary .wc-block-components-order-summary-item__description { padding-bottom: 16px; padding-left: 24px; padding-right: 12px; }
+.wc-block-components-order-summary .wc-block-components-order-summary-item__quantity:where(:dir(rtl)) { transform: translate(-50%, -50%); }
+.wc-block-components-order-summary .wc-block-components-order-summary-item__description { padding-bottom: 16px; padding-inline-start: 24px; padding-inline-end: 12px; }
 .wc-block-components-order-summary .wc-block-components-order-summary-item__description .wc-block-components-product-metadata,
 .wc-block-components-order-summary .wc-block-components-order-summary-item__description p { line-height: 1.375; margin-top: 4px; }
-.wc-block-components-order-summary .wc-block-components-order-summary-item__total-price { font-weight: 700; margin-left: auto; text-align: right; }
+.wc-block-components-order-summary .wc-block-components-order-summary-item__total-price { font-weight: 700; margin-inline-start: auto; text-align: end; }
 .wc-block-components-order-summary .wc-block-components-order-summary-item__individual-prices { display: block; }
 /* own */
 order-summary { display: contents; }

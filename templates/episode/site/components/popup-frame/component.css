@@ -92,7 +92,7 @@
 .gh-portal-closeicon-container {
     position: absolute;
     top: 24px;
-    right: 24px;
+    inset-inline-end: 24px;
     z-index: 2;
     padding: 0;
     color: var(--ghost-accent-color);

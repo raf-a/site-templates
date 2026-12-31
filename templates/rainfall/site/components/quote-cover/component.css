@@ -1,6 +1,6 @@
 :host { --quote-cover-background: var(--wp--preset--color--light-orange); /* @label Behind the quote */ --quote-cover-dim: 0.5; /* @label Darkness of the picture behind @range 0 1 0.1 */ gap: 0; }
 .cover { align-items: center; box-sizing: border-box; display: flex; justify-content: center; min-height: min(80vh, 60rem); overflow: clip; padding: 1em; position: relative; }
-.quote { align-items: flex-end; background-color: var(--quote-cover-background); justify-content: flex-start; padding-right: 30%; padding-left: 5%; }
+.quote { align-items: flex-end; background-color: var(--quote-cover-background); justify-content: flex-start; padding-inline-end: 30%; padding-inline-start: 5%; }
 .behind { height: 100%; inset: 0; max-width: none; object-fit: cover; position: absolute; width: 100%; }
 .dim { background-color: #000000; inset: 0; opacity: var(--quote-cover-dim); position: absolute; }
 figure { display: table; margin: 0 auto; position: relative; text-align: center; }

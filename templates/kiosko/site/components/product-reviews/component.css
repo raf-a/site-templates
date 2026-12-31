@@ -4,15 +4,15 @@
 .woocommerce .woocommerce-Reviews #comments { margin-bottom: var(--wp--style--block-gap); }
 .woocommerce .woocommerce-Reviews .commentlist { box-sizing: border-box; }
 .woocommerce .woocommerce-Reviews .comment-reply-title { font-size: var(--wp--preset--font-size--medium); font-weight: 700; }
-.woocommerce .woocommerce-Reviews ol.commentlist { list-style: none; padding-left: 0; }
+.woocommerce .woocommerce-Reviews ol.commentlist { list-style: none; padding-inline-start: 0; }
 .woocommerce .woocommerce-Reviews ol.commentlist li { margin-bottom: var(--wp--style--block-gap); }
-.woocommerce .woocommerce-Reviews ol.commentlist img.avatar { float: left; }
+.woocommerce .woocommerce-Reviews ol.commentlist img.avatar { float: inline-start; }
 .woocommerce .woocommerce-Reviews ol.commentlist p.meta { font-size: 1rem; }
-.woocommerce .woocommerce-Reviews ol.commentlist .comment-text { display: flow-root; padding-left: var(--wp--style--block-gap); }
-.woocommerce .woocommerce-Reviews .comment-form-rating label { display: inline-block; padding-right: var(--wp--style--block-gap); padding-top: var(--wp--style--block-gap); }
+.woocommerce .woocommerce-Reviews ol.commentlist .comment-text { display: flow-root; padding-inline-start: var(--wp--style--block-gap); }
+.woocommerce .woocommerce-Reviews .comment-form-rating label { display: inline-block; padding-inline-end: var(--wp--style--block-gap); padding-top: var(--wp--style--block-gap); }
 .woocommerce .woocommerce-Reviews .comment-form-rating p.stars { display: inline; }
 .woocommerce .woocommerce-Reviews .comment-form-rating p.stars a::before { color: var(--wp--preset--color--contrast); }
-.woocommerce .woocommerce-Reviews .comment-form-comment label { float: left; padding-right: var(--wp--style--block-gap); }
+.woocommerce .woocommerce-Reviews .comment-form-comment label { float: inline-start; padding-inline-end: var(--wp--style--block-gap); }
 .woocommerce .woocommerce-Reviews #review_form_wrapper { margin-top: 5rem; }
 .woocommerce p.stars { margin-top: 0; }
 .woocommerce p.stars a {
@@ -29,7 +29,7 @@
   display: block;
   position: absolute;
   top: 0;
-  left: 0;
+  inset-inline-start: 0;
   width: 1em;
   height: 1em;
   line-height: 1;

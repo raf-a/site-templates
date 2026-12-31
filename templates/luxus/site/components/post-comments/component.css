@@ -1,11 +1,11 @@
 :host { --post-comments-field: #ffffff; /* @label Fields */ --post-comments-line: #949494; /* @label Lines around the fields */ box-sizing: border-box; display: block; }
 h2 { margin-bottom: var(--wp--preset--spacing--20); padding-bottom: var(--wp--preset--spacing--20); }
 ol { box-sizing: border-box; list-style: none; margin-bottom: 0; max-width: 100%; padding: 0; }
-ol ol { padding-left: 2rem; }
+ol ol { padding-inline-start: 2rem; }
 li { clear: both; }
 .respond { box-sizing: border-box; }
 h3 { margin-bottom: 0; }
-h3 small { font-size: var(--wp--preset--font-size--medium); margin-left: .5em; }
+h3 small { font-size: var(--wp--preset--font-size--medium); margin-inline-start: .5em; }
 label[for=author], label[for=email], label[for=url] { display: block; margin-bottom: .25em; }
 input:not([type=checkbox]):not([type=hidden]), textarea { background-color: var(--post-comments-field); border: 1px solid var(--post-comments-line); box-sizing: border-box; display: block; font-family: inherit; font-size: 1em; padding: calc(.667em + 2px); width: 100%; }
 .consent { display: flex; gap: .25em; }

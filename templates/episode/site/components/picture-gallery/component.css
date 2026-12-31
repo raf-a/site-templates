@@ -29,7 +29,7 @@
 }
 
 .kg-gallery-image:not(:first-of-type) {
-  margin: 0 0 0 var(--gap);
+  margin-block: 0; margin-inline: var(--gap) 0;
 }
 
 @media (max-width: 600px) {

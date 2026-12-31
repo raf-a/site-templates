@@ -5,7 +5,7 @@
 .nav-shell { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 17px max(4vw, 20px); max-width: 1680px; margin: auto; border-bottom: 1px solid var(--line-header); }
 .brand { display: flex; gap: 10px; align-items: center; flex-shrink: 0; font-family: var(--head); font-size: 21px; line-height: 1.05; letter-spacing: -.05em; font-weight: bold; color: var(--text); }
 .brand small { display: block; font: 10px var(--body); letter-spacing: .1em; margin-top: 5px; color: var(--quiet); }
-.ms-logo { width: 44px; height: 44px; flex: 0 0 44px; display: inline-block; vertical-align: middle; margin-right: .6rem; object-fit: contain; }
+.ms-logo { width: 44px; height: 44px; flex: 0 0 44px; display: inline-block; vertical-align: middle; margin-inline-end: .6rem; object-fit: contain; }
 nav { display: flex; align-items: center; gap: clamp(10px, 1.6vw, 24px); font-size: 13px; font-weight: bold; }
 nav a { text-transform: uppercase; letter-spacing: .055em; font-size: 11px; }
 nav a[aria-current=page] { text-decoration: underline; text-underline-offset: 6px; }
@@ -24,7 +24,7 @@ nav a[data-phone-only] { display: none; }
 @media (max-width: 900px) {
   .topline p { display: none; }
   .nav-shell { flex-wrap: wrap; padding: 12px 4vw; }
-  .menu-toggle { display: block; margin-left: auto; border: 1px solid var(--line); background: transparent; padding: 9px 13px; min-height: 44px; }
+  .menu-toggle { display: block; margin-inline-start: auto; border: 1px solid var(--line); background: transparent; padding: 9px 13px; min-height: 44px; }
   nav { display: none; width: 100%; order: 4; flex-direction: column; align-items: stretch; padding: 12px 0; gap: 5px; }
   nav.open { display: flex; }
   nav a { padding: 10px; border-bottom: 1px solid var(--line); }

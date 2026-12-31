@@ -90,13 +90,13 @@ body {
 }
 html.has-modal-open { overflow: hidden; }
 main { display: block; }
-.has-global-padding { padding-right: var(--wp--preset--spacing--40); padding-left: var(--wp--preset--spacing--40); }
-.has-global-padding :where(:not(.alignfull.is-layout-flow) > .has-global-padding:not(.alignfull)) { padding-right: 0; padding-left: 0; }
+.has-global-padding { padding-inline-end: var(--wp--preset--spacing--40); padding-inline-start: var(--wp--preset--spacing--40); }
+.has-global-padding :where(:not(.alignfull.is-layout-flow) > .has-global-padding:not(.alignfull)) { padding-inline-end: 0; padding-inline-start: 0; }
 :root :where(.is-layout-flow, .is-layout-constrained) > * { margin-block-start: var(--wp--preset--spacing--20); margin-block-end: 0; }
 :root :where(.is-layout-flow, .is-layout-constrained) > :first-child { margin-block-start: 0; }
 :root :where(.is-layout-flow, .is-layout-constrained) > :last-child { margin-block-end: 0; }
 .has-no-gap > *, .has-no-gap > * + * { margin-block-start: 0; margin-block-end: 0; }
-.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)) { max-width: var(--wp--style--global--content-size); margin-left: auto !important; margin-right: auto !important; }
+.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)) { max-width: var(--wp--style--global--content-size); margin-inline-start: auto !important; margin-inline-end: auto !important; }
 .is-layout-constrained > .alignwide { max-width: var(--wp--style--global--wide-size); }
 :root :where(.is-layout-flex) { gap: var(--wp--preset--spacing--20); }
 body .is-layout-flex { display: flex; }
@@ -166,7 +166,7 @@ hr { box-sizing: content-box; }
 /* For screen readers. */
 .screen-reader-text { border: 0; clip-path: inset(50%); height: 1px; margin: -1px; overflow: hidden; overflow-wrap: normal !important; padding: 0; position: absolute; width: 1px; word-break: normal !important; }
 .skip-link.screen-reader-text { position: absolute !important; }
-.skip-link.screen-reader-text:focus { background-color: #eee; clip-path: none; color: #444; display: block; font-size: 1em; height: auto; left: 5px; line-height: normal; padding: 15px 23px 14px; text-decoration: none; top: 5px; width: auto; z-index: 100000; }
+.skip-link.screen-reader-text:focus { background-color: #eee; clip-path: none; color: #444; display: block; font-size: 1em; height: auto; inset-inline-start: 5px; line-height: normal; padding: 15px 23px 14px; text-decoration: none; top: 5px; width: auto; z-index: 100000; }
 
 /* The parts of the pages. */
 .salon-picture img { aspect-ratio: 4/3; box-sizing: border-box; height: auto; max-width: 100%; object-fit: cover; vertical-align: bottom; }
