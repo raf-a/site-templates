@@ -139,7 +139,7 @@
     },
     "added_one": {
       "type": "text",
-      "label": "Notice after Add to cart, one piece (% is the product)",
+      "label": "Notice after Add to cart, one piece (% is the product; # is the quantity, for a language that says 21 as it says 1)",
       "required": true
     },
     "added_many": {

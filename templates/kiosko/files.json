@@ -1077,8 +1077,8 @@
     },
     {
       "path": "data/words/schema.json",
-      "bytes": 6529,
-      "sha256": "d6b28b5a549443f55021663e8a8b097525f970468b430c2e09c36dfa56a55adf"
+      "bytes": 6590,
+      "sha256": "c4440529d274c1ea0b683bbd5619baab36e9588b0c2de27d5fe5773fef8d7dbd"
     },
     {
       "path": "pages/404.html",
