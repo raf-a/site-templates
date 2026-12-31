@@ -1,6 +1,6 @@
 .condition-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 16px; }
 .condition-list > a { border-bottom: 1px solid var(--line); padding: 18px 0; font-weight: bold; }
-.arrow:dir(rtl) { display: inline-block; scale: -1 1; }
+.arrow:where(:dir(rtl)) { display: inline-block; scale: -1 1; }
 @media (max-width: 560px) {
   .condition-list { grid-template-columns: 1fr; }
 }

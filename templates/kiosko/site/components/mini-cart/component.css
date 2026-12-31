@@ -12,7 +12,7 @@
   transform: translateX(max(-100%,var(--neg-drawer-width)));
   width: var(--drawer-width);
 }
-.wc-block-components-drawer:dir(rtl) { transform: translateX(min(100%,var(--drawer-width))); }
+.wc-block-components-drawer:where(:dir(rtl)) { transform: translateX(min(100%,var(--drawer-width))); }
 .wc-block-components-drawer::after {
   border-style: solid;
   border-block-width: 0; border-inline-width: 1px 0;

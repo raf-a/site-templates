@@ -18,7 +18,7 @@ legend .opt { font: 400 13px var(--f); }
 .sent .done { display: block; }
 .done .next { display: grid; gap: 0; border-top: 1px solid var(--line); margin-top: 40px; }
 .done .next > a { display: flex; justify-content: space-between; padding: 20px 0; border-bottom: 1px solid var(--line); font-size: 17px; }
-.done .next > a > span:dir(rtl) { scale: -1 1; }
+.done .next > a > span:where(:dir(rtl)) { scale: -1 1; }
 .done .lead { margin-top: 24px; }
 .setchip .ic { width: 30px; height: 30px; margin-inline-start: auto; display: grid; place-items: center; border-radius: 50%; border: 0; background: none; transition: background .25s; }
 .setchip .ic:hover { background: var(--bg2); }

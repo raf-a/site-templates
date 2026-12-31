@@ -47,7 +47,7 @@ label.components-base-control__label {
   white-space: nowrap;
   z-index: 1;
 }
-label.components-base-control__label:dir(rtl) { transform-origin: right top; }
+label.components-base-control__label:where(:dir(rtl)) { transform-origin: right top; }
 @media screen and (prefers-reduced-motion: reduce) {
   label.components-base-control__label { transition: none; }
 }

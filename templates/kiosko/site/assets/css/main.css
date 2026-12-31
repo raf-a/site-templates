@@ -551,7 +551,7 @@ ins { text-decoration: none; }
   transform-origin: left top;
   transition: 0.2s;
 }
-.wc-block-components-text-input label:dir(rtl) { transform-origin: right top; }
+.wc-block-components-text-input label:where(:dir(rtl)) { transform-origin: right top; }
 @media screen and (prefers-reduced-motion: reduce) {
   .wc-block-components-text-input label { transition: none; }
 }
@@ -605,7 +605,7 @@ ins { text-decoration: none; }
   transform-origin: left top;
   transition: 0.2s;
 }
-.wc-block-components-form .wc-block-components-text-input label:dir(rtl) { transform-origin: right top; }
+.wc-block-components-form .wc-block-components-text-input label:where(:dir(rtl)) { transform-origin: right top; }
 @media screen and (prefers-reduced-motion: reduce) {
   .wc-block-components-form .wc-block-components-text-input label { transition: none; }
 }

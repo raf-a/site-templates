@@ -127,8 +127,8 @@
     },
     {
       "path": "components/book-entry/component.css",
-      "bytes": 435,
-      "sha256": "0c7b35008a891e1ec65de6d2b4b6c0ce2535b599803fa307c99170aeb573c4e0"
+      "bytes": 443,
+      "sha256": "579bf92b5f8126913079b673422daffbef6148b0d011f6016f4355e5932f779b"
     },
     {
       "path": "components/book-entry/component.html",

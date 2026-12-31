@@ -36,7 +36,7 @@
       "source": "https://github.com/FANzR-arch/modular-showroom",
       "pages": 17,
       "files": 428,
-      "bytes": 9321032,
+      "bytes": 9321144,
       "preview": "templates/solenne/preview.webp",
       "page": "templates/solenne/page.webp"
     },
@@ -120,7 +120,7 @@
       "source": "https://github.com/codrops/isle-thorne-collective",
       "pages": 6,
       "files": 240,
-      "bytes": 5594672,
+      "bytes": 5594680,
       "preview": "templates/isle-thorne/preview.webp",
       "page": "templates/isle-thorne/page.webp"
     },
@@ -162,7 +162,7 @@
       "source": "https://github.com/sukumarwp/free-business-website-templates/tree/main/templates/physio",
       "pages": 18,
       "files": 136,
-      "bytes": 326213,
+      "bytes": 326261,
       "preview": "templates/strideforge/preview.webp",
       "page": "templates/strideforge/page.webp"
     },
@@ -190,7 +190,7 @@
       "source": "https://github.com/Automattic/themes/tree/trunk/kiosko",
       "pages": 18,
       "files": 235,
-      "bytes": 1006998,
+      "bytes": 1007070,
       "preview": "templates/kiosko/preview.webp",
       "page": "templates/kiosko/page.webp"
     },
@@ -218,7 +218,7 @@
       "source": "https://github.com/Automattic/themes/tree/trunk/retrato",
       "pages": 6,
       "files": 116,
-      "bytes": 804927,
+      "bytes": 804935,
       "preview": "templates/retrato/preview.webp",
       "page": "templates/retrato/page.webp"
     },
@@ -232,7 +232,7 @@
       "source": "https://github.com/Automattic/themes/tree/trunk/conference",
       "pages": 7,
       "files": 191,
-      "bytes": 2914658,
+      "bytes": 2914682,
       "preview": "templates/conference/preview.webp",
       "page": "templates/conference/page.webp"
     },
@@ -260,7 +260,7 @@
       "source": "https://github.com/xocothemes/maria",
       "pages": 8,
       "files": 129,
-      "bytes": 3806324,
+      "bytes": 3806340,
       "preview": "templates/maria/preview.webp",
       "page": "templates/maria/page.webp"
     },
@@ -288,7 +288,7 @@
       "source": "https://github.com/TryGhost/Themes/tree/main/packages/episode",
       "pages": 6,
       "files": 129,
-      "bytes": 3060137,
+      "bytes": 3060153,
       "preview": "templates/episode/preview.webp",
       "page": "templates/episode/page.webp"
     }

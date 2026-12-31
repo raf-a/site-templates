@@ -82,7 +82,7 @@
   top: 0;
   width: 100%;
 }
-.wc-block-components-price-slider__range-input-progress:dir(rtl) { --track-background: linear-gradient(to left,transparent var(--low),var(--range-color) 0,var(--range-color) var(--high),transparent 0) no-repeat 0 100% /100% 100%; }
+.wc-block-components-price-slider__range-input-progress:where(:dir(rtl)) { --track-background: linear-gradient(to left,transparent var(--low),var(--range-color) 0,var(--range-color) var(--high),transparent 0) no-repeat 0 100% /100% 100%; }
 .wc-block-components-price-slider__controls { align-items: center; display: flex; gap: 8px; justify-content: space-between; margin: 16px 0; }
 .wc-block-components-price-slider__controls .wc-block-components-price-slider__amount { border: 1px solid #757575; border-radius: 4px; font-size: 0.875em; margin: 0; max-width: 80px; min-width: 0; padding: 8px; width: auto; }
 .wc-block-components-price-slider--is-input-inline .wc-block-components-price-slider__controls .wc-block-components-price-slider__amount { max-width: 60px; }

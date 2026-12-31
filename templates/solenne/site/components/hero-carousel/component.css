@@ -8,12 +8,12 @@
 .ctrl .dots { display: flex; gap: 8px; }
 .ctrl .dots button { width: 34px; height: 2px; padding: 0; background: rgb(255 255 255 / .32); position: relative; overflow: hidden; }
 .ctrl .dots button::after { content: ""; position: absolute; inset: 0; background: var(--on-photo); transform: scaleX(0); transform-origin: left; }
-.ctrl .dots button:dir(rtl)::after { transform-origin: right; }
+.ctrl .dots button:where(:dir(rtl))::after { transform-origin: right; }
 .ctrl .dots button.on::after { animation: fill var(--dur, 6s) linear forwards; }
 .hero.hold .ctrl .dots button.on::after { animation-play-state: paused; }
 @keyframes fill { to { transform: scaleX(1); } }
 .ctrl svg { width: 16px; height: 16px; stroke: var(--on-photo); fill: none; stroke-width: 1.6; display: block; }
-.ctrl svg:dir(rtl) { scale: -1 1; }
+.ctrl svg:where(:dir(rtl)) { scale: -1 1; }
 @media (max-width: 760px) {
   .ctrl { inset-inline-start: var(--pad); inset-inline-end: auto; }
 }

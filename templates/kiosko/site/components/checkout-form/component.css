@@ -24,7 +24,7 @@
   vertical-align: baseline;
   white-space: nowrap;
 }
-.wc-block-components-checkout-step--with-step-number .wc-block-components-checkout-step__title:dir(rtl)::before { transform: translateX(50%); }
+.wc-block-components-checkout-step--with-step-number .wc-block-components-checkout-step__title:where(:dir(rtl))::before { transform: translateX(50%); }
 .wc-block-components-checkout-step--with-step-number .wc-block-components-checkout-step__container::after { border-inline-start: 1px solid rgba(18, 18, 18, 0.11); content: ""; height: 100%; inset-inline-start: -24px; position: absolute; top: 0; }
 .wc-block-components-title.wc-block-components-title { border: 0; border-radius: 0; font-size: 1.25em; margin: 0; padding: 0; vertical-align: baseline; word-break: break-word; }
 .wc-block-components-radio-control__option {
@@ -139,7 +139,7 @@
 }
 .wc-block-components-checkout-return-to-cart-button { box-shadow: none; padding-inline-start: calc(0.25em + 24px); position: relative; }
 .wc-block-components-checkout-return-to-cart-button svg { fill: currentcolor; inset-inline-start: 0; position: absolute; top: 50%; transform: translateY(-50%); }
-.wc-block-components-checkout-return-to-cart-button svg:dir(rtl) { scale: -1 1; }
+.wc-block-components-checkout-return-to-cart-button svg:where(:dir(rtl)) { scale: -1 1; }
 .wc-block-checkout__add-note { margin: 1.5em 0; }
 .wc-block-components-form .wc-block-checkout__order-notes.wc-block-components-checkout-step { padding-inline-start: 0; }
 .wc-block-checkout__payment-method .wc-block-components-radio-control__option { padding-inline-start: 3.5em; }

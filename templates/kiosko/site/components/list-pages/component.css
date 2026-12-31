@@ -8,4 +8,4 @@ list-pages { display: contents; }
 .wp-block-query-pagination:not(:has(.wp-block-query-pagination-numbers)) > .wp-block-query-pagination-next { margin-inline-start: auto; }
 .wp-block-query-pagination-previous-arrow { display: inline-block; margin-inline-end: 1ch; }
 .wp-block-query-pagination-next-arrow { display: inline-block; margin-inline-start: 1ch; }
-:is(.wp-block-query-pagination-previous-arrow, .wp-block-query-pagination-next-arrow):dir(rtl) { scale: -1 1; }
+:is(.wp-block-query-pagination-previous-arrow, .wp-block-query-pagination-next-arrow):where(:dir(rtl)) { scale: -1 1; }

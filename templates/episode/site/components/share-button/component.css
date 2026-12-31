@@ -276,6 +276,6 @@ share-button {
     }
 }
 
-.gh-button-share svg:dir(rtl) {
+.gh-button-share svg:where(:dir(rtl)) {
     scale: -1 1;
 }

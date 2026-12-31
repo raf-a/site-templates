@@ -185,7 +185,7 @@ member-dialog {
     animation: portal-slide 0.55s cubic-bezier(0.215, 0.61, 0.355, 1);
 }
 
-.gh-portal-notification:dir(rtl) {
+.gh-portal-notification:where(:dir(rtl)) {
     --from: -1;
 }
 

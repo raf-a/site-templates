@@ -7,8 +7,8 @@
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 35632,
-      "sha256": "2a38ff684d359ee4e430cfdb916597243b3cd98c5665c865018501c48fae1896"
+      "bytes": 35640,
+      "sha256": "d19190377c0adab5b17bbfaa2e83771d65dd315756b763c4484e3870966d731a"
     },
     {
       "path": "assets/fonts/hanken-grotesk/OFL.txt",
@@ -172,8 +172,8 @@
     },
     {
       "path": "components/cookie-consent/component.css",
-      "bytes": 873,
-      "sha256": "52c31e2a7666ee0c830da462c34fe2337120b4551aceb88009439a98f7788f67"
+      "bytes": 881,
+      "sha256": "6f40ace9cd63df7497d3b55056c0fcff02dda8c787bdcc58b9c4cfa0f2a6a4dc"
     },
     {
       "path": "components/cookie-consent/component.html",

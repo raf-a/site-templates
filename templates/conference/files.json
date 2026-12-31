@@ -192,8 +192,8 @@
     },
     {
       "path": "components/footer-news/component.css",
-      "bytes": 744,
-      "sha256": "40fbd6abe0d4babdd1ca65b85743f6bb48b4ebb9a885da49acd7fb82449da52a"
+      "bytes": 752,
+      "sha256": "e059e011256ebd45d39e7ad644b05250e7faf273d66c5a294e1f674589a9255f"
     },
     {
       "path": "components/footer-news/component.html",
@@ -237,8 +237,8 @@
     },
     {
       "path": "components/more-link/component.css",
-      "bytes": 571,
-      "sha256": "f614551a9f90e341e623f2fa707a50f4cd54d11775a5f348c3a13383cc9c03eb"
+      "bytes": 579,
+      "sha256": "9c36113f8b6f26f31fcd75c64962b84c6deed962d5b98fc870603174f4197d38"
     },
     {
       "path": "components/more-link/component.html",
@@ -397,8 +397,8 @@
     },
     {
       "path": "components/site-footer/component.css",
-      "bytes": 1845,
-      "sha256": "108296ab4436f7bf41f65766d078a981c96e3b5eca71163f5d21370244cf6570"
+      "bytes": 1853,
+      "sha256": "ae0a484970816d0dc9d90cca2e0cf871de59ee6b7f441a6bae31d72dfa97bd32"
     },
     {
       "path": "components/site-footer/component.html",

@@ -398,7 +398,7 @@
     display: inline-grid;
   }
 
-  .icon[data-icon^="arrow-"]:dir(rtl) {
+  .icon[data-icon^="arrow-"]:where(:dir(rtl)) {
     scale: -1 1;
   }
 

@@ -68,7 +68,7 @@
   white-space: nowrap;
   z-index: 1;
 }
-.wc-block-components-order-summary .wc-block-components-order-summary-item__quantity:dir(rtl) { transform: translate(-50%, -50%); }
+.wc-block-components-order-summary .wc-block-components-order-summary-item__quantity:where(:dir(rtl)) { transform: translate(-50%, -50%); }
 .wc-block-components-order-summary .wc-block-components-order-summary-item__description { padding-bottom: 16px; padding-inline-start: 24px; padding-inline-end: 12px; }
 .wc-block-components-order-summary .wc-block-components-order-summary-item__description .wc-block-components-product-metadata,
 .wc-block-components-order-summary .wc-block-components-order-summary-item__description p { line-height: 1.375; margin-top: 4px; }

@@ -36,7 +36,7 @@ cookie-consent {
   background: var(--canvas);
 }
 
-.switch:checked:dir(rtl)::after {
+.switch:checked:where(:dir(rtl))::after {
   translate: -1.15rem 0;
 }
 

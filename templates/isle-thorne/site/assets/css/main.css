@@ -789,7 +789,7 @@ html.lenis body {
   .rotate-180 {
     rotate: 180deg;
   }
-  .turns:dir(rtl) {
+  .turns:where(:dir(rtl)) {
     scale: -1 1;
   }
   .cursor-pointer {
