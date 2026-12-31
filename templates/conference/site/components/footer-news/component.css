@@ -3,6 +3,7 @@
 h2 { margin: 0; }
 .all { flex-wrap: nowrap; gap: 0.5rem; text-decoration: none; }
 .all .label { font-family: inherit; line-height: 1.5; }
+.all .label[aria-hidden]:dir(rtl) { scale: -1 1; }
 .post-grid { gap: 1rem; }
 .post { align-items: flex-start; flex-direction: column; gap: var(--wp--preset--spacing--20); justify-content: flex-start; }
 .date { color: var(--wp--preset--color--primary); font-size: var(--wp--preset--font-size--x-small); font-weight: 500; letter-spacing: 0; }

@@ -13,7 +13,7 @@
       <div class="search-results" id="search-results" role="listbox" sb:bind:aria-label="{words.search_field}" hidden></div>
     </div>
     <!-- What can be found besides the episodes, which the script reads from the page that lists them. -->
-    <i hidden data-kind="topics" sb:for="t in topics(sort:name)" sb:bind:data-title="{t.name}" sb:bind:data-url="{t.url}"></i>
-    <i hidden data-kind="authors" sb:for="a in authors(sort:name)" sb:bind:data-title="{a.name}" sb:bind:data-url="{a.url}" sb:bind:data-picture="{a.picture | default: ''}"></i>
+    <i hidden data-kind="topics" sb:for="t in topics(sort:name)" sb:bind:data-title="{t.name}" sb:bind:data-url="{t.url | address}"></i>
+    <i hidden data-kind="authors" sb:for="a in authors(sort:name)" sb:bind:data-title="{a.name}" sb:bind:data-url="{a.url | address}" sb:bind:data-picture="{a.picture | default: ''}"></i>
   </dialog>
 </template>

@@ -1,4 +1,4 @@
 <template sb:props="note:text?" sb:scoped>
-  <div class="condition-links"><div class="condition-list"><a sb:for="condition in conditions(sort:position)" sb:bind:href="{condition.url}"><span sb:text="{condition.title}"></span> ↗</a></div>
+  <div class="condition-links"><div class="condition-list"><a sb:for="condition in conditions(sort:position)" sb:bind:href="{condition.url}"><span sb:text="{condition.title}"></span> <span class="arrow">↗</span></a></div>
   <p class="small" sb:if="note" sb:text="{note}"></p></div>
 </template>

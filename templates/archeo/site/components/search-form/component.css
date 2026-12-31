@@ -3,6 +3,6 @@ label { font-weight: 700; }
 form { margin: 0; }
 .field { display: flex; flex-wrap: nowrap; max-width: 100%; }
 input { appearance: none; border: 1px solid var(--search-form-line); border-radius: 0; flex-grow: 1; font: inherit; letter-spacing: inherit; margin: 0; min-width: 3rem; padding: 8px; }
-button { margin-left: 10px; word-break: normal; }
+button { margin-inline-start: 10px; word-break: normal; }
 button:has(svg) { line-height: 0; }
 button svg { fill: currentColor; height: 1.25em; min-height: 24px; min-width: 24px; vertical-align: text-bottom; width: 1.25em; }

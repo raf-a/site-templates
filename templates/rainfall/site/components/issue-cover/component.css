@@ -3,6 +3,6 @@ h2 { margin-block: 0; }
 .top { flex: 0 1 75%; }
 .facts { align-self: flex-end; flex: 0 1 33.33%; width: 100%; }
 .picture { flex: 0 1 66.66%; }
-figure { display: table; float: right; margin: 0 0 0 2em; }
+figure { display: table; float: inline-end; margin-block: 0; margin-inline: 2em 0; }
 figure a { color: inherit; display: inline-block; }
 img { box-sizing: border-box; height: auto; max-width: 100%; vertical-align: bottom; }

@@ -6,10 +6,10 @@
   display: inline-block;
   font-size: 0.875em;
   font-weight: 600;
-  left: auto;
+  inset-inline-start: auto;
   padding: 0.25em 0.75em;
   position: absolute;
-  right: 4px;
+  inset-inline-end: 4px;
   text-align: center;
   text-transform: uppercase;
   top: 4px;
@@ -27,8 +27,8 @@
   text-align: center;
   white-space: normal;
   word-break: break-word;
-  margin-left: auto !important;
-  margin-right: auto !important;
+  margin-inline-start: auto !important;
+  margin-inline-end: auto !important;
 }
 .wc-block-grid .wc-block-grid__product-onsale {
   background: #fff;
@@ -38,10 +38,10 @@
   display: inline-block;
   font-size: 0.875em;
   font-weight: 600;
-  left: auto;
+  inset-inline-start: auto;
   padding: 0.25em 0.75em;
   position: absolute;
-  right: 4px;
+  inset-inline-end: 4px;
   text-align: center;
   text-transform: uppercase;
   top: 4px;
@@ -60,8 +60,8 @@
 .wc-block-grid__products { background-clip: padding-box; display: flex; flex-wrap: wrap; margin: 0 -8px 16px; padding: 0; }
 .wc-block-grid__product {
   border-bottom: 16px solid transparent;
-  border-left: 8px solid transparent;
-  border-right: 8px solid transparent;
+  border-inline-start: 8px solid transparent;
+  border-inline-end: 8px solid transparent;
   box-sizing: border-box;
   float: none;
   list-style: none;
@@ -76,12 +76,12 @@
 .wc-block-grid.has-4-columns:not(.alignwide):not(.alignfull) .wc-block-grid__product { font-size: 0.75em; }
 @media (max-width: 480px) {
   .wc-block-grid.has-4-columns .wc-block-grid__products { display: block; }
-  .wc-block-grid.has-4-columns .wc-block-grid__product { flex: 1 0 100%; margin-left: auto; margin-right: auto; max-width: 100%; padding: 0; }
+  .wc-block-grid.has-4-columns .wc-block-grid__product { flex: 1 0 100%; margin-inline-start: auto; margin-inline-end: auto; max-width: 100%; padding: 0; }
 }
 @media (min-width: 481px) and (max-width: 600px) {
   .wc-block-grid.has-4-columns .wc-block-grid__product { flex: 1 0 50%; margin: 0 0 24px; max-width: 50%; padding: 0; }
-  .wc-block-grid.has-4-columns .wc-block-grid__product:nth-child(2n+1) { padding-right: 8px; }
-  .wc-block-grid.has-4-columns .wc-block-grid__product:nth-child(2n) { padding-left: 8px; }
+  .wc-block-grid.has-4-columns .wc-block-grid__product:nth-child(2n+1) { padding-inline-end: 8px; }
+  .wc-block-grid.has-4-columns .wc-block-grid__product:nth-child(2n) { padding-inline-start: 8px; }
 }
 /* own */
 new-products { display: block; }

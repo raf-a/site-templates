@@ -1,3 +1,4 @@
 :host { font: 500 clamp(20px, 1.8vw, 26px)/1.25 var(--fd); letter-spacing: -.02em; border-bottom: 1px solid var(--line); padding-bottom: 12px; display: flex; justify-content: space-between; gap: 10px; transition: border-color .3s; }
 :host:hover { border-color: var(--ink); }
 :host:not([data-arrow])::after { content: "→"; }
+:host:not([data-arrow]):dir(rtl)::after, :host[data-arrow] > span + span:dir(rtl) { scale: -1 1; }

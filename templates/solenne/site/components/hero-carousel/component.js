@@ -6,6 +6,7 @@ customElements.define('hero-carousel', class extends HTMLElement {
     const c = this.querySelector('.hero');
     const track = c.querySelector('.track'), real = [...track.children], n = real.length;
     if (!n) return;
+    const turn = this.matches(':dir(rtl)') ? -1 : 1; // right to left, the next slide comes from the left
     const dur = +(this.getAttribute('interval') || 6000);
     c.style.setProperty('--dur', dur + 'ms');
     // clones at both ends make the loop seamless
@@ -21,7 +22,7 @@ customElements.define('hero-carousel', class extends HTMLElement {
     real.forEach((_, k) => { const b = document.createElement('button'); b.setAttribute('aria-label', 'Slide ' + (k + 1)); b.onclick = () => to(k + 1); dots.append(b); });
     const place = (animate, off = 0) => {
       track.classList.toggle('dragging', !animate);
-      track.style.transform = `translate3d(${-pos * c.clientWidth + off}px,0,0)`;
+      track.style.transform = `translate3d(${-pos * c.clientWidth * turn + off}px,0,0)`;
     };
     const mark = () => {
       const k = (pos - 1 + n) % n;
@@ -48,11 +49,11 @@ customElements.define('hero-carousel', class extends HTMLElement {
     addEventListener('pointerup', () => {
       if (dragX === null) return; dragX = null;
       if (!moved) { restart(); return; }
-      to(Math.abs(dx) > c.clientWidth * 0.12 ? pos + (dx < 0 ? 1 : -1) : pos);
+      to(Math.abs(dx) > c.clientWidth * 0.12 ? pos + (dx * turn < 0 ? 1 : -1) : pos);
     });
     track.addEventListener('click', e => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
     c.tabIndex = 0;
-    c.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') to(pos - 1); if (e.key === 'ArrowRight') to(pos + 1); });
+    c.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') to(pos - turn); if (e.key === 'ArrowRight') to(pos + turn); });
     addEventListener('resize', () => place(false));
     place(false); mark(); restart();
   }

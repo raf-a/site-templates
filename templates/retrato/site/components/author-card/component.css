@@ -1,4 +1,4 @@
-:host { border: 0 solid; border-right-width: var(--line-rows); border-bottom-width: var(--line-rows); padding: 0 2rem 2rem 1rem; }
+:host { border: 0 solid; border-inline-end-width: var(--line-rows); border-bottom-width: var(--line-rows); padding-block: 0 2rem; padding-inline: 1rem 2rem; }
 h3 { font-size: var(--size-text); }
 p { font-family: var(--font-reading); font-size: var(--size-reading); line-height: 1.6; }
 img { aspect-ratio: 1; object-fit: cover; }

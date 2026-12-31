@@ -8,4 +8,5 @@
 .scene p { color: var(--ink2); font-size: 14.5px; margin-top: 4px; }
 .rail-nav { display: flex; gap: 8px; }
 .rail-nav button { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: none; font-size: 18px; transition: all .3s; }
+.rail-nav button:dir(rtl) { scale: -1 1; }
 .rail-nav button:hover { background: var(--ink); color: var(--bg); }

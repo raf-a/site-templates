@@ -18,7 +18,7 @@ cookie-consent {
   content: '';
   position: absolute;
   top: 0.2rem;
-  left: 0.2rem;
+  inset-inline-start: 0.2rem;
   width: 1.2rem;
   height: 1.2rem;
   border-radius: 999px;

@@ -53,7 +53,7 @@
 }
 
 .kg-callout-card div.kg-callout-emoji {
-  padding-right: 0.8em;
+  padding-inline-end: 0.8em;
   line-height: 1.25em;
   font-size: 1.15em;
 }

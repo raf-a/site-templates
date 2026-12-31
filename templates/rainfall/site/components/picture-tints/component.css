@@ -1,1 +1,1 @@
-.picture-tints { visibility: hidden; position: absolute; left: -9999px; overflow: hidden; }
+.picture-tints { visibility: hidden; position: absolute; inset-inline-start: -9999px; overflow: hidden; }

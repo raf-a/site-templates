@@ -45,8 +45,8 @@ h1, h2 { font-family: var(--print-headings); letter-spacing: -.03em; font-weight
 .cat h2 { font-size: 22pt; }
 .cat .d { color: var(--print-quiet); margin: 2mm 0 6mm; max-width: 120mm; }
 table { width: 100%; border-collapse: collapse; }
-th { text-align: left; font-weight: 500; font-size: 8pt; color: var(--print-head); padding: 0 3mm 2mm 0; border-bottom: .6pt solid var(--print-ink); }
-td { padding: 2.2mm 3mm 2.2mm 0; border-bottom: .4pt solid var(--print-line); vertical-align: middle; }
+th { text-align: start; font-weight: 500; font-size: 8pt; color: var(--print-head); padding-block: 0 2mm; padding-inline: 0 3mm; border-bottom: .6pt solid var(--print-ink); }
+td { padding-block: 2.2mm; padding-inline: 0 3mm; border-bottom: .4pt solid var(--print-line); vertical-align: middle; }
 tr { page-break-inside: avoid; }
 td.pic { width: 26mm; }
 td.pic img { width: 24mm; height: 16mm; object-fit: cover; display: block; }

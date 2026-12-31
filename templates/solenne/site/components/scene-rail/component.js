@@ -5,11 +5,13 @@ customElements.define('scene-rail', class extends HTMLElement {
     const r = this.querySelector('.rail');
     // the arrows step one card at a time
     this.querySelectorAll('[data-rail]').forEach(b => b.addEventListener('click', () => {
-      const cards = [...r.children], pad = parseFloat(getComputedStyle(r).paddingLeft) || 0;
-      const edge = r.getBoundingClientRect().left + pad;
-      const cur = Math.max(0, cards.findIndex(c => c.getBoundingClientRect().left >= edge - 4));
+      const cards = [...r.children], rtl = this.matches(':dir(rtl)');
+      // how far an element's start is from the rail's
+      const start = c => { const box = c.getBoundingClientRect(); return rtl ? -box.right : box.left; };
+      const edge = start(r) + (parseFloat(getComputedStyle(r).paddingInlineStart) || 0);
+      const cur = Math.max(0, cards.findIndex(c => start(c) >= edge - 4));
       const next = cards[Math.max(0, Math.min(cards.length - 1, cur + (+b.dataset.rail)))];
-      r.scrollTo({ left: r.scrollLeft + next.getBoundingClientRect().left - edge, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+      r.scrollTo({ left: r.scrollLeft + (start(next) - edge) * (rtl ? -1 : 1), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     }));
     // drag to scroll
     let down = false, x0, s0, moved;

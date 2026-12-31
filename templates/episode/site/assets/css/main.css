@@ -168,13 +168,13 @@ sub, sup {
 }
 
 .gh-outer {
-    padding-right: var(--gap);
-    padding-left: var(--gap);
+    padding-inline-end: var(--gap);
+    padding-inline-start: var(--gap);
 }
 
 .gh-outer .gh-outer {
-    padding-right: 0;
-    padding-left: 0;
+    padding-inline-end: 0;
+    padding-inline-start: 0;
 }
 
 .gh-inner {
@@ -330,7 +330,7 @@ paragraphs lie on the same grid as the player, the gallery and the transcript. *
 .gh-content ul,
 .gh-content ol,
 .gh-content dl {
-    padding-left: 2.8rem;
+    padding-inline-start: 2.8rem;
 }
 
 .gh-content :is(li + li, li :is(ul, ol)) {
@@ -395,8 +395,8 @@ paragraphs lie on the same grid as the player, the gallery and the transcript. *
 }
 
 .gh-body > figure img {
-    margin-right: auto;
-    margin-left: auto;
+    margin-inline-end: auto;
+    margin-inline-start: auto;
 }
 
 .gh-body > figure img,
@@ -422,8 +422,8 @@ paragraphs lie on the same grid as the player, the gallery and the transcript. *
 }
 
 blockquote:not([class]) {
-    padding-left: 2rem;
-    border-left: 4px solid var(--ghost-accent-color);
+    padding-inline-start: 2rem;
+    border-inline-start: 4px solid var(--ghost-accent-color);
 }
 
 .kg-bookmark-card a.kg-bookmark-container,
@@ -457,7 +457,7 @@ blockquote:not([class]) {
 }
 
 .kg-bookmark-card .kg-bookmark-thumbnail img {
-    border-radius: 0 0.2em 0.2em 0;
+    border-start-start-radius: 0; border-start-end-radius: 0.2em; border-end-end-radius: 0.2em; border-end-start-radius: 0;
 }
 
 .has-light-text .kg-audio-card button {
@@ -571,7 +571,7 @@ html.gh-navigation-open {
 .gh-navigation-open body {
     position: fixed;
     top: var(--gh-navigation-scroll-top);
-    left: 0;
+    inset-inline-start: 0;
     width: 100%;
     overflow: hidden;
 }

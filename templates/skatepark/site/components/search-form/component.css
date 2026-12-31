@@ -2,7 +2,7 @@
 label { font-weight: 700; }
 .line { display: flex; flex-wrap: nowrap; max-width: 100%; }
 input { appearance: none; background-color: transparent; border: var(--line) solid var(--wp--preset--color--primary); border-radius: var(--corners); color: inherit; flex-grow: 1; font: inherit; letter-spacing: inherit; margin: 0; min-width: 3rem; padding: 8px; text-transform: inherit; }
-button { line-height: 1.2; margin-left: 10px; padding: calc(0.667em + 2px) calc(1.333em + 2px); word-break: normal; }
+button { line-height: 1.2; margin-inline-start: 10px; padding: calc(0.667em + 2px) calc(1.333em + 2px); word-break: normal; }
 button:is(:active, :focus) { outline: 1px dotted var(--wp--preset--color--primary); outline-offset: 0.1em; }
 :host[data-button=inside] .line { border: var(--line) solid var(--wp--preset--color--primary); border-radius: var(--corners); box-sizing: border-box; padding: 4px; }
 :host[data-button=inside] input { border: none; border-radius: 0; padding: 0 4px; }

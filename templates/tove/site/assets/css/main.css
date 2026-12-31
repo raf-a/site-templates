@@ -99,8 +99,8 @@ body {
 :root :where(.is-layout-flow, .is-layout-constrained) > :last-child { margin-block-end: 0; }
 :root :where(.is-layout-flow, .is-layout-constrained) > * { margin-block: var(--wp--style--block-gap) 0; }
 :root :where(.is-layout-flex) { gap: var(--wp--style--block-gap); }
-.is-layout-flow > .aligncenter, .is-layout-constrained > .aligncenter { margin-left: auto !important; margin-right: auto !important; }
-.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)) { max-width: var(--wp--style--global--content-size); margin-left: auto !important; margin-right: auto !important; }
+.is-layout-flow > .aligncenter, .is-layout-constrained > .aligncenter { margin-inline-start: auto !important; margin-inline-end: auto !important; }
+.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)) { max-width: var(--wp--style--global--content-size); margin-inline-start: auto !important; margin-inline-end: auto !important; }
 .is-layout-constrained > .alignwide { max-width: var(--wp--style--global--wide-size); }
 :where(ul.is-layout-flex) { margin-block: 0; }
 body .is-layout-flex { display: flex; }
@@ -158,8 +158,8 @@ ol, ul { box-sizing: border-box; }
 :where(figure) { margin: 0 0 1em; }
 cite { font-size: var(--wp--preset--font-size--heading-6); font-style: normal; font-weight: 700; letter-spacing: var(--wp--custom--typography--letter-spacing--uppercase); text-transform: uppercase; }
 .has-text-align-center { text-align: center; }
-.has-text-align-left { text-align: left; }
-.has-text-align-right { text-align: right; }
+.has-text-align-left { text-align: start; }
+.has-text-align-right { text-align: end; }
 .has-tiny-font-size { font-size: var(--wp--preset--font-size--tiny) !important; }
 .has-small-font-size { font-size: var(--wp--preset--font-size--small) !important; }
 .has-large-font-size { font-size: var(--wp--preset--font-size--large) !important; }
@@ -240,7 +240,7 @@ label { font-size: var(--wp--preset--font-size--small); font-weight: 500; }
 /* Pictures. */
 .wp-block-image img { box-sizing: border-box; height: auto; max-width: 100%; vertical-align: bottom; }
 .wp-block-image.aligncenter { display: table; text-align: center; }
-.wp-block-post-featured-image { margin-left: 0; margin-right: 0; position: relative; }
+.wp-block-post-featured-image { margin-inline-start: 0; margin-inline-end: 0; position: relative; }
 .wp-block-post-featured-image a { display: block; height: 100%; }
 .wp-block-post-featured-image img { box-sizing: border-box; height: auto; max-width: 100%; object-fit: cover; vertical-align: bottom; width: 100%; }
 
@@ -265,14 +265,14 @@ label { font-size: var(--wp--preset--font-size--small); font-weight: 500; }
 .wp-block-table .has-fixed-layout { table-layout: fixed; }
 .wp-block-table .has-fixed-layout td { overflow-wrap: anywhere; word-break: normal; }
 .wp-block-table .has-border-color { border-color: var(--wp--preset--color--foreground); border-style: solid; }
-.wp-block-table.is-style-tove-vertical-borders * { border-left: none; border-right: none; padding-left: 0; padding-right: 0; }
+.wp-block-table.is-style-tove-vertical-borders * { border-inline-start: none; border-inline-end: none; padding-inline-start: 0; padding-inline-end: 0; }
 .wp-block-table.is-style-stripes * { border-width: 0; }
 .wp-block-table.is-style-stripes tbody tr:nth-child(odd) { background-color: var(--wp--preset--color--senary); }
 
 /* Text written in the editor: the content of a post. */
 .wp-block-post-content { display: flow-root; }
-.has-drop-cap::first-letter { background-color: var(--wp--preset--color--senary); border: var(--wp--custom--shaded-style--border--width) solid currentColor; box-shadow: var(--shadow-offset) var(--shadow-offset) 0 currentColor; float: left; font-size: 2.75em; font-style: normal; font-weight: 700; line-height: 0.68; margin: 0.09em 1rem 0.5rem 0; min-width: 0.6875em; padding: 0.3em; text-align: center; text-transform: uppercase; }
-.wp-block-post-content :where(blockquote) { border-left: 2px solid; box-sizing: border-box; margin-inline: 40px; overflow-wrap: break-word; padding-left: 1em; }
+.has-drop-cap::first-letter { background-color: var(--wp--preset--color--senary); border: var(--wp--custom--shaded-style--border--width) solid currentColor; box-shadow: var(--shadow-offset) var(--shadow-offset) 0 currentColor; float: inline-start; font-size: 2.75em; font-style: normal; font-weight: 700; line-height: 0.68; margin-block: 0.09em 0.5rem; margin-inline: 0 1rem; min-width: 0.6875em; padding: 0.3em; text-align: center; text-transform: uppercase; }
+.wp-block-post-content :where(blockquote) { border-inline-start: 2px solid; box-sizing: border-box; margin-inline: 40px; overflow-wrap: break-word; padding-inline-start: 1em; }
 .wp-block-post-content :where(blockquote > :first-child) { margin-top: 0; }
 .wp-block-post-content :where(blockquote > :last-child) { margin-bottom: 0; }
 .wp-block-post-content :where(blockquote cite) { display: block; margin: 1em 0 0; }
@@ -295,7 +295,7 @@ label { font-size: var(--wp--preset--font-size--small); font-weight: 500; }
 /* For screen readers. */
 .screen-reader-text { border: 0; clip-path: inset(50%); height: 1px; margin: -1px; overflow: hidden; overflow-wrap: normal !important; padding: 0; position: absolute; width: 1px; word-break: normal !important; }
 .skip-link.screen-reader-text { position: absolute !important; }
-.skip-link.screen-reader-text:focus { background-color: #eee; clip-path: none; color: #444; display: block; font-size: 1em; height: auto; left: 5px; line-height: normal; padding: 15px 23px 14px; text-decoration: none; top: 5px; width: auto; z-index: 100000; }
+.skip-link.screen-reader-text:focus { background-color: #eee; clip-path: none; color: #444; display: block; font-size: 1em; height: auto; inset-inline-start: 5px; line-height: normal; padding: 15px 23px 14px; text-decoration: none; top: 5px; width: auto; z-index: 100000; }
 
 /* While the menu is open, the page behind it stays still. */
 html.has-modal-open { overflow: hidden; }

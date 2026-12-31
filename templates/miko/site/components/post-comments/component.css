@@ -2,13 +2,13 @@
 .comments { box-sizing: border-box; margin-top: var(--wp--preset--spacing--70); }
 .count { margin-block: var(--wp--style--block-gap); }
 ol { box-sizing: border-box; list-style: none; margin-bottom: 0; margin-top: var(--wp--style--block-gap); max-width: 100%; padding: 0; }
-ol ol { margin-top: 0; padding-left: 2rem; }
+ol ol { margin-top: 0; padding-inline-start: 2rem; }
 li { clear: both; }
 .respond { box-sizing: border-box; font-size: var(--wp--preset--font-size--small); line-height: 1.6; margin-top: var(--wp--preset--spacing--50); }
 .respond a { text-decoration: none; }
 .respond a:hover { text-decoration: underline; }
 #reply-title { margin-top: var(--wp--style--block-gap); margin-bottom: 0; }
-small { font-size: var(--wp--preset--font-size--medium); margin-left: .5em; }
+small { font-size: var(--wp--preset--font-size--medium); margin-inline-start: .5em; }
 form > * { margin-bottom: 0; margin-top: var(--wp--style--block-gap); }
 label[for=author], label[for=email], label[for=url] { display: block; margin-bottom: .25em; }
 input:not([type=checkbox]):not([type=hidden]), textarea { background-color: var(--post-comments-field); border: 1px solid var(--post-comments-line); box-sizing: border-box; display: block; font-family: inherit; font-size: 1em; line-height: inherit; padding: calc(.667em + 2px); width: 100%; }

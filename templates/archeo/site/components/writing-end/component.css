@@ -6,4 +6,4 @@ hr { border: solid var(--writing-end-line); border-width: 0 0 2px; margin-inline
 .link { box-sizing: border-box; font-size: var(--wp--preset--font-size--medium); font-weight: var(--weight-headings); text-transform: uppercase; }
 .link a { text-decoration-thickness: auto; }
 .link a:not(:hover) { text-decoration: none; }
-.next { text-align: right; }
+.next { text-align: end; }

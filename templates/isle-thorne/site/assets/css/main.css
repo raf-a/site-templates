@@ -140,7 +140,7 @@ html.lenis body {
   height: 1px;
   position: absolute;
   top: 0;
-  left: 0;
+  inset-inline-start: 0;
   overflow: hidden;
 }
 
@@ -576,10 +576,10 @@ html.lenis body {
     top: auto;
   }
   .right-0 {
-    right: 0;
+    inset-inline-end: 0;
   }
   .right-1 {
-    right: var(--spacing);
+    inset-inline-end: var(--spacing);
   }
   .bottom-1 {
     bottom: var(--spacing);
@@ -594,7 +594,7 @@ html.lenis body {
     bottom: 100%;
   }
   .left-0 {
-    left: 0;
+    inset-inline-start: 0;
   }
   .z-1 {
     z-index: 1;
@@ -653,7 +653,7 @@ html.lenis body {
     margin-top: calc(var(--spacing) * 20);
   }
   .-mr-3 {
-    margin-right: calc(var(--spacing) * -3);
+    margin-inline-end: calc(var(--spacing) * -3);
   }
   .mb-1 {
     margin-bottom: var(--spacing);
@@ -662,7 +662,7 @@ html.lenis body {
     margin-bottom: calc(var(--spacing) * 8);
   }
   .ml-auto {
-    margin-left: auto;
+    margin-inline-start: auto;
   }
   .grid-site {
     column-gap: calc(var(--spacing) * 3);
@@ -782,6 +782,9 @@ html.lenis body {
   }
   .rotate-180 {
     rotate: 180deg;
+  }
+  .turns:dir(rtl) {
+    scale: -1 1;
   }
   .cursor-pointer {
     cursor: pointer;
@@ -977,7 +980,7 @@ html.lenis body {
     padding-top: calc(var(--spacing) * 16);
   }
   .pr-3 {
-    padding-right: calc(var(--spacing) * 3);
+    padding-inline-end: calc(var(--spacing) * 3);
   }
   .pb-4 {
     padding-bottom: calc(var(--spacing) * 4);
@@ -989,10 +992,10 @@ html.lenis body {
     padding-bottom: calc(var(--spacing) * 27);
   }
   .pl-11 {
-    padding-left: calc(var(--spacing) * 11);
+    padding-inline-start: calc(var(--spacing) * 11);
   }
   .text-right {
-    text-align: right;
+    text-align: end;
   }
   .text-copy {
     font-size: var(--text-copy);
@@ -1147,7 +1150,7 @@ html.lenis body {
     top: calc(var(--spacing) * 3);
   }
   .focus\:left-3:focus {
-    left: calc(var(--spacing) * 3);
+    inset-inline-start: calc(var(--spacing) * 3);
   }
   .focus\:outline-none:focus {
     --tw-outline-style: none;
@@ -1170,7 +1173,7 @@ html.lenis body {
     top: calc(var(--spacing) * 2);
   }
   .focus-visible\:right-10:focus-visible {
-    right: calc(var(--spacing) * 10);
+    inset-inline-end: calc(var(--spacing) * 10);
   }
   .aria-expanded\:italic[aria-expanded='true'] {
     font-style: italic;
@@ -1224,10 +1227,10 @@ html.lenis body {
       top: 50%;
     }
     .lg\:right-3 {
-      right: calc(var(--spacing) * 3);
+      inset-inline-end: calc(var(--spacing) * 3);
     }
     .lg\:left-auto {
-      left: auto;
+      inset-inline-start: auto;
     }
     .lg\:col-span-2 {
       grid-column: span 2 / span 2;
@@ -1697,13 +1700,13 @@ html.lenis body {
   border-radius: 50%;
   width: 1.5rem;
   height: 1.5rem;
-  margin: -0.75rem 0 0 -0.75rem;
+  margin-block: -0.75rem 0; margin-inline: -0.75rem 0;
   transition:
     opacity 0.2s,
     visibility 0s 0.2s;
   position: fixed;
   top: 0;
-  left: 0;
+  inset-inline-start: 0;
 }
 .loader.is-visible {
   opacity: 1;

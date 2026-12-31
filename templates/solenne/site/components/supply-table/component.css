@@ -1,8 +1,8 @@
 :host { display: grid; grid-template-columns: 280px 1fr; gap: clamp(20px, 3vw, 48px); align-items: start; }
 .cut { aspect-ratio: 1; }
 table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
-th { text-align: left; font-weight: 500; font-size: 12.5px; color: var(--ink3); padding: 0 12px 12px 0; border-bottom: 1px solid var(--ink); }
-td { padding: 15px 12px 15px 0; border-bottom: 1px solid var(--line); }
+th { text-align: start; font-weight: 500; font-size: 12.5px; color: var(--ink3); padding-block: 0 12px; padding-inline: 0 12px; border-bottom: 1px solid var(--ink); }
+td { padding-block: 15px; padding-inline: 0 12px; border-bottom: 1px solid var(--line); }
 code { font: 500 13px var(--f); }
 @media (max-width: 760px) {
   :host { grid-template-columns: 1fr; }

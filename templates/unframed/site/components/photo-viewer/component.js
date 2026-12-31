@@ -72,11 +72,14 @@ customElements.define(
           }
         }
 
+        /** 1, or -1 where the photographs run from right to left. */
+        const turn = () => (track.matches(":dir(rtl)") ? -1 : 1)
+
         const jump = (at, smooth) => {
           target = at
           stepping = smooth && !reduced.matches
           track.scrollTo({
-            left: at * track.clientWidth,
+            left: at * track.clientWidth * turn(),
             behavior: stepping ? "smooth" : "instant",
           })
         }
@@ -186,8 +189,8 @@ customElements.define(
             queued = true
             window.requestAnimationFrame(() => {
               queued = false
-              const at = Math.round(track.scrollLeft / track.clientWidth)
-              if (Math.abs(track.scrollLeft - target * track.clientWidth) < 2) stepping = false
+              const at = Math.round(Math.abs(track.scrollLeft) / track.clientWidth)
+              if (Math.abs(Math.abs(track.scrollLeft) - target * track.clientWidth) < 2) stepping = false
               if (!stepping) target = at
               if (at !== index && tiles[at]) show(at)
             })
@@ -213,7 +216,7 @@ customElements.define(
           const by = { ArrowLeft: -1, ArrowRight: 1 }[event.key]
           if (!by) return
           event.preventDefault()
-          step(by)
+          step(by * turn())
         })
 
         /* With a mouse, each half of the stage steps that way. */
@@ -222,7 +225,7 @@ customElements.define(
           track.addEventListener("pointermove", (event) => {
             track.style.cursor = side(event) < 0 ? "w-resize" : "e-resize"
           })
-          track.addEventListener("click", (event) => step(side(event)))
+          track.addEventListener("click", (event) => step(side(event) * turn()))
         }
 
         /* Dragging down on a touch screen lets go of the photograph. */

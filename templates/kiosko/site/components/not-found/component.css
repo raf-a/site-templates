@@ -16,9 +16,9 @@
 :where(.wp-block-cover.is-light:not(.has-text-color)) { color: #000; }
 :root :where(.wp-block-cover) {
   padding-top: var(--wp--preset--spacing--50);
-  padding-right: var(--wp--preset--spacing--50);
+  padding-inline-end: var(--wp--preset--spacing--50);
   padding-bottom: var(--wp--preset--spacing--50);
-  padding-left: var(--wp--preset--spacing--50);
+  padding-inline-start: var(--wp--preset--spacing--50);
 }
 /* own */
 .not-found { margin-block: var(--wp--preset--spacing--50); padding-bottom: var(--wp--preset--spacing--50); }

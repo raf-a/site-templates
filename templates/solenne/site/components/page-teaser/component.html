@@ -1,3 +1,3 @@
 <template sb:props="title:text, text:text, image:media, alt:text, link:url">
-  <a class="teaser" sb:bind:href="{link}"><div class="media zoom"><img sb:bind:src="{image}" sb:bind:alt="{alt}" loading="lazy" sizes="(max-width: 760px) 188vw, 63vw"></div><h3><span sb:text="{title}"></span><span>→</span></h3><p sb:text="{text}"></p></a>
+  <a class="teaser" sb:bind:href="{link}"><div class="media zoom"><img sb:bind:src="{image}" sb:bind:alt="{alt}" loading="lazy" sizes="(max-width: 760px) 188vw, 63vw"></div><h3><span sb:text="{title}"></span><span class="arr">→</span></h3><p sb:text="{text}"></p></a>
 </template>

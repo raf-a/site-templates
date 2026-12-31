@@ -1,5 +1,5 @@
 .qc { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); counter-reset: q; }
-.qc > div { padding: 24px 24px 0 0; counter-increment: q; }
+.qc > div { padding-block: 24px 0; padding-inline: 0 24px; counter-increment: q; }
 .qc > div::before { content: counter(q, decimal-leading-zero); display: block; font-size: 13px; color: var(--ink3); margin-bottom: 12px; }
 .qc p { margin-top: 8px; }
 @media (max-width: 760px) { .qc { grid-template-columns: 1fr 1fr; } }

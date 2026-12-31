@@ -7,8 +7,8 @@
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 3727,
-      "sha256": "7f5ae2e753bf594b5dce71416933578c6ac2c4ad8319ddc93825b4b9cd3ece10"
+      "bytes": 3863,
+      "sha256": "dc2332f7505ae7a257ba7974d1b8a91965f45d0de1e4132f8be4639d4918abf0"
     },
     {
       "path": "assets/img/detail.webp",
@@ -52,8 +52,8 @@
     },
     {
       "path": "components/booking-form/component.css",
-      "bytes": 916,
-      "sha256": "d7c843b2f37bdf3f54134f77655cbb2d0dcb846c2ca502f71d3f09b44769a5f8"
+      "bytes": 924,
+      "sha256": "06e39a5002f39cdc12f0ee5cd5506f8b48db8a287f4cb27cdc15b4e8635084f4"
     },
     {
       "path": "components/booking-form/component.html",
@@ -67,18 +67,18 @@
     },
     {
       "path": "components/condition-links/component.css",
-      "bytes": 284,
-      "sha256": "2babe48666c0ef18e19e8a7522cb682873924a4541679bea979f07fcbc040947"
+      "bytes": 340,
+      "sha256": "f71e71bebaf41bbb2c68d246769263ff3a4ac6a04d25cad1eb286d232fa7cd31"
     },
     {
       "path": "components/condition-links/component.html",
-      "bytes": 312,
-      "sha256": "54b48a366f3cfe9a82f259cd1086a9d1a83c477c3db881e1a9f8ba7f9ba8dad3"
+      "bytes": 339,
+      "sha256": "ba568afa8485ccdea9348d3e96724829197ee39a4df7db5db107e260b5a77696"
     },
     {
       "path": "components/contact-form/component.css",
-      "bytes": 698,
-      "sha256": "385d46f41efbf627a5a5de68d1609063d035e82f038c923a5297be2436b8664e"
+      "bytes": 706,
+      "sha256": "464e18b1923f7ab4cff098a0612703b7e8f2ea47b0092c99d9f2b6dd1391963f"
     },
     {
       "path": "components/contact-form/component.html",
@@ -122,8 +122,8 @@
     },
     {
       "path": "components/home-hero/component.css",
-      "bytes": 1872,
-      "sha256": "23e51655d67e195230682ade8b5a7dbd8cd37b8254e57e68815d010b6ba9496e"
+      "bytes": 2024,
+      "sha256": "06adaff2ddb70a12fee2c71bef81abf6aa5ef07a919f8f3425be10c86077cae5"
     },
     {
       "path": "components/home-hero/component.html",
@@ -137,8 +137,8 @@
     },
     {
       "path": "components/link-tile/component.css",
-      "bytes": 753,
-      "sha256": "d1363d90523045c833c4ba5e96e73221ad26a1e9fb38ce0c82f55c6b6f32d589"
+      "bytes": 797,
+      "sha256": "f193c6e1f013211842dd4f53b5f1080bd846e8bbd6fb76c442fd2d071896c045"
     },
     {
       "path": "components/link-tile/component.html",
@@ -202,8 +202,8 @@
     },
     {
       "path": "components/price-table/component.css",
-      "bytes": 371,
-      "sha256": "a1d5ae0664528f5ff06287d4cbd8f2474d4c3db698990e6041ef7a0c32f89faa"
+      "bytes": 373,
+      "sha256": "447e5c96892d0a82cd42955bcf3c0dfcc60c770537188c7170aea48f98b67627"
     },
     {
       "path": "components/price-table/component.html",
@@ -282,8 +282,8 @@
     },
     {
       "path": "components/site-header/component.css",
-      "bytes": 2943,
-      "sha256": "d6bbd61a66f6420dcac8c13858f91a833138ec60a1bdf1e16071757e9383ff07"
+      "bytes": 2956,
+      "sha256": "5adcce0e3415ee3a3157b516437ab7a08879e670f18e87000c1dcf669f7ef276"
     },
     {
       "path": "components/site-header/component.html",

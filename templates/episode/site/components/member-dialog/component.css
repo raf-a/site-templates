@@ -170,7 +170,7 @@ member-dialog {
 .gh-portal-notification {
     position: absolute;
     top: 12px;
-    right: 12px;
+    inset-inline-end: 12px;
     z-index: 3;
     display: flex;
     gap: 12px;
@@ -183,6 +183,10 @@ member-dialog {
     border-radius: 7px;
     box-shadow: 0 0 1px 0 rgba(0, 0, 0, 0.3), 0 51px 40px 0 rgba(0, 0, 0, 0.05), 0 15.375px 12.059px 0 rgba(0, 0, 0, 0.03), 0 6.386px 5.009px 0 rgba(0, 0, 0, 0.03), 0 2.31px 1.812px 0 rgba(0, 0, 0, 0.02);
     animation: portal-slide 0.55s cubic-bezier(0.215, 0.61, 0.355, 1);
+}
+
+.gh-portal-notification:dir(rtl) {
+    --from: -1;
 }
 
 .gh-portal .gh-portal-notification p {
@@ -214,7 +218,7 @@ member-dialog {
     }
 
     .gh-portal-notification {
-        left: 12px;
+        inset-inline-start: 12px;
         max-width: calc(100% - 24px);
     }
 }
@@ -233,11 +237,11 @@ member-dialog {
 
 @keyframes portal-slide {
     0% {
-        transform: translateX(380px);
+        transform: translateX(calc(380px * var(--from, 1)));
     }
 
     60% {
-        transform: translateX(-6px);
+        transform: translateX(calc(-6px * var(--from, 1)));
     }
 
     100% {

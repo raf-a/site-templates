@@ -1,5 +1,5 @@
 .caption { box-sizing: border-box; }
 .caption > * { margin-block: 0; }
 .caption > p { margin-top: var(--wp--style--block-gap); }
-@media (min-width: 782px) { .caption > * { margin-left: 60%; } }
+@media (min-width: 782px) { .caption > * { margin-inline-start: 60%; } }
 @media (max-width: 781px) { .caption { margin-top: calc(2 * var(--wp--style--block-gap)); } }

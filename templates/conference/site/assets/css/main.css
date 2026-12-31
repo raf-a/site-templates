@@ -120,12 +120,12 @@ body {
   font-size: var(--wp--preset--font-size--small);
   line-height: 1.5;
 }
-.has-global-padding { padding-right: var(--wp--preset--spacing--40); padding-left: var(--wp--preset--spacing--40); }
-.has-global-padding .has-global-padding { padding-right: 0; padding-left: 0; }
+.has-global-padding { padding-inline-end: var(--wp--preset--spacing--40); padding-inline-start: var(--wp--preset--spacing--40); }
+.has-global-padding .has-global-padding { padding-inline-end: 0; padding-inline-start: 0; }
 :root :where(.is-layout-flow, .is-layout-constrained) > * { margin-block-start: var(--wp--preset--spacing--40); margin-block-end: 0; }
 :root :where(.is-layout-flow, .is-layout-constrained) > :first-child { margin-block-start: 0; }
 :root :where(.is-layout-flow, .is-layout-constrained) > :last-child { margin-block-end: 0; }
-.is-layout-constrained > :where(:not(.alignfull)) { max-width: var(--wp--style--global--content-size); margin-left: auto !important; margin-right: auto !important; }
+.is-layout-constrained > :where(:not(.alignfull)) { max-width: var(--wp--style--global--content-size); margin-inline-start: auto !important; margin-inline-end: auto !important; }
 .is-layout-constrained > .alignwide { max-width: var(--wp--style--global--wide-size); }
 :root :where(.is-layout-flex) { gap: var(--wp--preset--spacing--40); }
 body .is-layout-flex { display: flex; }
@@ -213,8 +213,8 @@ p.label { font-family: inherit; line-height: inherit; }
 /* Text written in the editor: a post or a page. */
 .wp-block-post-content { display: flow-root; font-family: var(--font-reading); }
 .wp-block-post-content :where(img) { height: auto; max-width: 100%; }
-.wp-block-post-content :where(ul, ol) { box-sizing: border-box; padding-left: var(--wp--preset--spacing--70); }
-.wp-block-post-content > :where(blockquote) { border: 0 solid var(--wp--preset--color--primary); border-left-width: 1px; margin-inline: 0; padding-left: var(--wp--preset--spacing--50); }
+.wp-block-post-content :where(ul, ol) { box-sizing: border-box; padding-inline-start: var(--wp--preset--spacing--70); }
+.wp-block-post-content > :where(blockquote) { border: 0 solid var(--wp--preset--color--primary); border-inline-start-width: 1px; margin-inline: 0; padding-inline-start: var(--wp--preset--spacing--50); }
 .wp-block-post-content :where(pre) { border: 2px solid var(--wp--preset--color--contrast); border-radius: 0.25rem; box-sizing: border-box; font-family: var(--font-code); overflow-x: auto; padding: var(--wp--preset--spacing--50); }
 .wp-block-post-content :where(hr) { border: 0 solid; border-bottom-width: 1px; color: var(--wp--preset--color--contrast); }
 .wp-block-post-content :where(table) { border-collapse: collapse; font-family: var(--wp--preset--font-family--inter); table-layout: fixed; width: 100%; }
@@ -232,7 +232,7 @@ p.label { font-family: inherit; line-height: inherit; }
 /* For screen readers. */
 .screen-reader-text { border: 0; clip-path: inset(50%); height: 1px; margin: -1px; overflow: hidden; overflow-wrap: normal !important; padding: 0; position: absolute; width: 1px; word-break: normal !important; }
 .skip-link.screen-reader-text { position: absolute !important; }
-.skip-link.screen-reader-text:focus { background-color: #eee; clip-path: none; color: #444; display: block; font-size: 1em; height: auto; left: 5px; line-height: normal; padding: 15px 23px 14px; text-decoration: none; top: 5px; width: auto; z-index: 100000; }
+.skip-link.screen-reader-text:focus { background-color: #eee; clip-path: none; color: #444; display: block; font-size: 1em; height: auto; inset-inline-start: 5px; line-height: normal; padding: 15px 23px 14px; text-decoration: none; top: 5px; width: auto; z-index: 100000; }
 
 /* While the menu is open, the page behind it stays still. */
 html.has-modal-open { overflow: hidden; }

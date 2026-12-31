@@ -1,5 +1,6 @@
 article { border: 0 solid; border-bottom-width: var(--line-rows); min-height: 100%; }
 .words { gap: 1.5rem; }
 .facts { gap: var(--wp--preset--spacing--20); }
-:host[data-layout=cell] article { border-right-width: var(--line-rows); padding: 2rem 1rem 1.5rem; }
+:host[data-layout=cell] article { border-inline-end-width: var(--line-rows); padding: 2rem 1rem 1.5rem; }
 :host[data-layout=line] article { margin-bottom: 4rem; padding-top: 4px; padding-bottom: 2rem; }
+.wp-block-post-excerpt a:dir(rtl) { display: inline-block; scale: -1 1; }

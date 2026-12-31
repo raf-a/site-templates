@@ -1,4 +1,4 @@
-.wp-block-social-links { background: none; box-sizing: border-box; margin-left: 0; padding-left: 0; padding-right: 0; text-indent: 0; }
+.wp-block-social-links { background: none; box-sizing: border-box; margin-inline-start: 0; padding-inline-start: 0; padding-inline-end: 0; text-indent: 0; }
 .wp-block-social-links .wp-social-link a,
 .wp-block-social-links .wp-social-link a:hover { border-bottom: 0; box-shadow: none; text-decoration: none; }
 .wp-block-social-links .wp-social-link svg { height: 1em; width: 1em; }

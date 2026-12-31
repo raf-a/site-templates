@@ -5,4 +5,4 @@
 .lb.open img { transform: none; }
 .lb .cap { position: absolute; bottom: 22px; left: 0; right: 0; text-align: center; color: #ddd; font-size: 14px; }
 .lb button { position: absolute; background: none; border: 0; color: var(--on-photo); font-size: 28px; width: 56px; height: 56px; }
-.lb .x { top: 12px; right: 12px; } .lb .pv { left: 10px; top: 50%; } .lb .nx { right: 10px; top: 50%; }
+.lb .x { top: 12px; inset-inline-end: 12px; } .lb .pv { inset-inline-start: 10px; top: 50%; } .lb .nx { inset-inline-end: 10px; top: 50%; }

@@ -34,7 +34,7 @@ share-button {
     width: 20px;
     height: 20px;
     margin-top: -2px;
-    margin-right: -4px;
+    margin-inline-end: -4px;
 }
 
 .gh-meta-share {
@@ -62,7 +62,7 @@ share-button {
 .gh-portal .gh-portal-share-header .gh-portal-main-title {
     font-size: 2.1rem;
     font-weight: 600;
-    text-align: left;
+    text-align: start;
 }
 
 .gh-portal .gh-portal-popup-container.share .gh-portal-closeicon-container {
@@ -195,7 +195,7 @@ share-button {
 
 .gh-portal-share-more-menu {
     position: absolute;
-    right: 0;
+    inset-inline-end: 0;
     bottom: calc(100% + 8px);
     z-index: 2;
     display: flex;
@@ -260,7 +260,7 @@ share-button {
     }
 
     .gh-portal-share-more-menu {
-        left: 0;
+        inset-inline-start: 0;
     }
 }
 
@@ -274,4 +274,8 @@ share-button {
         opacity: 1;
         transform: translateY(0);
     }
+}
+
+.gh-button-share svg:dir(rtl) {
+    scale: -1 1;
 }

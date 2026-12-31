@@ -1,5 +1,5 @@
 :host { font-size: var(--wp--preset--font-size--small); font-weight: 600; padding-top: var(--wp--preset--spacing--30); padding-bottom: 110px; }
-.excerpt { line-height: 1.4; margin-bottom: 10px; padding-right: 25%; }
+.excerpt { line-height: 1.4; margin-bottom: 10px; padding-inline-end: 25%; }
 .excerpt p { margin: 0; }
 .facts { flex-wrap: nowrap; gap: 10px; line-height: 1; margin-bottom: var(--wp--preset--spacing--30); }
 .wp-block-post-author { text-decoration: underline; }
