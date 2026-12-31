@@ -852,8 +852,8 @@
     },
     {
       "path": "data/comments/schema.json",
-      "bytes": 583,
-      "sha256": "b3e4d2e5cb50d41e003e023c779d73f310f0f3807c0bbd4b7276d5e939dbb8c7"
+      "bytes": 607,
+      "sha256": "8859a5fab0d87b3b8a1d9ea676cb3f6673bd8502934ab4834e9f659dcab9ba05"
     },
     {
       "path": "data/countries/entry.json",

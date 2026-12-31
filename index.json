@@ -36,7 +36,7 @@
       "source": "https://github.com/FANzR-arch/modular-showroom",
       "pages": 17,
       "files": 428,
-      "bytes": 9319080,
+      "bytes": 9319095,
       "preview": "templates/solenne/preview.webp",
       "page": "templates/solenne/page.webp"
     },
@@ -190,7 +190,7 @@
       "source": "https://github.com/Automattic/themes/tree/trunk/kiosko",
       "pages": 18,
       "files": 235,
-      "bytes": 1003934,
+      "bytes": 1003958,
       "preview": "templates/kiosko/preview.webp",
       "page": "templates/kiosko/page.webp"
     },

@@ -10,7 +10,8 @@
     "post": {
       "type": "reference",
       "label": "Post",
-      "to": "posts"
+      "to": "posts",
+      "required": true
     },
     "reply_to": {
       "type": "reference",

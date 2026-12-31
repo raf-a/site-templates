@@ -617,8 +617,8 @@
     },
     {
       "path": "components/object-list/component.css",
-      "bytes": 210,
-      "sha256": "380e5237ef5b45b05985be6748954deea464fd2d66de058abe43d4fe7b036f2c"
+      "bytes": 181,
+      "sha256": "e52e0b3ea50ad1d228d7be99d424d3070abc13b44a9cd9949fb24d097c4ad30b"
     },
     {
       "path": "components/object-list/component.html",
@@ -782,8 +782,8 @@
     },
     {
       "path": "components/project-browser/component.html",
-      "bytes": 2234,
-      "sha256": "2a1f17f6643738718e3faf12c7f4322c9e25b1e226efb9fffa82b7e2a01797b4"
+      "bytes": 2278,
+      "sha256": "6aba49773d97272116435680ebdd5df2afe4089e86ae7d16c8ad9075e9bcc114"
     },
     {
       "path": "components/project-browser/component.js",
