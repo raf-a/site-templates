@@ -776,6 +776,12 @@ html.lenis body {
     --tw-translate-x: var(--spacing);
     translate: var(--tw-translate-x) var(--tw-translate-y);
   }
+  .-translate-x-1:where(:dir(rtl)) {
+    --tw-translate-x: var(--spacing);
+  }
+  .translate-x-1:where(:dir(rtl)) {
+    --tw-translate-x: calc(var(--spacing) * -1);
+  }
   .-translate-y-1\/2 {
     --tw-translate-y: calc(calc(1 / 2 * 100%) * -1);
     translate: var(--tw-translate-x) var(--tw-translate-y);
@@ -1700,13 +1706,13 @@ html.lenis body {
   border-radius: 50%;
   width: 1.5rem;
   height: 1.5rem;
-  margin-block: -0.75rem 0; margin-inline: -0.75rem 0;
+  margin: -0.75rem 0 0 -0.75rem;
   transition:
     opacity 0.2s,
     visibility 0s 0.2s;
   position: fixed;
   top: 0;
-  inset-inline-start: 0;
+  left: 0; /* the script counts from the left */
 }
 .loader.is-visible {
   opacity: 1;

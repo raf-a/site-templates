@@ -36,6 +36,10 @@ cookie-consent {
   background: var(--canvas);
 }
 
+.switch:checked:dir(rtl)::after {
+  translate: -1.15rem 0;
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .cookie-banner:not([hidden]) {
     animation: rise 600ms var(--ease-out-expo) both;

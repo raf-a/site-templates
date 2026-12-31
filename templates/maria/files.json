@@ -172,8 +172,8 @@
     },
     {
       "path": "components/cookie-consent/component.css",
-      "bytes": 811,
-      "sha256": "ff9f83551533da718f8cd91af23a712a4ba88241964faa6cf1a334a9b255e5e7"
+      "bytes": 873,
+      "sha256": "52c31e2a7666ee0c830da462c34fe2337120b4551aceb88009439a98f7788f67"
     },
     {
       "path": "components/cookie-consent/component.html",
