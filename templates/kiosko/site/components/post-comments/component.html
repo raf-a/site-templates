@@ -1,7 +1,7 @@
 <template sb:props="post:object">
   <div class="is-apart has-global-padding is-layout-constrained">
     <div class="wp-block-comments">
-      <h3 id="comments" class="wp-block-comments-title" sb:for="c in comments(limit:1, where: c.post.slug == post.slug)" data-one="One response to" data-many="% responses to"><span data-words>Responses to</span> <span sb:text="“{post.title}”"></span></h3>
+      <h3 id="comments" class="wp-block-comments-title" sb:count="c in comments(where: c.post.slug == post.slug)" sb:if="$count > 0" sb:text="{$count} responses to “{post.title}”" sb:text:one="One response to “{post.title}”"></h3>
       <!-- The first loop of each list only asks whether there is a comment. Five levels, and no Reply on the last. -->
       <ol class="wp-block-comment-template" sb:for="first in comments(where: first.post.slug == post.slug and not first.reply_to, limit:1)">
         <li sb:for="a in comments(where: a.post.slug == post.slug and not a.reply_to, sort:date)" sb:bind:id="comment-{a.slug}">

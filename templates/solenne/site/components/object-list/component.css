@@ -1,3 +1,2 @@
-:host { display: contents; }
 .bar { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; margin-bottom: 36px; }
 .bar .count { font-size: 13.5px; color: var(--ink2); }

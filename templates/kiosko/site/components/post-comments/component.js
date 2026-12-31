@@ -1,13 +1,8 @@
-// Counts the comments. "Reply" moves the form under the comment, as WordPress does.
+// "Reply" moves the form under the comment, as WordPress does.
 customElements.define(
   "post-comments",
   class extends HTMLElement {
     connectedCallback() {
-      const title = this.querySelector(".wp-block-comments-title")
-      const count = this.querySelectorAll(".comment-body").length
-      const words = title?.querySelector("[data-words]")
-      if (words) words.textContent = count === 1 ? title.dataset.one : title.dataset.many.replace("%", count)
-
       const respond = this.querySelector("#respond")
       const form = respond.querySelector("form")
       const heading = respond.querySelector(".reply-to")

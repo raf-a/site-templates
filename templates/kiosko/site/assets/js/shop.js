@@ -41,6 +41,12 @@
   addEventListener("storage", (event) => event.key === KEY && tell())
 
   window.shop = {
+    /** The form of a text for a number (data-plural-one, data-plural-other…), by the rule of its language. "#" is the number. */
+    form(el, count) {
+      const name = new Intl.PluralRules((el.closest("[lang]") ?? document.documentElement).lang || "en").select(count)
+      const text = (count === 0 ? el.getAttribute("data-plural-none") : null) ?? el.getAttribute(`data-plural-${name}`) ?? el.getAttribute("data-plural-other")
+      return text.replace("#", count)
+    },
     /** Every product of the shop, by its slug. */
     get products() {
       load()

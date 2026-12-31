@@ -1,5 +1,5 @@
 <template>
-  <input class="size-range" type="range" step="1" aria-label="Photograph size" sb:bind:min="{wall.laptop_min}" sb:bind:max="{wall.laptop_max}" sb:bind:value="{wall.laptop_start}" sb:bind:data-column="{words.column}" sb:bind:data-columns="{words.columns}" data-size-control>
+  <input class="size-range" type="range" step="1" aria-label="Photograph size" sb:bind:min="{wall.laptop_min}" sb:bind:max="{wall.laptop_max}" sb:bind:value="{wall.laptop_start}" sb:bind:data-plural-one="{words.column}" sb:bind:data-plural-other="{words.columns}" data-size-control>
   <script>
     // Places the dot before the first paint.
     (() => {

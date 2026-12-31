@@ -11,7 +11,7 @@ customElements.define(
         const place = document.querySelector("[data-notices]")
         const notice = place.querySelector("template").content.cloneNode(true)
         const text = notice.querySelector("[data-text]")
-        text.textContent = (quantity === 1 ? text.dataset.one : text.dataset.many).replace("#", quantity).replace("%", () => form.dataset.title)
+        text.textContent = shop.form(text, quantity).replace("%", () => form.dataset.title)
         place.querySelector(".woocommerce-notices-wrapper")?.remove()
         place.append(notice)
         scrollTo({ top: 0, behavior: "instant" })

@@ -5,6 +5,6 @@
   "close": "Close",
   "previous": "Previous",
   "next": "Next",
-  "column": "column",
-  "columns": "columns"
+  "column": "# column",
+  "columns": "# columns"
 }

@@ -222,13 +222,13 @@
     },
     {
       "path": "components/post-comments/component.html",
-      "bytes": 4865,
-      "sha256": "dca6df789aa77ee8b50aedba7f756fe65ae85b97ac25772f22c0214ca5300841"
+      "bytes": 4163,
+      "sha256": "2d0dd97d456117d3649438e8314c6d48f022384637695b8b7eacdcf5361053ae"
     },
     {
       "path": "components/post-comments/component.js",
-      "bytes": 2051,
-      "sha256": "5655ff2fdcca6880abaeab82833d0d98b1e36ca9e5d8eb2f2747ffb37e4a6344"
+      "bytes": 1922,
+      "sha256": "234a28db23a366dffe752eabd300a10be64bfd1d626de6320386fef0e1fa8754"
     },
     {
       "path": "components/post-end/component.css",

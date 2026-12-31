@@ -35,8 +35,8 @@
       "license": "MIT",
       "source": "https://github.com/FANzR-arch/modular-showroom",
       "pages": 17,
-      "files": 429,
-      "bytes": 9319218,
+      "files": 428,
+      "bytes": 9319095,
       "preview": "templates/solenne/preview.webp",
       "page": "templates/solenne/page.webp"
     },
@@ -106,7 +106,7 @@
       "source": "https://github.com/andersnoren/tove",
       "pages": 14,
       "files": 193,
-      "bytes": 464481,
+      "bytes": 463639,
       "preview": "templates/tove/preview.webp",
       "page": "templates/tove/page.webp"
     },
@@ -120,7 +120,7 @@
       "source": "https://github.com/codrops/isle-thorne-collective",
       "pages": 6,
       "files": 240,
-      "bytes": 5594341,
+      "bytes": 5593767,
       "preview": "templates/isle-thorne/preview.webp",
       "page": "templates/isle-thorne/page.webp"
     },
@@ -190,7 +190,7 @@
       "source": "https://github.com/Automattic/themes/tree/trunk/kiosko",
       "pages": 18,
       "files": 235,
-      "bytes": 1005085,
+      "bytes": 1004019,
       "preview": "templates/kiosko/preview.webp",
       "page": "templates/kiosko/page.webp"
     },
@@ -204,7 +204,7 @@
       "source": "https://github.com/xocothemes/unframed",
       "pages": 4,
       "files": 164,
-      "bytes": 8509195,
+      "bytes": 8509400,
       "preview": "templates/unframed/preview.webp",
       "page": "templates/unframed/page.webp"
     },
@@ -274,7 +274,7 @@
       "source": "https://github.com/Automattic/themes/tree/trunk/skatepark",
       "pages": 8,
       "files": 133,
-      "bytes": 677188,
+      "bytes": 676357,
       "preview": "templates/skatepark/preview.webp",
       "page": "templates/skatepark/page.webp"
     },

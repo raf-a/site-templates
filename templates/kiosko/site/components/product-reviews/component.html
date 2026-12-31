@@ -1,8 +1,8 @@
 <template sb:props="product:text, title:text">
   <div id="reviews" class="woocommerce-Reviews">
     <div id="comments">
-      <h2 class="woocommerce-Reviews-title" sb:bind:data-product="{product}" sb:for="r in reviews(limit:1, where: r.product.slug == product)"><span data-heading sb:bind:data-one="{words.reviews_one}" sb:bind:data-many="{words.reviews_many}">Reviews for</span> <span sb:text="{title}"></span></h2>
-      <h2 class="woocommerce-Reviews-title" sb:empty>Reviews</h2>
+      <h2 class="woocommerce-Reviews-title" sb:count="r in reviews(where: r.product.slug == product)" sb:if="$count > 0" sb:text="{$count} reviews for {title}" sb:text:one="{$count} review for {title}"></h2>
+      <h2 class="woocommerce-Reviews-title" sb:else>Reviews</h2>
       <ol class="commentlist">
         <li class="review" sb:for="r in reviews(sort:date, where: r.product.slug == product)" sb:bind:id="review-{r.slug}">
           <div class="comment_container">

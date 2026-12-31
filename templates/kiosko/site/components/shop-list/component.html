@@ -4,7 +4,7 @@
     <shop-breadcrumb sb:if="breadcrumb and not path"><span sb:text="{title}"></span></shop-breadcrumb>
     <h1 class="alignwide wp-block-query-title" data-heading sb:text="{title}"></h1>
     <store-notices link="View cart"></store-notices>
-    <div class="shop-bar alignwide is-layout-flex"><catalog-bar sb:bind:first="{first}" all="Showing all % results" one="Showing the single result" some="Showing %–% of % results"></catalog-bar></div>
+    <div class="shop-bar alignwide is-layout-flex"><catalog-bar sb:bind:first="{first}"></catalog-bar></div>
     <div class="wp-block-query alignwide is-layout-flow" data-results>
       <ul class="products-block-post-template wp-block-post-template is-layout-grid is-large-grid" data-products><slot></slot></ul>
       <list-pages size="16"></list-pages>

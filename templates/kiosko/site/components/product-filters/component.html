@@ -27,7 +27,7 @@
       <h3 class="has-large-font-size" sb:text="{color}"></h3>
       <div class="wc-block-attribute-filter">
         <ul class="wc-block-components-checkbox-list wc-block-attribute-filter-list">
-          <li sb:for="c in colors(sort:title)" sb:bind:data-option="{c.slug}"><check-option sb:bind:label="{c.title}" sb:bind:value="{c.slug}" kind="color" one="% product" many="% products"></check-option></li>
+          <li sb:for="c in colors(sort:title)" sb:bind:data-option="{c.slug}"><check-option sb:bind:label="{c.title}" sb:bind:value="{c.slug}" kind="color" counted="true"></check-option></li>
         </ul>
       </div>
       <div class="wc-block-attribute-filter__actions"><template><button class="wc-block-components-filter-reset-button" type="button"><span aria-hidden="true" sb:text="{words.reset}"></span><span class="screen-reader-text" sb:text="{words.reset_option}"></span></button></template></div>
@@ -36,7 +36,7 @@
       <h3 class="has-large-font-size" sb:text="{size}"></h3>
       <div class="wc-block-attribute-filter">
         <ul class="wc-block-components-checkbox-list wc-block-attribute-filter-list">
-          <li sb:for="s in sizes(sort:title)" sb:bind:data-option="{s.slug}"><check-option sb:bind:label="{s.title}" sb:bind:value="{s.slug}" kind="size" one="% product" many="% products"></check-option></li>
+          <li sb:for="s in sizes(sort:title)" sb:bind:data-option="{s.slug}"><check-option sb:bind:label="{s.title}" sb:bind:value="{s.slug}" kind="size" counted="true"></check-option></li>
         </ul>
       </div>
       <div class="wc-block-attribute-filter__actions"><template><button class="wc-block-components-filter-reset-button" type="button"><span aria-hidden="true" sb:text="{words.reset}"></span><span class="screen-reader-text" sb:text="{words.reset_option}"></span></button></template></div>

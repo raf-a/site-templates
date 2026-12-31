@@ -1,13 +1,8 @@
-// The number of reviews in the heading, and stars in place of the list "Rate…".
+// Stars in place of the list "Rate…".
 customElements.define(
   "product-reviews",
   class extends HTMLElement {
     connectedCallback() {
-      const title = this.querySelector("h2")
-      const words = title.querySelector("[data-heading]")
-      const reviews = this.querySelectorAll(".review").length
-      if (words) words.textContent = (reviews === 1 ? words.dataset.one : words.dataset.many).replace("%", reviews)
-
       const form = this.querySelector("form")
       const select = form.elements.rating
       const template = this.querySelector(".comment-form-rating template")

@@ -1,5 +1,5 @@
-<template sb:props="first:text, all:text, one:text, some:text">
-  <div class="woocommerce wc-block-product-results-count"><p class="woocommerce-result-count" sb:bind:data-all="{all}" sb:bind:data-one="{one}" sb:bind:data-some="{some}"></p></div>
+<template sb:props="first:text">
+  <div class="woocommerce wc-block-product-results-count"><p class="woocommerce-result-count" data-plural-one="Showing the single result" data-plural-other="Showing all # results"></p><p data-page data-plural-other="Showing %–% of # results" hidden></p></div>
   <div class="woocommerce wc-block-catalog-sorting has-small-font-size">
     <form class="woocommerce-ordering" method="get">
       <select name="orderby" class="orderby" aria-label="Shop order">

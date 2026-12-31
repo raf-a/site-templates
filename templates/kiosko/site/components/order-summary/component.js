@@ -26,9 +26,9 @@ customElements.define(
           const total = shop.money(product.price * quantity)
           row.querySelector("[data-quantity]").textContent = quantity
           const items = row.querySelector("[data-items]")
-          items.textContent = quantity === 1 ? items.dataset.one : items.dataset.many.replace("%", quantity)
+          items.textContent = shop.form(items, quantity)
           const spoken = row.querySelector("[data-spoken]")
-          spoken.textContent = `${(quantity === 1 ? spoken.dataset.one : spoken.dataset.many.replace("#", quantity)).replace("%", () => product.title)} ${total}`
+          spoken.textContent = `${shop.form(spoken, quantity).replace("%", () => product.title)} ${total}`
           row.querySelector("[data-total]").textContent = total
           return row
         }),

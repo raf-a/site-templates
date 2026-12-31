@@ -50,8 +50,7 @@ customElements.define(
     }
     draw() {
       const count = shop.count()
-      const { one, many } = this.button.dataset
-      this.button.ariaLabel = count === 1 ? one : many.replace("%", count)
+      this.button.ariaLabel = shop.form(this.button, count)
       this.querySelector(".wc-block-mini-cart__badge").textContent = count
       if (count) this.empty.remove()
       else this.contents.prepend(this.empty)
@@ -66,7 +65,7 @@ customElements.define(
       if (!count) filled?.remove()
       if (!count) return
       const words = filled.querySelector("[data-count]")
-      words.textContent = count === 1 ? words.dataset.one : words.dataset.many.replace("%", count)
+      words.textContent = shop.form(words, count)
       filled.querySelector("[data-subtotal]").textContent = shop.money(shop.totals().subtotal)
     }
   },
