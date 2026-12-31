@@ -14,7 +14,7 @@ customElements.define(
           this.show(at)
         })
         tab.addEventListener("keydown", (event) => {
-          const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key] * (this.matches(":dir(rtl)") ? -1 : 1)
+          const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key] * (getComputedStyle(this).direction === "rtl" ? -1 : 1)
           if (!step) return
           const next = (at + step + this.tabs.length) % this.tabs.length
           this.show(next)

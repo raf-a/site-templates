@@ -6,7 +6,7 @@ customElements.define('hero-carousel', class extends HTMLElement {
     const c = this.querySelector('.hero');
     const track = c.querySelector('.track'), real = [...track.children], n = real.length;
     if (!n) return;
-    const turn = this.matches(':dir(rtl)') ? -1 : 1; // right to left, the next slide comes from the left
+    const turn = getComputedStyle(this).direction === 'rtl' ? -1 : 1; // right to left, the next slide comes from the left
     const dur = +(this.getAttribute('interval') || 6000);
     c.style.setProperty('--dur', dur + 'ms');
     // clones at both ends make the loop seamless

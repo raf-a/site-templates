@@ -14,6 +14,6 @@ customElements.define('picture-lightbox', class extends HTMLElement {
     lb.querySelector('.pv').onclick = () => show(k - 1);
     lb.querySelector('.nx').onclick = () => show(k + 1);
     lb.addEventListener('click', e => { if (e.target === lb) lb.classList.remove('open'); });
-    addEventListener('keydown', e => { if (!lb.classList.contains('open')) return; if (e.key === 'Escape') lb.classList.remove('open'); const turn = this.matches(':dir(rtl)') ? -1 : 1; if (e.key === 'ArrowLeft') show(k - turn); if (e.key === 'ArrowRight') show(k + turn); });
+    addEventListener('keydown', e => { if (!lb.classList.contains('open')) return; if (e.key === 'Escape') lb.classList.remove('open'); const turn = getComputedStyle(this).direction === 'rtl' ? -1 : 1; if (e.key === 'ArrowLeft') show(k - turn); if (e.key === 'ArrowRight') show(k + turn); });
   }
 });

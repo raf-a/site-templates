@@ -31,7 +31,7 @@ customElements.define(
       this.ranges[0].parentElement.parentElement.addEventListener("pointermove", ({ clientX, buttons }) => {
         if (buttons) return
         const { left, right, width } = this.ranges[0].getBoundingClientRect()
-        const from = this.matches(":dir(rtl)") ? right - clientX : clientX - left
+        const from = getComputedStyle(this).direction === "rtl" ? right - clientX : clientX - left
         const away = this.ranges.map((range) => Math.abs(from - (width * (range.value - range.min)) / (range.max - range.min || 1)))
         this.ranges[0].style.zIndex = away[0] > away[1] ? 20 : 21
         this.ranges[1].style.zIndex = away[0] > away[1] ? 21 : 20

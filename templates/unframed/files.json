@@ -352,8 +352,8 @@
     },
     {
       "path": "components/photo-viewer/component.js",
-      "bytes": 11556,
-      "sha256": "02d0aba9b398119cbdd0e4298368294895ff45317902829e7f5b0e70cbe9aebf"
+      "bytes": 11573,
+      "sha256": "714705e0400e2e320c9027d3710e6b638acf6fa6066630bd2c5bb42a4358730a"
     },
     {
       "path": "components/photo-wall/component.css",
@@ -367,8 +367,8 @@
     },
     {
       "path": "components/photo-wall/component.js",
-      "bytes": 12676,
-      "sha256": "9738754d33ac0847c64c79a290b91833bfd3b066c5a1c4f51eb0c182f6748712"
+      "bytes": 12710,
+      "sha256": "f24be51dd74970e4ec80eaccc4bee770ea79707ec2039bd786ad277dae4a3194"
     },
     {
       "path": "components/site-footer/component.css",

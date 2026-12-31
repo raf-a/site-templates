@@ -7,8 +7,8 @@
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 38202,
-      "sha256": "2ee3ae657630dddf39c00b295fb40846c9599ca848727033019b51634c5ea2c3"
+      "bytes": 38447,
+      "sha256": "6b160549c03decc0947de326a69c8dfdc22340aef08e7ff17675063892ce57bb"
     },
     {
       "path": "assets/fonts/instrument-sans/OFL.txt",
@@ -547,8 +547,8 @@
     },
     {
       "path": "components/hero-photo/component.html",
-      "bytes": 471,
-      "sha256": "7d16f8cac078c64329933e5dc633e7454a0b98ad1ee35c73423b63ed456ad948"
+      "bytes": 493,
+      "sha256": "35ec9699ffd5164ed2422d6596f4b2781bd8b4a01737a78e23d2a1227d14f979"
     },
     {
       "path": "components/latest-story/component.html",
@@ -602,8 +602,8 @@
     },
     {
       "path": "components/product-gallery/component.js",
-      "bytes": 3178,
-      "sha256": "d00c6b3812f3a0b1513b406f96eca4ff2c986c6828f64dec2b1a326495d6aeb4"
+      "bytes": 3195,
+      "sha256": "75146d0f3e0c51d4e7b3617d29948759a4cae7a00bb642963aede4d8db5d1b3b"
     },
     {
       "path": "components/product-heading/component.html",

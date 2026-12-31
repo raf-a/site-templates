@@ -507,8 +507,8 @@
     },
     {
       "path": "components/hero-carousel/component.js",
-      "bytes": 3930,
-      "sha256": "1cd189ca1db5ade72676e43b499bc68e7b72f2b6bbe2f70164c409fe8c503775"
+      "bytes": 3947,
+      "sha256": "d37c22f1fb1b24574d0a6632818d21fe55159af0faffd44639dbfc7d35b075d0"
     },
     {
       "path": "components/hero-slide/component.css",
@@ -667,8 +667,8 @@
     },
     {
       "path": "components/picture-lightbox/component.js",
-      "bytes": 1571,
-      "sha256": "6802fb22699a8441db6f116c6b0d25d9bfc331a46ffe201fd1e0d71e6dbfdb89"
+      "bytes": 1588,
+      "sha256": "d7cb7c446fdbe24908c6226b3bfc9925b790b32402b55e00f5cc915a69f33bad"
     },
     {
       "path": "components/picture-mosaic/component.css",
@@ -882,8 +882,8 @@
     },
     {
       "path": "components/scene-rail/component.js",
-      "bytes": 1697,
-      "sha256": "ca73d17b015f89e8b9469c944a933d642840efe0167669e7f1ccc7b2c48e3379"
+      "bytes": 1714,
+      "sha256": "89cf633000f4e9c58fb1b307ff18605639e939e4459bdaa1be9a52a6715a3334"
     },
     {
       "path": "components/scent-families/component.css",
@@ -927,8 +927,8 @@
     },
     {
       "path": "components/section-pills/component.js",
-      "bytes": 1228,
-      "sha256": "bda225a77d746c4f593bcf38fb66109a3be7883485f80bbb6b150120e514dedb"
+      "bytes": 1245,
+      "sha256": "15f6da1ada23b07ab415b1a9204525b70262c6909f16278880d6665b6b86a9ed"
     },
     {
       "path": "components/site-footer/component.css",

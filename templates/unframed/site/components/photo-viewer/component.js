@@ -73,7 +73,7 @@ customElements.define(
         }
 
         /** 1, or -1 where the photographs run from right to left. */
-        const turn = () => (track.matches(":dir(rtl)") ? -1 : 1)
+        const turn = () => (getComputedStyle(track).direction === "rtl" ? -1 : 1)
 
         const jump = (at, smooth) => {
           target = at

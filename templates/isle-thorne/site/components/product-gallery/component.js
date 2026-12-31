@@ -15,7 +15,7 @@ customElements.define(
       const status = gallery.querySelector("[data-gallery-status]")
       const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)")
       const say = (text, index) => text.replace("%", index + 1).replace("$", slides.length)
-      const rtl = () => this.matches(":dir(rtl)")
+      const rtl = () => getComputedStyle(this).direction === "rtl"
       let current = 0
 
       /** Shows photo `index`, wrapping around at both ends. */

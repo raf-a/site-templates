@@ -497,8 +497,8 @@
     },
     {
       "path": "components/product-details/component.js",
-      "bytes": 1657,
-      "sha256": "2a31ac674beccc5bef1e576020a591b59dcc4cb4081352a057a7b4cc23f3881f"
+      "bytes": 1674,
+      "sha256": "6d7b99ab9900a5b30a387a73a6671ed51da92945e1825d058b6ba9b7704f50eb"
     },
     {
       "path": "components/product-facts/component.css",
@@ -522,8 +522,8 @@
     },
     {
       "path": "components/product-filters/component.js",
-      "bytes": 9746,
-      "sha256": "307bf56e4e2a7fbafcd9c40c06566277a30c0a796fb52e73701599097b0c4ab3"
+      "bytes": 9763,
+      "sha256": "220ecad2c54414d4cf64dca4f52ae219f50556879520ee18e8979b21975bc8f5"
     },
     {
       "path": "components/product-gallery/component.css",

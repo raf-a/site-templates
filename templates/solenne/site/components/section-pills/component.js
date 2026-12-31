@@ -15,7 +15,7 @@ customElements.define('section-pills', class extends HTMLElement {
         a.classList.toggle('on', on);
         // scrollIntoView would also move the page
         const pill = a.getBoundingClientRect(), view = bar.getBoundingClientRect();
-        if (on && (pill.left < view.left || pill.right > view.right)) bar.scrollBy({ left: this.matches(':dir(rtl)') ? pill.right - view.right + 16 : pill.left - view.left - 16, behavior: 'smooth' });
+        if (on && (pill.left < view.left || pill.right > view.right)) bar.scrollBy({ left: getComputedStyle(this).direction === 'rtl' ? pill.right - view.right + 16 : pill.left - view.left - 16, behavior: 'smooth' });
       });
     };
     addEventListener('scroll', () => requestAnimationFrame(spy), { passive: true });

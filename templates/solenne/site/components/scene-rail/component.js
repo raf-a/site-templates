@@ -5,7 +5,7 @@ customElements.define('scene-rail', class extends HTMLElement {
     const r = this.querySelector('.rail');
     // the arrows step one card at a time
     this.querySelectorAll('[data-rail]').forEach(b => b.addEventListener('click', () => {
-      const cards = [...r.children], rtl = this.matches(':dir(rtl)');
+      const cards = [...r.children], rtl = getComputedStyle(this).direction === 'rtl';
       // how far an element's start is from the rail's
       const start = c => { const box = c.getBoundingClientRect(); return rtl ? -box.right : box.left; };
       const edge = start(r) + (parseFloat(getComputedStyle(r).paddingInlineStart) || 0);

@@ -36,7 +36,7 @@
       "source": "https://github.com/FANzR-arch/modular-showroom",
       "pages": 17,
       "files": 428,
-      "bytes": 9320964,
+      "bytes": 9321032,
       "preview": "templates/solenne/preview.webp",
       "page": "templates/solenne/page.webp"
     },
@@ -120,7 +120,7 @@
       "source": "https://github.com/codrops/isle-thorne-collective",
       "pages": 6,
       "files": 240,
-      "bytes": 5594388,
+      "bytes": 5594672,
       "preview": "templates/isle-thorne/preview.webp",
       "page": "templates/isle-thorne/page.webp"
     },
@@ -190,7 +190,7 @@
       "source": "https://github.com/Automattic/themes/tree/trunk/kiosko",
       "pages": 18,
       "files": 235,
-      "bytes": 1006964,
+      "bytes": 1006998,
       "preview": "templates/kiosko/preview.webp",
       "page": "templates/kiosko/page.webp"
     },
@@ -204,7 +204,7 @@
       "source": "https://github.com/xocothemes/unframed",
       "pages": 4,
       "files": 164,
-      "bytes": 8509755,
+      "bytes": 8509806,
       "preview": "templates/unframed/preview.webp",
       "page": "templates/unframed/page.webp"
     },
