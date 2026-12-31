@@ -8,10 +8,12 @@ customElements.define(
 
       if (input) {
         let dragging = false
+        const rules = new Intl.PluralRules(input.closest("[lang]")?.lang || "en")
+        const form = (count) => (input.getAttribute(`data-plural-${rules.select(count)}`) ?? input.dataset.pluralOther).replace("#", count)
 
         const paint = () => {
           const { min, max } = getRange()
-          input.setAttribute("aria-valuetext", `${getCount()} ${getCount() === 1 ? input.dataset.column : input.dataset.columns}`)
+          input.setAttribute("aria-valuetext", form(getCount()))
           if (dragging) return
           input.min = String(min)
           input.max = String(max)

@@ -101,9 +101,9 @@ customElements.define(
         for (const box of boxes) {
           box.checked = chosen[kind].includes(box.value)
           const count = this.tiles.filter(({ product }) => priced(product) && has(product) && product[kind].includes(box.value)).length
-          const note = box.closest("label").querySelector("[data-many]")
+          const note = box.closest("label").querySelector("[data-plural-other]")
           note.children[0].textContent = count
-          note.children[1].textContent = (count === 1 ? note.dataset.one : note.dataset.many).replace("%", count)
+          note.children[1].textContent = shop.form(note, count)
           note.hidden = false
         }
         this.reset(el.querySelector(".wc-block-attribute-filter__actions"), chosen[kind].length, () => this.choose(kind, []))

@@ -15,16 +15,17 @@ customElements.define(
       this.list = document.querySelector("[data-products]")
       this.first = [...(this.list?.children ?? [])]
       const count = this.querySelector(".woocommerce-result-count")
+      const page = this.querySelector("[data-page]")
       const form = this.querySelector("form")
       if (!this.first.length) {
         count.remove()
         form.parentElement.remove()
         return
       }
-      count.textContent = this.first.length === 1 ? count.dataset.one : count.dataset.all.replace("%", this.first.length)
+      count.textContent = shop.form(count, this.first.length)
       // A long list shows one page (components/list-pages/component.js).
       this.list.addEventListener("list-page", ({ detail: { from, to, total } }) => {
-        if (total > to - from + 1) count.textContent = [from, to, total].reduce((text, n) => text.replace("%", n), count.dataset.some)
+        if (total > to - from + 1) count.textContent = shop.form(page, total).replace("%", from).replace("%", to)
       })
       form.elements.orderby.addEventListener("change", ({ target }) => {
         const params = new URLSearchParams(location.search)

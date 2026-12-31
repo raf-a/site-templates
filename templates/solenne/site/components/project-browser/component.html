@@ -1,4 +1,4 @@
-<template sb:props="heading:text, one:text=project, many:text=projects" sb:scoped>
+<template sb:props="heading:text" sb:scoped>
   <div class="wrap pl">
     <aside class="side">
       <h1 sb:text="{heading}"></h1>
@@ -9,7 +9,7 @@
       <button class="reset">Clear filters</button>
     </aside>
     <div>
-      <p class="count" sb:text="{many}"></p>
+      <p class="count" data-plural-one="# project" data-plural-other="# projects">projects</p>
       <div class="grid-p"><a class="pj" sb:for="project in projects(sort:position)" sb:bind:href="{project.url}" sb:bind:data-type="{project.type.title}" sb:bind:data-space="{project.space.title}" sb:bind:data-size="{project.size.title}" sb:bind:data-collection="{project.collection}"><div class="media"><img sb:bind:src="{project.cover}" sb:bind:alt="{project.title}" loading="lazy" sizes="(max-width: 480px) 158vw, (max-width: 1080px) 79vw, min(40vw, 580px)"><img class="alt" sb:if="project.hover" sb:bind:src="{project.hover}" alt="" loading="lazy" sizes="(max-width: 480px) 158vw, (max-width: 1080px) 79vw, min(40vw, 580px)"></div><h3 sb:text="{project.title}"></h3><p class="code" sb:if="project.client" sb:text="{project.code} · {project.client}"></p><p class="code" sb:else sb:text="{project.code}"></p><span class="more">View project →</span></a></div>
       <p class="muted none">No projects match these filters.</p>
     </div>

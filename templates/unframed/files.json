@@ -427,13 +427,13 @@
     },
     {
       "path": "components/size-control/component.html",
-      "bytes": 607,
-      "sha256": "468dfb678ef1989b9d89ed3004b6691dd748c9cdd1b8b0097d1e6fc818e7ba6f"
+      "bytes": 616,
+      "sha256": "6ddafdb160eb37632e8569834c0dc64ad51fdde71e0af68c777cb0c4dd649332"
     },
     {
       "path": "components/size-control/component.js",
-      "bytes": 1382,
-      "sha256": "a3e2d25c27a376034b19f23b5ba66b4b891c4d30ff301b82911d41523e7bef65"
+      "bytes": 1538,
+      "sha256": "916e648ee5454b74b96edef3ca2d0a894a189cbbc558af3f55c2376fc156591a"
     },
     {
       "path": "data/clients/ashby-press/entry.json",
@@ -762,13 +762,13 @@
     },
     {
       "path": "data/words/entry.json",
-      "bytes": 189,
-      "sha256": "fe9ded10490d4344ada71ba1d59686e5679bd81de899b3f7d274f22487368fd8"
+      "bytes": 193,
+      "sha256": "081552354e2c3fbde11635775561dd851e7f24b5881e62bd22c2e7626a1fa5e3"
     },
     {
       "path": "data/words/schema.json",
-      "bytes": 1027,
-      "sha256": "d9088edadf95841703152c52df1b1a5685f836ac9c82dd21735deeb7ba563e72"
+      "bytes": 1063,
+      "sha256": "ae7345106a83073917507706bd1ca7d22a139746889e6be73231233febd9d008"
     },
     {
       "path": "pages/404.html",

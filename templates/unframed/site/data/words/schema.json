@@ -34,12 +34,12 @@
     },
     "column": {
       "type": "text",
-      "label": "Slider, for screen readers: after the number 1",
+      "label": "Slider, for screen readers: after the number 1 (# is the number)",
       "required": true
     },
     "columns": {
       "type": "text",
-      "label": "Slider, for screen readers: after any other number",
+      "label": "Slider, for screen readers: after any other number (# is the number)",
       "required": true
     }
   }

@@ -5,10 +5,11 @@ customElements.define('project-browser', class extends HTMLElement {
     this.ready = true;
     const sel = { type: '', space: '', size: '', collection: '' };
     const cards = [...this.querySelectorAll('.pj')], groups = [...this.querySelectorAll('.opts')];
+    const count = this.querySelector('.count'), rules = new Intl.PluralRules(count.closest('[lang]')?.lang || 'en');
     const apply = () => {
       let n = 0;
       cards.forEach(c => { const ok = Object.entries(sel).every(([k, v]) => !v || (c.dataset[k] || '').split(' + ').includes(v)); c.style.display = ok ? '' : 'none'; if (ok) n++; });
-      this.querySelector('.count').textContent = `${n} ${this.getAttribute(n === 1 ? 'one' : 'many')}`;
+      count.textContent = (count.getAttribute(`data-plural-${rules.select(n)}`) ?? count.getAttribute('data-plural-other')).replace('#', n);
       this.querySelector('.none').style.display = n ? 'none' : 'block';
     };
     groups.forEach(g => g.addEventListener('click', e => {

@@ -537,8 +537,8 @@
     },
     {
       "path": "components/collection-heading/component.html",
-      "bytes": 1410,
-      "sha256": "3e56283a3032bfc36289c3be58804c624d3c1309a224d85d855fed3edb58ddb6"
+      "bytes": 836,
+      "sha256": "7224d0b95fdb76d10a48ab04f867b7cc4dab98c1fb7a62becba9893956cbf717"
     },
     {
       "path": "components/collection-row/component.html",

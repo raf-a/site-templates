@@ -149,17 +149,17 @@
     },
     "order_one": {
       "type": "text",
-      "label": "For screen readers: one piece in the order",
+      "label": "For screen readers: one piece in the order (# is the number)",
       "required": true
     },
     "order_many": {
       "type": "text",
-      "label": "For screen readers: pieces in the order (% is the number)",
+      "label": "For screen readers: pieces in the order (# is the number)",
       "required": true
     },
     "order_total_one": {
       "type": "text",
-      "label": "For screen readers: before the price of one piece (% is the product)",
+      "label": "For screen readers: before the price of one piece (# is the quantity, % the product)",
       "required": true
     },
     "order_total_many": {
@@ -220,16 +220,6 @@
     "optional": {
       "type": "text",
       "label": "Checkout: after the name of a field that can stay empty",
-      "required": true
-    },
-    "reviews_one": {
-      "type": "text",
-      "label": "Reviews: heading for one, before the product",
-      "required": true
-    },
-    "reviews_many": {
-      "type": "text",
-      "label": "Reviews: heading for several, before the product (% is the number)",
       "required": true
     },
     "review_ask": {

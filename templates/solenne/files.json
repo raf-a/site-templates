@@ -622,13 +622,8 @@
     },
     {
       "path": "components/object-list/component.html",
-      "bytes": 891,
-      "sha256": "4995023537bc75df4f343deb2c0a7d3f9e7972c53e7ea95449407a9c589d3c2c"
-    },
-    {
-      "path": "components/object-list/component.js",
-      "bytes": 329,
-      "sha256": "1d1d34c0d21640ea74cba1888000e3d814b79fb95d97f7153d7a974c7a2e761b"
+      "bytes": 916,
+      "sha256": "f07820bf8cc473c5ead4d90090f87619c2bad92e3e3a30f696c9c1de30aa32e4"
     },
     {
       "path": "components/page-intro/component.css",
@@ -787,13 +782,13 @@
     },
     {
       "path": "components/project-browser/component.html",
-      "bytes": 2222,
-      "sha256": "bc9ff4f145c1be4ac2bba90e7e1c5ae7891c0b76c1f43c911222140391182ba9"
+      "bytes": 2234,
+      "sha256": "2a1f17f6643738718e3faf12c7f4322c9e25b1e226efb9fffa82b7e2a01797b4"
     },
     {
       "path": "components/project-browser/component.js",
-      "bytes": 1297,
-      "sha256": "d7d7c7d622c58c5179a3f68f6a079558c07d98f50d7f348b1d11f1cafe050e40"
+      "bytes": 1451,
+      "sha256": "5f12ef1de98362de6e7776c097d40fd4ff4d9dc34f849b11020e274227d34809"
     },
     {
       "path": "components/project-fixtures/component.css",
