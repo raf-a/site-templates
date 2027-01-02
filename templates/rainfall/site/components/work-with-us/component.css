@@ -7,3 +7,4 @@ p { margin: 0; }
 .wp-element-button { align-content: center; box-sizing: border-box; display: block; overflow-wrap: anywhere; text-align: center; width: 100%; word-break: normal; }
 .wp-element-button:hover, .wp-element-button:focus { background-color: var(--wp--preset--color--black); border-color: var(--site-dark-grey); color: var(--wp--preset--color--white); }
 .wp-element-button:active { border-color: var(--wp--preset--color--light-grey); }
+h1 { font-size: min(calc(clamp(4rem, 6vw, 6.5rem) * var(--title-scale)), 22vw); }

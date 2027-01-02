@@ -92,8 +92,8 @@
     },
     {
       "path": "components/not-found/component.css",
-      "bytes": 344,
-      "sha256": "f469731870d6949a73834f515485b2ae64909353268a7bd1431f1ba612d91e1c"
+      "bytes": 349,
+      "sha256": "026b00ff24eeb06835eba4bf4a6d122090f28776c878473f9aa729dcc2adf8a7"
     },
     {
       "path": "components/not-found/component.html",

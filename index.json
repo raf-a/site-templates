@@ -134,7 +134,7 @@
       "source": "https://github.com/Automattic/themes/tree/trunk/vetro",
       "pages": 7,
       "files": 102,
-      "bytes": 2761310,
+      "bytes": 2761315,
       "preview": "templates/vetro/preview.webp",
       "page": "templates/vetro/page.webp"
     },
@@ -148,7 +148,7 @@
       "source": "https://github.com/Automattic/themes/tree/trunk/rainfall",
       "pages": 5,
       "files": 106,
-      "bytes": 674592,
+      "bytes": 674840,
       "preview": "templates/rainfall/preview.webp",
       "page": "templates/rainfall/page.webp"
     },
