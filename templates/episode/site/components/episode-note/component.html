@@ -1,4 +1,4 @@
-<template sb:props="text:text, emoji:text?, color:select(grey|white|blue|green|yellow|red|pink|purple|accent)=blue">
+<template sb:props="text:text, emoji:text?, color:select(grey|white|blue|green|yellow|red|pink|purple|accent)=blue" sb:scoped>
   <div sb:bind:class="kg-card kg-callout-card kg-callout-card-{color}">
     <div class="kg-callout-emoji" sb:if="emoji" sb:text="{emoji}"></div>
     <div class="kg-callout-text" sb:html="{text}"></div>

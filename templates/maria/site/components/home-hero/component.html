@@ -1,5 +1,5 @@
-<template sb:props="text:text, primary-label:text, primary-link:url, secondary-label:text, secondary-link:url" sb:scoped>
-  <section class="shell pt-14 pb-20 sm:pt-20 sm:pb-28 lg:pt-24" aria-labelledby="hero-title">
+<template sb:props="text:text, primary-label:text, primary-link:url, secondary-label:text, secondary-link:url, facts:select(beside|below)=beside" sb:scoped>
+  <section sb:bind:data-facts="{facts}" class="shell pt-14 pb-20 sm:pt-20 sm:pb-28 lg:pt-24" aria-labelledby="hero-title">
     <p sb:if="site.availability" class="rise inline-flex items-center gap-3 rounded-full border border-line bg-surface py-1.5 pr-4 pl-1.5 text-sm text-body shadow-[0_1px_2px_rgb(18_18_17/0.04)]">
       <img sb:bind:src="{site.portrait}" alt="" width="56" height="56" sizes="56px" class="size-7 shrink-0 rounded-full object-cover">
       <span class="availability-dot" aria-hidden="true"></span>

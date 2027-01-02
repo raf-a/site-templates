@@ -112,13 +112,13 @@
     },
     {
       "path": "components/project-card/component.css",
-      "bytes": 157,
-      "sha256": "48b31fcbe471bc69021c3f003c2968b391b9d505be25b4311cd2d773d5cbdc1e"
+      "bytes": 386,
+      "sha256": "c994fc82f76c3c9827efd97c9c4b24aa29ab956d39d84d17d921808b6a1c54d8"
     },
     {
       "path": "components/project-card/component.html",
-      "bytes": 468,
-      "sha256": "f9bc79e1f942914d3128d9ec6f3f7566ae25a063265cfbac5db2a3219b0a26bc"
+      "bytes": 530,
+      "sha256": "f60edaa1618350f42460a8eba84a66f306af075c7cc864342ace81ebffb20afd"
     },
     {
       "path": "components/project-comment/component.css",
@@ -177,8 +177,8 @@
     },
     {
       "path": "components/project-picture/component.css",
-      "bytes": 447,
-      "sha256": "98fce7955f1fd84a1b3e68b4a6a0776440242771ec855ac5ad49b6256fbc24a4"
+      "bytes": 686,
+      "sha256": "488510b7e800e121fbcc0eb0972a8c68d4dafac5f0b9db0505489b9c6f2d35a5"
     },
     {
       "path": "components/project-picture/component.html",
@@ -277,13 +277,13 @@
     },
     {
       "path": "components/studio-intro/component.css",
-      "bytes": 991,
-      "sha256": "d6c42f00489471ac7851f890188ddd79ff261b3da2c70772fae997f9eb13c902"
+      "bytes": 1062,
+      "sha256": "faf653f75c77ffcfe57d584e897145736ca93f27e01eabbbff76ad0f65cd5569"
     },
     {
       "path": "components/studio-intro/component.html",
-      "bytes": 938,
-      "sha256": "92f04cc0e871010e085b6806c28c33529bb2869d564f3b681d4e27c08ffe5948"
+      "bytes": 1010,
+      "sha256": "b80f5cfee8a9acd2c127e3a054b92d100a94818b3677d7f956a639f010695be9"
     },
     {
       "path": "components/text-column/component.css",

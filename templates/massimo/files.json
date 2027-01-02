@@ -192,23 +192,23 @@
     },
     {
       "path": "components/event-row/component.css",
-      "bytes": 472,
-      "sha256": "d4c1ac2660e9e2d3e9b602b8413be6dcb19fb69fb401a718f670046be1af0f9f"
+      "bytes": 650,
+      "sha256": "d7cb9d782dab7bcbb3b7f6eea7245b5a893af01eda2657b01be17b7c25a95e00"
     },
     {
       "path": "components/event-row/component.html",
-      "bytes": 1102,
-      "sha256": "625adc479d4a66787661d3cf803d91dc72005ce5f322d17bd91c395720b75860"
+      "bytes": 1172,
+      "sha256": "7042a0d20889bafdd24ac86857854f3dcc9c33c820643543dfba98dc195c0ad7"
     },
     {
       "path": "components/home-header/component.css",
-      "bytes": 724,
-      "sha256": "055e472c0110d326391a5bc3c582d2b5e51b6cdf31e637d9220532c78791dc70"
+      "bytes": 815,
+      "sha256": "4687a08b1a76841754506215e31d5e4b8d494e729e86ea39f55a5dcff3e1245f"
     },
     {
       "path": "components/home-header/component.html",
-      "bytes": 1029,
-      "sha256": "d72a4eab5fcc468314bea67716689c2b8dcce66b99ba04e9cf1fb86f760baa3e"
+      "bytes": 1097,
+      "sha256": "a1ce5654179692c4807bb41a4402defe14bb10bf57011ea43db9ea9ccb99e45d"
     },
     {
       "path": "components/not-found/component.css",

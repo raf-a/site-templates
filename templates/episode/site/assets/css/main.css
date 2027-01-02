@@ -422,10 +422,6 @@ paragraphs lie on the same grid as the player, the gallery and the transcript. *
     font-weight: 700;
 }
 
-.kg-callout-card.kg-card {
-    border-radius: 0.25em;
-}
-
 blockquote:not([class]) {
     padding-inline-start: 2rem;
     border-inline-start: 4px solid var(--ghost-accent-color);
@@ -583,4 +579,78 @@ html.gh-navigation-open {
 
 html.has-dialog-open body {
     overflow: hidden;
+}
+
+/* The colors of a section: data-colors="…" on its tag. */
+:root {
+    --site-background: var(--background-color); /* @hidden */
+    --site-text: var(--color-darker-gray); /* @hidden */
+    --site-accent: var(--ghost-accent-color); /* @hidden */
+    --site-white: var(--color-white); /* @hidden */
+    --site-band: var(--color-band); /* @hidden */
+    --site-band-text: var(--color-band-text); /* @hidden */
+    --site-quiet: var(--color-secondary-text); /* @hidden */
+    --site-border: var(--color-border); /* @hidden */
+}
+[data-colors=soft] {
+    --background-color: color-mix(in oklab, var(--site-background) 92%, var(--site-text));
+    --color-darker-gray: var(--site-text);
+    --ghost-accent-color: var(--site-accent);
+    --color-white: var(--site-white);
+    --color-band: var(--background-color);
+    --color-band-text: var(--color-darker-gray);
+    --color-secondary-text: color-mix(in oklab, var(--color-darker-gray) 80%, transparent);
+    --color-border: color-mix(in oklab, var(--color-darker-gray) 14%, transparent);
+    --color-primary-text: var(--color-darker-gray);
+    --color-line: var(--color-darker-gray);
+}
+[data-colors=contrast] {
+    --background-color: var(--site-text);
+    --color-darker-gray: var(--site-background);
+    --ghost-accent-color: var(--site-accent);
+    --color-white: var(--site-white);
+    --color-band: var(--background-color);
+    --color-band-text: var(--color-darker-gray);
+    --color-secondary-text: color-mix(in oklab, var(--color-darker-gray) 80%, transparent);
+    --color-border: color-mix(in oklab, var(--color-darker-gray) 14%, transparent);
+    --color-primary-text: var(--color-darker-gray);
+    --color-line: var(--color-darker-gray);
+}
+[data-colors=accent] {
+    --background-color: var(--site-accent);
+    --color-darker-gray: var(--site-text);
+    --ghost-accent-color: var(--site-text);
+    --color-white: var(--site-white);
+    --color-band: var(--background-color);
+    --color-band-text: var(--color-darker-gray);
+    --color-secondary-text: color-mix(in oklab, var(--color-darker-gray) 80%, transparent);
+    --color-border: color-mix(in oklab, var(--color-darker-gray) 14%, transparent);
+    --color-primary-text: var(--color-darker-gray);
+    --color-line: var(--color-darker-gray);
+}
+[data-colors] {
+    color: var(--color-darker-gray);
+    background-color: var(--background-color);
+}
+/* A heading with colors of its own has space above and below. */
+.gh-archive[data-colors] {
+    padding-block: calc(32px * var(--section-space));
+}
+[data-colors] .comments-box {
+    --comment-text: var(--color-darker-gray);
+    --comment-quiet: var(--color-secondary-text);
+    --comment-icon: var(--color-secondary-text);
+    --comment-icon-hover: var(--color-darker-gray);
+    --comment-line: var(--color-border);
+    --comment-title: var(--color-darker-gray);
+    --comment-soft: var(--color-darker-gray);
+    --comment-question: var(--color-secondary-text);
+}
+[data-colors] .gh-button-share {
+    color: var(--color-darker-gray);
+    border-color: var(--color-border);
+}
+[data-colors] .kg-audio-card button,
+[data-colors] .kg-audio-card .kg-audio-time {
+    color: var(--color-darker-gray);
 }

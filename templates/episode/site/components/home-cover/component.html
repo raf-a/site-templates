@@ -1,4 +1,4 @@
-<template sb:props="title:text?, text:text?, picture:media?, picture-alt:text?, words:select(center|left)=center">
+<template sb:props="title:text?, text:text?, picture:media?, picture-alt:text?, words:select(center|left)=center" sb:scoped>
   <section sb:bind:data-words="{words}" class="gh-header gh-outer has-background-image" sb:if="picture">
     <div class="gh-header-inner gh-inner">
       <img class="gh-header-image" sb:bind:src="{picture}" sb:bind:alt="{picture-alt | default: ''}" sizes="max(100vw, 215svh)">

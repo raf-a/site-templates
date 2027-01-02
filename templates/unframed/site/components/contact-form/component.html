@@ -1,4 +1,4 @@
-<template sb:props="endpoint:url?, button:text=Send, note:text?">
+<template sb:props="endpoint:url?, button:text=Send, note:text?" sb:scoped>
   <form class="contact-form" sb:bind:action="{endpoint}" method="post">
     <label class="field">
       <span class="page-label">Name</span>

@@ -1,0 +1,4 @@
+:host {
+  --card-padding: 1.75rem; /* @label Space inside @range 0.5 4 0.25 */
+  padding: var(--card-padding);
+}

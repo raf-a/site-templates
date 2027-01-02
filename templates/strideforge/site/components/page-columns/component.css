@@ -9,3 +9,7 @@ article > .cards, article > .people-row, article > .faq { margin-bottom: 38px; }
 @media (max-width: 560px) {
   .cards, aside { grid-template-columns: 1fr; }
 }
+@media (min-width: 901px) {
+  :host[data-side=left] { grid-template-columns: minmax(225px, 1fr) minmax(0, 2.4fr); }
+  :host[data-side=left] > aside { order: -1; }
+}

@@ -1,7 +1,12 @@
+:host {
+  --picture-width: 512px; /* @label Width of the picture @range 280 512 4 */
+}
+
 .product-columns.wp-block-columns { flex-wrap: nowrap; }
 @media (max-width: 781px) {
   .product-columns.wp-block-columns { flex-wrap: wrap; }
 }
 @media (min-width: 782px) {
-  .product-columns.wp-block-columns > .wp-block-column.is-picture { flex-basis: 512px; flex-grow: 0; }
+  .product-columns.wp-block-columns > .wp-block-column.is-picture { flex-basis: var(--picture-width); flex-grow: 0; }
 }
+@media (min-width: 782px) { .product-columns[data-picture-side=right] > .is-picture { order: 1; } }

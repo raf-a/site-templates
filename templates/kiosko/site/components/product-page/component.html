@@ -1,10 +1,10 @@
-<template sb:props="product:object">
+<template sb:props="product:object, picture-side:select(left|right)=left" sb:scoped>
   <div class="woocommerce" data-area="product">
     <div class="product is-layout-flow">
       <div class="is-apart has-global-padding is-layout-constrained">
         <shop-breadcrumb><span sb:if="product.category"><a sb:bind:href="{product.category.url}" sb:text="{product.category.title}"></a>&nbsp;/&nbsp;</span><span sb:text="{product.title}"></span></shop-breadcrumb>
         <store-notices link="View cart"></store-notices>
-        <div class="product-columns wp-block-columns alignwide is-layout-flex">
+        <div sb:bind:data-picture-side="{picture-side}" class="product-columns wp-block-columns alignwide is-layout-flex">
           <div class="wp-block-column is-layout-flow is-picture"><product-gallery sb:bind:picture="{product.picture}" sb:bind:alt="{product.picture_alt}" sb:bind:title="{product.title}" sb:bind:sale="{product.sale_price}"></product-gallery></div>
           <div class="wp-block-column is-layout-flow">
             <h1 class="wp-block-post-title" sb:text="{product.title}"></h1>

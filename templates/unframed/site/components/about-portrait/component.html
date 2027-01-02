@@ -1,5 +1,5 @@
-<template sb:props="picture:media, alt:text">
-  <figure class="about-portrait">
+<template sb:props="picture:media, alt:text, side:select(right|left)=right" sb:scoped>
+  <figure sb:bind:data-side="{side}" class="about-portrait">
     <img sb:bind:src="{picture}" sb:bind:alt="{alt | default:''}" sizes="(min-width: 1024px) 40vw, 100vw" loading="eager" fetchpriority="high" decoding="async">
   </figure>
 </template>

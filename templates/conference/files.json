@@ -247,8 +247,8 @@
     },
     {
       "path": "components/news-card/component.css",
-      "bytes": 688,
-      "sha256": "e216b320301fb49103441a5ae13a8ee4e87307d18f1c057b6498f4aefe14ea8a"
+      "bytes": 839,
+      "sha256": "fa3002f5584938dc6fe507e30209c07418983ef2c40ff885803fe16ea57df84a"
     },
     {
       "path": "components/news-card/component.html",
@@ -297,8 +297,8 @@
     },
     {
       "path": "components/place-block/component.css",
-      "bytes": 414,
-      "sha256": "a4eb1688663ef1cf92935101f76092fddb46ffa913a0f3667ed28d6590853c0b"
+      "bytes": 569,
+      "sha256": "f38eadfa1df8eef7939884ef5d9c96c9d2a3e912949ca067d3e6ba1c438a11e7"
     },
     {
       "path": "components/place-block/component.html",
@@ -477,18 +477,18 @@
     },
     {
       "path": "components/ticket-band/component.css",
-      "bytes": 940,
-      "sha256": "f0ab1b9ddcbfbfd31effab1efd0cc477b4f695f731148fa7c17c3fbb91689400"
+      "bytes": 1122,
+      "sha256": "0700ec3a378696c85c7395c618268599c748830492640e00e80b1efd89e3ef9f"
     },
     {
       "path": "components/ticket-band/component.html",
-      "bytes": 1040,
-      "sha256": "c623887d3267827e866a7372cb8336c93e2c30156be96af8d910ade19798eeed"
+      "bytes": 1101,
+      "sha256": "f401d1457dc0831e0cac3bb8d701623ddf65c314d1cbf3eae387bfcbfed08e9a"
     },
     {
       "path": "components/topic-card/component.css",
-      "bytes": 74,
-      "sha256": "ea7ce23e76aeb59a35d3a06608bd758970c4c83a76826d0b5b6509e4ff619d5f"
+      "bytes": 227,
+      "sha256": "172d901e3c27a7fd8bcf6d44a789f4080f6eaf8410d417e475ac10d9bcbb1e79"
     },
     {
       "path": "components/topic-card/component.html",

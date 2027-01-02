@@ -1,5 +1,5 @@
-<template sb:scoped>
-  <div class="wrap inner-layout">
+<template sb:props="side:select(right|left)=right" sb:scoped>
+  <div sb:bind:data-side="{side}" class="wrap inner-layout">
     <article><slot></slot></article>
     <aside><booking-card></booking-card><urgent-help></urgent-help></aside>
   </div>

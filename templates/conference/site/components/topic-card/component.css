@@ -1,3 +1,7 @@
-img { aspect-ratio: 4/3; }
+:host {
+  --topic-card-shape: 4/3; /* @label Shape of the picture @options Wide=16/9 | Landscape=4/3 | Square=1 | Portrait=3/4 */
+}
+
+img { aspect-ratio: var(--topic-card-shape); }
 .words { gap: 1.5rem; }
 .text { gap: 0.5rem; }

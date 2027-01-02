@@ -1,4 +1,8 @@
-.project-card:has(a:focus-visible) {
+:host {
+  --picture-shape: 5/4; /* @label Shape of the picture @options Wide=16/9 | Landscape=5/4 | Square=1 | Portrait=4/5 */
+}
+
+:host.project-card:has(a:focus-visible) {
   outline: 2px solid var(--ink);
   outline-offset: 8px;
   border-radius: var(--radius-card);
@@ -9,8 +13,8 @@
   scale: 0.6;
 }
 
-.project-card:hover .project-badge,
-.project-card:has(a:focus-visible) .project-badge {
+:host.project-card:hover .project-badge,
+:host.project-card:has(a:focus-visible) .project-badge {
   opacity: 1;
   scale: 1;
 }
@@ -28,8 +32,11 @@
   }
 
   @media (hover: hover) {
-    .project-card:hover .project-shot {
+    :host.project-card:hover .project-shot {
       scale: 1.04;
     }
   }
+}
+.tint-panel {
+  aspect-ratio: var(--picture-shape);
 }

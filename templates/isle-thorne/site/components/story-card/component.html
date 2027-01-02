@@ -1,4 +1,4 @@
-<template sb:props="link:url, title:text, cover:media, cover-alt:text?, transition:text?">
+<template sb:props="link:url, title:text, cover:media, cover-alt:text?, transition:text?" sb:scoped>
   <li class="col-span-2 lg:col-span-4">
     <a sb:bind:href="{link}" sb:bind:data-transition="{transition}" class="group grid grid-cols-2 gap-3">
       <img sb:bind:src="{cover}" sb:bind:alt="{cover-alt | default: ''}" sizes="(width >= 64rem) 16vw, 45vw" loading="lazy" decoding="async" class="aspect-square w-full rounded-sm object-cover">

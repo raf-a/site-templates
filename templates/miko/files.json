@@ -192,8 +192,8 @@
     },
     {
       "path": "components/post-picture/component.css",
-      "bytes": 185,
-      "sha256": "e25b58e4d4c613b3336d1f1275dbe26e67c8e251fe372b4c84a17876e5f37011"
+      "bytes": 581,
+      "sha256": "f85ad6949ed7777020c15601322303482004185490aee32d16bc5708ac36295c"
     },
     {
       "path": "components/post-picture/component.html",
@@ -202,13 +202,13 @@
     },
     {
       "path": "components/post-row/component.css",
-      "bytes": 264,
-      "sha256": "b1353823eaedabe49d30218a2e0fb70455d43459825b83715ccb92724041f2e1"
+      "bytes": 606,
+      "sha256": "4debee422af659edf3f1e7ac8ff5d22f2511bb2c5a83eb462cc2e1ea266599e6"
     },
     {
       "path": "components/post-row/component.html",
-      "bytes": 874,
-      "sha256": "71ee367ae243e2216d7b8edcaeeb93800b4ea6b72df8d3544c893d76f375a21a"
+      "bytes": 956,
+      "sha256": "fea6072bcdb3ac839613aa8f250d9209625283d2df3f2c6f0f3c73362fe94def"
     },
     {
       "path": "components/search-form/component.css",

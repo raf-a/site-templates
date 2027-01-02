@@ -142,13 +142,13 @@
     },
     {
       "path": "components/dish-row/component.css",
-      "bytes": 478,
-      "sha256": "f9e8975c7074365e5e189b313f8b48734d2fdef5afb2affc0f0879335322ade0"
+      "bytes": 684,
+      "sha256": "a90b1b9da6ab7da5d12de1661d6491577f969009d077e3af3a8d728611b20d55"
     },
     {
       "path": "components/dish-row/component.html",
-      "bytes": 701,
-      "sha256": "122f89f08613008040170baa80afaa087f2f007351d275b9ed188a369bb867ab"
+      "bytes": 780,
+      "sha256": "8ae677ac141095a289916a785635274216367c3880cb51944e9fdf0a9bf92fa3"
     },
     {
       "path": "components/dish-section/component.css",

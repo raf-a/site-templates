@@ -1,5 +1,5 @@
-<template sb:props="eyebrow:text, title:text, highlight:text, text:text">
-  <header class="shell grid gap-12 pt-16 sm:pt-24 lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-end lg:gap-16">
+<template sb:props="eyebrow:text, title:text, highlight:text, text:text, picture-side:select(right|left)=right" sb:scoped>
+  <header sb:bind:data-picture-side="{picture-side}" class="shell grid gap-12 pt-16 sm:pt-24 lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-end lg:gap-16">
     <div>
       <p class="rise eyebrow" sb:html="{eyebrow}"></p>
       <h1 class="rise mt-6 max-w-[18ch] text-headline" style="--rise-step: 1"><span sb:html="{title}"></span> <span class="serif" sb:html="{highlight}"></span></h1>

@@ -1738,3 +1738,64 @@ html.lenis body {
 @media (width >= 64rem) {
   .product-cell { grid-column: var(--product-span); }
 }
+
+/* The colors of a section: data-colors="…" on its tag. */
+:root {
+  --site-white: var(--color-white); /* @hidden */
+  --site-black: var(--color-black); /* @hidden */
+  --site-paper: var(--color-paper); /* @hidden */
+  --site-brand: var(--color-brand); /* @hidden */
+  --site-brand-deep: var(--color-brand-deep); /* @hidden */
+  --site-interlude: var(--interlude-color); /* @hidden */
+  --site-red: var(--red); /* @hidden */
+  --site-accent: var(--color-accent); /* @hidden */
+  --site-bg: var(--color-bg); /* @hidden */
+}
+[data-colors=red] {
+  --color-white: var(--site-brand);
+  --color-black: var(--site-white);
+  --color-paper: var(--site-brand);
+  --color-brand: var(--site-white);
+  --color-brand-deep: var(--site-brand-deep);
+  --interlude-color: var(--site-interlude);
+  --red: var(--site-red);
+  --color-accent: var(--site-accent);
+  --color-bg: var(--site-bg);
+}
+[data-colors=black] {
+  --color-white: var(--site-black);
+  --color-black: var(--site-white);
+  --color-paper: var(--site-black);
+  --color-brand: var(--site-white);
+  --color-brand-deep: var(--site-brand-deep);
+  --interlude-color: var(--site-interlude);
+  --red: var(--site-red);
+  --color-accent: var(--site-accent);
+  --color-bg: var(--site-bg);
+}
+[data-colors=cream] {
+  --color-white: var(--site-white);
+  --color-black: var(--site-black);
+  --color-paper: var(--site-paper);
+  --color-brand: var(--site-brand);
+  --color-brand-deep: var(--site-brand-deep);
+  --interlude-color: var(--site-interlude);
+  --red: var(--site-red);
+  --color-accent: var(--site-accent);
+  --color-bg: var(--site-bg);
+}
+[data-colors=white] {
+  --color-white: var(--site-paper);
+  --color-black: var(--site-black);
+  --color-paper: var(--site-white);
+  --color-brand: var(--site-brand);
+  --color-brand-deep: var(--site-brand-deep);
+  --interlude-color: var(--site-interlude);
+  --red: var(--site-red);
+  --color-accent: var(--site-accent);
+  --color-bg: var(--site-bg);
+}
+[data-colors] {
+  background-color: var(--color-paper);
+  color: var(--color-black);
+}

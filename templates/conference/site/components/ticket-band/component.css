@@ -1,6 +1,7 @@
 /* The picture stands half on the page and half on the dark footer. */
-:host { --ticket-band-split: 40%; /* @label Where the dark part starts @range 0 100 5 */ background: linear-gradient(to bottom, var(--wp--preset--color--base) var(--ticket-band-split), var(--wp--preset--color--primary) var(--ticket-band-split)); box-sizing: border-box; padding-block: var(--wp--preset--spacing--60); }
+:host { --ticket-band-padding: 2rem; /* @label Space inside the panel @range 0.5 5 0.25 */ --ticket-band-split: 40%; /* @label Where the dark part starts @range 0 100 5 */ background: linear-gradient(to bottom, var(--wp--preset--color--base) var(--ticket-band-split), var(--wp--preset--color--primary) var(--ticket-band-split)); box-sizing: border-box; padding-block: var(--wp--preset--spacing--60); }
 .wp-block-cover { border-radius: var(--corners-pictures); padding: var(--wp--preset--spacing--50) var(--wp--preset--spacing--40); }
 .is-third > h2 { margin: 0; color: var(--wp--preset--color--base); letter-spacing: -0.05rem; line-height: 1.1; }
-.panel { background-color: var(--wp--preset--color--base); border-radius: var(--corners-pictures); box-sizing: border-box; gap: 3rem; justify-content: space-between; padding: 2rem; }
+.panel { background-color: var(--wp--preset--color--base); border-radius: var(--corners-pictures); box-sizing: border-box; gap: 3rem; justify-content: space-between; padding: var(--ticket-band-padding); }
 .panel .wp-element-button { background-color: var(--wp--preset--color--primary); color: var(--wp--preset--color--base); }
+@media (min-width: 782px) { :host[data-panel=left] .is-third { order: 1; } }

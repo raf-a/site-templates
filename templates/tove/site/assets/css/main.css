@@ -78,6 +78,36 @@
   --wp--preset--color--tertiary: var(--site-foreground);
   --wp--preset--color--quaternary: var(--site-foreground);
 }
+[data-colors=yellow] {
+  --line-color: var(--site-line-color);
+  --wp--preset--color--foreground: var(--site-foreground);
+  --wp--preset--color--background: var(--site-secondary);
+  --wp--preset--color--senary: var(--site-senary);
+  --wp--preset--color--primary: var(--site-primary);
+  --wp--preset--color--secondary: var(--site-background);
+  --wp--preset--color--tertiary: var(--site-tertiary);
+  --wp--preset--color--quaternary: var(--site-quaternary);
+}
+[data-colors=pink] {
+  --line-color: var(--site-line-color);
+  --wp--preset--color--foreground: var(--site-foreground);
+  --wp--preset--color--background: var(--site-primary);
+  --wp--preset--color--senary: var(--site-senary);
+  --wp--preset--color--primary: var(--site-background);
+  --wp--preset--color--secondary: var(--site-secondary);
+  --wp--preset--color--tertiary: var(--site-tertiary);
+  --wp--preset--color--quaternary: var(--site-quaternary);
+}
+[data-colors=mint] {
+  --line-color: var(--site-line-color);
+  --wp--preset--color--foreground: var(--site-foreground);
+  --wp--preset--color--background: var(--site-quaternary);
+  --wp--preset--color--senary: var(--site-senary);
+  --wp--preset--color--primary: var(--site-primary);
+  --wp--preset--color--secondary: var(--site-secondary);
+  --wp--preset--color--tertiary: var(--site-tertiary);
+  --wp--preset--color--quaternary: var(--site-background);
+}
 [data-colors] { background-color: var(--wp--preset--color--background); color: var(--wp--preset--color--foreground); }
 
 /* The page: the layouts WordPress writes for this theme. */

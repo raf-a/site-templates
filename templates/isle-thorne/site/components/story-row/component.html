@@ -1,5 +1,5 @@
-<template sb:props="link:url, title:text, date:date, date-label:text, cover:media, cover-alt:text?">
-  <li>
+<template sb:props="link:url, title:text, date:date, date-label:text, cover:media, cover-alt:text?, picture-side:select(left|right)=left" sb:scoped>
+  <li sb:bind:data-picture-side="{picture-side}">
     <a sb:bind:href="{link}" class="group grid-site gap-y-2">
       <p class="max-lg:order-3 lg:col-span-3"><time sb:bind:datetime="{date | date:'iso'}" sb:text="{date-label}"></time></p>
       <img sb:bind:src="{cover}" sb:bind:alt="{cover-alt | default: ''}" sizes="(width >= 64rem) 25vw, 100vw" loading="lazy" decoding="async" class="col-span-2 aspect-square w-full rounded-sm object-cover max-lg:order-1 lg:col-span-3 lg:col-start-4">

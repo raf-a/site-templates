@@ -7,8 +7,8 @@
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 35290,
-      "sha256": "0c4049851724c3be5a9321e33b9360c6754f9e6d3a84972ee714b36fb543dec6"
+      "bytes": 36739,
+      "sha256": "2dbb457059340ea00d3ad171afc22b154fef5ec91a795737ee126d2ddba1c0f5"
     },
     {
       "path": "assets/fonts/oswald/OFL.txt",
@@ -407,13 +407,13 @@
     },
     {
       "path": "components/page-intro/component.css",
-      "bytes": 450,
-      "sha256": "20a3c785dc7b15fee3688afb0682570bb264ebe99e59a645cab5ec2153c75ad7"
+      "bytes": 763,
+      "sha256": "fcadbd65e2225ef96ee97b76e7e254e66ad25cb7cfd3f194d9bac11249099874"
     },
     {
       "path": "components/page-intro/component.html",
-      "bytes": 196,
-      "sha256": "ba88dd03a1704287b30501815bc4fa0a5ee95124d48b019eaeb216c7bbaf2402"
+      "bytes": 266,
+      "sha256": "236af7e9c5058be715a5ad89235298d4fbc4e99811df5ca6f6dadf48bc0d6277"
     },
     {
       "path": "components/password-form/component.html",
@@ -477,13 +477,13 @@
     },
     {
       "path": "components/prints-with-filters/component.css",
-      "bytes": 854,
-      "sha256": "ef0e6712b4d53755e2063932b95fff68dbd1a93934ae0dff5b587ef6ed45a31e"
+      "bytes": 1025,
+      "sha256": "6f3dc53bfd53550ec193c9d0fe3ff225f683f9849e6d990f1cb08d78c3020b7e"
     },
     {
       "path": "components/prints-with-filters/component.html",
-      "bytes": 574,
-      "sha256": "6eb7e5e39d746a2207b53aa6e210a877271587e47c08af4c7eed0d4eaca81b2a"
+      "bytes": 584,
+      "sha256": "7db4cb9537ffe872d6b504c6c88b9140240e88e70909c24c0325d206c514d797"
     },
     {
       "path": "components/product-details/component.css",
@@ -542,13 +542,13 @@
     },
     {
       "path": "components/product-page/component.css",
-      "bytes": 277,
-      "sha256": "34dfb8e868921b1438ee9a7e7207c4e9461e87309012cbba069aea0a8f7f18f2"
+      "bytes": 480,
+      "sha256": "1699c58d39ec9f2e642a8bbe69e753345e7d81654344abadea7f3957bafb6903"
     },
     {
       "path": "components/product-page/component.html",
-      "bytes": 1696,
-      "sha256": "ddbc7e07c4f6522b0df0e57a889108e68d2e69d9fdec4af9003fab9ac4fa3f14"
+      "bytes": 1787,
+      "sha256": "a397a5cff5e816e3bb576f2e9a6e7d364f2edcabc52c381dd6f577997ae25fe8"
     },
     {
       "path": "components/product-price/component.html",
@@ -572,8 +572,8 @@
     },
     {
       "path": "components/product-tile/component.css",
-      "bytes": 2462,
-      "sha256": "eb9a3549642df14ce46ef561b4c509df8a40bd1b74dd04a7024a517c8fcf9267"
+      "bytes": 2826,
+      "sha256": "b4786301c0e3c3e9382457d7d5c142dffa07d0136d3f64645b3b8d579df30752"
     },
     {
       "path": "components/product-tile/component.html",

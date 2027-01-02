@@ -1,4 +1,5 @@
 :host {
+  --title-width: 16rem; /* @label Width of the titles @range 10 28 1 */
   display: grid;
   gap: 1.5rem;
   padding-block: calc(3rem * var(--section-space));
@@ -7,7 +8,7 @@
 
 @media (min-width: 64rem) {
   :host {
-    grid-template-columns: 16rem minmax(0, 1fr);
+    grid-template-columns: var(--title-width) minmax(0, 1fr);
     gap: 4rem;
   }
 }

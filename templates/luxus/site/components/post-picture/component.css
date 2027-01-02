@@ -1,2 +1,6 @@
-:host { --post-picture-line: var(--wp--preset--color--theme-4); /* @label Line around the arch */ margin: 0; padding-top: var(--wp--preset--spacing--30); position: relative; }
-img { aspect-ratio: 3/2; border: solid var(--post-picture-line); border-start-start-radius: 1000px; border-start-end-radius: 1000px; border-width: 0 1px; box-sizing: border-box; height: auto; max-width: 100%; object-fit: cover; vertical-align: bottom; width: 100%; }
+:host {
+  --post-picture-top: 1000px; /* @label Top of the picture @options Arch=1000px | Soft=24px | Square=0px */
+  --post-picture-shape: 3/2; /* @label Shape of the picture @options Wide=16/9 | Landscape=3/2 | Square=1 | Portrait=3/4 */
+  --post-picture-line: var(--wp--preset--color--theme-4); /* @label Line around the arch */ margin: 0; padding-top: var(--wp--preset--spacing--30); position: relative;
+}
+img { aspect-ratio: var(--post-picture-shape); border: solid var(--post-picture-line); border-start-start-radius: var(--post-picture-top); border-start-end-radius: var(--post-picture-top); border-width: 0 1px; box-sizing: border-box; height: auto; max-width: 100%; object-fit: cover; vertical-align: bottom; width: 100%; }

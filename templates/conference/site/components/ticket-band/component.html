@@ -1,5 +1,5 @@
-<template sb:props="title:text, text:text, button:text, link:url?, picture:media, alt:text?" sb:scoped>
-  <section class="has-global-padding is-layout-constrained">
+<template sb:props="title:text, text:text, button:text, link:url?, picture:media, alt:text?, panel:select(right|left)=right" sb:scoped>
+  <section sb:bind:data-panel="{panel}" class="has-global-padding is-layout-constrained">
     <div class="wp-block-cover alignwide">
       <img class="wp-block-cover__image-background" sb:bind:src="{picture}" sb:bind:alt="{alt | default: ''}" sizes="max(100vw, 75vh)">
       <div class="wp-block-cover__inner-container is-layout-constrained">

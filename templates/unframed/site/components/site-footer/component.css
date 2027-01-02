@@ -1,4 +1,4 @@
-.site-footer {
+:host.site-footer {
   padding-block: calc(3rem * var(--section-space)) calc(1.25rem * var(--section-space));
   color: var(--muted-foreground);
 }
@@ -17,14 +17,18 @@
   gap: 0 1rem;
 }
 
-.site-footer a,
+:host.site-footer a,
 .site-footer-toggle {
   display: block;
   padding-block: 0.5rem;
   transition: color 0.2s;
 }
 
-.site-footer a:hover,
+:host.site-footer a:hover,
 .site-footer-toggle:hover {
   color: var(--foreground);
+}
+:host[data-links="centered"] .site-footer-inner {
+  flex-direction: column;
+  text-align: center;
 }

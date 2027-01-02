@@ -1,0 +1,20 @@
+:host {
+  --story-shape: 1; /* @label Shape of the picture @options Wide=16/9 | Landscape=4/3 | Square=1 | Portrait=3/4 */
+}
+img {
+  aspect-ratio: var(--story-shape);
+}
+@media (width >= 64rem) {
+  :host[data-picture-side="right"] img {
+    grid-area: 1 / 7 / auto / span 3;
+  }
+
+  :host[data-picture-side="right"] h2 {
+    grid-area: 1 / 4 / auto / span 3;
+  }
+
+  /* The date keeps its place at the end of the row. */
+  :host[data-picture-side="right"] a > p {
+    grid-row: 1;
+  }
+}

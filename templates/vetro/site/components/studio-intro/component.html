@@ -1,5 +1,5 @@
-<template sb:props="headline:text, text:text?, button-label:text?, button-url:url?, second-label:text?, second-url:url?" sb:scoped>
-  <div class="studio-intro alignwide is-layout-constrained">
+<template sb:props="headline:text, text:text?, button-label:text?, button-url:url?, second-label:text?, second-url:url?, text-side:select(left|right)=left" sb:scoped>
+  <div sb:bind:data-text-side="{text-side}" class="studio-intro alignwide is-layout-constrained">
     <h1 class="alignwide" sb:html="{headline}"></h1>
     <div class="wp-block-columns alignwide">
       <div class="wp-block-column">

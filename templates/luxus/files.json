@@ -132,8 +132,8 @@
     },
     {
       "path": "components/post-picture/component.css",
-      "bytes": 443,
-      "sha256": "92853de2df98deaa401bb648ee8bfc8856b0b91d0752df4304a1f52597fa9ab0"
+      "bytes": 733,
+      "sha256": "2f5d7742cedefba01c40ed57c88aa65d8494870ba26bfc48e71bdecf607b6e26"
     },
     {
       "path": "components/post-picture/component.html",
@@ -247,13 +247,13 @@
     },
     {
       "path": "components/text-section/component.css",
-      "bytes": 210,
-      "sha256": "7d9d5c8a2f3cf3b218feac17177626108e7cfc68a91a646b18294c60bb255a2b"
+      "bytes": 263,
+      "sha256": "a146e6d142fc88d87cd392078021644c1f2bb68a8960f09ecd781bfee7e85033"
     },
     {
       "path": "components/text-section/component.html",
-      "bytes": 316,
-      "sha256": "96d3dbbbcd1041d9b1da9632fdabc03c86a31d2f5daa3fadf0eca0408fb9a06d"
+      "bytes": 385,
+      "sha256": "1039c98db4b122b0447064df88fef3ace3c45d9e737390aa53f822a359d76c71"
     },
     {
       "path": "data/categories/news/entry.json",

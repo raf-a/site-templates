@@ -1,5 +1,5 @@
-<template sb:props="title:text">
-  <div class="page-intro alignwide">
+<template sb:props="title:text, text:select(below|beside)=below" sb:scoped>
+  <div class="page-intro alignwide" sb:bind:data-text="{text}">
     <h1 sb:text="{title}"></h1>
     <div class="page-intro-text has-small-font-size"><slot></slot></div>
   </div>

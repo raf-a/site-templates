@@ -1,0 +1,8 @@
+:host {
+  --photo-height: calc(100svh - 8px); /* @label Height @options Full=calc(100svh - 8px) | Tall=80svh | Half=50svh */
+  height: var(--photo-height);
+}
+/* The words stay light: they are over a photo. */
+:host[data-colors] {
+  color: var(--site-white);
+}
