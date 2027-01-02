@@ -1,6 +1,6 @@
 :host { padding-top: 2rem; }
-.words { padding-bottom: 4rem; }
-h1 { font-family: var(--font-titles); font-size: clamp(3.037rem, 3.037rem + ((1vw - 0.2rem) * 5.387), 6rem); font-weight: 400; white-space: pre-line; }
-:host[data-size=small] h1 { font-size: clamp(2.712rem, 2.712rem + ((1vw - 0.2rem) * 4.524), 5.2rem); }
+.words { padding-bottom: calc(4rem * var(--section-space)); }
+h1 { font-family: var(--font-titles); font-size: calc(clamp(3.037rem, 3.037rem + ((1vw - 0.2rem) * 5.387), 6rem) * var(--title-scale)); font-weight: 400; white-space: pre-line; }
+:host[data-size=small] h1 { font-size: calc(clamp(2.712rem, 2.712rem + ((1vw - 0.2rem) * 4.524), 5.2rem) * var(--title-scale)); }
 :host[data-align=center] .words { align-items: flex-start; }
 :host[data-align=center] h1 { letter-spacing: -0.01rem; line-height: 0.9; text-align: center; }

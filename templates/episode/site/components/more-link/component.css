@@ -1,5 +1,5 @@
 .gh-more {
-    margin-top: 48px;
-    font-size: 2.4rem;
+    margin-top: calc(48px * var(--section-space));
+    font-size: calc(2.4rem * var(--title-scale));
     font-weight: 700;
 }

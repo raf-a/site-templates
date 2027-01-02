@@ -27,3 +27,4 @@
 :host[data-layout=full] .wp-block-post-content { margin-inline: calc(var(--wp--preset--spacing--50) * -1); }
 /* A text without sections keeps the width of a text. */
 :host[data-layout=wide] .prose > *, :host[data-layout=full] .prose > * { margin-inline: auto; max-width: var(--wp--style--global--content-size); }
+@media (min-width: 782px) { :host[data-side=left] .side { order: -1; } }

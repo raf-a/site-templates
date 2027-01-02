@@ -1,2 +1,2 @@
-:host { padding-top: 6rem; padding-bottom: 3rem; }
+:host { padding-top: calc(6rem * var(--section-space)); padding-bottom: calc(3rem * var(--section-space)); }
 h1 { font-family: var(--wp--preset--font-family--libre-baskerville); font-size: var(--wp--preset--font-size--intro); line-height: 1.4; text-transform: none; }

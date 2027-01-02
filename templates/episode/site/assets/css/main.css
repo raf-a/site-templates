@@ -20,10 +20,15 @@
     /* @group Fonts */
     --font-sans: "Mona Sans", sans-serif; /* @label Font */
     /* @group Shape */
+    --section-space: 1; /* @label Space around the sections @range 0.5 1.5 0.05 */
     --line-width: 4px; /* @label Thick lines @range 0 10 1 */
     --page-width: 960px; /* @label Page width @range 640 1400 20 */
     --content-width: 720px; /* @label Width of an episode's text @range 480 960 20 */
     --picture-width: 260px; /* @label Pictures in the list @range 120 400 10 */
+
+    /* @group Sizes */
+    --title-scale: 1; /* @label Size of the titles @range 0.6 1.25 0.05 */
+    --text-scale: 1; /* @label Size of the texts @range 0.8 1.2 0.05 */
     --color-primary-text: var(--color-darker-gray); /* @hidden */
     --color-line: var(--color-darker-gray); /* @hidden */
     --color-lighter-gray: #f6f6f6; /* @hidden */
@@ -125,7 +130,7 @@ html {
 
 body {
     font-family: var(--font-sans);
-    font-size: 1.6rem;
+    font-size: calc(1.6rem * var(--text-scale));
     line-height: 1.6;
     color: var(--color-primary-text);
     background-color: var(--color-white);
@@ -221,7 +226,7 @@ use it for applying any other styles. */
     align-items: center;
     justify-content: center;
     padding: calc(0.75em * var(--multiplier, 1)) calc(1.15em * var(--multiplier, 1));
-    font-size: 1.6rem;
+    font-size: calc(1.6rem * var(--text-scale));
     font-weight: 700;
     line-height: 1;
     color: var(--color-white);
@@ -263,8 +268,8 @@ use it for applying any other styles. */
 paragraphs lie on the same grid as the player, the gallery and the transcript. */
 
 .gh-content {
-    margin-top: 48px;
-    font-size: 1.8rem;
+    margin-top: calc(48px * var(--section-space));
+    font-size: calc(1.8rem * var(--text-scale));
     letter-spacing: 0;
     word-break: break-word;
 }
@@ -354,8 +359,8 @@ paragraphs lie on the same grid as the player, the gallery and the transcript. *
 
 @media (max-width: 767px) {
     .gh-content {
-        margin-top: 3.2rem;
-        font-size: 1.7rem;
+        margin-top: calc(3.2rem * var(--section-space));
+        font-size: calc(1.7rem * var(--text-scale));
     }
 }
 
@@ -413,7 +418,7 @@ paragraphs lie on the same grid as the player, the gallery and the transcript. *
 }
 
 .kg-card.kg-toggle-card .kg-toggle-heading-text {
-    font-size: 2rem;
+    font-size: calc(2rem * var(--text-scale));
     font-weight: 700;
 }
 
@@ -470,7 +475,7 @@ blockquote:not([class]) {
 
 figcaption {
     margin-top: 12px;
-    font-size: calc(1.4rem * var(--font-multiplier, 1));
+    font-size: calc((1.4rem * var(--font-multiplier, 1)) * var(--text-scale));
     text-align: center;
 }
 
@@ -511,14 +516,14 @@ body {
 .is-font-narrow .gh-btn {
     --multiplier: 0.85;
 
-    font-size: 1.9rem;
+    font-size: calc(1.9rem * var(--text-scale));
     font-variation-settings: "wdth" 80;
 }
 
 /* The heading of a list, a topic or an author */
 .gh-archive {
-    margin-top: 80px;
-    margin-bottom: 80px;
+    margin-top: calc(80px * var(--section-space));
+    margin-bottom: calc(80px * var(--section-space));
 }
 
 .gh-archive-inner {
@@ -534,11 +539,11 @@ body {
 }
 
 .gh-archive-title {
-    font-size: calc(3.6rem * var(--font-multiplier, 1));
+    font-size: calc((3.6rem * var(--font-multiplier, 1)) * var(--title-scale));
 }
 
 .gh-archive-description {
-    font-size: calc(1.7rem * var(--font-multiplier, 1));
+    font-size: calc((1.7rem * var(--font-multiplier, 1)) * var(--text-scale));
 }
 
 @media (max-width: 767px) {
@@ -547,16 +552,16 @@ body {
     }
 
     .gh-archive-title {
-        font-size: calc(2.2rem*var(--font-multiplier, 1));
+        font-size: calc((2.2rem*var(--font-multiplier, 1)) * var(--title-scale));
     }
 }
 
 .gh-archive {
-    margin-bottom: 48px;
+    margin-bottom: calc(48px * var(--section-space));
 }
 
 .gh-podcast-service-list + .gh-archive {
-    margin-top: clamp(6.4rem, 4.09vw + 4.76rem, 10rem);
+    margin-top: calc(clamp(6.4rem, 4.09vw + 4.76rem, 10rem) * var(--section-space));
 }
 
 .is-font-narrow .kg-card.kg-toggle-card .kg-toggle-heading-text {

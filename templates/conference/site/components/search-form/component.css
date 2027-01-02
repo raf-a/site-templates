@@ -1,4 +1,4 @@
-:host { --search-form-line: #949494; /* @label Line around the field */ --search-form-background: #ffffff; /* @label Background of the field */ display: block; font-size: var(--wp--preset--font-size--small); line-height: 1.6; }
+:host { --search-form-line: #949494; /* @label Line around the field */ --search-form-background: #ffffff; /* @label Background of the field */ display: block; font-size: calc(var(--wp--preset--font-size--small) * var(--text-scale)); line-height: 1.6; }
 form { margin: 0; }
 .field { box-sizing: border-box; display: flex; flex-wrap: nowrap; max-width: 100%; min-width: 0; }
 input { appearance: none; border: 1px solid var(--search-form-line); flex-grow: 1; font: inherit; letter-spacing: inherit; margin: 0; min-width: 3rem; padding: 8px; }

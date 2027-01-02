@@ -7,4 +7,5 @@
 .facts { gap: var(--wp--preset--spacing--20); }
 .where { gap: 0; }
 p { color: inherit; }
-.tagline { color: var(--wp--preset--color--secondary); font-size: var(--wp--preset--font-size--x-small); font-weight: 700; letter-spacing: 0.05rem; text-transform: uppercase; }
+.tagline { color: var(--wp--preset--color--secondary); font-size: calc(var(--wp--preset--font-size--x-small) * var(--text-scale)); font-weight: 700; letter-spacing: 0.05rem; text-transform: uppercase; }
+@media (min-width: 782px) { :host[data-panel=right] .wp-block-columns { flex-direction: row-reverse; } }

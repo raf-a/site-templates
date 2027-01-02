@@ -1,18 +1,18 @@
 .gh-cta {
-    margin-top: clamp(10rem, 11.36vw + 3.45rem, 16rem);
+    margin-top: calc(clamp(10rem, 11.36vw + 3.45rem, 16rem) * var(--section-space));
 }
 
 .gh-cta-inner {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding-top: clamp(4.8rem, 3.64vw + 3.35rem, 8rem);
-    padding-bottom: clamp(4.8rem, 3.64vw + 3.35rem, 8rem);
+    padding-top: calc(clamp(4.8rem, 3.64vw + 3.35rem, 8rem) * var(--section-space));
+    padding-bottom: calc(clamp(4.8rem, 3.64vw + 3.35rem, 8rem) * var(--section-space));
     text-align: center;
 }
 
 .gh-cta-title {
-    font-size: calc(clamp(2.4rem, 1.36vw + 1.85rem, 3.6rem) * var(--font-multiplier, 1));
+    font-size: calc(calc(clamp(2.4rem, 1.36vw + 1.85rem, 3.6rem) * var(--font-multiplier, 1)) * var(--title-scale));
 }
 
 .gh-cta-input {
@@ -78,7 +78,7 @@
 }
 
 .is-font-narrow .gh-cta-input span {
-    font-size: 1.8rem;
+    font-size: calc(1.8rem * var(--text-scale));
     font-variation-settings: "wdth" 80;
 }
 

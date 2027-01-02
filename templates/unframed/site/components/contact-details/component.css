@@ -2,5 +2,5 @@
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
   gap: 2rem var(--gutter);
-  margin-top: 3rem;
+  margin-top: calc(3rem * var(--section-space));
 }

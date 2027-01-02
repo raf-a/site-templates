@@ -1,1 +1,1 @@
-:host { box-sizing: border-box; margin-bottom: 80px; }
+:host { box-sizing: border-box; margin-bottom: calc(80px * var(--section-space)); }

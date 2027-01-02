@@ -1,5 +1,5 @@
 .box { border-bottom: var(--line-end) solid; box-sizing: border-box; padding-bottom: 2px; }
-.message { border: solid; border-width: 0 var(--line) var(--line); padding: calc(8 * var(--vh)) var(--wp--preset--spacing--50) calc(4 * var(--vh)); }
-h1 { font-size: var(--size-sorry); margin: 0 0 calc(2 * var(--vh)); text-align: start; }
+.message { border: solid; border-width: 0 var(--line) var(--line); padding: calc((8 * var(--vh)) * var(--section-space)) var(--wp--preset--spacing--50) calc((4 * var(--vh)) * var(--section-space)); }
+h1 { font-size: calc(var(--size-sorry) * var(--title-scale)); margin: 0 0 calc(2 * var(--vh)); text-align: start; }
 p { margin: 0; }
 form { margin-top: calc(4 * var(--vh)); }

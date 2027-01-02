@@ -7,8 +7,8 @@
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 34335,
-      "sha256": "41b328a0a84974d9e5190b8a3dc3fecfa1cda1f4c1c8b377e04b83d480cf58ae"
+      "bytes": 35290,
+      "sha256": "0c4049851724c3be5a9321e33b9360c6754f9e6d3a84972ee714b36fb543dec6"
     },
     {
       "path": "assets/fonts/oswald/OFL.txt",
@@ -162,8 +162,8 @@
     },
     {
       "path": "components/add-to-cart/component.css",
-      "bytes": 1350,
-      "sha256": "1dfba92eb75b771bdc1558f780d201ef5e5c3623013013b81f7619995223515e"
+      "bytes": 1376,
+      "sha256": "8d35f57181f0615fe6f0d5cfbfd08cceedac7e7b775f7d089f909bc196074cb8"
     },
     {
       "path": "components/add-to-cart/component.html",
@@ -197,8 +197,8 @@
     },
     {
       "path": "components/cart-totals/component.css",
-      "bytes": 3939,
-      "sha256": "d8726c2070c5c4cae76df4cd19c6af54907edb2b67b09af57b635f60b21b5ff5"
+      "bytes": 3965,
+      "sha256": "6628063d4ca5a4c2570c36be306abadbcb897afa9a291ce2eba8a56acbdf5f98"
     },
     {
       "path": "components/cart-totals/component.html",
@@ -212,8 +212,8 @@
     },
     {
       "path": "components/catalog-bar/component.css",
-      "bytes": 716,
-      "sha256": "d7d984ec20b5d523c335a085f51fb4b6fe1660ca394376b5db51fa7bad7b61e7"
+      "bytes": 742,
+      "sha256": "2b4f5e1fb5ff9e3e6a7602d601c507bd47224110edb3b94c8e83401280e23ada"
     },
     {
       "path": "components/catalog-bar/component.html",
@@ -237,8 +237,8 @@
     },
     {
       "path": "components/checkout-form/component.css",
-      "bytes": 12165,
-      "sha256": "1cd223222d6e4d3e80cad7a3c79bd0308a92f9a023c039987223130b0f33bd97"
+      "bytes": 12191,
+      "sha256": "4582b5ded0e7444df843db2fb7dc0b023ca082f54353b72847712d9153d9f71e"
     },
     {
       "path": "components/checkout-form/component.html",
@@ -302,8 +302,8 @@
     },
     {
       "path": "components/image-lightbox/component.css",
-      "bytes": 17054,
-      "sha256": "6d4980ec8f158310f9802629f072cafb6f29b29c8f45e5a1ff6c462d385ae0b2"
+      "bytes": 17288,
+      "sha256": "e4dee1f362db5c712c6e3ea48e8bdd067d8d3a5fb876c29cc3dde8aede383d84"
     },
     {
       "path": "components/image-lightbox/component.html",
@@ -317,8 +317,8 @@
     },
     {
       "path": "components/list-pages/component.css",
-      "bytes": 1110,
-      "sha256": "f4a119f38ef2c95f4e8953d38a219f0272ba7309b0b15309b680efd2686fd3c3"
+      "bytes": 1136,
+      "sha256": "eb001b8a45b9b18b4f72ea849e802fa7c64630000b14777fa852af55a6e63f2e"
     },
     {
       "path": "components/list-pages/component.html",
@@ -347,8 +347,8 @@
     },
     {
       "path": "components/mini-cart/component.css",
-      "bytes": 7175,
-      "sha256": "987d5a33fdfea03cd42b8238f9e547fb8e64b4b3c451b9591491d88f02b37187"
+      "bytes": 7311,
+      "sha256": "7d9c023fbe2015d81dd7410e8ef549cba17e5e2a84af0fb1e1fc5afe44f140d6"
     },
     {
       "path": "components/mini-cart/component.html",
@@ -407,8 +407,8 @@
     },
     {
       "path": "components/page-intro/component.css",
-      "bytes": 421,
-      "sha256": "5b59f3f9cdeaec9fc0c369247075d17f3b197f5a6efe32abfb79a433798eeb2b"
+      "bytes": 450,
+      "sha256": "20a3c785dc7b15fee3688afb0682570bb264ebe99e59a645cab5ec2153c75ad7"
     },
     {
       "path": "components/page-intro/component.html",
@@ -422,8 +422,8 @@
     },
     {
       "path": "components/post-comment/component.css",
-      "bytes": 2349,
-      "sha256": "82807b1c3e81023457ec9a400eafb3c52ab026087dae40d427e17ecf33c7f407"
+      "bytes": 2505,
+      "sha256": "09796aabaad4701a9315e54075d8378436d2ad9f17047b0278b7a9a78a00f62f"
     },
     {
       "path": "components/post-comment/component.html",
@@ -432,8 +432,8 @@
     },
     {
       "path": "components/post-comments/component.css",
-      "bytes": 1998,
-      "sha256": "086e225bf0084e82657c9a24a1b08fafd4462aa9604871b19089e807f4c5233f"
+      "bytes": 2105,
+      "sha256": "97d0cc1a7d298a229a709cf95b0dda1971913c1bf9883d02a435610bd77e6d1e"
     },
     {
       "path": "components/post-comments/component.html",
@@ -447,8 +447,8 @@
     },
     {
       "path": "components/post-facts/component.css",
-      "bytes": 869,
-      "sha256": "e134f6f78cccebdc83a6da9f1c30f935c289d75d0d8f6be9372e2455faa6416e"
+      "bytes": 921,
+      "sha256": "543453df0ac5d09353470ba14d5f26860e5a347b08581dcd3170640c8bd3531f"
     },
     {
       "path": "components/post-facts/component.html",
@@ -457,8 +457,8 @@
     },
     {
       "path": "components/post-list/component.css",
-      "bytes": 150,
-      "sha256": "6a15193a442bbbb6a5aa3241567ff7c78a46584baf05de22feb3536a3d63e9c5"
+      "bytes": 179,
+      "sha256": "70d542ec28bde44a0170513eb357db995b7e6d86e721df3b8acaa263f1df6406"
     },
     {
       "path": "components/post-list/component.html",
@@ -477,18 +477,18 @@
     },
     {
       "path": "components/prints-with-filters/component.css",
-      "bytes": 709,
-      "sha256": "b87100485a3db4620673510a9a8f57c25871bfe7d2d8a13d1b5e3207818b3496"
+      "bytes": 854,
+      "sha256": "ef0e6712b4d53755e2063932b95fff68dbd1a93934ae0dff5b587ef6ed45a31e"
     },
     {
       "path": "components/prints-with-filters/component.html",
-      "bytes": 498,
-      "sha256": "0848442b1d343796d19595c6dfb341afb05ed3615dde1dabac634a6a48be256c"
+      "bytes": 574,
+      "sha256": "6eb7e5e39d746a2207b53aa6e210a877271587e47c08af4c7eed0d4eaca81b2a"
     },
     {
       "path": "components/product-details/component.css",
-      "bytes": 4600,
-      "sha256": "0af39919030f726b7acddfb3f346fc3e2bb143e8047acc6e2b93dee9dd04f1d0"
+      "bytes": 4652,
+      "sha256": "ecbac3b7120172f28b307d7876e334125a6efe187b07f118ddc6f867ba9ed48b"
     },
     {
       "path": "components/product-details/component.html",
@@ -512,8 +512,8 @@
     },
     {
       "path": "components/product-filters/component.css",
-      "bytes": 8609,
-      "sha256": "6654fe51142afc2bc34e8d1e2461ada824256f342f8e8ec6bb229f0f9556c8b9"
+      "bytes": 8635,
+      "sha256": "60b865f811af2c687f199f30ce23b52c25d883b7ab1b74b6335a3214b30d55bd"
     },
     {
       "path": "components/product-filters/component.html",
@@ -527,8 +527,8 @@
     },
     {
       "path": "components/product-gallery/component.css",
-      "bytes": 2609,
-      "sha256": "df7aa470920b761cd8d23ba3a8ae431e17a24c7b37ad81778af56720c45a4490"
+      "bytes": 2713,
+      "sha256": "72e9cf28f8ef7e6ace20dcdeb4cb2c4e03562dbe002222f54d1eb844120015ad"
     },
     {
       "path": "components/product-gallery/component.html",
@@ -557,8 +557,8 @@
     },
     {
       "path": "components/product-reviews/component.css",
-      "bytes": 2618,
-      "sha256": "8dcf43f16578aa7ed39742c3f2d48c470f8ddacb6e86dbdd5ad210846d42ce88"
+      "bytes": 2699,
+      "sha256": "c7af6a420ff1825618d4ff941c916407ffebac75a836981092baa9d7abb529e3"
     },
     {
       "path": "components/product-reviews/component.html",
@@ -572,8 +572,8 @@
     },
     {
       "path": "components/product-tile/component.css",
-      "bytes": 2384,
-      "sha256": "65869fc2e58a614f371f7d8c0cf8fac82c2dd96f6dac57b515f771ea247b59da"
+      "bytes": 2462,
+      "sha256": "eb9a3549642df14ce46ef561b4c509df8a40bd1b74dd04a7024a517c8fcf9267"
     },
     {
       "path": "components/product-tile/component.html",
@@ -627,8 +627,8 @@
     },
     {
       "path": "components/search-form/component.css",
-      "bytes": 1219,
-      "sha256": "bc6bb83ff60989cadff4c3a19621abc57e4537b55daa9a47b5d0245e7a7b7186"
+      "bytes": 1271,
+      "sha256": "509a9169555b8337ee969f8ef3b75424b010c6e033ab761edc97350752ecd6db"
     },
     {
       "path": "components/search-form/component.html",
@@ -692,8 +692,8 @@
     },
     {
       "path": "components/site-footer/component.css",
-      "bytes": 3169,
-      "sha256": "b6492d3a460123823222f557766c254593f81e7bd168ef4f6e5910093fd2a239"
+      "bytes": 3309,
+      "sha256": "58b4e1af289efc59c4dc8b426a1af758054c8c46fc62fa11237d88715d39d7c7"
     },
     {
       "path": "components/site-footer/component.html",
@@ -702,8 +702,8 @@
     },
     {
       "path": "components/site-header/component.css",
-      "bytes": 1903,
-      "sha256": "2024598425eff8c2207826eb64f555f89d6dd649a2806c1b5e6bbc4758e21b72"
+      "bytes": 1981,
+      "sha256": "b4fb31f974afab481fa01a5126b9653621f30f509d879be733d900dcb9b3c025"
     },
     {
       "path": "components/site-header/component.html",
@@ -712,8 +712,8 @@
     },
     {
       "path": "components/site-menu/component.css",
-      "bytes": 8118,
-      "sha256": "d9755159e88502118075684b5147b423b6883adc15d8e4252a1848e042b23152"
+      "bytes": 8195,
+      "sha256": "47c717e91ef7f7582bbb9c17e539023c904e14cd064872f6d48f86e850ce3eea"
     },
     {
       "path": "components/site-menu/component.html",

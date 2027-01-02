@@ -1,5 +1,5 @@
 /* The arrow is a character of the fonts Inter and Inter Tight. */
-:host { align-items: center; box-sizing: border-box; color: var(--wp--preset--color--contrast); display: flex; font-family: var(--font-text), var(--wp--preset--font-family--inter); font-size: var(--wp--preset--font-size--small); gap: 0.5rem; padding-block: 0.5em; text-decoration: none; }
-.words, .arrow { display: block; font-size: var(--wp--preset--font-size--x-small); line-height: 1; }
+:host { align-items: center; box-sizing: border-box; color: var(--wp--preset--color--contrast); display: flex; font-family: var(--font-text), var(--wp--preset--font-family--inter); font-size: calc(var(--wp--preset--font-size--small) * var(--text-scale)); gap: 0.5rem; padding-block: 0.5em; text-decoration: none; }
+.words, .arrow { display: block; font-size: calc(var(--wp--preset--font-size--x-small) * var(--text-scale)); line-height: 1; }
 .arrow:where(:dir(rtl)) { scale: -1 1; }
 .words { font-weight: 700; letter-spacing: 0.05rem; text-transform: uppercase; }

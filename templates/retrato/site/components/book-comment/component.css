@@ -1,6 +1,6 @@
 :host { margin-bottom: 2rem; }
 .who { flex-wrap: nowrap; gap: 0.5em; }
 .who img { box-sizing: border-box; }
-.small { font-size: var(--wp--preset--font-size--small); }
-.words { font-family: var(--font-reading); font-size: var(--size-reading); line-height: 1.5; }
+.small { font-size: calc(var(--wp--preset--font-size--small) * var(--text-scale)); }
+.words { font-family: var(--font-reading); font-size: calc(var(--size-reading) * var(--text-scale)); line-height: 1.5; }
 .reply { font-weight: 600; line-height: 1; text-transform: uppercase; }

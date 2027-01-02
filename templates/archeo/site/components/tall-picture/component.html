@@ -1,5 +1,5 @@
-<template sb:props="picture:media, alt:text?" sb:scoped>
-  <section class="wp-block-media-text is-image-fill alignfull">
+<template sb:props="picture:media, alt:text?, picture-side:select(right|left)=right" sb:scoped>
+  <section sb:bind:data-picture-side="{picture-side}" class="wp-block-media-text is-image-fill alignfull">
     <figure class="wp-block-media-text__media"><img sb:bind:src="{picture}" sb:bind:alt="{alt | default: ''}" sizes="(max-width: 600px) 100vw, 56vw" fetchpriority="high"></figure>
     <div class="wp-block-media-text__content">
       <slot name="title"></slot>

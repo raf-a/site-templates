@@ -1,4 +1,4 @@
-:host { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; }
+:host { --people-row-card: 180px; /* @label Smallest width of a card @range 140 600 10 */ display: grid; grid-template-columns: repeat(auto-fit, minmax(min(var(--people-row-card), 100%), 1fr)); gap: 16px; }
 @media (max-width: 560px) {
   :host { grid-template-columns: 1fr; }
 }

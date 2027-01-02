@@ -10,11 +10,11 @@ site-search {
     max-width: none;
     height: 100%;
     max-height: none;
-    padding: 80px 0 0;
+    padding: calc(80px * var(--section-space)) 0 0;
     margin: 0;
     overflow: hidden;
     font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-    font-size: 1.5rem;
+    font-size: calc(1.5rem * var(--text-scale));
     font-variation-settings: normal;
     line-height: 1.5;
     color: #171717;
@@ -101,7 +101,7 @@ site-search {
     flex-grow: 1;
     padding-block: 2rem; padding-inline: 1.2rem 0;
     overflow: hidden;
-    font-size: 1.65rem;
+    font-size: calc(1.65rem * var(--text-scale));
     text-overflow: ellipsis;
     white-space: nowrap;
     background: none;
@@ -116,7 +116,7 @@ site-search {
 
 .search-dialog .search-cancel {
     margin-inline-start: 1.2rem;
-    font-size: 1.4rem;
+    font-size: calc(1.4rem * var(--text-scale));
     color: #737373;
 }
 
@@ -133,7 +133,7 @@ site-search {
 
 .search-group > div {
     margin-bottom: 0.4rem;
-    font-size: 1.2rem;
+    font-size: calc(1.2rem * var(--text-scale));
     font-weight: 600;
     color: #a3a3a3;
     text-transform: uppercase;
@@ -183,14 +183,14 @@ site-search {
 .search-group a.is-topic i {
     width: auto;
     height: auto;
-    font-size: 1.4rem;
+    font-size: calc(1.4rem * var(--text-scale));
     background: none;
 }
 
 .search-group a strong {
     display: block;
     overflow: hidden;
-    font-size: 1.65rem;
+    font-size: calc(1.65rem * var(--text-scale));
     font-weight: 500;
     line-height: 1.25;
     color: #171717;
@@ -207,7 +207,7 @@ site-search {
 
 .search-group a p {
     overflow: hidden;
-    font-size: 1.4rem;
+    font-size: calc(1.4rem * var(--text-scale));
     line-height: 1.5;
     color: #a3a3a3;
     text-overflow: ellipsis;
@@ -227,7 +227,7 @@ site-search {
 .search-results > p {
     margin-top: 1px;
     padding: 1.6rem 2.8rem;
-    font-size: 1.65rem;
+    font-size: calc(1.65rem * var(--text-scale));
     line-height: 1.5;
     color: #a3a3a3;
 }

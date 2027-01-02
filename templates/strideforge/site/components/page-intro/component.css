@@ -1,9 +1,9 @@
-:host { background: var(--panel); color: var(--text); padding: 40px 0 65px; border-bottom: 1px solid var(--line); }
-h1 { max-width: 14ch; font-size: clamp(2.7rem, 5.8vw, 5.5rem); }
-.breadcrumb { font-size: 12px; margin-bottom: 35px; }
+:host { background: var(--panel); color: var(--text); padding: calc(40px * var(--section-space)) 0 calc(65px * var(--section-space)); border-bottom: 1px solid var(--line); }
+h1 { max-width: 14ch; font-size: calc(clamp(2.7rem, 5.8vw, 5.5rem) * var(--title-scale)); }
+.breadcrumb { font-size: calc(12px * var(--text-scale)); margin-bottom: 35px; }
 .breadcrumb a { text-decoration: underline; }
-.lead { font-size: clamp(17px, 1.5vw, 22px); max-width: 65ch; }
+.lead { font-size: calc(clamp(17px, 1.5vw, 22px) * var(--text-scale)); max-width: 65ch; }
 @media (max-width: 560px) {
-  :host { padding: 25px 0 35px; }
+  :host { padding: calc(25px * var(--section-space)) 0 calc(35px * var(--section-space)); }
   .breadcrumb { margin-bottom: 20px; }
 }

@@ -1,12 +1,12 @@
 :host { display: flex; flex-direction: column; gap: var(--wp--preset--spacing--30); }
 .sheet { display: flex; flex-direction: column; gap: var(--wp--preset--spacing--70); }
 .top { display: flex; flex-direction: column; gap: var(--wp--preset--spacing--40); }
-.names { font-family: var(--font-names); font-size: var(--wp--preset--font-size--small); font-style: normal; font-weight: 400; line-height: 1.05; margin: 0; text-transform: none; }
+.names { font-family: var(--font-names); font-size: calc(var(--wp--preset--font-size--small) * var(--text-scale)); font-style: normal; font-weight: 400; line-height: 1.05; margin: 0; text-transform: none; }
 .names a { color: inherit; text-decoration: none; }
 .title { box-sizing: border-box; margin: 0; }
-:host[data-look=post] .title { font-size: var(--wp--preset--font-size--xx-large); font-style: normal; font-weight: 400; overflow-wrap: anywhere; }
-:host[data-look=blog] .title { font-size: var(--wp--preset--font-size--x-large); }
-:host[data-look=archive] .title { font-size: var(--size-archive); line-height: 1.05; text-transform: none; }
-:host[data-look=search] .title { font-size: var(--wp--preset--font-size--xx-large); line-height: 1.05; text-transform: none; }
+:host[data-look=post] .title { font-size: calc(var(--wp--preset--font-size--xx-large) * var(--title-scale)); font-style: normal; font-weight: 400; overflow-wrap: anywhere; }
+:host[data-look=blog] .title { font-size: calc(var(--wp--preset--font-size--x-large) * var(--title-scale)); }
+:host[data-look=archive] .title { font-size: calc(var(--size-archive) * var(--title-scale)); line-height: 1.05; text-transform: none; }
+:host[data-look=search] .title { font-size: calc(var(--wp--preset--font-size--xx-large) * var(--title-scale)); line-height: 1.05; text-transform: none; }
 :host[data-look=message] { gap: var(--wp--preset--spacing--70); }
 :host[data-look=message] .sheet { gap: var(--wp--preset--spacing--30); }

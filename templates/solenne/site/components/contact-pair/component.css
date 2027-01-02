@@ -1,5 +1,5 @@
 .contact2 { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); }
-.contact2 > div { padding-block: clamp(36px, 5vw, 70px) 0; padding-inline: 0 clamp(0px, 3vw, 50px); display: grid; gap: 18px; align-content: start; }
+.contact2 > div { padding-block: calc(clamp(36px, 5vw, 70px) * var(--section-space)) 0; padding-inline: 0 clamp(0px, 3vw, 50px); display: grid; gap: 18px; align-content: start; }
 .contact2 > div + div { border-inline-start: 1px solid var(--line); padding-inline-start: clamp(20px, 3vw, 50px); }
 .contact2 .links { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
 @media (max-width: 760px) {

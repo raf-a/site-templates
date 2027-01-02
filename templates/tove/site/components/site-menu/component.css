@@ -5,7 +5,7 @@
   display: contents;
 }
 nav { justify-content: flex-end; position: relative; }
-nav[data-size=large] { font-size: var(--wp--preset--font-size--large); }
+nav[data-size=large] { font-size: calc(var(--wp--preset--font-size--large) * var(--text-scale)); }
 nav[data-side=center] { justify-content: center; }
 button { background: none; border: none; color: currentColor; cursor: pointer; font: inherit; margin: 0; padding: 0; vertical-align: middle; }
 button svg { fill: currentColor; display: block; height: 24px; pointer-events: none; width: 24px; }
@@ -40,5 +40,5 @@ nav[data-side=center] .items { justify-content: center; }
 .frame { width: 100%; }
 .frame:focus { outline: none; }
 .is-menu-open .frame { box-sizing: border-box; margin-inline: auto; max-width: var(--wp--style--global--wide-size); }
-.is-menu-open .items { align-items: flex-end; flex-flow: column; padding-top: calc(24px + 2rem); text-align: end; }
+.is-menu-open .items { align-items: flex-end; flex-flow: column; padding-top: calc((24px + 2rem) * var(--section-space)); text-align: end; }
 [data-side=center] .is-menu-open .items { align-items: center; text-align: center; }

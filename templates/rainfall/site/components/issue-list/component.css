@@ -1,8 +1,9 @@
-:host { --issue-list-line: var(--wp--preset--color--black); /* @label Line under the title */ padding-top: calc(var(--wp--style--block-gap) + 20px); padding-bottom: calc(var(--wp--style--block-gap) + var(--wp--preset--spacing--100)); }
+:host { --issue-list-columns: 2; /* @label Columns @options 1=1 | 2=2 | 3=3 */ --issue-list-line: var(--wp--preset--color--black); /* @label Line under the title */ padding-top: calc(var(--wp--style--block-gap) + 20px); padding-bottom: calc(var(--wp--style--block-gap) + var(--wp--preset--spacing--100)); }
 .wp-block-columns { gap: var(--wp--preset--spacing--110) var(--wp--preset--spacing--200); }
 .list { flex: 0 1 70%; }
 .side { flex: 0 1 30%; padding: 20px 0; }
 .list > h2 { margin: 0; }
 hr { border: 0 solid var(--issue-list-line); border-bottom-width: 1px; margin: var(--wp--style--block-gap) 0 0; }
-.list > ul { box-sizing: border-box; display: grid; gap: var(--wp--preset--spacing--100); grid-template-columns: repeat(2, minmax(0, 1fr)); list-style: none; margin: var(--wp--style--block-gap) 0 0; max-width: 100%; padding: 0; }
+.list > ul { box-sizing: border-box; display: grid; gap: var(--wp--preset--spacing--100); grid-template-columns: repeat(var(--issue-list-columns), minmax(0, 1fr)); list-style: none; margin: var(--wp--style--block-gap) 0 0; max-width: 100%; padding: 0; }
 @media (max-width: 600px) { .list > ul { grid-template-columns: 1fr; } }
+@media (min-width: 782px) { :host[data-side=left] .side { order: -1; } }

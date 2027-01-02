@@ -1,2 +1,2 @@
-:host:not(:first-child) { margin-block-start: 3rem; }
+:host:not(:first-child) { margin-block-start: calc(3rem * var(--section-space)); }
 figure { margin-inline: 0; overflow-x: auto; }

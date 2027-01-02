@@ -1,5 +1,5 @@
-<template sb:scoped>
-  <header class="home-header has-base-color">
+<template sb:props="portrait:select(right|left)=right" sb:scoped>
+  <header sb:bind:data-portrait="{portrait}" class="home-header has-base-color">
     <div class="inside has-global-padding is-layout-constrained">
       <div class="wp-block-columns alignwide is-layout-flex">
         <div class="words wp-block-column is-layout-flow">

@@ -1,2 +1,2 @@
-.post-list-title { margin-bottom: var(--wp--preset--spacing--70) !important; }
+.post-list-title { margin-bottom: calc(var(--wp--preset--spacing--70) * var(--section-space)) !important; }
 .post-list-title h1 { margin-bottom: var(--wp--preset--spacing--30); }

@@ -1,5 +1,5 @@
 :host { padding-top: 4em; }
-:host[data-post] { margin-bottom: calc(var(--wp--custom--gap--vertical) * 3); }
-h1 { border-bottom: var(--line) solid var(--wp--preset--color--primary); padding-bottom: calc(var(--wp--custom--gap--vertical) * 3); }
-:host:not([data-post]) h1 { margin-bottom: calc(var(--wp--custom--gap--vertical) * 3); }
+:host[data-post] { margin-bottom: calc((var(--wp--custom--gap--vertical) * 3) * var(--section-space)); }
+h1 { border-bottom: var(--line) solid var(--wp--preset--color--primary); padding-bottom: calc((var(--wp--custom--gap--vertical) * 3) * var(--section-space)); }
+:host:not([data-post]) h1 { margin-bottom: calc((var(--wp--custom--gap--vertical) * 3) * var(--section-space)); }
 :host[data-picture] h1 { border-bottom: none; padding-bottom: 0; }

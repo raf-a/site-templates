@@ -1,5 +1,5 @@
 ul { align-items: center; display: flex; flex-flow: row wrap; gap: var(--wp--style--block-gap); list-style: none; margin: 0; padding: 0; }
 :host[data-direction=column] ul { align-items: flex-start; flex-direction: column; gap: 0.5em; }
-:host[data-small] { font-size: var(--wp--preset--font-size--small); }
+:host[data-small] { font-size: calc(var(--wp--preset--font-size--small) * var(--text-scale)); }
 :host[data-small] ul { gap: var(--wp--style--block-gap); }
 a { text-decoration: none; }

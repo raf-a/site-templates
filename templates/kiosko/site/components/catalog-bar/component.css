@@ -3,7 +3,7 @@
 .woocommerce .woocommerce-ordering,
 [data-area] .woocommerce-ordering { float: inline-end; }
 .woocommerce .woocommerce-result-count { margin-top: 0; }
-.woocommerce select.orderby { font-size: var(--wp--preset--font-size--medium); }
+.woocommerce select.orderby { font-size: calc(var(--wp--preset--font-size--medium) * var(--text-scale)); }
 .woocommerce.wc-block-product-results-count .woocommerce-result-count { float: none; font-size: inherit; margin: auto; }
 .woocommerce.wc-block-catalog-sorting form { float: none; }
 .woocommerce.wc-block-catalog-sorting select.orderby { font-size: inherit; }

@@ -1,7 +1,8 @@
+:host { --scent-sets-columns: 5; /* @label Columns @options 3=3 | 4=4 | 5=5 | 6=6 */ }
 .set .media { aspect-ratio: 1 / 1.05; }
 .set .media img { transition: transform .8s var(--ease); }
 .set:hover .media img { transform: scale(1.04); }
-.set .id { font-size: 12px; letter-spacing: .06em; color: var(--ink3); }
-.sets { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+.set .id { font-size: calc(12px * var(--text-scale)); letter-spacing: .06em; color: var(--ink3); }
+.sets { display: grid; grid-template-columns: repeat(var(--scent-sets-columns), 1fr); gap: 14px; }
 @media (max-width: 1080px) { .sets { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 600px) { .sets { grid-template-columns: 1fr 1fr; } }

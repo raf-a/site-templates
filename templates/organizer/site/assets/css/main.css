@@ -16,6 +16,8 @@
   --wp--preset--font-family--libre-baskerville: "Libre Baskerville"; /* @label Introduction and titles in lists */
 
   /* @group Sizes */
+  --title-scale: 1; /* @label Size of the titles @range 0.6 1.25 0.05 */
+  --section-space: 1; /* @label Space around the sections @range 0.5 1.5 0.05 */
   --label-size: 0.9rem; /* @label Labels @range 0.7 1.5 0.05 */
   --text-size: 1.25rem; /* @label Text @range 0.8 2 0.05 */
   --reading-size: 1.5rem; /* @label Text of a work, titles in lists @range 1 3 0.1 */
@@ -126,9 +128,9 @@ h6 { line-height: 1.125; }
 .skip-link.screen-reader-text:focus { background-color: #eee; clip-path: none; color: #444; display: block; font-size: 1em; height: auto; inset-inline-start: 5px; line-height: normal; padding: 15px 23px 14px; text-decoration: none; top: 5px; width: auto; z-index: 100000; }
 
 /* Around the lists of works. */
-.all-works { margin-top: 0; padding: 0 2rem 3rem; }
-.category-works { margin-top: 1rem; padding-bottom: 6rem; }
+.all-works { margin-top: 0; padding: 0 2rem calc(3rem * var(--section-space)); }
+.category-works { margin-top: 1rem; padding-bottom: calc(6rem * var(--section-space)); }
 .search-field { padding-bottom: 1rem; }
-.search-results { padding-bottom: 6rem; }
+.search-results { padding-bottom: calc(6rem * var(--section-space)); }
 /* Under a single result, the theme leaves an empty line. */
 .search-results:has(li:only-child) { padding-bottom: calc(6rem + var(--wp--preset--font-size--reading)); }

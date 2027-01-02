@@ -92,6 +92,6 @@ photo-wall {
 }
 
 .wall-empty {
-  padding-block: 6rem;
+  padding-block: calc(6rem * var(--section-space));
   color: var(--muted-foreground);
 }

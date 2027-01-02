@@ -7,8 +7,8 @@
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 12368,
-      "sha256": "d370e6ee854c0c9bec1b8e8989b434e1927b38228e11cec6f65f410b51de9983"
+      "bytes": 12670,
+      "sha256": "793d68cf67cb3962339871bdd0660d7aa5014d0938c7bb6117529a4cab0b5bd9"
     },
     {
       "path": "assets/fonts/red-hat-display/OFL.txt",
@@ -97,8 +97,8 @@
     },
     {
       "path": "components/big-quote/component.css",
-      "bytes": 296,
-      "sha256": "35ca11faa25281f9fa2f8e9619d88c4731bfed18ecc95a7f693b93259c698d3b"
+      "bytes": 319,
+      "sha256": "27bbfb3e3c32481ffb4900fa57a13240c362d143a9fd3760c89900c9bef0d9d6"
     },
     {
       "path": "components/big-quote/component.html",
@@ -147,8 +147,8 @@
     },
     {
       "path": "components/home-opening/component.css",
-      "bytes": 110,
-      "sha256": "745dd41d2ce2d47cc87e1c7df67d27f843b90734ba9a31def62f0585e54f8977"
+      "bytes": 135,
+      "sha256": "22a9a411e023c143705cf23fed1821398a97f0d8e6cb0ef99ab1af7990e7de55"
     },
     {
       "path": "components/home-opening/component.html",
@@ -167,8 +167,8 @@
     },
     {
       "path": "components/not-found/component.css",
-      "bytes": 119,
-      "sha256": "b59fcbba792725b11e92c0073ef14e6eacd69ca059c2cb3a0a1b8d1fb90e7b9d"
+      "bytes": 175,
+      "sha256": "2c4371db3b1a5fdba4346200940377f009d62f2838ce7934026353943088fb95"
     },
     {
       "path": "components/not-found/component.html",
@@ -177,8 +177,8 @@
     },
     {
       "path": "components/page-heading/component.css",
-      "bytes": 399,
-      "sha256": "d1cdcf667154e6c9c7ecda524c31eec81b2b71730c707b417e29772e013fa6a5"
+      "bytes": 474,
+      "sha256": "983f246bb3994ce9a895482e1dc2dd461ea1a96084c03eb02c83da86f8209ce0"
     },
     {
       "path": "components/page-heading/component.html",
@@ -217,8 +217,8 @@
     },
     {
       "path": "components/post-comments/component.css",
-      "bytes": 1091,
-      "sha256": "152a0d59082af05612b83175206809d1d98a507721ad8a36af3d03b063364595"
+      "bytes": 1118,
+      "sha256": "003f27f39a6066f1625b04ba6f7b2c6df8686b96099dc4547b50c10cd94e09e7"
     },
     {
       "path": "components/post-comments/component.html",
@@ -242,13 +242,13 @@
     },
     {
       "path": "components/post-list/component.css",
-      "bytes": 787,
-      "sha256": "3abf72d4009445fb43055cbdd95bcaadb4aa128dc9f0a43610097ab3d9d730d3"
+      "bytes": 1006,
+      "sha256": "835c43a6b5e6e7fc11d9903772554d400926f5bdb41b0a72b8f97cf080640f24"
     },
     {
       "path": "components/post-list/component.html",
-      "bytes": 490,
-      "sha256": "a92a86ead2d4ca8e3d44636fce8e7193b20f9f19c63d5d313796721076abf1f4"
+      "bytes": 561,
+      "sha256": "dfbf52b30a787f40a774010d380f5835ff285a2a5f238326569f9ad7c33fa0e9"
     },
     {
       "path": "components/post-list/component.js",
@@ -297,8 +297,8 @@
     },
     {
       "path": "components/search-row/component.css",
-      "bytes": 222,
-      "sha256": "4764cb6b370036f7d313d67da28f30bb8c2aa9be99443619f0de526cd0c1ef6d"
+      "bytes": 249,
+      "sha256": "00653bd00a3f0f34d8276c3c4ed53a014f789b9f7588fa724ad2c10dfa271edf"
     },
     {
       "path": "components/search-row/component.html",
@@ -307,8 +307,8 @@
     },
     {
       "path": "components/site-footer/component.css",
-      "bytes": 304,
-      "sha256": "17c54db8b1d8a06be6882df8c67908acbc38c70994b84b0af638eb958f14be23"
+      "bytes": 333,
+      "sha256": "544f5719ca687b516eb5b5b60c769097808339aba237d1c1cfccf26686d06e84"
     },
     {
       "path": "components/site-footer/component.html",
@@ -327,8 +327,8 @@
     },
     {
       "path": "components/site-menu/component.css",
-      "bytes": 1890,
-      "sha256": "87b26422a86ac66f246d1c6a2ef3a4ac986b1d88e293ead847a127df9da8caef"
+      "bytes": 1973,
+      "sha256": "a17bf6b5c2078be1da1054f238e96c140d94c2c0f04769cdc4380f9c85d76d6a"
     },
     {
       "path": "components/site-menu/component.html",
@@ -352,13 +352,13 @@
     },
     {
       "path": "components/text-with-quote/component.css",
-      "bytes": 356,
-      "sha256": "0870adb989a215759fc7de7dde17a42d3aedd4ace123a3091447d9b6c726e645"
+      "bytes": 539,
+      "sha256": "e2202488b2e587559ab9ef4e8d96d001c3225f6b2a76e70fa35bbc7240b99712"
     },
     {
       "path": "components/text-with-quote/component.html",
-      "bytes": 543,
-      "sha256": "d59b09b1eee2422294b527265e9a109f84d03066eccbe1fd57b7e805e8766eb7"
+      "bytes": 619,
+      "sha256": "a5677a16b8328b44cb2696fe5a7af91ad4973614db73e5a651df51abdb83409d"
     },
     {
       "path": "components/titled-text/component.html",

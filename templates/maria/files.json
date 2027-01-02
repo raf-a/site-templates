@@ -7,8 +7,8 @@
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 35640,
-      "sha256": "d19190377c0adab5b17bbfaa2e83771d65dd315756b763c4484e3870966d731a"
+      "bytes": 37884,
+      "sha256": "ffc8558abaf4deaa87f324aebd6971946468a75d97157f06f2d2579dbaedde5b"
     },
     {
       "path": "assets/fonts/hanken-grotesk/OFL.txt",
@@ -252,8 +252,8 @@
     },
     {
       "path": "components/resume-row/component.css",
-      "bytes": 211,
-      "sha256": "be00a30248cccbc624619053fe76dc1c10bf3a920d5ae8f900a779342381dc10"
+      "bytes": 240,
+      "sha256": "8144f3d2e06cf0c1085edef4dbdc64827fd381e64d7c7bcde16fef0480652406"
     },
     {
       "path": "components/resume-row/component.html",
@@ -287,8 +287,8 @@
     },
     {
       "path": "components/site-header/component.css",
-      "bytes": 1710,
-      "sha256": "a4eafe6ff95dac6e4be0f780231d11f63c2929954c9162954516ac6396066d7e"
+      "bytes": 1763,
+      "sha256": "4583770fab6419afef13c9ffb581ecf33c96e65f3ba77d478a0fba527bdb5d20"
     },
     {
       "path": "components/site-header/component.html",
@@ -597,8 +597,8 @@
     },
     {
       "path": "pages/about/page.html",
-      "bytes": 2341,
-      "sha256": "697f0c83e43b220b58f0e291331a1e262e64a3efd966da9e1744b7986e6f458e"
+      "bytes": 2356,
+      "sha256": "e30516e367b8115d3e66eb8aee24e6d8860ebdb4fcb9c0770fb3280abaf3cf5c"
     },
     {
       "path": "pages/cookies/page.html",
@@ -607,8 +607,8 @@
     },
     {
       "path": "pages/page.html",
-      "bytes": 2529,
-      "sha256": "9dda28a0897533eb9e376696caf8ae6149b7f6a31075b339e4df2640c4903e34"
+      "bytes": 2566,
+      "sha256": "740d1e2f03e9482be3efaab6c878694ccef036182eda0ac9e576a302ed9152a3"
     },
     {
       "path": "pages/privacy/page.html",
@@ -632,8 +632,8 @@
     },
     {
       "path": "pages/work/page.html",
-      "bytes": 848,
-      "sha256": "0374b6efa35f69c47610621ca53571a6914bf36b530180a6f7e1bd17d4050962"
+      "bytes": 861,
+      "sha256": "308c31b0101e19a5724580bd1144badcd7c5d0e8ddad1ff6b3556c54b647cd1c"
     },
     {
       "path": "public/favicon.svg",

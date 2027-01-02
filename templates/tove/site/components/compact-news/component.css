@@ -1,2 +1,6 @@
 h2 { margin-bottom: var(--wp--preset--spacing--40); text-transform: uppercase; }
 h2 + ul { margin-top: 0; }
+@media (min-width: 600px) {
+  :host[data-columns=two] > .columns-3 > li { width: calc((100% - 1.25em) / 2); }
+  :host[data-columns=four] > .columns-3 > li { width: calc((100% - 3.75em) / 4); }
+}

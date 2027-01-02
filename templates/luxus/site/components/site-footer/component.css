@@ -7,5 +7,5 @@
 .ways > .wp-block-column { padding-bottom: var(--wp--preset--spacing--20); padding-top: var(--wp--preset--spacing--20); }
 .ways p, .note p { margin: 0; }
 .note { border-top: 0; padding-bottom: var(--wp--preset--spacing--20); padding-top: var(--wp--preset--spacing--20); }
-.note p { font-size: 14px; }
+.note p { font-size: calc(14px * var(--text-scale)); }
 @media (min-width: 782px) { .facts > .wp-block-column:first-child { flex: 0 1 50%; } }

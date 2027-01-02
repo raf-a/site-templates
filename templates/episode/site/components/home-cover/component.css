@@ -6,8 +6,8 @@ home-cover {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding-top: clamp(8rem, 13.64vw + 2.55rem, 20rem);
-    padding-bottom: clamp(8rem, 13.64vw + 2.55rem, 20rem);
+    padding-top: calc(clamp(8rem, 13.64vw + 2.55rem, 20rem) * var(--section-space));
+    padding-bottom: calc(clamp(8rem, 13.64vw + 2.55rem, 20rem) * var(--section-space));
 }
 
 .gh-header-content {
@@ -21,12 +21,12 @@ home-cover {
 }
 
 .gh-header-primary {
-    font-size: calc(clamp(3rem, 2.05vw + 3rem, 6rem) * var(--font-multiplier, 1));
+    font-size: calc(calc(clamp(3rem, 2.05vw + 3rem, 6rem) * var(--font-multiplier, 1)) * var(--title-scale));
     line-height: 1.2;
 }
 
 .gh-header-secondary {
-    font-size: calc(2.4rem * var(--font-multiplier, 1));
+    font-size: calc((2.4rem * var(--font-multiplier, 1)) * var(--text-scale));
 }
 
 .gh-header-primary + .gh-header-secondary {
@@ -44,7 +44,7 @@ home-cover {
 
 .gh-header[class*="has-background"] {
     position: relative;
-    margin-bottom: 80px;
+    margin-bottom: calc(80px * var(--section-space));
 }
 
 .gh-header[class*="has-background"] .gh-header-content {
@@ -83,7 +83,7 @@ home-cover {
 
 .gh-header.has-background-image {
     min-height: var(--header-height, calc(min(100vh, 144rem) - var(--services-height, 177px)));
-    padding-bottom: clamp(3.2rem, 3.64vw + 1.75rem, 6.4rem);
+    padding-bottom: calc(clamp(3.2rem, 3.64vw + 1.75rem, 6.4rem) * var(--section-space));
 }
 
 .gh-header.has-background-image::before {
@@ -106,7 +106,7 @@ home-cover {
 }
 
 .gh-header-primary {
-    font-size: calc(clamp(3rem, min(5.4vh, 7.776rem) + 1.2rem, 7.2rem) * var(--font-multiplier, 1));
+    font-size: calc(calc(clamp(3rem, min(5.4vh, 7.776rem) + 1.2rem, 7.2rem) * var(--font-multiplier, 1)) * var(--title-scale));
     line-height: 1.1;
 }
 
@@ -125,7 +125,7 @@ home-cover {
     }
 
     .gh-header-primary {
-        font-size: calc(2.8rem*var(--font-multiplier, 1));
+        font-size: calc((2.8rem*var(--font-multiplier, 1)) * var(--title-scale));
     }
 
     .gh-header-secondary {
@@ -135,4 +135,9 @@ home-cover {
     .gh-header-primary + .gh-header-secondary {
         margin-top: 12px;
     }
+}
+.gh-header[data-words="left"] .gh-header-content {
+    align-items: flex-start;
+    margin-inline-start: 0;
+    text-align: start;
 }

@@ -1,9 +1,9 @@
-:host { display: grid; grid-template-columns: minmax(0, 2.4fr) minmax(225px, 1fr); gap: clamp(25px, 5vw, 75px); padding-top: 65px; }
+:host { --page-columns-columns: 2; /* @label Columns of the tiles @options 1=1 | 2=2 | 3=3 */ display: grid; grid-template-columns: minmax(0, 2.4fr) minmax(225px, 1fr); gap: clamp(25px, 5vw, 75px); padding-top: calc(65px * var(--section-space)); }
 article { min-width: 0; }
-.cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.cards { grid-template-columns: repeat(var(--page-columns-columns), minmax(0, 1fr)); }
 article > .cards, article > .people-row, article > .faq { margin-bottom: 38px; }
 @media (max-width: 900px) {
-  :host { grid-template-columns: 1fr; padding-top: 38px; }
+  :host { grid-template-columns: 1fr; padding-top: calc(38px * var(--section-space)); }
   aside { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 }
 @media (max-width: 560px) {

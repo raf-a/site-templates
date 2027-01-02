@@ -1,5 +1,5 @@
 :host { display: block; }
-.top { margin-bottom: var(--wp--preset--spacing--70); }
-h1 { box-sizing: border-box; font-size: var(--wp--preset--font-size--medium); line-height: 1; margin: 0; text-transform: uppercase; }
+.top { margin-bottom: calc(var(--wp--preset--spacing--70) * var(--section-space)); }
+h1 { box-sizing: border-box; font-size: calc(var(--wp--preset--font-size--medium) * var(--text-scale)); line-height: 1; margin: 0; text-transform: uppercase; }
 /* Nothing found: the text takes the place of the list. */
-.nothing { margin: 0 0 var(--wp--preset--spacing--70); }
+.nothing { margin: 0 0 calc(var(--wp--preset--spacing--70) * var(--section-space)); }

@@ -1,2 +1,2 @@
-:host[data-size=large] table { border-width: 2px; font-size: var(--wp--preset--font-size--normal); }
+:host[data-size=large] table { border-width: 2px; font-size: calc(var(--wp--preset--font-size--normal) * var(--text-scale)); }
 :host[data-size=large] td { border-width: 2px; padding-block: 0.8em; }

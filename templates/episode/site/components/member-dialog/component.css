@@ -32,7 +32,7 @@ member-dialog {
 
 .gh-portal-input-label {
     margin-bottom: 2px;
-    font-size: 1.3rem;
+    font-size: calc(1.3rem * var(--text-scale));
     font-weight: 600;
     color: #333;
     letter-spacing: 0;
@@ -40,7 +40,7 @@ member-dialog {
 
 .gh-portal .gh-portal-input-labelcontainer p {
     margin: 0;
-    font-size: 1.3rem;
+    font-size: calc(1.3rem * var(--text-scale));
     line-height: 1.6em;
     color: var(--portal-error);
     letter-spacing: 0.35px;
@@ -53,7 +53,7 @@ member-dialog {
     padding: 0 12px;
     margin-bottom: 16px;
     font-family: inherit;
-    font-size: 1.5rem;
+    font-size: calc(1.5rem * var(--text-scale));
     line-height: normal;
     color: inherit;
     letter-spacing: 0.2px;
@@ -108,7 +108,7 @@ member-dialog {
     align-items: center;
     justify-content: center;
     margin-top: 4px;
-    font-size: 1.5rem;
+    font-size: calc(1.5rem * var(--text-scale));
     color: #515151;
 }
 
@@ -118,7 +118,7 @@ member-dialog {
     padding: 0;
     margin-bottom: -1px;
     margin-inline-start: 4px;
-    font-size: 1.4rem;
+    font-size: calc(1.4rem * var(--text-scale));
     font-weight: 600;
     line-height: 1;
     color: var(--ghost-accent-color);
@@ -155,14 +155,14 @@ member-dialog {
 }
 
 .gh-portal .gh-portal-header .gh-portal-main-title {
-    font-size: 28px;
+    font-size: calc(28px * var(--title-scale));
     letter-spacing: -0.021em;
 }
 
 .gh-portal .gh-portal-inbox-notification p {
     max-width: 420px;
     margin-bottom: 20px;
-    font-size: 15px;
+    font-size: calc(15px * var(--text-scale));
     line-height: 1.5em;
     text-align: center;
 }
@@ -191,7 +191,7 @@ member-dialog {
 
 .gh-portal .gh-portal-notification p {
     flex-grow: 1;
-    font-size: 1.4rem;
+    font-size: calc(1.4rem * var(--text-scale));
     line-height: 1.5em;
     letter-spacing: 0.2px;
 }
@@ -213,7 +213,7 @@ member-dialog {
 
 @media (max-width: 480px) {
     .gh-portal .gh-portal-header .gh-portal-main-title {
-        font-size: 26px;
+        font-size: calc(26px * var(--title-scale));
         letter-spacing: -0.02em;
     }
 
@@ -231,7 +231,7 @@ member-dialog {
 
 @media (hover: none) {
     .gh-portal-input {
-        font-size: 16px;
+        font-size: calc(16px * var(--text-scale));
     }
 }
 

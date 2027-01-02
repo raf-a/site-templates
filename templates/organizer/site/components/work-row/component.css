@@ -7,3 +7,4 @@
   :host[data-width=half] .picture { flex-basis: 50%; }
   .words { flex: 0 1 25%; }
 }
+@media (min-width: 782px) { :host[data-picture-side=right] .picture { order: 1; } }

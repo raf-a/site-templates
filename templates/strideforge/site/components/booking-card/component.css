@@ -1,3 +1,3 @@
 :host { background: var(--panel); color: var(--text); border: 1px solid var(--line); padding: 25px; margin-bottom: 20px; }
-h2 { font-size: 26px; }
+h2 { font-size: calc(26px * var(--title-scale)); }
 .text-link { display: block; margin: 15px 0; }

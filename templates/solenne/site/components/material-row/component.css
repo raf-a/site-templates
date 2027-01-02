@@ -6,5 +6,5 @@
 @media (max-width: 760px) {
   :host { grid-template-columns: 1fr; }
   :host[data-picture="right"] .media { order: 0; }
-  .mtxt { padding: 28px 0 48px; }
+  .mtxt { padding: calc(28px * var(--section-space)) 0 calc(48px * var(--section-space)); }
 }

@@ -1,5 +1,5 @@
-<template sb:props="link-label:text=Discover the location, link:url?" sb:scoped>
-  <div class="place-block wp-block-columns alignwide is-layout-flex">
+<template sb:props="link-label:text=Discover the location, link:url?, picture-side:select(left|right)=left" sb:scoped>
+  <div sb:bind:data-picture-side="{picture-side}" class="place-block wp-block-columns alignwide is-layout-flex">
     <div class="wp-block-column is-top is-third"><img class="framed" sb:bind:src="{site.place_picture}" sb:bind:alt="{site.place_picture_alt | default: ''}" sizes="(max-width: 781px) 100vw, 33vw"></div>
     <div class="wp-block-column is-top">
       <div class="words is-layout-flex is-stacked">

@@ -3,7 +3,7 @@
 .who { flex-wrap: nowrap; gap: var(--wp--preset--spacing--30); }
 .picture { box-sizing: border-box; line-height: 0; }
 .picture img { border-radius: 50%; box-sizing: border-box; }
-.small { box-sizing: border-box; font-size: var(--wp--preset--font-size--small); line-height: 1.6; }
+.small { box-sizing: border-box; font-size: calc(var(--wp--preset--font-size--small) * var(--text-scale)); line-height: 1.6; }
 .small a { text-decoration: none; }
 .small a:hover { text-decoration: underline; }
 .words p { margin: 0; }

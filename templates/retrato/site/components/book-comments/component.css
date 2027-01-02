@@ -8,7 +8,7 @@ li { clear: both; }
 .number:empty + .word::first-letter { text-transform: uppercase; }
 .respond { box-sizing: border-box; }
 h3 { margin-bottom: 0; }
-h3 small { font-size: var(--wp--preset--font-size--medium); margin-inline-start: 0.5em; }
+h3 small { font-size: calc(var(--wp--preset--font-size--medium) * var(--text-scale)); margin-inline-start: 0.5em; }
 label[for=author], label[for=email], label[for=url] { display: block; margin-bottom: 0.25em; }
 input:not([type=checkbox]):not([type=hidden]), textarea { background-color: var(--book-comments-field); border: 1px solid var(--book-comments-line); box-sizing: border-box; display: block; font-family: inherit; font-size: 1em; padding: calc(0.667em + 2px); width: 100%; }
 .consent { display: flex; gap: 0.25em; }

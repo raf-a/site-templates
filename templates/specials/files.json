@@ -7,8 +7,8 @@
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 18866,
-      "sha256": "3be9ff4918bc782a933333a00322ef5566551b2b41e231164d40512564b338b2"
+      "bytes": 19020,
+      "sha256": "999268a1271fb726a99c2f1fe4b3cde6a365216fcbe406b518c891361a0dffba"
     },
     {
       "path": "assets/fonts/OFL.txt",
@@ -162,8 +162,8 @@
     },
     {
       "path": "components/hero-picture/component.css",
-      "bytes": 727,
-      "sha256": "fb7017b9b1c4670c5a78276777aaa516ae75556f898f205a16aa0cc88d9c2782"
+      "bytes": 754,
+      "sha256": "19c38a6fcf06c58020f1f82c3424202886a3dec50e6df2cc175f68507c82b85b"
     },
     {
       "path": "components/hero-picture/component.html",
@@ -172,8 +172,8 @@
     },
     {
       "path": "components/list-heading/component.css",
-      "bytes": 336,
-      "sha256": "992c3fdc035d5dc6c7de9b53edc8e9959aebf6b32acd18a41c7c142918e77160"
+      "bytes": 386,
+      "sha256": "a955c33c59fe385a9096b02443b76e34a4b4f74da66163b53b781391564299fb"
     },
     {
       "path": "components/list-heading/component.html",
@@ -197,8 +197,8 @@
     },
     {
       "path": "components/not-found/component.css",
-      "bytes": 390,
-      "sha256": "4cae9d2cb96cbc5069d6634e412b39ee9f5b85e550d22f9a4b141d945c9e7e43"
+      "bytes": 467,
+      "sha256": "e8dda23a8ef574e355299f32819dcd5b277f8fcad61fb62cefe6dde01577c2c3"
     },
     {
       "path": "components/not-found/component.html",
@@ -207,8 +207,8 @@
     },
     {
       "path": "components/page-article/component.css",
-      "bytes": 183,
-      "sha256": "022f5e0f46f30bfcb64f58630c6035e6c69510cdf4c66ba650810c578428a144"
+      "bytes": 233,
+      "sha256": "75949f75931c24e9153c63907d2f2816b2fcb8bd95845c627276735dce042854"
     },
     {
       "path": "components/page-article/component.html",
@@ -252,8 +252,8 @@
     },
     {
       "path": "components/site-footer/component.css",
-      "bytes": 1771,
-      "sha256": "1e21c46bb95f3db895469deb5e85b95ee6669710eaf3d2ca4b1989fae59aa7b1"
+      "bytes": 1848,
+      "sha256": "8a9d0633df916618f07127a599c5815a3efe1f661d4871de2e6751cb9da1d938"
     },
     {
       "path": "components/site-footer/component.html",

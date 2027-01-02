@@ -1,4 +1,4 @@
 /* The place where WordPress puts the links to older posts, which this site doesn't need. */
 :host { padding-bottom: var(--wp--style--block-gap); }
-:host[data-look=rows] { padding-bottom: calc(2rem + var(--wp--style--block-gap)); }
+:host[data-look=rows] { padding-bottom: calc((2rem + var(--wp--style--block-gap)) * var(--section-space)); }
 :host[data-look=rows]:not(:has(li)) { padding-bottom: 2rem; }

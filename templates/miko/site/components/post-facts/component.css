@@ -1,6 +1,6 @@
 :host { gap: var(--wp--preset--spacing--20); }
 hr { border: solid; border-width: 0 0 1px; color: var(--wp--preset--color--contrast); }
 .facts { flex-wrap: nowrap; gap: var(--wp--preset--spacing--30); }
-.facts > div { box-sizing: border-box; font-size: var(--wp--preset--font-size--small); line-height: 1.6; }
+.facts > div { box-sizing: border-box; font-size: calc(var(--wp--preset--font-size--small) * var(--text-scale)); line-height: 1.6; }
 a { text-decoration: none; }
 a:hover { text-decoration: underline; }

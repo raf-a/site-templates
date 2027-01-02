@@ -1,5 +1,5 @@
-<template sb:props="title:text, text:text, button:text, url:url, picture:media, alt:text?" sb:scoped>
-  <div class="wp-block-media-text alignwide has-secondary-background-color">
+<template sb:props="title:text, text:text, button:text, url:url, picture:media, alt:text?, picture-side:select(right|left)=right" sb:scoped>
+  <div sb:bind:data-picture-side="{picture-side}" class="wp-block-media-text alignwide has-secondary-background-color">
     <figure class="wp-block-media-text__media"><img sb:bind:src="{picture}" sb:bind:alt="{alt | default:''}"></figure>
     <div class="wp-block-media-text__content">
       <div class="words is-layout-flow">

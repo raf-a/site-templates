@@ -24,12 +24,12 @@ ul.wc-tabs li {
   border-style: solid;
   border-width: 1px;
   font-weight: 600;
-  font-size: var(--wp--preset--font-size--medium);
+  font-size: calc(var(--wp--preset--font-size--medium) * var(--text-scale));
 }
 ul.wc-tabs li:first-child { border-inline-start-color: #eae9eb; margin-inline-start: 1em; }
 ul.wc-tabs li.active { background: var(--wp--preset--color--tertiary); color: var(--wp--preset--color--contrast); opacity: 1; }
 ul.wc-tabs li a { text-decoration: none; color: var(--wp--preset--color--contrast); }
-.woocommerce-Tabs-panel { padding-top: var(--wp--style--block-gap); font-size: var(--wp--preset--font-size--small); margin-inline-start: 1em; }
+.woocommerce-Tabs-panel { padding-top: var(--wp--style--block-gap); font-size: calc(var(--wp--preset--font-size--small) * var(--text-scale)); margin-inline-start: 1em; }
 .woocommerce-Tabs-panel h2:first-of-type { display: none; }
 .woocommerce-Tabs-panel table.woocommerce-product-attributes tbody td,
 .woocommerce-Tabs-panel table.woocommerce-product-attributes tbody th { padding-block: 0.2rem; padding-inline: 0 0.2rem; }

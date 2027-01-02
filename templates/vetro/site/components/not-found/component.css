@@ -1,4 +1,4 @@
-:host { padding-bottom: 90px; }
-h2 { font-size: 8rem; line-height: 1; margin: 0; text-align: start; }
-.help { align-items: flex-start; display: flex; flex-direction: column; gap: 20px; margin-top: 90px; }
+:host { padding-bottom: calc(90px * var(--section-space)); }
+h2 { font-size: calc(8rem * var(--title-scale)); line-height: 1; margin: 0; text-align: start; }
+.help { align-items: flex-start; display: flex; flex-direction: column; gap: 20px; margin-top: calc(90px * var(--section-space)); }
 p { line-height: 1.4; margin: 0; text-align: start; }

@@ -2,4 +2,5 @@ img { aspect-ratio: 3/4; }
 .words { gap: var(--wp--preset--spacing--60); }
 h2 { letter-spacing: -0.05rem; line-height: 1.2; }
 .wp-block-column > p { margin: 0; }
-.place-block:host { margin-block-start: calc(2 * var(--wp--preset--spacing--70) + var(--wp--preset--spacing--50)); }
+.place-block:host { margin-block-start: calc(calc(2 * var(--wp--preset--spacing--70) + var(--wp--preset--spacing--50)) * var(--section-space)); }
+@media (min-width: 782px) { :host[data-picture-side=right] > .wp-block-column:first-child { order: 1; } }

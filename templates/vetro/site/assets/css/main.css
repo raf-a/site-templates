@@ -15,11 +15,13 @@
   --font-title: "Inter"; /* @label Site title */
 
   /* @group Shape */
+  --section-space: 1; /* @label Space around the sections @range 0.5 1.5 0.05 */
   --corners-pictures: 8px; /* @label Corners of the pictures @range 0 48 2 */
   --corners-buttons: 4px; /* @label Corners of the buttons @range 0 48 2 */
   --wp--style--block-gap: 1.5rem; /* @label Paragraph spacing @range 0.5 4 0.25 */
 
   /* @group Sizes */
+  --title-scale: 1; /* @label Size of the titles @range 0.6 1.25 0.05 */
   --headline: 4rem; /* @label Headlines @range 2 8 0.25 */
   --project-title: 2rem; /* @label Titles of the projects @range 1 4 0.25 */
   --wp--preset--font-size--small: 1rem; /* @label Text @range 0.75 1.5 0.05 */
@@ -98,20 +100,21 @@ body .is-layout-flex { display: flex; }
 
 /* What goes around the parts of each kind of page. */
 main { display: block; }
-.wp-site-blocks > main[data-layout=home] { margin-top: 180px; margin-bottom: 60px; }
-.wp-site-blocks > main[data-layout=page] { margin-top: 160px; margin-bottom: 80px; }
+.wp-site-blocks > main[data-layout=home] { margin-top: calc(180px * var(--section-space)); margin-bottom: calc(60px * var(--section-space)); }
+.wp-site-blocks > main[data-layout=page] { margin-top: calc(160px * var(--section-space)); margin-bottom: calc(80px * var(--section-space)); }
 .wp-site-blocks > main[data-layout=project] { margin-top: 0; }
-.wp-site-blocks > main[data-layout=missing] { margin-top: 0; padding-top: 160px; }
-.wp-site-blocks > main[data-layout=list] { margin-top: 180px; margin-bottom: 90px; }
+.wp-site-blocks > main[data-layout=missing] { margin-top: 0; padding-top: calc(160px * var(--section-space)); }
+.wp-site-blocks > main[data-layout=list] { margin-top: calc(180px * var(--section-space)); margin-bottom: calc(90px * var(--section-space)); }
 
 /* Text. */
 a { color: var(--wp--preset--color--foreground); font-family: var(--font-text); text-decoration-thickness: 1px; text-underline-offset: 0.25ch; }
 a:hover, a:focus { text-decoration-style: dashed; }
 a:active { text-decoration: none; }
 h1, h2, h3, h4, h5, h6 { color: var(--wp--preset--color--foreground); font-family: var(--font-headings); font-style: normal; font-weight: 600; }
+h1 { overflow-wrap: anywhere; }
 h1 { font-size: var(--headline); letter-spacing: -3px; line-height: 1.1; }
 h2 { font-size: var(--project-title); letter-spacing: -1px; line-height: 1.1; }
-h3 { font-size: 1.5rem; letter-spacing: 0; line-height: 1.4; }
+h3 { font-size: calc(1.5rem * var(--title-scale)); letter-spacing: 0; line-height: 1.4; }
 h4 { font-size: 1.2rem; letter-spacing: 0; line-height: 1.4; }
 h5 { font-size: 1rem; letter-spacing: 0; line-height: 1.4; text-transform: uppercase; }
 h6 { font-size: 1rem; letter-spacing: 1px; line-height: 1.4; text-transform: uppercase; }

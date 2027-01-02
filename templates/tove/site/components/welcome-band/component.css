@@ -2,5 +2,5 @@
 :host { overflow: clip; padding-block: 0; }
 .wp-block-columns { gap: 0; }
 img { display: block; height: auto; margin-inline-start: auto; margin-top: calc(min(882px, 100%) * -0.04875); max-width: 100%; width: 882px; }
-.side { flex-basis: 416px; flex-grow: 0; padding-block: var(--wp--preset--spacing--70); }
-.card > .call { margin-top: var(--wp--preset--spacing--80); }
+.side { flex-basis: 416px; flex-grow: 0; padding-block: calc(var(--wp--preset--spacing--70) * var(--section-space)); }
+.card > .call { margin-top: calc(var(--wp--preset--spacing--80) * var(--section-space)); }

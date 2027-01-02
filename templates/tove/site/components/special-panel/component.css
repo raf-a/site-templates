@@ -1,2 +1,7 @@
 h6 { margin-block: 0; }
 h1 { font-weight: 500; margin-block: var(--wp--preset--spacing--40); }
+@media (min-width: 601px) {
+  :host[data-picture-side=left] { grid-template-columns: 50% 1fr; }
+  :host[data-picture-side=left] > .wp-block-media-text__media { grid-area: 1 / 1; }
+  :host[data-picture-side=left] > .wp-block-media-text__content { grid-area: 1 / 2; }
+}

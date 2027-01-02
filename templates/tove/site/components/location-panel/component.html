@@ -1,5 +1,5 @@
-<template sb:props="street:text, city:text?, email:text?, picture:media, alt:text?" sb:scoped>
-  <div class="wp-block-media-text alignwide is-image-fill has-senary-background-color">
+<template sb:props="street:text, city:text?, email:text?, picture:media, alt:text?, picture-side:select(right|left)=right" sb:scoped>
+  <div sb:bind:data-picture-side="{picture-side}" class="wp-block-media-text alignwide is-image-fill has-senary-background-color">
     <figure class="wp-block-media-text__media"><img sb:bind:src="{picture}" sb:bind:alt="{alt | default:''}"></figure>
     <div class="wp-block-media-text__content">
       <h3 sb:text="{street}"></h3>

@@ -1,15 +1,15 @@
 :host { --post-comments-line: #949494; /* @label Lines around the fields */ display: block; }
 .comments { box-sizing: border-box; }
-.comments > h2 { font-size: var(--wp--preset--font-size--x-small); margin: var(--wp--preset--spacing--60) 0 0; }
-.comments > .respond + h2 { margin-top: calc(var(--wp--preset--spacing--60) + var(--wp--preset--font-size--x-small)); }
-.comments > .respond:last-child { margin-bottom: calc(var(--wp--preset--spacing--60) + var(--wp--preset--font-size--x-small)); }
+.comments > h2 { font-size: calc(var(--wp--preset--font-size--x-small) * var(--text-scale)); margin: var(--wp--preset--spacing--60) 0 0; }
+.comments > .respond + h2 { margin-top: calc(calc(var(--wp--preset--spacing--60) + var(--wp--preset--font-size--x-small)) * var(--section-space)); }
+.comments > .respond:last-child { margin-bottom: calc(calc(var(--wp--preset--spacing--60) + var(--wp--preset--font-size--x-small)) * var(--section-space)); }
 ol { box-sizing: border-box; list-style: none; margin-bottom: 0; max-width: 100%; padding: 0; }
 ol ol { padding-inline-start: 2rem; }
 li { clear: both; }
-.respond { box-sizing: border-box; font-size: var(--wp--preset--font-size--x-small); margin-top: var(--wp--preset--spacing--40); }
+.respond { box-sizing: border-box; font-size: calc(var(--wp--preset--font-size--x-small) * var(--text-scale)); margin-top: var(--wp--preset--spacing--40); }
 .comments > .respond:first-child { margin-top: 0; }
 h3 { font-size: inherit; margin-bottom: 0; }
-h3 small { font-size: var(--wp--preset--font-size--medium); margin-inline-start: 0.5em; }
+h3 small { font-size: calc(var(--wp--preset--font-size--medium) * var(--title-scale)); margin-inline-start: 0.5em; }
 label[for=author], label[for=email], label[for=url] { display: block; margin-bottom: 0.25em; }
 input:not([type=checkbox]):not([type=hidden]), textarea { border: 1px solid var(--post-comments-line); box-sizing: border-box; display: block; font-family: inherit; font-size: 1em; padding: calc(0.667em + 2px); width: 100%; }
 .consent { display: flex; gap: 0.25em; }

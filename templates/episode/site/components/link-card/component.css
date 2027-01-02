@@ -35,14 +35,14 @@
 }
 
 .kg-bookmark-title {
-  font-size: 15px;
+  font-size: calc(15px * var(--text-scale));
   line-height: 1.4em;
   font-weight: 600;
 }
 
 .kg-bookmark-description {
   display: -webkit-box;
-  font-size: 14px;
+  font-size: calc(14px * var(--text-scale));
   line-height: 1.5em;
   margin-top: 3px;
   font-weight: 400;
@@ -58,7 +58,7 @@
   align-items: center;
   margin-top: 22px;
   width: 100%;
-  font-size: 14px;
+  font-size: calc(14px * var(--text-scale));
   font-weight: 500;
   white-space: nowrap;
 }

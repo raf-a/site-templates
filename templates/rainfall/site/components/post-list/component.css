@@ -2,5 +2,6 @@
 :host > .wp-block-columns { gap: var(--wp--preset--spacing--100) var(--wp--preset--spacing--200); margin: 0 auto; max-width: var(--wp--style--global--wide-size); }
 .list { flex: 0 1 70%; padding: 1rem 0; }
 .side { flex: 0 1 30%; padding: 1rem 0; }
-.list > ul:not(:has(> li:not([hidden]))) { padding-bottom: var(--wp--preset--spacing--100) !important; }
+.list > ul:not(:has(> li:not([hidden]))) { padding-bottom: calc(var(--wp--preset--spacing--100) * var(--section-space)) !important; }
 .list > ul { box-sizing: border-box; list-style: none; margin: 0; max-width: 100%; padding: 0 0 calc(var(--wp--preset--spacing--100) + var(--wp--style--block-gap)); }
+@media (min-width: 782px) { :host[data-side=left] .side { order: -1; } }

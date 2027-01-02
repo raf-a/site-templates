@@ -1,4 +1,4 @@
-:host { --project-comments-field: #ffffff; /* @label Fields */ --project-comments-line: #949494; /* @label Lines around the fields */ --project-comments-words: #000000; /* @label Words in the fields */ box-sizing: border-box; display: block; max-width: var(--wp--style--global--wide-size); padding-block: 60px; padding-inline: 0 25%; }
+:host { --project-comments-field: #ffffff; /* @label Fields */ --project-comments-line: #949494; /* @label Lines around the fields */ --project-comments-words: #000000; /* @label Words in the fields */ box-sizing: border-box; display: block; max-width: var(--wp--style--global--wide-size); padding-block: calc(60px * var(--section-space)); padding-inline: 0 25%; }
 h2 { line-height: 1; }
 .number { counter-reset: responses; }
 .one { counter-increment: responses; }

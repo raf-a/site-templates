@@ -1,5 +1,5 @@
 .site-footer {
-  padding-block: 3rem 1.25rem;
+  padding-block: calc(3rem * var(--section-space)) calc(1.25rem * var(--section-space));
   color: var(--muted-foreground);
 }
 

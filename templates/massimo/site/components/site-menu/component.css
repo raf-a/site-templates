@@ -24,7 +24,7 @@ button svg { fill: currentColor; display: block; height: 24px; pointer-events: n
 .frame:focus { outline: none; }
 .dialog { box-sizing: border-box; position: relative; }
 .close { position: absolute; inset-inline-end: 0; top: 0; z-index: 2; }
-.items { box-sizing: border-box; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: var(--wp--preset--spacing--40); list-style: none; margin: 0; padding: calc(2rem + 24px) 0 0; }
+.items { box-sizing: border-box; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: var(--wp--preset--spacing--40); list-style: none; margin: 0; padding: calc((2rem + 24px) * var(--section-space)) 0 0; }
 li { align-items: flex-start; display: flex; flex-direction: column; position: relative; }
 li a { color: inherit; display: block; text-decoration: none; z-index: 1; }
 li a:hover { text-decoration: underline; }

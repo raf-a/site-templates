@@ -1,1 +1,1 @@
-.wp-block-post-title + * { margin-block-start: var(--wp--preset--spacing--70); }
+.wp-block-post-title + * { margin-block-start: calc(var(--wp--preset--spacing--70) * var(--section-space)); }

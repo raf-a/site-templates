@@ -7,8 +7,8 @@
 h6 { margin-bottom: var(--wp--preset--spacing--30); }
 h6 + nav, .is-layout-flow > .no-gap { margin-block: 0; }
 .name { padding-bottom: 1px; }
-.last { margin-top: calc(32px + var(--wp--style--block-gap)); }
-:host[data-layout=two-by-two] .last { margin-top: calc(16px + var(--wp--style--block-gap)); }
+.last { margin-top: calc((32px + var(--wp--style--block-gap)) * var(--section-space)); }
+:host[data-layout=two-by-two] .last { margin-top: calc((16px + var(--wp--style--block-gap)) * var(--section-space)); }
 @media (min-width: 701px) { .under-line { margin-top: calc(1px + var(--wp--style--block-gap)); } }
 .tall-name > p { line-height: 2; }
 .location h5 { line-height: 2; margin-bottom: 0; }

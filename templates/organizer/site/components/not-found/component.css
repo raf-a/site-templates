@@ -1,6 +1,6 @@
-:host { padding-top: 4rem; padding-bottom: 8rem; }
-.message { display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem; padding-top: 4rem; padding-bottom: 4rem; }
-h1 { font-family: var(--wp--preset--font-family--libre-baskerville); font-size: clamp(2.25rem, 2.25rem + ((1vw - 0.48rem) * 1.442), 3rem); line-height: 1.2; text-align: start; }
+:host { padding-top: calc(4rem * var(--section-space)); padding-bottom: calc(8rem * var(--section-space)); }
+.message { display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem; padding-top: calc(4rem * var(--section-space)); padding-bottom: calc(4rem * var(--section-space)); }
+h1 { font-family: var(--wp--preset--font-family--libre-baskerville); font-size: calc(clamp(2.25rem, 2.25rem + ((1vw - 0.48rem) * 1.442), 3rem) * var(--title-scale)); line-height: 1.2; text-align: start; }
 p { margin: 0; }
 .search { margin-top: 1rem; padding-bottom: 1rem; }
 h2 { margin-bottom: 1rem; }

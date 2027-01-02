@@ -43,7 +43,7 @@
 .wc-block-components-radio-control__option .wc-block-components-radio-control__option-layout::after { display: none; }
 .wc-block-components-radio-control__label-group { display: table-row; }
 .wc-block-components-radio-control__label-group > span { display: table-cell; }
-.wc-block-components-radio-control__label { line-height: max(1.5rem, 24px); }
+.wc-block-components-radio-control__label { line-height: calc(max(1.5rem, 24px) * var(--text-scale)); }
 .wc-block-components-radio-control .wc-block-components-radio-control__input {
   appearance: none;
   background: #fff;

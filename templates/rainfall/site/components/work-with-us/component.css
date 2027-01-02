@@ -1,5 +1,5 @@
 :host { padding: calc(var(--wp--preset--spacing--200) + var(--wp--style--block-gap)) 0; }
-:host[data-layout=box] { padding: var(--wp--preset--spacing--100); }
+:host[data-layout=box] { padding: calc(var(--wp--preset--spacing--100) * var(--section-space)) var(--wp--preset--spacing--100); }
 .inside { margin: 0 auto; max-width: var(--wp--style--global--wide-size); }
 p { margin: 0; }
 .words, .action { align-self: center; width: 100%; }

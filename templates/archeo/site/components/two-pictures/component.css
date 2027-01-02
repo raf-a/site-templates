@@ -1,7 +1,12 @@
 .wp-block-media-text__media img { object-position: 50% 90%; }
 .wp-block-columns { margin-bottom: 1.75em; }
 .first { padding-top: calc(min(10rem, 10vw) + var(--wp--style--block-gap)); }
-.first > :first-child { font-size: var(--wp--preset--font-size--medium); font-weight: var(--weight-headings); line-height: 1.2; }
+.first > :first-child { font-size: calc(var(--wp--preset--font-size--medium) * var(--title-scale)); font-weight: var(--weight-headings); line-height: 1.2; }
 .small { display: table; float: inline-start; margin-inline-end: 2em; }
 figcaption { caption-side: bottom; color: inherit; display: table-caption; font-size: 13px; margin-bottom: 1em; margin-top: 0.5em; text-align: center; }
 .second { font-size: var(--wp--preset--font-size--small); line-height: 1.5; padding-top: calc(min(43rem, 43vw) + var(--wp--style--block-gap)); padding-bottom: calc(min(10rem, 10vw) + var(--wp--style--block-gap)); }
+@media (min-width: 601px) {
+  :host[data-picture-side=left] { grid-template-columns: 50% 1fr; }
+  :host[data-picture-side=left] .wp-block-media-text__media { grid-area: 1 / 1; }
+  :host[data-picture-side=left] .wp-block-media-text__content { grid-area: 1 / 2; }
+}

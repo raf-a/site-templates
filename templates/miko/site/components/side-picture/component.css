@@ -1,7 +1,7 @@
 :host { background-color: var(--wp--preset--color--contrast); position: relative; }
 .picture { display: block; height: 100%; inset: 0; object-fit: cover; object-position: 50% 100%; position: absolute; width: 100%; }
-.front { justify-content: flex-end; min-height: var(--screen); padding-top: var(--wp--preset--spacing--70); padding-bottom: var(--wp--preset--spacing--70); position: relative; }
+.front { justify-content: flex-end; min-height: var(--screen); padding-top: calc(var(--wp--preset--spacing--70) * var(--section-space)); padding-bottom: calc(var(--wp--preset--spacing--70) * var(--section-space)); position: relative; }
 .name { flex-wrap: nowrap; }
-h1 { box-sizing: border-box; font-size: var(--wp--preset--font-size--xxx-large); font-weight: var(--weight-name); line-height: 0.9; }
+h1 { box-sizing: border-box; font-size: calc(var(--wp--preset--font-size--xxx-large) * var(--title-scale)); font-weight: var(--weight-name); line-height: 0.9; }
 a { color: var(--wp--preset--color--contrast); text-decoration: none; }
 a:hover { color: var(--wp--preset--color--base); }

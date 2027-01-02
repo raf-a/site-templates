@@ -1,5 +1,5 @@
-<template sb:props="quote:text, name:text, age:number?" sb:scoped>
-  <div class="text-with-quote wp-block-columns alignwide">
+<template sb:props="quote:text, name:text, age:number?, quote-side:select(right|left)=right" sb:scoped>
+  <div sb:bind:data-quote-side="{quote-side}" class="text-with-quote wp-block-columns alignwide">
     <div class="empty wp-block-column"></div>
     <div class="text wp-block-column"><slot></slot></div>
     <div class="quote wp-block-column is-layout-flow">

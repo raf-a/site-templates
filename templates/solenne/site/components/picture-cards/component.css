@@ -1,19 +1,19 @@
 .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .cards .media { aspect-ratio: 3 / 4; }
-.cards h3 { font-size: 19px; margin-top: 18px; letter-spacing: -.02em; }
-.cards p { color: var(--ink2); font-size: 14.5px; margin-top: 6px; max-width: 34ch; }
-.cards small { display: block; font-size: 12.5px; color: var(--ink); margin-top: 10px; }
+.cards h3 { font-size: calc(19px * var(--text-scale)); margin-top: 18px; letter-spacing: -.02em; }
+.cards p { color: var(--ink2); font-size: calc(14.5px * var(--text-scale)); margin-top: 6px; max-width: 34ch; }
+.cards small { display: block; font-size: calc(12.5px * var(--text-scale)); color: var(--ink); margin-top: 10px; }
 
 .cards[data-look="promises"] .media { aspect-ratio: 1; }
-.cards[data-look="promises"] h3 { font-size: 20px; letter-spacing: -.035em; }
+.cards[data-look="promises"] h3 { font-size: calc(20px * var(--text-scale)); letter-spacing: -.035em; }
 
 .cards[data-look="habits"] { grid-template-columns: repeat(4, 1fr); gap: 14px; }
 .cards[data-look="habits"] .media { aspect-ratio: 1; }
-.cards[data-look="habits"] h3 { font-size: 18px; margin-top: 16px; }
-.cards[data-look="habits"] p { font-size: 14px; max-width: none; }
+.cards[data-look="habits"] h3 { font-size: calc(18px * var(--text-scale)); margin-top: 16px; }
+.cards[data-look="habits"] p { font-size: calc(14px * var(--text-scale)); max-width: none; }
 
 .cards[data-look="steps"] { grid-template-columns: repeat(4, 1fr); }
-.cards[data-look="steps"] h3 { font-size: 20px; margin-top: 16px; }
+.cards[data-look="steps"] h3 { font-size: calc(20px * var(--text-scale)); margin-top: 16px; }
 .cards[data-look="steps"] p { max-width: none; }
 
 @media (max-width: 1080px) {

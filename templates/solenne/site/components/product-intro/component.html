@@ -1,5 +1,5 @@
-<template sb:props="title:text, text:text, image:media, alt:text" sb:scoped>
-  <section class="shero">
+<template sb:props="title:text, text:text, image:media, alt:text, picture:select(right|left)=right" sb:scoped>
+  <section sb:bind:data-picture="{picture}" class="shero">
     <div class="txt">
       <div class="stack"><h1 class="d1" sb:text="{title}"></h1><p class="lead" sb:text="{text}"></p><div class="actions"><slot></slot></div></div>
       <dl><slot name="facts"></slot></dl>

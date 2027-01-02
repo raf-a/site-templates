@@ -1,2 +1,2 @@
 :host { border: 1px solid var(--line); padding: 25px; background: var(--panel); color: var(--text); }
-.monogram { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; background: var(--accent); color: var(--ink); font-family: var(--head); font-size: 24px; margin-bottom: 22px; }
+.monogram { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; background: var(--accent); color: var(--ink); font-family: var(--head); font-size: calc(24px * var(--title-scale)); margin-bottom: 22px; }

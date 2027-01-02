@@ -2,6 +2,6 @@
 .picture { line-height: 0; }
 .picture a { display: inline-block; }
 .picture img { height: auto; max-width: 100%; width: var(--site-logo-width); }
-p { font-family: var(--font-logo); font-size: 19px; font-weight: 500; letter-spacing: 0; line-height: 21px; width: min-content; }
+p { font-family: var(--font-logo); font-size: calc(19px * var(--text-scale)); font-weight: 500; letter-spacing: 0; line-height: calc(21px * var(--text-scale)); width: min-content; }
 p a { text-decoration: none; }
 p a:hover { text-decoration: underline; }

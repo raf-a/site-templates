@@ -1,2 +1,2 @@
 :host { display: flex; align-items: center; gap: 20px; background: var(--panel); color: var(--text); padding: 20px; margin: 20px 0; }
-strong { font-size: 35px; }
+strong { font-size: calc(35px * var(--title-scale)); }

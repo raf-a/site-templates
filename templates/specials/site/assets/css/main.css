@@ -42,6 +42,8 @@
   --line-end: 2px; /* @label Line under a list @range 0 8 1 */
 
   /* @group Sizes */
+  --title-scale: 1; /* @label Size of the titles @range 0.6 1.25 0.05 */
+  --section-space: 1; /* @label Space around the sections @range 0.5 1.5 0.05 */
   --wp--style--global--wide-size: 1200px; /* @label Width of the menu @range 800 1920 20 */
   --corners: 0.25rem; /* @label Corners of the buttons @range 0 2 0.05 */
   --size-text: clamp(0.929rem, 0.929rem + ((1vw - 0.2rem) * 0.856), 1.4rem); /* @label Text @options Small=clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.455), 1.125rem) | Medium=clamp(0.929rem, 0.929rem + ((1vw - 0.2rem) * 0.856), 1.4rem) | Large=clamp(1.083rem, 1.083rem + ((1vw - 0.2rem) * 1.031), 1.65rem) */

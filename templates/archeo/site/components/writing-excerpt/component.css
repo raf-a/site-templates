@@ -1,3 +1,3 @@
 h2 { margin-bottom: 45px; }
 :host > div { padding-bottom: calc(60px + var(--wp--style--block-gap)); }
-:host > div:has(.text:empty) { padding-bottom: 60px; }
+:host > div:has(.text:empty) { padding-bottom: calc(60px * var(--section-space)); }

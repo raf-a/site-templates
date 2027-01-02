@@ -1,18 +1,18 @@
-:host { background-color: var(--wp--preset--color--tertiary); box-sizing: border-box; color: var(--wp--preset--color--primary); padding-top: var(--wp--preset--spacing--80); }
+:host { background-color: var(--wp--preset--color--tertiary); box-sizing: border-box; color: var(--wp--preset--color--primary); padding-top: calc(var(--wp--preset--spacing--80) * var(--section-space)); }
 :host[data-look=dark] { background-color: var(--wp--preset--color--primary); color: var(--wp--preset--color--base); padding-inline: var(--wp--preset--spacing--50); padding-top: 0; }
-.about { box-sizing: border-box; padding-block: var(--wp--preset--spacing--60) var(--wp--preset--spacing--80); }
+.about { box-sizing: border-box; padding-block: calc(var(--wp--preset--spacing--60) * var(--section-space)) calc(var(--wp--preset--spacing--80) * var(--section-space)); }
 .about > .wp-block-columns { gap: 2em 1rem; }
-.about > * + * { margin-block-start: var(--wp--preset--spacing--70); }
+.about > * + * { margin-block-start: calc(var(--wp--preset--spacing--70) * var(--section-space)); }
 .part { box-sizing: border-box; padding-inline-end: var(--wp--preset--spacing--40); }
 p { color: inherit; margin: 0; }
 :host[data-look=dark] .about-title { color: var(--wp--preset--color--secondary); }
 /* As in the theme, whose heading is dark on the dark ground: it only shows on the inner pages. */
 :host[data-look=dark] .pages-title { color: var(--wp--preset--color--primary); }
-nav { font-size: var(--wp--preset--font-size--small); font-weight: 400; gap: var(--wp--preset--spacing--40); justify-content: space-between; letter-spacing: 0.01rem; position: relative; }
-.name { color: inherit; flex-wrap: nowrap; font-size: var(--wp--preset--font-size--small); gap: 0.5rem; padding-block: 0.5em; text-decoration: none; }
-.title { font-family: var(--font-headings); line-height: 1.2; font-size: var(--wp--preset--font-size--x-small); font-weight: 700; letter-spacing: 0.025rem; }
+nav { font-size: calc(var(--wp--preset--font-size--small) * var(--text-scale)); font-weight: 400; gap: var(--wp--preset--spacing--40); justify-content: space-between; letter-spacing: 0.01rem; position: relative; }
+.name { color: inherit; flex-wrap: nowrap; font-size: calc(var(--wp--preset--font-size--small) * var(--text-scale)); gap: 0.5rem; padding-block: 0.5em; text-decoration: none; }
+.title { font-family: var(--font-headings); line-height: 1.2; font-size: calc(var(--wp--preset--font-size--x-small) * var(--text-scale)); font-weight: 700; letter-spacing: 0.025rem; }
 .name:hover .title { text-decoration: underline; }
-.arrow { font-family: var(--font-text), var(--wp--preset--font-family--inter); font-size: var(--wp--preset--font-size--x-small); line-height: 1; }
+.arrow { font-family: var(--font-text), var(--wp--preset--font-family--inter); font-size: calc(var(--wp--preset--font-size--x-small) * var(--text-scale)); line-height: 1; }
 .arrow:where(:dir(rtl)) { scale: -1 1; }
 /* On a phone the columns stand under each other: one without a text takes no room. */
 @media (max-width: 781px) { .note:empty { display: none; } }

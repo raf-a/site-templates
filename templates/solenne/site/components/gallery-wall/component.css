@@ -1,4 +1,5 @@
+:host { --gallery-wall-columns: 3; /* @label Columns @options 2=2 | 3=3 | 4=4 */ }
 .filters { display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; margin-bottom: 34px; }
-.wall { columns: 3; column-gap: 14px; }
+.wall { columns: var(--gallery-wall-columns); column-gap: 14px; }
 @media (max-width: 1080px) { .wall { columns: 2; } }
 @media (max-width: 560px) { .wall { columns: 1; } }
