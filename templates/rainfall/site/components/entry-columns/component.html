@@ -1,5 +1,5 @@
-<template sb:props="kind:select(post|page)=post, layout:select(standard|black-header|no-sidebar|wide|full)=standard, image:media?, alt:text?" sb:scoped>
-  <div class="entry-columns" sb:bind:data-kind="{kind}" sb:bind:data-layout="{layout}">
+<template sb:props="kind:select(post|page)=post, layout:select(standard|black-header|no-sidebar|wide|full)=standard, image:media?, alt:text?, side:select(right|left)=right" sb:scoped>
+  <div sb:bind:data-side="{side}" class="entry-columns" sb:bind:data-kind="{kind}" sb:bind:data-layout="{layout}">
     <figure class="above wp-block-post-featured-image is-padded" sb:if="image and kind == 'post' and layout == 'standard' or image and layout == 'no-sidebar' or image and layout == 'wide' or image and layout == 'full'"><img sb:bind:src="{image}" sb:bind:alt="{alt | default: ''}"></figure>
     <div class="body wp-block-group is-padded">
       <div class="wp-block-columns is-layout-flex">

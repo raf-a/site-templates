@@ -1,25 +1,25 @@
 :host { display: contents; }
 .site-header { position: sticky; top: 0; z-index: 20; background: var(--ink); color: var(--text); border-bottom: 1px solid var(--line); }
-.topline { display: flex; justify-content: space-between; padding: 6px max(4vw, 20px); font-size: 11px; letter-spacing: .09em; background: var(--accent); color: var(--ink); }
+.topline { display: flex; justify-content: space-between; padding: 6px max(4vw, 20px); font-size: calc(11px * var(--text-scale)); letter-spacing: .09em; background: var(--accent); color: var(--ink); }
 .topline p { margin: 0; max-width: none; }
 .nav-shell { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 17px max(4vw, 20px); max-width: 1680px; margin: auto; border-bottom: 1px solid var(--line-header); }
-.brand { display: flex; gap: 10px; align-items: center; flex-shrink: 0; font-family: var(--head); font-size: 21px; line-height: 1.05; letter-spacing: -.05em; font-weight: bold; color: var(--text); }
-.brand small { display: block; font: 10px var(--body); letter-spacing: .1em; margin-top: 5px; color: var(--quiet); }
+.brand { display: flex; gap: 10px; align-items: center; flex-shrink: 0; font-family: var(--head); font-size: calc(21px * var(--text-scale)); line-height: 1.05; letter-spacing: -.05em; font-weight: bold; color: var(--text); }
+.brand small { display: block; font: calc(10px * var(--text-scale)) var(--body); letter-spacing: .1em; margin-top: 5px; color: var(--quiet); }
 .ms-logo { width: 44px; height: 44px; flex: 0 0 44px; display: inline-block; vertical-align: middle; margin-inline-end: .6rem; object-fit: contain; }
-nav { display: flex; align-items: center; gap: clamp(10px, 1.6vw, 24px); font-size: 13px; font-weight: bold; }
-nav a { text-transform: uppercase; letter-spacing: .055em; font-size: 11px; }
+nav { display: flex; align-items: center; gap: clamp(10px, 1.6vw, 24px); font-size: calc(13px * var(--text-scale)); font-weight: bold; }
+nav a { text-transform: uppercase; letter-spacing: .055em; font-size: calc(11px * var(--text-scale)); }
 nav a[aria-current=page] { text-decoration: underline; text-underline-offset: 6px; }
 nav a[data-phone-only] { display: none; }
 .menu-toggle { display: none; color: var(--text); }
 .header-actions { display: flex; align-items: center; gap: 15px; white-space: nowrap; }
-.phone { font-size: 13px; font-weight: bold; }
+.phone { font-size: calc(13px * var(--text-scale)); font-weight: bold; }
 @media (max-width: 1150px) {
   .nav-shell { gap: 12px; }
   nav { gap: 12px; }
-  .brand { font-size: 17px; }
+  .brand { font-size: calc(17px * var(--text-scale)); }
   .header-actions { gap: 7px; }
   .phone { display: inline-flex; font-size: 0; align-items: center; justify-content: center; min-width: 38px; min-height: 38px; border: 1px solid var(--line); border-radius: 8px; }
-  .phone::after { content: 'Call'; font-size: 12px; }
+  .phone::after { content: 'Call'; font-size: calc(12px * var(--text-scale)); }
 }
 @media (max-width: 900px) {
   .topline p { display: none; }
@@ -35,11 +35,11 @@ nav a[data-phone-only] { display: none; }
   .ms-logo { width: 38px; height: 38px; flex-basis: 38px; }
 }
 @media (max-width: 560px) {
-  .brand { font-size: 15px; }
-  .brand small { font-size: 8px; letter-spacing: 0; }
+  .brand { font-size: calc(15px * var(--text-scale)); }
+  .brand small { font-size: calc(8px * var(--text-scale)); letter-spacing: 0; }
   .nav-shell { gap: 7px; }
-  .menu-toggle { font-size: 12px; padding: 7px; }
+  .menu-toggle { font-size: calc(12px * var(--text-scale)); padding: 7px; }
   .phone { min-width: 32px; }
-  .header-actions .button { font-size: 12px; padding: 9px; }
+  .header-actions .button { font-size: calc(12px * var(--text-scale)); padding: 9px; }
   .header-actions .button::after { display: none; }
 }

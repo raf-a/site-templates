@@ -135,8 +135,8 @@ picture-lightbox {
     left: 0;
     width: 100%;
     margin-top: -8px;
-    font-size: 14px;
-    line-height: 16px;
+    font-size: calc(14px * var(--text-scale));
+    line-height: calc(16px * var(--text-scale));
     color: var(--color-secondary-text);
     text-align: center;
 }
@@ -285,9 +285,9 @@ picture-lightbox {
     left: 0;
     height: 44px;
     padding: 0 15px;
-    font-size: 11px;
+    font-size: calc(11px * var(--text-scale));
     font-weight: 700;
-    line-height: 44px;
+    line-height: calc(44px * var(--text-scale));
     color: var(--color-white);
     user-select: none;
 }
@@ -304,7 +304,7 @@ picture-lightbox {
     max-width: 420px;
     padding: 25px 15px 30px;
     margin: 0 auto;
-    font-size: 11px;
+    font-size: calc(11px * var(--text-scale));
     line-height: 1.6;
     color: var(--color-white);
     text-align: center;
@@ -312,7 +312,7 @@ picture-lightbox {
 
 .pswp__caption__center .post-caption-title {
     margin-bottom: 7px;
-    font-size: 15px;
+    font-size: calc(15px * var(--text-scale));
     font-weight: 500;
     text-transform: uppercase;
 }

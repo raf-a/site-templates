@@ -7,8 +7,8 @@
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 19054,
-      "sha256": "67e97c55aafafcb42c6c6a07a8e5f9259936f58ccc239de1311b63b3bedeb5f4"
+      "bytes": 19461,
+      "sha256": "38544ac4b0972338bf783d37c2213130549e8376584936e7b9a506cd3e7c3e29"
     },
     {
       "path": "assets/fonts/OFL.txt",
@@ -147,8 +147,8 @@
     },
     {
       "path": "components/event-comments/component.css",
-      "bytes": 1228,
-      "sha256": "2be6c3b442a72c11d4148ee4171b239717072019e161f0709b9b4e6d1570b9cc"
+      "bytes": 1257,
+      "sha256": "424340af738917722253572adde636cfa9f0823b5f69f2ab312f75f81e8369ef"
     },
     {
       "path": "components/event-comments/component.html",
@@ -162,8 +162,8 @@
     },
     {
       "path": "components/event-heading/component.css",
-      "bytes": 490,
-      "sha256": "a3d3d3f61be435f26a1f924e5871fcc98927c5ac6836e41f3ec38e3eae74db4e"
+      "bytes": 575,
+      "sha256": "9d9a8c39fc18a2837a6516a1e33b98486b541a390bdfa14d940cbeb493110eef"
     },
     {
       "path": "components/event-heading/component.html",
@@ -182,8 +182,8 @@
     },
     {
       "path": "components/event-neighbors/component.css",
-      "bytes": 250,
-      "sha256": "74c828263589e3215c438c61d9122561a35eec4ac95e57ca077dc76f0fdf3bd4"
+      "bytes": 277,
+      "sha256": "86fc8f8340dd1e35eb63cfb38a518f8c03b3691fe08a8540731bf562e442d442"
     },
     {
       "path": "components/event-neighbors/component.html",
@@ -192,8 +192,8 @@
     },
     {
       "path": "components/event-row/component.css",
-      "bytes": 445,
-      "sha256": "c2f9168f5852d7d5d0d6f2d66fec550fcc2d3f8b6bf80caa2c9bf4006b77c0ae"
+      "bytes": 472,
+      "sha256": "d4c1ac2660e9e2d3e9b602b8413be6dcb19fb69fb401a718f670046be1af0f9f"
     },
     {
       "path": "components/event-row/component.html",
@@ -202,8 +202,8 @@
     },
     {
       "path": "components/home-header/component.css",
-      "bytes": 610,
-      "sha256": "a339c688170f2f2d69b3aea20f7dcbbd47c575882c126a1a956d8fb76311aedb"
+      "bytes": 724,
+      "sha256": "055e472c0110d326391a5bc3c582d2b5e51b6cdf31e637d9220532c78791dc70"
     },
     {
       "path": "components/home-header/component.html",
@@ -212,8 +212,8 @@
     },
     {
       "path": "components/not-found/component.css",
-      "bytes": 383,
-      "sha256": "5df709760ac4bc76f451f17974fbd3139b4cbbf21312eb9d263cb1cafb626ac0"
+      "bytes": 468,
+      "sha256": "dbaef5d07c5dc3a7e90592f612218c68705a33362fd8ea0375cd16c69377dff5"
     },
     {
       "path": "components/not-found/component.html",
@@ -222,8 +222,8 @@
     },
     {
       "path": "components/page-header/component.css",
-      "bytes": 385,
-      "sha256": "89a8782466023efc6f4ae477e327a24406b5d47722e57ca1d400c6af65625ee3"
+      "bytes": 443,
+      "sha256": "39c1b20a5d19ac2fa31723ea5331bec7cb52116415cac2ba1bcb05965de375bc"
     },
     {
       "path": "components/page-header/component.html",
@@ -232,8 +232,8 @@
     },
     {
       "path": "components/page-heading/component.css",
-      "bytes": 58,
-      "sha256": "b8a7ff5774575f8d8b75f213c752dc39fe35c60d1a2e66a651b0469141233ff8"
+      "bytes": 87,
+      "sha256": "c96c06e87b5b22485c628ec6e1b78d8e6d2a66a9f6424cc54d1e5f9655110948"
     },
     {
       "path": "components/page-heading/component.html",
@@ -282,8 +282,8 @@
     },
     {
       "path": "components/site-footer/component.css",
-      "bytes": 535,
-      "sha256": "0eb5fb2088f8eb75fdff914da3f9ce2522b7019128d950d05591982d42bf6820"
+      "bytes": 593,
+      "sha256": "37a8dfcc738ea290ffc439e3276dbe8d66f71de2432bb8e118eed749ce8c9d16"
     },
     {
       "path": "components/site-footer/component.html",
@@ -302,8 +302,8 @@
     },
     {
       "path": "components/site-menu/component.css",
-      "bytes": 2044,
-      "sha256": "d75fe7346883ed2a099534d6e527b84d30c23a1627d46a0751869b35a645893b"
+      "bytes": 2069,
+      "sha256": "9fa44a2e93dc098a965d9c21790d5d070184f0ececd391491698d6c799b8410b"
     },
     {
       "path": "components/site-menu/component.html",

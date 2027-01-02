@@ -1,5 +1,5 @@
 :host { border-bottom: 1px solid var(--line); }
-summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 17px; font-weight: 500; }
+summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: calc(17px * var(--text-scale)); font-weight: 500; }
 summary::-webkit-details-marker { display: none; }
 summary i { width: 14px; height: 14px; position: relative; flex: none; margin-top: 6px; }
 summary i::before, summary i::after { content: ""; position: absolute; left: 0; right: 0; top: 6.5px; height: 1px; background: currentColor; transition: transform .35s var(--ease); }

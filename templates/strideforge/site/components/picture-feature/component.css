@@ -1,10 +1,13 @@
-:host { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(25px, 6vw, 90px); align-items: center; }
+:host { --picture-feature-shape: 1.4; /* @label Shape of the picture @options Wide=1.78 | Landscape=1.4 | Square=1 | Portrait=0.8 */ display: grid; grid-template-columns: 1fr 1fr; gap: clamp(25px, 6vw, 90px); align-items: center; }
 .feature-image { overflow: hidden; }
-.feature-image img { aspect-ratio: 1.4; object-fit: cover; }
+.feature-image img { aspect-ratio: var(--picture-feature-shape); object-fit: cover; }
 h2 { font-weight: 800; text-transform: uppercase; letter-spacing: -.05em; }
 @media (max-width: 900px) {
   :host { gap: 25px; }
 }
 @media (max-width: 560px) {
   :host { grid-template-columns: 1fr; }
+}
+@media (min-width: 561px) {
+  :host[data-picture-side=right] .feature-image { order: 1; }
 }

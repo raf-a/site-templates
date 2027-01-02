@@ -1,5 +1,5 @@
-<template sb:scoped>
-  <div class="post-list wp-block-group is-padded">
+<template sb:props="side:select(right|left)=right" sb:scoped>
+  <div sb:bind:data-side="{side}" class="post-list wp-block-group is-padded">
     <div class="wp-block-columns is-layout-flex">
       <div class="list wp-block-column"><ul class="is-layout-flow"><slot></slot></ul></div>
       <div class="side wp-block-column"><side-column></side-column></div>

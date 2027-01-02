@@ -1,2 +1,2 @@
-:host { padding-block: min(20vh, 15rem); }
-h1 { font-size: var(--wp--preset--font-size--medium); text-align: center; }
+:host { padding-block: calc(min(20vh, 15rem) * var(--section-space)); }
+h1 { font-size: calc(var(--wp--preset--font-size--medium) * var(--title-scale)); text-align: center; }

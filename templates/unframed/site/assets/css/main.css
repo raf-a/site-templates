@@ -23,9 +23,13 @@
   --weight: 450; /* @label Weight of the text @range 300 900 10 */
   --weight-strong: 560; /* @label Weight of titles @range 300 900 10 */
   /* @group Shape */
+  --section-space: 1; /* @label Space around the sections @range 0.5 1.5 0.05 */
   --gutter: clamp(0.75rem, 1.4vw, 1.25rem); /* @label Page margins */
   --header-height: 3rem; /* @label Header height @range 2.5 6 0.25 */
   --photo-gap: 1.5rem; /* @label Largest space between photographs @range 0.375 4 0.125 */
+
+  /* @group Sizes */
+  --title-scale: 1; /* @label Size of the titles @range 0.6 1.25 0.05 */
   --ease: cubic-bezier(0.22, 1, 0.36, 1); /* @hidden */
 }
 
@@ -470,8 +474,8 @@ a {
 
 /* Pages of text. */
 .page {
-  padding-top: clamp(2.5rem, 9vh, 6rem);
-  padding-bottom: clamp(3rem, 10vh, 7rem);
+  padding-top: calc(clamp(2.5rem, 9vh, 6rem) * var(--section-space));
+  padding-bottom: calc(clamp(3rem, 10vh, 7rem) * var(--section-space));
 }
 
 .page-title {
@@ -531,5 +535,5 @@ a {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
   gap: 2rem var(--gutter);
-  margin-top: 3rem;
+  margin-top: calc(3rem * var(--section-space));
 }

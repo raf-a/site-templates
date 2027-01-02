@@ -1,7 +1,7 @@
 .ethos-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-top: 1px solid var(--line); }
 article { padding-block: 40px 10px; padding-inline: 0 40px; display: grid; gap: 14px; }
 article + article { border-inline-start: 1px solid var(--line); padding-inline-start: 40px; }
-.num { font-size: 13px; color: var(--ink3); }
+.num { font-size: calc(13px * var(--text-scale)); color: var(--ink3); }
 @media (max-width: 760px) {
   .ethos-row { grid-template-columns: 1fr; }
   article + article { border-inline-start: 0; padding-inline-start: 0; border-top: 1px solid var(--line); }

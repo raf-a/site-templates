@@ -1,4 +1,4 @@
-:host { background: none; box-sizing: border-box; font-size: 24px; list-style: none; margin-inline: 0; padding-inline: 0; }
+:host { background: none; box-sizing: border-box; font-size: calc(24px * var(--title-scale)); list-style: none; margin-inline: 0; padding-inline: 0; }
 :host[data-align=center] { justify-content: center; }
 :host[data-align=right] { justify-content: flex-end; }
 li { border-radius: 9999px; display: inline-block; }

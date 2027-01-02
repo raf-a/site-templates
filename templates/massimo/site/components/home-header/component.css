@@ -1,9 +1,9 @@
-.bar { border-top: var(--bar-page) solid; padding-top: var(--wp--preset--spacing--40); padding-bottom: var(--wp--preset--spacing--70); }
-.bar > * + * { margin-block-start: var(--wp--preset--spacing--70); }
+.bar { border-top: var(--bar-page) solid; padding-top: calc(var(--wp--preset--spacing--40) * var(--section-space)); padding-bottom: calc(var(--wp--preset--spacing--70) * var(--section-space)); }
+.bar > * + * { margin-block-start: calc(var(--wp--preset--spacing--70) * var(--section-space)); }
 .top { flex-wrap: nowrap; gap: 0; justify-content: space-between; align-items: flex-start; }
 .names { flex-grow: 1; }
 h1 { line-height: 0.8; }
-.title { box-sizing: border-box; font-size: var(--wp--preset--font-size--xx-large); font-weight: 700; letter-spacing: -0.25rem; line-height: 0.9; }
+.title { box-sizing: border-box; font-size: calc(var(--wp--preset--font-size--xx-large) * var(--title-scale)); font-weight: 700; letter-spacing: -0.25rem; line-height: 0.9; }
 .title a { color: inherit; }
 .intro { gap: var(--wp--preset--spacing--30); }
 .wp-block-column > p { margin: 0; }

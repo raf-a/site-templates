@@ -1,4 +1,4 @@
-.bar { border-top: var(--bar-page) solid; padding-top: var(--wp--preset--spacing--30); padding-bottom: var(--wp--preset--spacing--80); }
+.bar { border-top: var(--bar-page) solid; padding-top: calc(var(--wp--preset--spacing--30) * var(--section-space)); padding-bottom: calc(var(--wp--preset--spacing--80) * var(--section-space)); }
 .social { flex-wrap: nowrap; gap: var(--wp--preset--spacing--20); justify-content: flex-start; }
 .network { display: contents; }
 p { margin: 0; text-align: start; }

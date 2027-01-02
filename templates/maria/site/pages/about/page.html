@@ -18,7 +18,7 @@
 
   <section class="shell mt-16 sm:mt-24" aria-labelledby="principles-title">
     <h2 id="principles-title" class="reveal text-section">Principles</h2>
-    <ol class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+    <ol class="principle-grid mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
       <principle-card sb:for="principle in principles(sort: number)" sb:bind:number="{principle.number}" sb:bind:title="{principle.title}" sb:bind:text="{principle.text}"></principle-card>
     </ol>
   </section>

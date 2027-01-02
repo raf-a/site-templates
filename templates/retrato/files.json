@@ -7,8 +7,8 @@
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 12594,
-      "sha256": "65dc9072d11564251e46e3ea9c2e134ae5b97c92bc3ac72c6763d95c3ed58731"
+      "bytes": 13289,
+      "sha256": "dc92bfcefbdeee0dc4c3aece3c1ceb93d3db303a57c27c99e5504627f18c4888"
     },
     {
       "path": "assets/fonts/OFL.txt",
@@ -77,8 +77,8 @@
     },
     {
       "path": "components/author-card/component.css",
-      "bytes": 329,
-      "sha256": "b241556ff958aeb89deaa78dbc2a2caa431988d264df48e0ca586d37ed820414"
+      "bytes": 381,
+      "sha256": "81d3425cd4a7a8984902f9c25675b2308a56c4deaa932ce812c513bf4bb3ecd9"
     },
     {
       "path": "components/author-card/component.html",
@@ -92,8 +92,8 @@
     },
     {
       "path": "components/book-cell/component.css",
-      "bytes": 241,
-      "sha256": "34475b432cdcbd6a6344e1f107a5382037fadae148c0537e2cf0d7b0c757831e"
+      "bytes": 268,
+      "sha256": "01963f3bc8f2681c6ffe3ba45744b90740c30558086ce32e42fc2300a47a776e"
     },
     {
       "path": "components/book-cell/component.html",
@@ -102,8 +102,8 @@
     },
     {
       "path": "components/book-comment/component.css",
-      "bytes": 334,
-      "sha256": "eb8a4307983752c18b3a66aff4f5c666bb2a37b0eddadc6e3d50cbcb1c23cb9f"
+      "bytes": 386,
+      "sha256": "9e7c8ba5d7fe8bc6516459225e5b5ebf6f4b7cf062e798f59579a650d19a699d"
     },
     {
       "path": "components/book-comment/component.html",
@@ -112,8 +112,8 @@
     },
     {
       "path": "components/book-comments/component.css",
-      "bytes": 1296,
-      "sha256": "a186addcb8a67143b9450773076a71b96d8fe0289c69de30aac4b443e2bf8f07"
+      "bytes": 1322,
+      "sha256": "0c4e937e2badacfcb44e34b1d5e38c41e321644a8ecaac4116e22dcc829151cd"
     },
     {
       "path": "components/book-comments/component.html",
@@ -127,8 +127,8 @@
     },
     {
       "path": "components/book-entry/component.css",
-      "bytes": 443,
-      "sha256": "579bf92b5f8126913079b673422daffbef6148b0d011f6016f4355e5932f779b"
+      "bytes": 472,
+      "sha256": "cbbc685796f4169215d7ef749c7c3655b9fad32eb60e8d5d907062cbc7bf4269"
     },
     {
       "path": "components/book-entry/component.html",
@@ -137,8 +137,8 @@
     },
     {
       "path": "components/book-list/component.css",
-      "bytes": 276,
-      "sha256": "cb8c334b50cdd6943d029cf27956ca6cd6845ea3b812286900146be43ac72ada"
+      "bytes": 379,
+      "sha256": "9f1c520d68e97cb207530717c1049886734ac912439b2bc8322ef677beb446b6"
     },
     {
       "path": "components/book-list/component.html",
@@ -157,18 +157,18 @@
     },
     {
       "path": "components/home-header/component.css",
-      "bytes": 1000,
-      "sha256": "068a969f09b5dcf33da45eb4173cabd5fd2a56c7c7eb761120d3b1e8e5a52fab"
+      "bytes": 1265,
+      "sha256": "7029cdc0b84fd37becc280b342448ca5a17fe21df7251c5b11aa7148e9423df8"
     },
     {
       "path": "components/home-header/component.html",
-      "bytes": 877,
-      "sha256": "91a53c2b48965f26903c7cfdc9c4334fb2db3d8f47208e74b942f562dcb3bc3e"
+      "bytes": 957,
+      "sha256": "29c1613d5a06b1f94e2c702a07c200872c4b9e99a33f08d995fa97525cfccedc"
     },
     {
       "path": "components/not-found/component.css",
-      "bytes": 163,
-      "sha256": "c02c7bbc16a5a66cb8386982f1c807bc96c8a3b0a80903d57e406f73246739f0"
+      "bytes": 192,
+      "sha256": "bae05ea6ebd8d17d37f928bb9d2daff1d7cb22544c4b24b09d90787bd16a6590"
     },
     {
       "path": "components/not-found/component.html",
@@ -177,8 +177,8 @@
     },
     {
       "path": "components/page-header/component.css",
-      "bytes": 157,
-      "sha256": "2a3f32381f598aea890b7bf8673f46a489c68e38b30b8449ef8d41e793871988"
+      "bytes": 215,
+      "sha256": "23535dc540873edae9b59b8730af7f86c6f21c8d5f8ef9589bc815c321e0e08a"
     },
     {
       "path": "components/page-header/component.html",
@@ -187,8 +187,8 @@
     },
     {
       "path": "components/page-heading/component.css",
-      "bytes": 474,
-      "sha256": "170a751304953a72484b6108b257a472c91f139a478c237f6c47b82d0a42004c"
+      "bytes": 557,
+      "sha256": "a8a63528e890e21f1a39484f4e7534e757a88f8a65a73579acdf9b31e4876b8b"
     },
     {
       "path": "components/page-heading/component.html",
@@ -197,8 +197,8 @@
     },
     {
       "path": "components/related-book/component.css",
-      "bytes": 405,
-      "sha256": "aac98165f6b5077c092401b79454b392b866f1cb10ee8a82d8150429e942b1c2"
+      "bytes": 490,
+      "sha256": "3bb088c30895fe604f2180e51ac11f033a0d7bb6bdd697bca7f5e913d090f362"
     },
     {
       "path": "components/related-book/component.html",
@@ -207,8 +207,8 @@
     },
     {
       "path": "components/related-books/component.css",
-      "bytes": 122,
-      "sha256": "96cb42f08fec341e3960ad12fcb65e947592c90eb082100e653dd3b0805153a3"
+      "bytes": 148,
+      "sha256": "b264857b5ce260b082bd51d0ad43bf02172a42fd224ae1b8bf03795a02743f5b"
     },
     {
       "path": "components/related-books/component.html",
@@ -232,8 +232,8 @@
     },
     {
       "path": "components/site-footer/component.css",
-      "bytes": 424,
-      "sha256": "74e5837ec3009e849f167a6de7a3ad3f1366a7669708220a42b8314a15de524f"
+      "bytes": 509,
+      "sha256": "55892381f715154de1c104f34b66d2d374d06790fdfbcb8564a926b3f40031a5"
     },
     {
       "path": "components/site-footer/component.html",
@@ -252,8 +252,8 @@
     },
     {
       "path": "components/site-logo/component.css",
-      "bytes": 266,
-      "sha256": "d9a57c5fe2145f527d2ce737fbcf106f65e02cb3c7f746c77812b748b602d7a3"
+      "bytes": 292,
+      "sha256": "8f38ff74b295a069749ba3361232d3ed5e4a3f7c9452e5d64bac72cc3211f12f"
     },
     {
       "path": "components/site-logo/component.html",
@@ -262,13 +262,13 @@
     },
     {
       "path": "components/with-sidebar/component.css",
-      "bytes": 157,
-      "sha256": "22ee3f58c067f0c2be6952e89e0a353174607b4e23e46780c77ad9b1387e27aa"
+      "bytes": 230,
+      "sha256": "4ee2569feb488c4dcf0c6a29ff39945842759caf1b0ef195dd1b8d43c5262cbb"
     },
     {
       "path": "components/with-sidebar/component.html",
-      "bytes": 284,
-      "sha256": "8c5e8178997c220c1dc1e1e0bab8cbfe99584d9c974509c0e2e9c1a12171abf5"
+      "bytes": 352,
+      "sha256": "27b700acdae2c04c31f8cfd4c046b1e7d5d405bea7f3095fd468afa31a780130"
     },
     {
       "path": "data/books/a-farewell-to-arms/body.html",

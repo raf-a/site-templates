@@ -1,1 +1,1 @@
-:host { border-top: var(--line); padding-top: 2rem; padding-bottom: 6rem; }
+:host { border-top: var(--line); padding-top: calc(2rem * var(--section-space)); padding-bottom: calc(6rem * var(--section-space)); }

@@ -1,5 +1,5 @@
-:host { padding-top: clamp(64px, 8vw, 120px); }
-.sec-t { font: 500 15px var(--f); letter-spacing: 0; margin-bottom: 16px; }
+:host { padding-top: calc(clamp(64px, 8vw, 120px) * var(--section-space)); }
+.sec-t { font: 500 calc(15px * var(--text-scale)) var(--f); letter-spacing: 0; margin-bottom: 16px; }
 .pd-grid { display: grid; gap: 12px; grid-template-columns: 1fr 1fr; }
 .pd-grid .media { aspect-ratio: 1; cursor: zoom-in; }
 /* two pictures are wider, one alone takes the whole row */

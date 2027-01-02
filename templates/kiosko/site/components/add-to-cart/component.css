@@ -17,7 +17,7 @@
   cursor: pointer;
 }
 .wc-block-add-to-cart-form { width: unset; }
-.wc-block-add-to-cart-form .input-text { font-size: var(--wp--preset--font-size--small); padding: 0.9rem 1.1rem; }
+.wc-block-add-to-cart-form .input-text { font-size: calc(var(--wp--preset--font-size--small) * var(--text-scale)); padding: 0.9rem 1.1rem; }
 .wc-block-add-to-cart-form .quantity { display: inline-block; float: none; margin-inline-end: 4px; vertical-align: middle; }
 .wc-block-add-to-cart-form .quantity .qty { margin-inline-end: 0.5rem; text-align: center; width: 3.631em; }
 /* own */

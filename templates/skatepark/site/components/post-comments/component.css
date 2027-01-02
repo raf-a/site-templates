@@ -5,7 +5,7 @@ li { min-height: 2.25em; padding-inline-start: 3.25em; }
 li p { line-height: 1.8; }
 .respond { box-sizing: border-box; }
 #reply-title { margin-bottom: 0; }
-#reply-title small { font-size: var(--wp--preset--font-size--medium); margin-inline-start: 0.5em; }
+#reply-title small { font-size: calc(var(--wp--preset--font-size--medium) * var(--title-scale)); margin-inline-start: 0.5em; }
 label:not([for=remember]) { display: block; margin-bottom: 0.25em; }
 input:not([type=hidden], [type=checkbox]), textarea { box-sizing: border-box; display: block; padding: calc(0.667em + 2px); width: 100%; }
 input:not([type=hidden]), textarea { background-color: var(--wp--preset--color--background); border: var(--line) solid var(--wp--preset--color--primary); border-radius: var(--corners); color: var(--wp--preset--color--primary); font-family: inherit; font-size: 1em; }

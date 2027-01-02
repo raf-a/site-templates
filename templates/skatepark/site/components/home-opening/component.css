@@ -1,2 +1,2 @@
-h1 { margin-bottom: calc(var(--wp--custom--gap--vertical) * 3); }
+h1 { margin-bottom: calc((var(--wp--custom--gap--vertical) * 3) * var(--section-space)); }
 figure { margin-bottom: 0; margin-top: 0; }

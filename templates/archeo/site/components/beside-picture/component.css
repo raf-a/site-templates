@@ -1,6 +1,10 @@
-:host { --beside-picture-title: #000000; /* @label Title */ background-color: var(--wp--preset--color--background); padding: 1.25em 2.375em; }
+:host { --beside-picture-height: 600px; /* @label Height of the picture @range 300 900 20 */ --beside-picture-title: #000000; /* @label Title */ background-color: var(--wp--preset--color--background); padding: 1.25em 2.375em; }
 .words { align-items: flex-end; box-sizing: border-box; color: var(--beside-picture-title); display: flex; justify-content: center; min-height: 670px; padding: 1em; }
 h3 { flex: auto; margin: 1em 0; min-width: 0; text-align: end; text-transform: uppercase; }
-.picture { height: 600px; position: relative; }
+.picture { height: var(--beside-picture-height); position: relative; }
 .picture img { height: 100%; object-fit: cover; position: absolute; width: 100%; }
 .credit { color: var(--wp--preset--color--primary); }
+@media (min-width: 782px) {
+  :host[data-picture-side=left] > .is-third { order: 1; }
+  :host[data-picture-side=left] h3 { text-align: start; }
+}

@@ -9,21 +9,21 @@
     <section-head anchor="work-title" eyebrow="Selected work" title="Case studies" text="A few projects where clarity was the whole job: dense workflows, high stakes, and people who needed the product to get out of the way.">
       <a sb:for="more in work(sort: order, offset: 4, limit: 1)" class="btn btn-ghost" href="/work/"><span>All work</span><svg-icon name="arrow-right" look="icon-nudge size-4"></svg-icon></a>
     </section-head>
-    <div class="mt-12 grid gap-x-8 gap-y-16 md:grid-cols-2">
+    <div class="project-grid mt-12 grid gap-x-8 gap-y-16 md:grid-cols-2">
       <project-card sb:for="project in work(where: project.featured, sort: order, limit: 4)" sb:bind:index="{$index}" sb:bind:title="{project.title}" sb:bind:client="{project.client}" sb:bind:year="{project.year}" sb:bind:link="{project.url}" sb:bind:cover="{project.cover}" sb:bind:cover-alt="{project.cover_alt}" sb:bind:tint="{project.tint}" sb:bind:services="{project.services}"></project-card>
     </div>
   </section>
 
   <section class="shell mt-28 sm:mt-36" aria-labelledby="services-title">
     <section-head anchor="services-title" eyebrow="What I do" title="From fuzzy brief to shipped product"></section-head>
-    <ul class="mt-12 grid gap-px overflow-hidden rounded-card border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
+    <ul class="service-grid mt-12 grid gap-px overflow-hidden rounded-card border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
       <service-card sb:for="service in services(sort: order)" sb:bind:icon="{service.icon}" sb:bind:title="{service.title}" sb:bind:text="{service.text}"></service-card>
     </ul>
   </section>
 
   <section class="shell mt-28 sm:mt-36" aria-labelledby="testimonials-title">
     <section-head anchor="testimonials-title" eyebrow="Kind words" title="What teams say"></section-head>
-    <ul class="mt-12 grid gap-5 lg:grid-cols-3">
+    <ul class="quote-grid mt-12 grid gap-5 lg:grid-cols-3">
       <testimonial-card sb:for="person in testimonials(sort: order)" sb:bind:quote="{person.quote}" sb:bind:name="{person.name}" sb:bind:initials="{person.initials}" sb:bind:role="{person.role}"></testimonial-card>
     </ul>
   </section>

@@ -1,6 +1,6 @@
-:host { padding-bottom: var(--wp--preset--spacing--80); }
-:host > * + * { margin-block-start: var(--wp--preset--spacing--80); }
-.facts { gap: var(--wp--preset--spacing--70) 0; font-size: var(--wp--preset--font-size--large); letter-spacing: -0.05rem; line-height: 1; }
+:host { padding-bottom: calc(var(--wp--preset--spacing--80) * var(--section-space)); }
+:host > * + * { margin-block-start: calc(var(--wp--preset--spacing--80) * var(--section-space)); }
+.facts { gap: var(--wp--preset--spacing--70) 0; font-size: calc(var(--wp--preset--font-size--large) * var(--title-scale)); letter-spacing: -0.05rem; line-height: 1; }
 .date { font-weight: 700; }
 .author { flex-wrap: nowrap; gap: var(--wp--preset--spacing--20); font-weight: 600; }
 .name { flex-grow: 1; }

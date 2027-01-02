@@ -1,1 +1,1 @@
-:host { padding: 3rem 2rem; }
+:host { padding: calc(3rem * var(--section-space)) 2rem; }

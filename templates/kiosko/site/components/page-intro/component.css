@@ -2,7 +2,7 @@
   border-block: 4px solid var(--wp--preset--color--contrast);
   box-sizing: border-box;
   color: var(--wp--preset--color--primary);
-  padding-block: var(--wp--preset--spacing--70);
+  padding-block: calc(var(--wp--preset--spacing--70) * var(--section-space));
 }
 .page-intro h1 { font-weight: 500; margin-block: 0 var(--wp--preset--spacing--40); text-transform: uppercase; }
 .page-intro-text { max-width: var(--wp--style--global--content-size); }

@@ -1,1 +1,1 @@
-:host { padding: var(--wp--preset--spacing--70); }
+:host { padding: calc(var(--wp--preset--spacing--70) * var(--section-space)) var(--wp--preset--spacing--70); }

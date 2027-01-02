@@ -1,1 +1,1 @@
-.words { font-size: var(--wp--preset--font-size--large); font-style: italic; font-weight: var(--weight-headings); line-height: 1.4; padding: clamp(30px, 4vw, 80px); }
+.words { font-size: calc(var(--wp--preset--font-size--large) * var(--title-scale)); font-style: italic; font-weight: var(--weight-headings); line-height: 1.4; padding: calc(clamp(30px, 4vw, 80px) * var(--section-space)) clamp(30px, 4vw, 80px); }

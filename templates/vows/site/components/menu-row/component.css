@@ -1,2 +1,2 @@
 :host { border-bottom: 1px dotted; box-sizing: border-box; padding: var(--wp--preset--spacing--30) 0; }
-h2 { font-size: var(--wp--preset--font-size--medium); letter-spacing: 0rem; margin: 0; text-transform: none; }
+h2 { font-size: calc(var(--wp--preset--font-size--medium) * var(--text-scale)); letter-spacing: 0rem; margin: 0; text-transform: none; }

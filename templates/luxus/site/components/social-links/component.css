@@ -1,4 +1,4 @@
-:host { --social-links-color: var(--wp--preset--color--theme-4); /* @label Icons */ box-sizing: border-box; font-size: 24px; gap: 0 .5em; justify-content: center; list-style: none; margin: 0; padding: 0; }
+:host { --social-links-color: var(--wp--preset--color--theme-4); /* @label Icons */ box-sizing: border-box; font-size: calc(24px * var(--title-scale)); gap: 0 .5em; justify-content: center; list-style: none; margin: 0; padding: 0; }
 li { color: var(--social-links-color); display: inline-block; height: auto; }
 @media not (prefers-reduced-motion) { li { transition: transform .1s ease; } }
 li:hover { transform: scale(1.1); }

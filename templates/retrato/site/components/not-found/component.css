@@ -1,4 +1,4 @@
 :host { align-items: flex-start; flex-direction: column; }
-.message { box-sizing: border-box; padding-bottom: 4rem; }
+.message { box-sizing: border-box; padding-bottom: calc(4rem * var(--section-space)); }
 h2 { margin: 0; }
 p { margin: 1rem 0 2rem; }

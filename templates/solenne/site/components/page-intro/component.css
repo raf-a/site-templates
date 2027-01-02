@@ -1,4 +1,4 @@
-:host { padding: calc(var(--hdr) + clamp(56px, 9vw, 130px)) 0 clamp(40px, 6vw, 80px); }
+:host { padding: calc(var(--hdr) + clamp(56px, 9vw, 130px)) 0 calc(clamp(40px, 6vw, 80px) * var(--section-space)); }
 .d1 { max-width: 14ch; }
 .lead { margin-top: 26px; }
-.txt { max-width: 700px; margin-top: 44px; font-size: clamp(17px, 1.4vw, 20px); line-height: 1.6; color: var(--ink2); }
+.txt { max-width: 700px; margin-top: 44px; font-size: calc(clamp(17px, 1.4vw, 20px) * var(--text-scale)); line-height: 1.6; color: var(--ink2); }

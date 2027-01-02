@@ -1,4 +1,4 @@
-:host { --columns-gap: var(--wp--preset--spacing--60); --most: 3; }
+:host { --columns-gap: var(--wp--preset--spacing--60); --most: 3; /* @label Most columns @options 1=1 | 2=2 | 3=3 */ }
 img { border-radius: 9999px; display: block; height: auto; margin-inline: auto; }
 blockquote { border-inline-start: 2px solid; box-sizing: border-box; margin-inline: 40px; overflow-wrap: break-word; padding-inline-start: 1em; }
 blockquote cite { display: block; margin: 1em 0 0; }

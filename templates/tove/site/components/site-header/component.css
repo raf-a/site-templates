@@ -5,5 +5,5 @@ p { margin-block: 0; }
 .invitation { flex-basis: 80px; }
 .large-call { flex-basis: 177px; }
 .call a, .small-call a { padding: 10px 16px; }
-.small-call a { font-size: var(--wp--preset--font-size--tiny); }
+.small-call a { font-size: calc(var(--wp--preset--font-size--tiny) * var(--text-scale)); }
 .large-call a { padding: 14px 21px; }

@@ -1,11 +1,12 @@
-.sizes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 64px; }
+:host { --size-guide-columns: 3; /* @label Columns @options 2=2 | 3=3 | 4=4 */ }
+.sizes { display: grid; grid-template-columns: repeat(var(--size-guide-columns), 1fr); gap: 16px; margin-bottom: calc(64px * var(--section-space)); }
 .sizes .cut { aspect-ratio: 16 / 9; }
-table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+table { width: 100%; border-collapse: collapse; font-size: calc(14.5px * var(--text-scale)); }
 th, td { text-align: start; padding-block: 16px; padding-inline: 0 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
-th { font-weight: 500; color: var(--ink2); font-size: 13px; }
+th { font-weight: 500; color: var(--ink2); font-size: calc(13px * var(--text-scale)); }
 td:first-child { color: var(--ink2); width: 26%; }
 td:nth-child(2) { font-weight: 500; }
 @media (max-width: 760px) {
   .sizes { grid-template-columns: 1fr; }
-  table { font-size: 13px; }
+  table { font-size: calc(13px * var(--text-scale)); }
 }

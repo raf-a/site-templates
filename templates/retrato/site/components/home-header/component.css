@@ -1,13 +1,17 @@
 :host {
   --home-header-ground: 82%; /* @label Height of the color behind the portrait @range 40 100 1 */
-  align-items: center; box-sizing: border-box; display: flex; justify-content: center; min-height: 430px; overflow: clip; padding: 4rem 0; position: relative;
+  align-items: center; box-sizing: border-box; display: flex; justify-content: center; min-height: 430px; overflow: clip; padding: calc(4rem * var(--section-space)) 0; position: relative;
   background: linear-gradient(to bottom, var(--wp--preset--color--primary) var(--home-header-ground), var(--wp--preset--color--base) var(--home-header-ground));
 }
 .inside { box-sizing: border-box; width: 100%; }
 .wp-block-columns { gap: 0; }
 .words { flex: 0 1 66.66%; }
-.name { align-items: flex-start; flex-wrap: nowrap; margin-bottom: 3rem; padding-inline-end: 1.5rem; }
-h1 { font-family: var(--font-titles); font-size: clamp(3.8rem, 3.8rem + ((1vw - 0.2rem) * 7.636), 8rem); font-weight: 400; letter-spacing: -0.2rem; line-height: 1; }
+.name { align-items: flex-start; flex-wrap: nowrap; margin-bottom: calc(3rem * var(--section-space)); padding-inline-end: 1.5rem; }
+h1 { font-family: var(--font-titles); font-size: calc(clamp(3.8rem, 3.8rem + ((1vw - 0.2rem) * 7.636), 8rem) * var(--title-scale)); font-weight: 400; letter-spacing: -0.2rem; line-height: 1; }
 .intro { gap: 1rem; margin-top: 2rem; margin-bottom: 2rem; padding-inline-end: 2.5rem; }
-.picture { box-sizing: border-box; flex: 0 1 33.3%; padding-top: 4rem; }
+.picture { box-sizing: border-box; flex: 0 1 33.3%; padding-top: calc(4rem * var(--section-space)); }
 .picture img { display: block; }
+@media (min-width: 782px) {
+  :host[data-portrait=left] .picture { order: -1; }
+  :host[data-portrait=left] .words { padding-inline-start: 2.5rem; }
+}

@@ -2,7 +2,7 @@
 .calc { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(30px, 5vw, 90px); align-items: center; }
 .calc .box { border: 1px solid var(--line); padding: clamp(24px, 3vw, 44px); display: grid; gap: 26px; }
 .calc input[type=range] { width: 100%; accent-color: var(--ink); }
-.calc .out { font: 500 clamp(56px, 7vw, 100px)/1 var(--fd); letter-spacing: -.05em; }
-.calc .row { display: flex; justify-content: space-between; font-size: 14px; }
+.calc .out { font: 500 calc(clamp(56px, 7vw, 100px) * var(--title-scale))/1 var(--fd); letter-spacing: -.05em; }
+.calc .row { display: flex; justify-content: space-between; font-size: calc(14px * var(--text-scale)); }
 .calc .unit { margin-top: 8px; }
 @media (max-width: 760px) { .calc { grid-template-columns: 1fr; } }

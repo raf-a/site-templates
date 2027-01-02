@@ -3,17 +3,17 @@
 .woocommerce #respond input#submit:disabled:hover { opacity: 0.5; }
 .woocommerce .woocommerce-Reviews #comments { margin-bottom: var(--wp--style--block-gap); }
 .woocommerce .woocommerce-Reviews .commentlist { box-sizing: border-box; }
-.woocommerce .woocommerce-Reviews .comment-reply-title { font-size: var(--wp--preset--font-size--medium); font-weight: 700; }
+.woocommerce .woocommerce-Reviews .comment-reply-title { font-size: calc(var(--wp--preset--font-size--medium) * var(--text-scale)); font-weight: 700; }
 .woocommerce .woocommerce-Reviews ol.commentlist { list-style: none; padding-inline-start: 0; }
 .woocommerce .woocommerce-Reviews ol.commentlist li { margin-bottom: var(--wp--style--block-gap); }
 .woocommerce .woocommerce-Reviews ol.commentlist img.avatar { float: inline-start; }
-.woocommerce .woocommerce-Reviews ol.commentlist p.meta { font-size: 1rem; }
+.woocommerce .woocommerce-Reviews ol.commentlist p.meta { font-size: calc(1rem * var(--text-scale)); }
 .woocommerce .woocommerce-Reviews ol.commentlist .comment-text { display: flow-root; padding-inline-start: var(--wp--style--block-gap); }
 .woocommerce .woocommerce-Reviews .comment-form-rating label { display: inline-block; padding-inline-end: var(--wp--style--block-gap); padding-top: var(--wp--style--block-gap); }
 .woocommerce .woocommerce-Reviews .comment-form-rating p.stars { display: inline; }
 .woocommerce .woocommerce-Reviews .comment-form-rating p.stars a::before { color: var(--wp--preset--color--contrast); }
 .woocommerce .woocommerce-Reviews .comment-form-comment label { float: inline-start; padding-inline-end: var(--wp--style--block-gap); }
-.woocommerce .woocommerce-Reviews #review_form_wrapper { margin-top: 5rem; }
+.woocommerce .woocommerce-Reviews #review_form_wrapper { margin-top: calc(5rem * var(--section-space)); }
 .woocommerce p.stars { margin-top: 0; }
 .woocommerce p.stars a {
   position: relative;

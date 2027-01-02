@@ -2,7 +2,7 @@
     display: flex;
     gap: 64px;
     justify-content: center;
-    padding: 64px 0;
+    padding: calc(64px * var(--section-space)) 0;
     background-color: var(--color-band);
 }
 
@@ -23,18 +23,18 @@
 
 .gh-podcast-service-list svg + span {
     margin-top: 2px;
-    font-size: 1.2rem;
+    font-size: calc(1.2rem * var(--text-scale));
 }
 
 .gh-podcast-service-list span + span {
-    font-size: 1.8rem;
+    font-size: calc(1.8rem * var(--text-scale));
     font-weight: 600;
 }
 
 @media (max-width: 767px) {
     .gh-podcast-service-list {
         gap: 40px;
-        padding: 32px 0;
+        padding: calc(32px * var(--section-space)) 0;
     }
 
     .gh-podcast-service-list a {

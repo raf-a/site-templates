@@ -1,7 +1,7 @@
 .gh-foot {
-    padding-top: 120px;
-    padding-bottom: 120px;
-    font-size: calc(1.6rem * var(--font-multiplier, 1));
+    padding-top: calc(120px * var(--section-space));
+    padding-bottom: calc(120px * var(--section-space));
+    font-size: calc((1.6rem * var(--font-multiplier, 1)) * var(--text-scale));
     text-align: center;
 }
 

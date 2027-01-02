@@ -1,5 +1,6 @@
-.tenet { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 5vw, 90px); align-items: center; padding: clamp(56px, 7vw, 110px) 0; border-top: 1px solid var(--line); scroll-margin-top: calc(var(--hdr) + 20px); }
-.tenet .n { display: block; font-size: 14px; color: var(--ink3); margin-bottom: 18px; }
-.tenet p { color: var(--ink2); max-width: 44ch; margin-top: 22px; font-size: 16.5px; }
+.tenet { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 5vw, 90px); align-items: center; padding: calc(clamp(56px, 7vw, 110px) * var(--section-space)) 0; border-top: 1px solid var(--line); scroll-margin-top: calc(var(--hdr) + 20px); }
+.tenet .n { display: block; font-size: calc(14px * var(--text-scale)); color: var(--ink3); margin-bottom: 18px; }
+.tenet p { color: var(--ink2); max-width: 44ch; margin-top: 22px; font-size: calc(16.5px * var(--text-scale)); }
 .tenet .media { aspect-ratio: 4 / 3; }
 @media (max-width: 760px) { .tenet { grid-template-columns: 1fr; } }
+@media (min-width: 761px) { :host[data-picture="left"] .media { order: -1; } }

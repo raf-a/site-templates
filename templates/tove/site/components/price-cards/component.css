@@ -1,4 +1,4 @@
-:host { --columns-gap: var(--wp--preset--spacing--60); --most: 4; }
+:host { --columns-gap: var(--wp--preset--spacing--60); --most: 4; /* @label Most columns @options 2=2 | 3=3 | 4=4 */ }
 [data-color=purple] { --tint: var(--wp--preset--color--tertiary); }
 [data-color=pink] { --tint: var(--wp--preset--color--primary); }
 [data-color=yellow] { --tint: var(--wp--preset--color--secondary); }

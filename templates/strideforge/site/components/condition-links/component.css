@@ -1,4 +1,5 @@
-.condition-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 16px; }
+:host { --condition-links-columns: 2; /* @label Columns @options 1=1 | 2=2 | 3=3 */ }
+.condition-list { display: grid; grid-template-columns: repeat(var(--condition-links-columns), 1fr); gap: 12px; margin-bottom: 16px; }
 .condition-list > a { border-bottom: 1px solid var(--line); padding: 18px 0; font-weight: bold; }
 .arrow:where(:dir(rtl)) { display: inline-block; scale: -1 1; }
 @media (max-width: 560px) {

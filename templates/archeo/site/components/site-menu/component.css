@@ -37,4 +37,4 @@ li a:not(:hover) { text-decoration: none; }
 .frame:focus { outline: none; }
 .is-menu-open .frame { box-sizing: border-box; margin-inline: auto; max-width: var(--wp--style--global--wide-size); }
 .is-menu-open .dialog { box-sizing: border-box; }
-.is-menu-open .items { align-items: flex-start; flex-flow: column; font-size: var(--wp--preset--font-size--large); font-weight: var(--weight-headings); padding-top: calc(24px + 2rem); }
+.is-menu-open .items { align-items: flex-start; flex-flow: column; font-size: calc(var(--wp--preset--font-size--large) * var(--title-scale)); font-weight: var(--weight-headings); padding-top: calc((24px + 2rem) * var(--section-space)); }

@@ -1,5 +1,5 @@
 .gh-article {
-    padding-top: 80px;
+    padding-top: calc(80px * var(--section-space));
 }
 
 .page-template .gh-article {
@@ -7,14 +7,14 @@
 }
 
 .page-template .gh-article-header {
-    margin-top: var(--header-spacing, 80px);
+    margin-top: calc(var(--header-spacing, 80px) * var(--section-space));
 }
 
 .gh-article-meta {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
-    font-size: calc(1.5rem * var(--font-multiplier, 1));
+    font-size: calc((1.5rem * var(--font-multiplier, 1)) * var(--text-scale));
 }
 
 .gh-article-meta:not(:empty) {
@@ -36,18 +36,18 @@
 }
 
 .gh-article-title {
-    font-size: calc(clamp(3.2rem, 1.59vw + 2.56rem, 4.6rem) * var(--font-multiplier, 1));
+    font-size: calc(calc(clamp(3.2rem, 1.59vw + 2.56rem, 4.6rem) * var(--font-multiplier, 1)) * var(--title-scale));
     line-height: 1.15;
     word-break: break-word;
 }
 
 .gh-article-excerpt {
     margin-top: 24px;
-    font-size: calc(1.8rem * var(--font-multiplier, 1));
+    font-size: calc((1.8rem * var(--font-multiplier, 1)) * var(--text-scale));
 }
 
 .gh-article-image {
-    margin: 64px 0 16px;
+    margin: calc(64px * var(--section-space)) 0 calc(16px * var(--section-space));
 }
 
 .gh-article-image img {

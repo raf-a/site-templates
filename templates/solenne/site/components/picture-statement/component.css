@@ -1,10 +1,10 @@
 :host { position: relative; height: min(100svh, 980px); min-height: 560px; overflow: hidden; color: var(--on-photo); display: grid; align-items: end; }
 :host > img { position: absolute; inset: -10% 0; width: 100%; height: 120%; object-fit: cover; }
 :host::before { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgb(0 0 0 / .66), rgb(0 0 0 / 0) 60%); z-index: 1; }
-.wrap { position: relative; z-index: 2; padding-bottom: clamp(56px, 9vw, 120px); }
-p { margin-top: 22px; max-width: 42ch; opacity: .85; font-size: clamp(16px, 1.4vw, 19px); }
+.wrap { position: relative; z-index: 2; padding-bottom: calc(clamp(56px, 9vw, 120px) * var(--section-space)); }
+p { margin-top: 22px; max-width: 42ch; opacity: .85; font-size: calc(clamp(16px, 1.4vw, 19px) * var(--text-scale)); }
 
 :host[data-look="low"] { height: min(86svh, 65rem); min-height: 480px; }
 :host[data-look="low"]::before { background: linear-gradient(0deg, rgb(0 0 0 / .6), transparent 60%); }
-:host[data-look="low"] .wrap { padding-bottom: clamp(40px, 6vw, 90px); }
+:host[data-look="low"] .wrap { padding-bottom: calc(clamp(40px, 6vw, 90px) * var(--section-space)); }
 :host[data-look="low"] p { max-width: 50ch; margin-top: 18px; opacity: .88; font-size: inherit; }

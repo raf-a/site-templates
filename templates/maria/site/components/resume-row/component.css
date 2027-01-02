@@ -1,7 +1,7 @@
 :host {
   display: grid;
   gap: 1.5rem;
-  padding-block: 3rem;
+  padding-block: calc(3rem * var(--section-space));
   border-top: 1px solid var(--line);
 }
 

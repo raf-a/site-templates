@@ -24,7 +24,7 @@ site-header {
   padding: 0.4rem 0.9rem;
   border-radius: 999px;
   color: var(--body);
-  font-size: 0.95rem;
+  font-size: calc(0.95rem * var(--text-scale));
   font-weight: 500;
   transition:
     color 160ms ease,
@@ -56,7 +56,7 @@ site-header {
   align-items: center;
   min-height: 3.75rem;
   border-bottom: 1px solid var(--line);
-  font-size: 1.75rem;
+  font-size: calc(1.75rem * var(--title-scale));
   font-weight: 500;
   letter-spacing: -0.03em;
 }

@@ -27,7 +27,7 @@ site-header {
 .gh-head-logo {
     position: relative;
     font-family: var(--font-sans);
-    font-size: calc(2.6rem * var(--font-multiplier, 1));
+    font-size: calc((2.6rem * var(--font-multiplier, 1)) * var(--title-scale));
     font-weight: 700;
     letter-spacing: -0.02em;
 }
@@ -38,7 +38,7 @@ site-header {
 
 .gh-head-menu,
 .gh-head-link {
-    font-size: calc(1.6rem * var(--font-multiplier, 1));
+    font-size: calc((1.6rem * var(--font-multiplier, 1)) * var(--text-scale));
     font-weight: 500;
 }
 
@@ -102,7 +102,7 @@ site-header {
 }
 
 .is-font-narrow .gh-head-btn.gh-btn {
-    font-size: 1.9rem;
+    font-size: calc(1.9rem * var(--text-scale));
 }
 
 .gh-head-btn:not(.gh-btn) {
@@ -386,7 +386,7 @@ site-header {
     }
 
     #gh-head .gh-head-logo {
-        font-size: 2.2rem;
+        font-size: calc(2.2rem * var(--text-scale));
     }
 
     .gh-burger {
@@ -413,7 +413,7 @@ site-header {
     }
 
     #gh-head .nav a {
-        font-size: 2.6rem;
+        font-size: calc(2.6rem * var(--title-scale));
         font-weight: 600;
         text-transform: none;
     }
@@ -434,12 +434,12 @@ site-header {
 
     #gh-head .gh-head-btn {
         width: 100%;
-        font-size: 1.8rem;
+        font-size: calc(1.8rem * var(--text-scale));
         text-transform: none;
     }
 
     #gh-head .gh-head-btn:not(.gh-btn) {
-        font-size: 2rem;
+        font-size: calc(2rem * var(--text-scale));
     }
 
     .is-head-open#gh-head {
@@ -509,7 +509,7 @@ site-header {
 }
 
 .is-font-narrow .gh-head-logo {
-    font-size: 2.8rem;
+    font-size: calc(2.8rem * var(--title-scale));
     font-variation-settings: "wdth" 80;
 }
 

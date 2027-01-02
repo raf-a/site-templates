@@ -1,5 +1,5 @@
-<template sb:props="picture:media, alt:text?, small-picture:media, small-alt:text?, small-caption:text?" sb:scoped>
-  <section class="wp-block-media-text is-image-fill is-dark alignfull">
+<template sb:props="picture:media, alt:text?, small-picture:media, small-alt:text?, small-caption:text?, picture-side:select(right|left)=right" sb:scoped>
+  <section sb:bind:data-picture-side="{picture-side}" class="wp-block-media-text is-image-fill is-dark alignfull">
     <figure class="wp-block-media-text__media"><img sb:bind:src="{picture}" sb:bind:alt="{alt | default: ''}" sizes="(max-width: 600px) 100vw, max(50vw, 48rem)" fetchpriority="high"></figure>
     <div class="wp-block-media-text__content">
       <div class="wp-block-columns is-layout-flex">

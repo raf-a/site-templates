@@ -1,2 +1,2 @@
 /* The line stands also without a picture. */
-:host { border-bottom: 1px solid var(--wp--preset--color--foreground); padding-top: 90px; }
+:host { border-bottom: 1px solid var(--wp--preset--color--foreground); padding-top: calc(90px * var(--section-space)); }

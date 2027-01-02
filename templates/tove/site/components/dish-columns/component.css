@@ -1,2 +1,2 @@
-:host { --most: 4; }
+:host { --most: 4; /* @label Most columns @options 1=1 | 2=2 | 3=3 | 4=4 */ }
 .wp-block-column > figure { margin-top: 0; }

@@ -1,5 +1,5 @@
 .bar { border-top: 1px solid var(--wp--preset--color--foreground); box-sizing: border-box; padding-inline-end: var(--wp--custom--spacing--outer); padding-inline-start: var(--wp--custom--spacing--outer); }
-.row { box-sizing: border-box; justify-content: space-between; line-height: 1; padding-top: 30px; padding-bottom: 60px; }
+.row { box-sizing: border-box; justify-content: space-between; line-height: 1; padding-top: calc(30px * var(--section-space)); padding-bottom: calc(60px * var(--section-space)); }
 .names { flex-wrap: nowrap; gap: 5px; }
 h1 { box-sizing: border-box; font-family: var(--font-title); font-size: var(--wp--preset--font-size--small); font-weight: 500; letter-spacing: 0; line-height: 1; }
 h1 a { font-family: inherit; }

@@ -1,3 +1,4 @@
-h2 { font-size: var(--size-headline); line-height: 1; margin-bottom: 1rem; text-align: start; text-transform: uppercase; }
+h2 { font-size: calc(var(--size-headline) * var(--title-scale)); line-height: 1; margin-bottom: 1rem; text-align: start; text-transform: uppercase; }
 .wp-block-column.text { flex: 0 1 80%; font-size: var(--wp--preset--font-size--small); text-align: start; }
 .wp-block-column.picture { flex: 0 1 70%; }
+@media (min-width: 782px) { :host[data-picture-side=left] > .picture { order: -1; } }

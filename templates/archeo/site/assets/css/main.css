@@ -17,6 +17,8 @@
   --weight-headings: 100; /* @label Weight of the headings @options Thin=100 | Regular=400 | Bold=700 */
 
   /* @group Sizes */
+  --title-scale: 1; /* @label Size of the titles @range 0.6 1.25 0.05 */
+  --section-space: 1; /* @label Space around the sections @range 0.5 1.5 0.05 */
   --wp--style--global--content-size: 620px; /* @label Width of the text @range 480 960 20 */
   --wp--style--global--wide-size: 1260px; /* @label Width of the page @range 960 1920 20 */
   --wp--style--block-gap: 1.25rem; /* @label Space between parts @range 0.5 3 0.25 */
@@ -118,10 +120,10 @@ main { display: block; }
 a { color: var(--wp--preset--color--foreground); text-decoration-thickness: 0.075ex; text-underline-offset: 0.125em; }
 a:hover { text-decoration-line: underline; text-decoration-style: dotted; }
 a:active { text-decoration-style: solid; }
-h1 { font-size: var(--size-title); }
-h2 { font-size: var(--wp--preset--font-size--huge); }
-h3 { font-size: var(--wp--preset--font-size--large); }
-h4 { font-size: var(--wp--preset--font-size--medium); }
+h1 { font-size: calc(var(--size-title) * var(--title-scale)); }
+h2 { font-size: calc(var(--wp--preset--font-size--huge) * var(--title-scale)); }
+h3 { font-size: calc(var(--wp--preset--font-size--large) * var(--title-scale)); }
+h4 { font-size: calc(var(--wp--preset--font-size--medium) * var(--title-scale)); }
 h5 { font-size: var(--wp--preset--font-size--normal); }
 h6 { font-size: var(--wp--preset--font-size--small); }
 :where(h1, h2, h3, h4, h5, h6) { font-weight: var(--weight-headings); line-height: 1.1; }
@@ -129,9 +131,9 @@ h6 { font-size: var(--wp--preset--font-size--small); }
 .wp-block-post-title :where(a) { font: inherit; letter-spacing: inherit; }
 .wp-block-post-title a:not(:hover) { text-decoration-line: none; }
 .has-small-font-size { font-size: var(--wp--preset--font-size--small) !important; }
-.has-medium-font-size { font-size: var(--wp--preset--font-size--medium) !important; }
-.has-large-font-size { font-size: var(--wp--preset--font-size--large) !important; }
-.has-huge-font-size { font-size: var(--wp--preset--font-size--huge) !important; }
+.has-medium-font-size { font-size: calc(var(--wp--preset--font-size--medium) * var(--title-scale)) !important; }
+.has-large-font-size { font-size: calc(var(--wp--preset--font-size--large) * var(--title-scale)) !important; }
+.has-huge-font-size { font-size: calc(var(--wp--preset--font-size--huge) * var(--title-scale)) !important; }
 
 /* A dark section. */
 .is-dark { background-color: var(--wp--preset--color--foreground); color: var(--wp--preset--color--background); }

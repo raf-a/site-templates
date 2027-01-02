@@ -6,3 +6,7 @@ h2 { margin-block: 0; }
 figure { display: table; float: inline-end; margin-block: 0; margin-inline: 2em 0; }
 figure a { color: inherit; display: inline-block; }
 img { box-sizing: border-box; height: auto; max-width: 100%; vertical-align: bottom; }
+@media (min-width: 782px) {
+  :host[data-picture-side=left] .facts { order: 1; }
+  :host[data-picture-side=left] figure { float: inline-start; margin-inline: 0 2em; }
+}

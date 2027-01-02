@@ -1,7 +1,8 @@
-:host { border-top: var(--line); padding-bottom: 3rem; }
+:host { border-top: var(--line); padding-bottom: calc(3rem * var(--section-space)); }
 ul { display: flex; flex-wrap: wrap; gap: 1.25em; list-style: none; padding: 0; margin-top: 0; margin-bottom: 0; }
 ul > li { margin: 0; width: 100%; }
 @media (min-width: 600px) {
   :host[data-columns=four] ul > li { width: calc(25% - .9375em); }
+  :host[data-columns=three] ul > li { width: calc((100% - 2.5em) / 3); }
   :host[data-columns=two] ul > li { width: calc(50% - .625em); }
 }

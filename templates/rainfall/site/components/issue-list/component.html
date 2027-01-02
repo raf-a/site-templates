@@ -1,5 +1,5 @@
-<template sb:props="title:text" sb:scoped>
-  <div class="issue-list wp-block-group is-padded is-layout-constrained">
+<template sb:props="title:text, side:select(right|left)=right" sb:scoped>
+  <div sb:bind:data-side="{side}" class="issue-list wp-block-group is-padded is-layout-constrained">
     <div class="wp-block-columns alignwide is-layout-flex">
       <div class="list wp-block-column">
         <h2 class="has-xx-large-font-size" sb:text="{title}"></h2>

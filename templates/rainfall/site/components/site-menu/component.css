@@ -34,7 +34,7 @@ li a:active { color: var(--menu-pressed); text-decoration: underline; }
 }
 .is-menu-open .frame { box-sizing: border-box; margin-inline-start: auto; margin-inline-end: auto; max-width: var(--wp--style--global--wide-size); }
 .is-menu-open .dialog { box-sizing: border-box; }
-.is-menu-open .items { align-items: flex-start; box-sizing: border-box; flex-direction: column; flex-wrap: nowrap; font-size: var(--wp--preset--font-size--x-large); gap: 0; padding-top: calc(2rem + 24px); }
+.is-menu-open .items { align-items: flex-start; box-sizing: border-box; flex-direction: column; flex-wrap: nowrap; font-size: calc(var(--wp--preset--font-size--x-large) * var(--title-scale)); gap: 0; padding-top: calc((2rem + 24px) * var(--section-space)); }
 .is-menu-open li { align-items: flex-start; flex-direction: column; }
 .is-menu-open li a:active { color: var(--site-menu-pressed); }
 @media (min-width: 600px) {

@@ -1,5 +1,5 @@
-<template>
-  <div class="prints-with-filters wp-block-columns alignwide is-layout-flex">
+<template sb:props="filters:select(left|right)=left">
+  <div sb:bind:data-filters="{filters}" class="prints-with-filters wp-block-columns alignwide is-layout-flex">
     <div class="wp-block-column"><slot name="filters"></slot></div>
     <div class="wp-block-column">
       <ul class="wp-block-post-template is-flex-container columns-3 has-small-font-size" data-products>

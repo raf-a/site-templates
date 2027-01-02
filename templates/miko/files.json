@@ -7,8 +7,8 @@
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 15001,
-      "sha256": "3a00c05ecb2d3e112305fc0379bd1448b7bbc65352aba325b9d8fc85f9975b43"
+      "bytes": 15765,
+      "sha256": "3e86fc3c480e14afa8f17693430593052eaa6d37be3f67861547332701d0f50d"
     },
     {
       "path": "assets/fonts/OFL.txt",
@@ -102,8 +102,8 @@
     },
     {
       "path": "components/archive-heading/component.css",
-      "bytes": 319,
-      "sha256": "04b295013c84c95035d7cf148dda8bb8f96569b27d6e3469f9984c0350bb8934"
+      "bytes": 400,
+      "sha256": "cdface8faf435f7027a0e840466aea06eb4a1e578bbb704d09e4ef1940664bbc"
     },
     {
       "path": "components/archive-heading/component.html",
@@ -112,13 +112,13 @@
     },
     {
       "path": "components/base-layout/component.html",
-      "bytes": 1165,
-      "sha256": "672d04f9dfd312d4cccee71d0dcffb76dedc45ebe5f7fedd492175e019920d11"
+      "bytes": 1176,
+      "sha256": "d0da79b45d61fcaf17be1e433a98aa6e124fc762e662215025e0b8444ef10a62"
     },
     {
       "path": "components/page-article/component.css",
-      "bytes": 81,
-      "sha256": "86b67544e0870d5595bfcd9339eb72329a6ad88fd41693c5df2f928e5dad628e"
+      "bytes": 110,
+      "sha256": "55cb1844a4661b88ee5cf50290731960e9992b2d241deae297c38c9afd9874d5"
     },
     {
       "path": "components/page-article/component.html",
@@ -137,8 +137,8 @@
     },
     {
       "path": "components/post-comment/component.css",
-      "bytes": 963,
-      "sha256": "88129d50020b76700521018d077888799db89672264598025b540ffb39bb7631"
+      "bytes": 989,
+      "sha256": "454cf080ada20e31c662b45cacd5c110b68af484133476f0184fbac349273108"
     },
     {
       "path": "components/post-comment/component.html",
@@ -147,8 +147,8 @@
     },
     {
       "path": "components/post-comments/component.css",
-      "bytes": 1595,
-      "sha256": "a978f82942543e396d477aae727fd6f9d1f34244bf9bd5cd3c54e12a1eb49a98"
+      "bytes": 1676,
+      "sha256": "fd1f251df0104cf164349fcd307cdca3b847671ea71fc3393fa146e9990dae4e"
     },
     {
       "path": "components/post-comments/component.html",
@@ -162,8 +162,8 @@
     },
     {
       "path": "components/post-facts/component.css",
-      "bytes": 378,
-      "sha256": "86c18e347898a37e64c4f4c4e53970d09b9c42e35fa6f84498ff7a89fa5c93db"
+      "bytes": 404,
+      "sha256": "1e0d008dd7357e91ec774b6e77b1c24a0d48b4f72dd0e1fd4095c037869ae80b"
     },
     {
       "path": "components/post-facts/component.html",
@@ -172,8 +172,8 @@
     },
     {
       "path": "components/post-list/component.css",
-      "bytes": 309,
-      "sha256": "0c29932f226b150cee4651984cfe80d9bd3ddc50ee388b986543abf202b7d0be"
+      "bytes": 367,
+      "sha256": "b636792f36fc2fef8f5aca43047a3ac41340fca15c5767ede699ac9609343311"
     },
     {
       "path": "components/post-list/component.html",
@@ -182,8 +182,8 @@
     },
     {
       "path": "components/post-neighbors/component.css",
-      "bytes": 278,
-      "sha256": "6c6e4589d723542ec0e6f80ccfd64a00e5c462a2e9543370307c37517b928e5d"
+      "bytes": 307,
+      "sha256": "9ffc357199d38b731f9a47a7cd18e254ed4a3a9860fb753d336e7c0086e0db16"
     },
     {
       "path": "components/post-neighbors/component.html",
@@ -212,8 +212,8 @@
     },
     {
       "path": "components/search-form/component.css",
-      "bytes": 676,
-      "sha256": "37ebf39eb34e43e754452a8e96d267425c4d40aeb4097ae84d5c37e894158c93"
+      "bytes": 702,
+      "sha256": "9348305badde39e8b13145117ef876aab9387ec14bcdc0015f3d420dbc2273fa"
     },
     {
       "path": "components/search-form/component.html",
@@ -222,8 +222,8 @@
     },
     {
       "path": "components/search-results/component.css",
-      "bytes": 332,
-      "sha256": "39a66ea92b83e1703cd5f73b6ae7578ba20897c62cdd73b45e399ae83b4240ba"
+      "bytes": 416,
+      "sha256": "4163fa4832ffdfeba603ba18e0334888fad765132b1bf30d98d38a3018bf1584"
     },
     {
       "path": "components/search-results/component.html",
@@ -237,8 +237,8 @@
     },
     {
       "path": "components/side-picture/component.css",
-      "bytes": 680,
-      "sha256": "a19057acb74981e806bc51e957e6da36c09b09db50759f3f1f623ba8d7295891"
+      "bytes": 765,
+      "sha256": "895af223b28b9ee9389d93d1ef67ae611854ce32c73b047dc3402b68e70d70b8"
     },
     {
       "path": "components/side-picture/component.html",
@@ -247,8 +247,8 @@
     },
     {
       "path": "components/site-footer/component.css",
-      "bytes": 336,
-      "sha256": "2acfaec9f8904073c564e988b24b039734299c2222f78918e8da31045c0b7ba5"
+      "bytes": 394,
+      "sha256": "9233599504d096d44048953cf36812b7f3d3405cce755794798c0b3fd5db8e3a"
     },
     {
       "path": "components/site-footer/component.html",
@@ -257,8 +257,8 @@
     },
     {
       "path": "components/site-menu/component.css",
-      "bytes": 376,
-      "sha256": "99c8aea42b4de15e09f85a6b744ba11562a54abdad6e19f9a808fbcb2ecbf003"
+      "bytes": 405,
+      "sha256": "5f9e1d7b1ffc26a249e9953264c570e3d9c3879628f357ef34879c79e0843594"
     },
     {
       "path": "components/site-menu/component.html",

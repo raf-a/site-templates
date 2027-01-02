@@ -1,5 +1,5 @@
-<template sb:props="picture:media, alt:text?" sb:scoped>
-  <div class="wp-block-columns alignwide is-layout-flex">
+<template sb:props="picture:media, alt:text?, picture-side:select(right|left)=right" sb:scoped>
+  <div sb:bind:data-picture-side="{picture-side}" class="wp-block-columns alignwide is-layout-flex">
     <div class="wp-block-column is-layout-flow">
       <slot name="title"></slot>
       <div class="wp-block-columns is-layout-flex"><div class="text wp-block-column is-layout-flow"><slot></slot></div></div>

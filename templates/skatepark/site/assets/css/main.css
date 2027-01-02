@@ -21,6 +21,8 @@
   --weight-headings: 900; /* @label Weight of the other headings @options Regular=400 | Medium=500 | Bold=700 | Black=900 */
 
   /* @group Sizes */
+  --title-scale: 1; /* @label Size of the titles @range 0.6 1.25 0.05 */
+  --section-space: 1; /* @label Space around the sections @range 0.5 1.5 0.05 */
   --wp--custom--font-sizes--normal: 1.25rem; /* @label Text @range 0.875 1.75 0.05 */
   --wp--preset--font-size--small: 1rem; /* @label Small text @range 0.75 1.5 0.05 */
   --wp--custom--font-sizes--x-small: 0.875rem; /* @label Smallest text @range 0.75 1.25 0.025 */
@@ -89,9 +91,10 @@ main[data-layout=page] { padding-bottom: 5em; }
 
 /* Text. */
 a { color: var(--wp--preset--color--primary); text-decoration-thickness: 0.07em; text-underline-offset: 0.46ex; }
-h1 { font-size: var(--size-title); font-weight: var(--weight-title); line-height: 1.2; margin-block: calc(1.1 * var(--wp--custom--gap--vertical)); }
-h2 { font-size: var(--size-h2); font-weight: var(--weight-headings); line-height: 1.2; margin-block: var(--wp--custom--gap--vertical); }
-h3 { font-size: var(--size-h3); font-weight: var(--weight-headings); line-height: 1.3; margin-block: var(--wp--custom--gap--vertical); }
+h1, h2, h3 { overflow-wrap: anywhere; }
+h1 { font-size: calc(var(--size-title) * var(--title-scale)); font-weight: var(--weight-title); line-height: 1.2; margin-block: calc(1.1 * var(--wp--custom--gap--vertical)); }
+h2 { font-size: calc(var(--size-h2) * var(--title-scale)); font-weight: var(--weight-headings); line-height: 1.2; margin-block: var(--wp--custom--gap--vertical); }
+h3 { font-size: calc(var(--size-h3) * var(--title-scale)); font-weight: var(--weight-headings); line-height: 1.3; margin-block: var(--wp--custom--gap--vertical); }
 h4, h5, h6 { font-weight: var(--weight-headings); letter-spacing: 0.1em; line-height: 1.3; margin-block: var(--wp--custom--gap--vertical); text-transform: uppercase; }
 h4 { font-size: inherit; }
 h5 { font-size: var(--wp--preset--font-size--small); }
@@ -99,7 +102,7 @@ h6 { font-size: var(--wp--custom--font-sizes--x-small); }
 h1 a, h2 a, h3 a, h4 a, h5 a, h6 a, .wp-block-site-title a, .wp-block-post-title a { text-underline-offset: 0.1ex; }
 ::selection { background-color: var(--wp--preset--color--primary); color: var(--wp--preset--color--background); }
 .wp-block-separator { background-color: var(--wp--preset--color--primary); border: 0 solid; border-bottom-width: var(--line); color: var(--wp--preset--color--primary); }
-.wp-block-site-title { box-sizing: border-box; font-size: var(--wp--preset--font-size--medium); font-weight: 900; letter-spacing: 0.05em; text-transform: uppercase; }
+.wp-block-site-title { box-sizing: border-box; font-size: calc(var(--wp--preset--font-size--medium) * var(--title-scale)); font-weight: 900; letter-spacing: 0.05em; text-transform: uppercase; }
 .wp-block-post-title { box-sizing: border-box; overflow-wrap: anywhere; word-break: normal; }
 :is(.wp-block-site-title, .wp-block-post-title) a { color: inherit; text-decoration-line: none; }
 :is(.wp-block-site-title, .wp-block-post-title) a:hover { text-decoration-line: underline; }
