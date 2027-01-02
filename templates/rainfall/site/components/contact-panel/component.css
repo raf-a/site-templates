@@ -1,1 +1,3 @@
 :host { padding: calc(var(--wp--preset--spacing--70) * var(--section-space)) var(--wp--preset--spacing--70); }
+/* On a phone the title is as large as its longest word allows. */
+h1 { font-size: min(calc(clamp(4rem, 6vw, 6.5rem) * var(--title-scale)), (100vw - 172px) / 5.6); }

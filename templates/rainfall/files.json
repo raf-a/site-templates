@@ -92,8 +92,8 @@
     },
     {
       "path": "components/contact-panel/component.css",
-      "bytes": 111,
-      "sha256": "4234f96076d7011d2af8150e3ffb4f69966346f57f3a8bacd2fd7995e910a13f"
+      "bytes": 277,
+      "sha256": "8b6ec1717ad655a4467cb91a4a821bbd3502030c237733df8c798a1482538852"
     },
     {
       "path": "components/contact-panel/component.html",
@@ -347,8 +347,8 @@
     },
     {
       "path": "components/work-with-us/component.css",
-      "bytes": 881,
-      "sha256": "78caae8d3d321ec615d2a31845a282d66f77803d291bd711e5c2d4a93a4bab26"
+      "bytes": 963,
+      "sha256": "7610dc35ffe984d614a013f7a8bbf53a6efeb687e2fa05c75485ecef183d8dab"
     },
     {
       "path": "components/work-with-us/component.html",
