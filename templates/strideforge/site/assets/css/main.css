@@ -67,3 +67,68 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 @media (max-width: 560px) {
   h1 { font-size: calc(clamp(2.6rem, 11vw, 4rem) * var(--title-scale)); }
 }
+
+/* The colors of a section: data-colors="…" on its tag. */
+:root {
+  --site-ink: var(--ink); /* @hidden */
+  --site-text: var(--text); /* @hidden */
+  --site-accent: var(--accent); /* @hidden */
+  --site-accent-hover: var(--accent-hover); /* @hidden */
+  --site-panel: var(--panel); /* @hidden */
+  --site-band: var(--band); /* @hidden */
+  --site-paper: var(--paper); /* @hidden */
+  --site-quiet: var(--quiet); /* @hidden */
+  --site-muted: var(--muted); /* @hidden */
+  --site-line: var(--line); /* @hidden */
+  --site-line-section: var(--line-section); /* @hidden */
+  --site-line-header: var(--line-header); /* @hidden */
+  --site-focus: var(--focus); /* @hidden */
+}
+[data-colors=panel] {
+  --ink: var(--site-panel);
+  --text: var(--site-text);
+  --accent: var(--site-accent);
+  --accent-hover: var(--site-accent-hover);
+  --panel: color-mix(in oklab, var(--ink) 92%, var(--text));
+  --band: color-mix(in oklab, var(--ink) 92%, var(--text));
+  --paper: var(--text);
+  --quiet: color-mix(in oklab, var(--text) 80%, var(--ink));
+  --muted: var(--line);
+  --line: color-mix(in oklab, var(--ink) 72%, var(--text));
+  --line-section: color-mix(in oklab, var(--ink) 72%, var(--text));
+  --line-header: color-mix(in oklab, var(--ink) 72%, var(--text));
+  --focus: var(--site-focus);
+}
+[data-colors=paper] {
+  --ink: var(--site-paper);
+  --text: var(--site-ink);
+  --accent: var(--site-ink);
+  --accent-hover: var(--site-line);
+  --panel: color-mix(in oklab, var(--ink) 92%, var(--text));
+  --band: color-mix(in oklab, var(--ink) 92%, var(--text));
+  --paper: var(--text);
+  --quiet: color-mix(in oklab, var(--text) 80%, var(--ink));
+  --muted: var(--line);
+  --line: color-mix(in oklab, var(--ink) 72%, var(--text));
+  --line-section: color-mix(in oklab, var(--ink) 72%, var(--text));
+  --line-header: color-mix(in oklab, var(--ink) 72%, var(--text));
+  --focus: var(--site-focus);
+}
+[data-colors=accent] {
+  --ink: var(--site-accent);
+  --text: var(--site-ink);
+  --accent: var(--site-ink);
+  --accent-hover: var(--site-line);
+  --panel: color-mix(in oklab, var(--ink) 92%, var(--text));
+  --band: color-mix(in oklab, var(--ink) 92%, var(--text));
+  --paper: var(--text);
+  --quiet: color-mix(in oklab, var(--text) 80%, var(--ink));
+  --muted: var(--line);
+  --line: color-mix(in oklab, var(--ink) 72%, var(--text));
+  --line-section: color-mix(in oklab, var(--ink) 72%, var(--text));
+  --line-header: color-mix(in oklab, var(--ink) 72%, var(--text));
+  --focus: var(--site-focus);
+}
+[data-colors] { background-color: var(--ink); color: var(--text); }
+/* A part as wide as the page: its color runs to both edges of the screen. */
+.wrap[data-colors] { box-shadow: 0 0 0 100vmax var(--ink); clip-path: inset(0 -100vmax); }

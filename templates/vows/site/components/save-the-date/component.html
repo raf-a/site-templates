@@ -1,5 +1,5 @@
-<template sb:scoped>
-  <header class="save-the-date">
+<template sb:props="details:select(beside|below)=beside" sb:scoped>
+  <header sb:bind:data-details="{details}" class="save-the-date">
     <img class="picture" sb:if="site.photo" sb:bind:src="{site.photo}" sb:bind:alt="{site.photo_alt | default: ''}" sizes="(min-width: 782px) max(40vw, 67vh), max(100vw, 67vh)">
     <span class="shade" aria-hidden="true"></span>
     <div class="band">

@@ -1,11 +1,16 @@
-.contact-form {
+:host {
+  --field-gap: 1.5rem; /* @label Space between the fields @range 0.5 4 0.25 */
+  --button-corners: 0px; /* @label Corners of the button @range 0 24 1 */
+}
+
+:host.contact-form {
   display: grid;
-  gap: 1.5rem;
+  gap: var(--field-gap);
   margin-top: calc(3rem * var(--section-space));
 }
 
 @media (min-width: 64rem) {
-  .contact-form {
+  :host.contact-form {
     margin-top: 0;
     padding-top: 2.6rem;
   }
@@ -42,6 +47,7 @@
 .button {
   padding: 0.5rem 1rem;
   border: 1px solid var(--foreground);
+  border-radius: var(--button-corners);
   transition:
     background-color 0.2s,
     color 0.2s;

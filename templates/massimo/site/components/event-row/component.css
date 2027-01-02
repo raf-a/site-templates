@@ -5,3 +5,7 @@
 .excerpt { box-sizing: border-box; }
 .excerpt p { margin: 0; }
 .excerpt a { display: inline-block; }
+@media (min-width: 782px) {
+  :host[data-excerpt=below] .wp-block-columns { flex-direction: column; }
+  :host[data-excerpt=below] .wp-block-column { flex: none; width: 100%; }
+}

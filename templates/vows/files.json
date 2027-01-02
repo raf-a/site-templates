@@ -157,13 +157,13 @@
     },
     {
       "path": "components/save-the-date/component.css",
-      "bytes": 1443,
-      "sha256": "7fab9782d942e8195b25f56208312f0012ecaa280113339739dce4a7939b410f"
+      "bytes": 1562,
+      "sha256": "56cad5236681988250a448ef593a4ac5d3470c3e6d85736f92caa08263c318b4"
     },
     {
       "path": "components/save-the-date/component.html",
-      "bytes": 535,
-      "sha256": "50577f059ee7d244b74c6b2efed8f4df05706f14bf9e93edd3a13e7e7d28ca7e"
+      "bytes": 615,
+      "sha256": "7c7ff5ee0890b1feead4532786e0ee0b78fe37d7d972915047c839904f4744cf"
     },
     {
       "path": "components/search-form/component.css",
@@ -201,9 +201,14 @@
       "sha256": "6ffbdc3109631168337a752a2460457ecacdc5a0e9b39f32b6705df1b71a882f"
     },
     {
+      "path": "components/wedding-intro/component.css",
+      "bytes": 53,
+      "sha256": "4cb96b35718718d4f4ec6bec926c1ad2938b45c3c433634088527ee30a1a873b"
+    },
+    {
       "path": "components/wedding-intro/component.html",
-      "bytes": 181,
-      "sha256": "1ac1bca649742caddfe32e6dd05908ff6e1e2e45d122d281df68115e65551641"
+      "bytes": 242,
+      "sha256": "4a409b8bcae5f2e009b4d33204961764e22b7e0f64790f34dd7f817ee1c7871e"
     },
     {
       "path": "data/categories/about-us/entry.json",

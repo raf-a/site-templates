@@ -1,4 +1,4 @@
-<template sb:props="title:text, client:text, year:number, link:url, cover:media, cover-alt:text, tint:text?, services:list?, index:number?, heading:select(h2|h3)=h3">
+<template sb:props="title:text, client:text, year:number, link:url, cover:media, cover-alt:text, tint:text?, services:list?, index:number?, heading:select(h2|h3)=h3" sb:scoped>
   <article class="project-card reveal relative" sb:bind:style="--tint: {tint | default:'#e9e9e3'}">
     <div class="tint-panel relative aspect-5/4 overflow-hidden rounded-card">
       <img sb:if="index < 2" sb:bind:src="{cover}" sb:bind:alt="{cover-alt}" sizes="(min-width: 80rem) 44rem, (min-width: 48rem) 55vw, 110vw" loading="eager" class="project-shot shot object-cover absolute top-[12%] left-[8%] w-[115%] max-w-none">

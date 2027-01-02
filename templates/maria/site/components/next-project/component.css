@@ -15,3 +15,9 @@
     scale: 1.04;
   }
 }
+
+@media (min-width: 48rem) {
+  :host[data-picture-side="left"] .tint-panel {
+    order: -1;
+  }
+}

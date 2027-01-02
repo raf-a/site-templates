@@ -1,5 +1,5 @@
-<template sb:props="title:text, text:text?, price:text?, price-url:url?, look:select(menu|list)=menu" sb:scoped>
-  <li class="wp-block-columns" sb:bind:data-look="{look}">
+<template sb:props="title:text, text:text?, price:text?, price-url:url?, look:select(menu|list)=menu, stripe-side:select(right|left)=right" sb:scoped>
+  <li class="wp-block-columns" sb:bind:data-stripe-side="{stripe-side}" sb:bind:data-look="{look}">
     <div class="words wp-block-column">
       <h2 class="wp-block-heading" sb:if="look == 'menu'" sb:html="{title}"></h2>
       <h2 class="wp-block-post-title" sb:else sb:html="{title}"></h2>

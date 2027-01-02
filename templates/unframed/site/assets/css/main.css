@@ -26,6 +26,7 @@
   --section-space: 1; /* @label Space around the sections @range 0.5 1.5 0.05 */
   --gutter: clamp(0.75rem, 1.4vw, 1.25rem); /* @label Page margins */
   --header-height: 3rem; /* @label Header height @range 2.5 6 0.25 */
+  --photo-corners: 0px; /* @label Corners of the photographs @range 0 40 1 */
   --photo-gap: 1.5rem; /* @label Largest space between photographs @range 0.375 4 0.125 */
 
   /* @group Sizes */
@@ -526,6 +527,14 @@ a {
     grid-column: 7 / -1;
   }
 
+  .about:has(> .about-portrait[data-side="left"]) > .about-text {
+    grid-area: 1 / 8 / auto / -1;
+  }
+
+  .about > .about-portrait[data-side="left"] {
+    grid-area: 1 / 1 / auto / span 6;
+  }
+
   .contact-form {
     grid-column: 7 / span 5;
   }
@@ -536,4 +545,35 @@ a {
   grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
   gap: 2rem var(--gutter);
   margin-top: calc(3rem * var(--section-space));
+}
+
+/* The colors of a section: data-colors="…" on its tag. */
+:root {
+  --site-background: var(--background); /* @hidden */
+  --site-text: var(--foreground); /* @hidden */
+  --site-quiet: var(--muted-foreground); /* @hidden */
+  --site-line: var(--line); /* @hidden */
+  --site-tile: var(--tile); /* @hidden */
+}
+[data-colors=soft] {
+  --background: color-mix(in oklab, var(--site-background) 94%, var(--site-text));
+  --foreground: var(--site-text);
+  --muted-foreground: color-mix(in oklab, var(--foreground) 62%, var(--background));
+  --line: color-mix(in oklab, var(--foreground) 18%, transparent);
+  --tile: color-mix(in oklab, var(--background) 92%, var(--foreground));
+}
+[data-colors=contrast] {
+  --background: var(--site-text);
+  --foreground: var(--site-background);
+  --muted-foreground: color-mix(in oklab, var(--foreground) 62%, var(--background));
+  --line: color-mix(in oklab, var(--foreground) 18%, transparent);
+  --tile: color-mix(in oklab, var(--background) 92%, var(--foreground));
+}
+[data-colors] {
+  background-color: var(--background);
+  color: var(--foreground);
+}
+/* The tag of the photo wall takes no room: its section has the color. */
+photo-wall[data-colors] > section {
+  background-color: var(--background);
 }

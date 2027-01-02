@@ -1,5 +1,5 @@
-<template sb:props="title:text, date:date, day:text?, text:text, url:url, cut:select(long|short|shorter)=long" sb:scoped>
-  <li>
+<template sb:props="title:text, date:date, day:text?, text:text, url:url, cut:select(long|short|shorter)=long, excerpt:select(beside|below)=beside" sb:scoped>
+  <li sb:bind:data-excerpt="{excerpt}">
     <div class="bar wp-block-group has-global-padding is-layout-constrained">
       <div class="wp-block-columns is-layout-flex has-contrast-color">
         <div class="wp-block-column">

@@ -1651,3 +1651,87 @@
     grid-template-columns: repeat(var(--principle-columns), minmax(0, 1fr));
   }
 }
+
+/* The colors of a section: data-colors="…" on its tag. */
+:root {
+  --site-canvas: var(--canvas); /* @hidden */
+  --site-ink: var(--ink); /* @hidden */
+  --site-body: var(--body); /* @hidden */
+  --site-muted: var(--muted); /* @hidden */
+  --site-surface: var(--surface); /* @hidden */
+  --site-sunken: var(--sunken); /* @hidden */
+  --site-line: var(--line); /* @hidden */
+  --site-line-strong: var(--line-strong); /* @hidden */
+  --site-accent: var(--accent); /* @hidden */
+  --site-accent-strong: var(--accent-strong); /* @hidden */
+  --site-on-accent: var(--on-accent); /* @hidden */
+  --site-inverse: var(--inverse); /* @hidden */
+  --site-on-inverse: var(--on-inverse); /* @hidden */
+  --site-night: var(--night); /* @hidden */
+  --site-night-ink: var(--night-ink); /* @hidden */
+  --site-night-muted: var(--night-muted); /* @hidden */
+}
+[data-colors=soft] {
+  --canvas: var(--site-sunken);
+  --ink: var(--site-ink);
+  --body: var(--site-body);
+  --muted: var(--site-muted);
+  --surface: var(--site-surface);
+  --sunken: var(--site-canvas);
+  --line: var(--site-line-strong);
+  --line-strong: color-mix(in oklab, var(--site-line-strong) 80%, var(--site-ink));
+  --accent: var(--site-accent);
+  --accent-strong: var(--site-accent-strong);
+  --on-accent: var(--site-on-accent);
+  --inverse: var(--site-inverse);
+  --on-inverse: var(--site-on-inverse);
+  --night: var(--site-night);
+  --night-ink: var(--site-night-ink);
+  --night-muted: var(--site-night-muted);
+}
+[data-colors=night] {
+  --canvas: var(--site-night);
+  --ink: var(--site-night-ink);
+  --body: color-mix(in oklab, var(--site-night-ink) 84%, var(--site-night));
+  --muted: var(--site-night-muted);
+  --surface: color-mix(in oklab, var(--site-night) 92%, var(--site-night-ink));
+  --sunken: color-mix(in oklab, var(--site-night) 88%, var(--site-night-ink));
+  --line: color-mix(in oklab, var(--site-night) 84%, var(--site-night-ink));
+  --line-strong: color-mix(in oklab, var(--site-night) 74%, var(--site-night-ink));
+  --accent: var(--site-accent);
+  --accent-strong: var(--site-accent-strong);
+  --on-accent: var(--site-on-accent);
+  --inverse: var(--site-night-ink);
+  --on-inverse: var(--site-night);
+  --night: color-mix(in oklab, var(--site-night) 88%, var(--site-night-ink));
+  --night-ink: var(--site-night-ink);
+  --night-muted: var(--site-night-muted);
+}
+[data-colors=accent] {
+  --canvas: var(--site-accent);
+  --ink: var(--site-on-accent);
+  --body: color-mix(in oklab, var(--site-on-accent) 85%, var(--site-accent));
+  --muted: color-mix(in oklab, var(--site-on-accent) 72%, var(--site-accent));
+  --surface: color-mix(in oklab, var(--site-accent) 80%, white);
+  --sunken: color-mix(in oklab, var(--site-accent) 90%, var(--site-on-accent));
+  --line: color-mix(in oklab, var(--site-accent) 82%, var(--site-on-accent));
+  --line-strong: color-mix(in oklab, var(--site-accent) 70%, var(--site-on-accent));
+  --accent: var(--site-on-accent);
+  --accent-strong: color-mix(in oklab, var(--site-on-accent) 85%, var(--site-accent));
+  --on-accent: var(--site-accent);
+  --inverse: var(--site-on-accent);
+  --on-inverse: var(--site-accent);
+  --night: var(--site-night);
+  --night-ink: var(--site-night-ink);
+  --night-muted: var(--site-night-muted);
+}
+[data-colors] {
+  background-color: var(--canvas);
+  color: var(--ink);
+}
+/* A part as wide as the page: its color runs to both edges of the screen, with space above and below. */
+.shell[data-colors] {
+  padding-block: calc(5rem * var(--section-space));
+  box-shadow: 0 0 0 100vmax var(--canvas);
+  clip-path: inset(0 -100vmax);
+}

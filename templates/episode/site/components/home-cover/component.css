@@ -1,4 +1,5 @@
-home-cover {
+:host {
+  --cover-shade: 0.6; /* @label Shade over the picture @range 0 0.9 0.05 */
     display: contents;
 }
 
@@ -87,7 +88,7 @@ home-cover {
 }
 
 .gh-header.has-background-image::before {
-    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), transparent, rgba(0, 0, 0, 0.6));
+    background: linear-gradient(to bottom, rgba(0, 0, 0, var(--cover-shade)), transparent, rgba(0, 0, 0, var(--cover-shade)));
     opacity: 1;
 }
 
@@ -110,7 +111,7 @@ home-cover {
     line-height: 1.1;
 }
 
-.is-font-narrow .gh-header-primary {
+.is-font-narrow :host .gh-header-primary {
     --font-multiplier: 1.3;
 
     font-weight: 600;
@@ -140,4 +141,7 @@ home-cover {
     align-items: flex-start;
     margin-inline-start: 0;
     text-align: start;
+}
+:host[data-colors] .gh-header {
+    background-color: var(--background-color);
 }

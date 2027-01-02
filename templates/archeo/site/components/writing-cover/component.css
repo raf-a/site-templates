@@ -3,3 +3,4 @@
 .inner { box-sizing: border-box; color: var(--writing-cover-text); display: flex; flex-direction: column; justify-content: flex-end; min-height: var(--writing-cover-height); padding: calc(min(4vw, 90px) * var(--section-space)) min(4vw, 90px); text-transform: uppercase; }
 h1 { margin: .67em 0; }
 img { box-sizing: border-box; height: var(--writing-cover-height); max-width: 100%; object-fit: cover; vertical-align: bottom; width: 100%; }
+:host[data-colors] { --writing-cover-text: var(--wp--preset--color--foreground); }

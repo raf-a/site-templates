@@ -1,5 +1,5 @@
-<template sb:props="title:text, url:url, image:media?, categories:list?, size:select(large|small)=small" sb:scoped>
-  <li>
+<template sb:props="title:text, url:url, image:media?, categories:list?, size:select(large|small)=small, words:select(below|above)=below" sb:scoped>
+  <li sb:bind:data-words="{words}">
     <project-picture sb:if="image" sb:bind:image="{image}" sb:bind:alt="{title}" sb:bind:url="{url}" sb:bind:size="{size}"></project-picture>
     <h2 class="wp-block-post-title"><a sb:bind:href="{url}" sb:text="{title}"></a></h2>
     <div class="facts"><project-terms sb:bind:categories="{categories}"></project-terms></div>

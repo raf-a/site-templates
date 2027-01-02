@@ -1,53 +1,55 @@
-.gh-podcast-service-list {
+:host {
+  --app-size: 48px; /* @label Size of the icons @range 24 80 4 */
+  --app-gap: 64px; /* @label Space between the apps @range 16 120 8 */
+}
+
+:host.gh-podcast-service-list {
     display: flex;
-    gap: 64px;
+    gap: var(--app-gap);
     justify-content: center;
     padding: calc(64px * var(--section-space)) 0;
     background-color: var(--color-band);
 }
 
-.gh-podcast-service-list a {
+:host.gh-podcast-service-list a {
     display: grid;
     grid-template-rows: auto auto;
-    grid-template-columns: 48px auto;
+    grid-template-columns: var(--app-size) auto;
     column-gap: 16px;
     font-weight: 500;
     color: var(--color-band-text);
 }
 
-.gh-podcast-service-list svg {
+:host.gh-podcast-service-list svg {
     grid-row: -1 / 1;
-    width: 48px;
-    height: 48px;
+    width: var(--app-size);
+    height: var(--app-size);
 }
 
-.gh-podcast-service-list svg + span {
+:host.gh-podcast-service-list svg + span {
     margin-top: 2px;
     font-size: calc(1.2rem * var(--text-scale));
 }
 
-.gh-podcast-service-list span + span {
+:host.gh-podcast-service-list span + span {
     font-size: calc(1.8rem * var(--text-scale));
     font-weight: 600;
 }
 
 @media (max-width: 767px) {
-    .gh-podcast-service-list {
-        gap: 40px;
+    :host.gh-podcast-service-list {
+        --app-size: 40px;
+        --app-gap: 40px;
+
         padding: calc(32px * var(--section-space)) 0;
     }
 
-    .gh-podcast-service-list a {
+    :host.gh-podcast-service-list a {
         display: block;
         font-size: 0;
     }
 
-    .gh-podcast-service-list svg {
-        width: 40px;
-        height: 40px;
-    }
-
-    .gh-podcast-service-list span {
+    :host.gh-podcast-service-list span {
         display: none;
     }
 }

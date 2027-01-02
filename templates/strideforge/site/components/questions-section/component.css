@@ -2,3 +2,4 @@
 @media (max-width: 900px) {
   :host { grid-template-columns: 1fr; }
 }
+:host[data-questions=below] { grid-template-columns: 1fr; }

@@ -47,6 +47,16 @@
   --wp--preset--color--foreground: var(--site-background);
   --wp--preset--color--primary: #a5a4a1;
 }
+[data-colors=soft] {
+  --wp--preset--color--background: color-mix(in oklab, var(--site-background) 93%, var(--site-foreground));
+  --wp--preset--color--foreground: var(--site-foreground);
+  --wp--preset--color--primary: #63625f;
+}
+[data-colors=gray] {
+  --wp--preset--color--background: #71706e;
+  --wp--preset--color--foreground: var(--site-background);
+  --wp--preset--color--primary: #d6d5d1;
+}
 [data-colors] { background-color: var(--wp--preset--color--background); color: var(--wp--preset--color--foreground); }
 
 /* The page: the layouts WordPress writes for this theme. */
@@ -137,7 +147,9 @@ h6 { font-size: var(--wp--preset--font-size--small); }
 
 /* A dark section. */
 .is-dark { background-color: var(--wp--preset--color--foreground); color: var(--wp--preset--color--background); }
+.is-dark[data-colors] { background-color: var(--wp--preset--color--background); color: var(--wp--preset--color--foreground); }
 .is-dark a { color: var(--wp--preset--color--background); }
+.is-dark[data-colors] a { color: inherit; }
 
 /* Text written in the editor: the content of a writing or a page. */
 .wp-block-post-content { display: flow-root; }

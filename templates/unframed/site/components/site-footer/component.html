@@ -1,5 +1,5 @@
-<template>
-  <footer class="site-footer">
+<template sb:props="links:select(apart|centered)=apart" sb:scoped>
+  <footer sb:bind:data-links="{links}" class="site-footer">
     <div class="wrap site-footer-inner">
       <p><span>©</span> <span sb:text="{site.copyright}"></span> <span sb:text="{site.title}"></span><span>. All rights reserved.</span></p>
       <ul class="site-footer-links">

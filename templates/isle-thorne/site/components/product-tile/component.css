@@ -1,0 +1,4 @@
+:host {
+  --tile-shape: 1; /* @label Shape of the picture @options Wide=16/9 | Landscape=4/3 | Square=1 | Portrait=3/4 */
+  aspect-ratio: var(--tile-shape);
+}

@@ -11,3 +11,4 @@ h1 { color: var(--wp--preset--color--primary); font-family: var(--wp--preset--fo
 .details { border-inline-end: var(--save-the-date-line) solid var(--wp--preset--color--primary); flex-grow: 1; }
 p { margin: 0; text-align: start; }
 .band a { color: inherit; }
+:host[data-details=below] .band { align-items: stretch; flex-direction: column; gap: var(--wp--preset--spacing--30); }

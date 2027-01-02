@@ -1,4 +1,8 @@
-img { aspect-ratio: 3/4; }
+:host {
+  --place-block-shape: 3/4; /* @label Shape of the picture @options Wide=16/9 | Landscape=4/3 | Square=1 | Portrait=3/4 */
+}
+
+img { aspect-ratio: var(--place-block-shape); }
 .words { gap: var(--wp--preset--spacing--60); }
 h2 { letter-spacing: -0.05rem; line-height: 1.2; }
 .wp-block-column > p { margin: 0; }

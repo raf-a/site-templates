@@ -8,3 +8,4 @@
 .words > * { font-size: calc(var(--size-headline) * var(--title-scale)); font-weight: var(--weight-headings); line-height: 1; text-transform: uppercase; }
 .picture { align-self: flex-start; padding-top: calc(8vw + var(--wp--style--block-gap)); width: 100%; }
 .picture figure { display: table; float: inline-end; margin-block: 0.5em; margin-inline: 1em 0; }
+:host[data-colors] { --layered-picture-text: var(--wp--preset--color--foreground); }

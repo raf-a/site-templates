@@ -1,5 +1,5 @@
-<template sb:props="link:url, title:text, date:date, date-label:text, cover:media, cover-alt:text?">
-  <section class="card m-1 bg-brand pt-15 text-white lg:pt-19" aria-label="Latest story">
+<template sb:props="link:url, title:text, date:date, date-label:text, cover:media, cover-alt:text?, picture-side:select(left|right)=left" sb:scoped>
+  <section sb:bind:data-picture-side="{picture-side}" class="card m-1 bg-brand pt-15 text-white lg:pt-19" aria-label="Latest story">
     <a sb:bind:href="{link}" class="group grid-site gap-y-2">
       <p class="max-lg:order-3 max-lg:mt-10 lg:col-span-3">Latest Story</p>
       <img sb:bind:src="{cover}" sb:bind:alt="{cover-alt | default: ''}" sizes="(width >= 64rem) 25vw, 100vw" loading="eager" decoding="async" class="col-span-2 aspect-square w-full rounded-sm object-cover max-lg:order-1 lg:col-span-3 lg:col-start-4">

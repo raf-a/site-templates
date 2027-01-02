@@ -1,9 +1,17 @@
-.page-intro {
-  border-block: 4px solid var(--wp--preset--color--contrast);
+:host {
+  --page-intro-line: 4px; /* @label Lines above and below @range 0 16 1 */
+}
+
+:host.page-intro {
+  border-block: var(--page-intro-line) solid var(--wp--preset--color--contrast);
   box-sizing: border-box;
   color: var(--wp--preset--color--primary);
   padding-block: calc(var(--wp--preset--spacing--70) * var(--section-space));
 }
-.page-intro h1 { font-weight: 500; margin-block: 0 var(--wp--preset--spacing--40); text-transform: uppercase; }
+:host.page-intro h1 { font-weight: 500; margin-block: 0 var(--wp--preset--spacing--40); text-transform: uppercase; }
 .page-intro-text { max-width: var(--wp--style--global--content-size); }
 .page-intro-text p { margin-block: 0; }
+@media (min-width: 782px) {
+  :host[data-text=beside] { align-items: end; display: grid; gap: 2rem; grid-template-columns: 1fr 1fr; }
+  :host.page-intro[data-text=beside] h1 { margin-bottom: 0; }
+}

@@ -1,3 +1,5 @@
-:host { padding-bottom: 40px; }
+:host { --project-card-space: 40px; /* @label Space below @range 0 120 5 */ padding-bottom: var(--project-card-space); }
 h2 { line-height: 1; margin: 0; }
 .facts { align-items: flex-start; display: flex; flex-direction: column; margin: 20px 0; }
+:host[data-words=above] { display: flex; flex-direction: column; }
+:host[data-words=above] .project-picture { margin-bottom: 0; order: 1; }

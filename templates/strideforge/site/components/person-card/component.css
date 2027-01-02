@@ -1,2 +1,7 @@
-:host { border: 1px solid var(--line); padding: 25px; background: var(--panel); color: var(--text); }
-.monogram { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; background: var(--accent); color: var(--ink); font-family: var(--head); font-size: calc(24px * var(--title-scale)); margin-bottom: 22px; }
+:host {
+  --person-card-padding: 25px; /* @label Space inside @range 8 64 1 */
+  --person-card-corners: 0px; /* @label Corners @range 0 40 1 */
+  --person-card-initials: 50%; /* @label Shape of the initials @options Round=50% | Soft=12px | Square=0px */
+  border: 1px solid var(--line); padding: var(--person-card-padding); border-radius: var(--person-card-corners); background: var(--panel); color: var(--text);
+}
+.monogram { display: grid; place-items: center; width: 64px; height: 64px; border-radius: var(--person-card-initials); background: var(--accent); color: var(--ink); font-family: var(--head); font-size: calc(24px * var(--title-scale)); margin-bottom: 22px; }

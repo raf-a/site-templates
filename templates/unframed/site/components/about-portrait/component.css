@@ -1,15 +1,24 @@
-.about-portrait {
+:host {
+  --portrait-shape: auto; /* @label Shape @options As it is=auto | Wide=16/9 | Landscape=4/3 | Square=1 | Portrait=3/4 */
+}
+
+:host.about-portrait {
   margin-top: calc(3rem * var(--section-space));
+  aspect-ratio: var(--portrait-shape);
+  min-height: 0;
+  border-radius: var(--photo-corners);
   background: var(--tile);
 }
 
-.about-portrait img {
+:host.about-portrait img {
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--photo-corners);
 }
 
 @media (min-width: 64rem) {
-  .about-portrait {
+  :host.about-portrait {
     margin-top: 0;
   }
 }

@@ -1,0 +1,8 @@
+:host {
+  --hero-height: 100svh; /* @label Height @options Full=100svh | Tall=80svh | Half=50svh */
+  height: var(--hero-height);
+}
+/* The words stay light: they are over a photo. */
+:host[data-colors] {
+  color: var(--site-white);
+}

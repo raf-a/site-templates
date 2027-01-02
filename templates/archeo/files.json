@@ -7,8 +7,8 @@
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 11874,
-      "sha256": "64a7426b21468109c8dd25bf26c3c073c8beadc51704e52d82f1819aae3b7b09"
+      "bytes": 12443,
+      "sha256": "573afaf26091d2d193f4261303624fa944982ba079707561c1d0cf36c21613cc"
     },
     {
       "path": "assets/fonts/chivo/Chivo-Bold.woff2",
@@ -112,8 +112,8 @@
     },
     {
       "path": "components/dark-picture/component.css",
-      "bytes": 662,
-      "sha256": "92f8bcf97db538d221d92492e3dfc6454760dca8f0d48dbda6e903b501d51d53"
+      "bytes": 851,
+      "sha256": "a6b8fcb08c5a8778575e5243dc934f236288bbe9d50c5b153b491b4a0afe7a3e"
     },
     {
       "path": "components/dark-picture/component.html",
@@ -122,8 +122,8 @@
     },
     {
       "path": "components/layered-picture/component.css",
-      "bytes": 833,
-      "sha256": "b39efd38501a972824ca0719d10e6eb366663da567cb0ca627579890df5d68c0"
+      "bytes": 918,
+      "sha256": "d4be8b7e163a23bea301a41d2f88a6ddb5c3b938bf27f1788474fe5db6378da7"
     },
     {
       "path": "components/layered-picture/component.html",
@@ -277,8 +277,8 @@
     },
     {
       "path": "components/writing-cover/component.css",
-      "bytes": 720,
-      "sha256": "25f4efe05b0e820434dfc1a40d89f3d827668b1060b2c5659208e4c507a5a72d"
+      "bytes": 803,
+      "sha256": "48cc893a75c49059b73dcc12caec0f0d97e81eb5303ea9cf343dd099a01aa384"
     },
     {
       "path": "components/writing-cover/component.html",

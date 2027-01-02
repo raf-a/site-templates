@@ -30,6 +30,8 @@
   --wp--style--global--content-size: 586px; /* @label Width of the text @range 480 960 2 */
   --wp--style--global--wide-size: 1200px; /* @label Width of the page @range 960 1920 20 */
   --wp--style--block-gap: 1.75rem; /* @label Space between parts @range 0.5 3 0.25 */
+  --print-shape: auto; /* @label Shape of the prints @options As it is=auto | Wide=16/9 | Landscape=4/3 | Square=1 | Portrait=3/4 */
+  --print-corners: 0px; /* @label Corners of the prints @range 0 40 1 */
   --corners: 0.25rem; /* @label Corners of the buttons @options Square=0px | Soft=0.25rem | Round=9999px */
 
   --wp--preset--spacing--30: 0.5rem; /* @hidden */
@@ -657,3 +659,26 @@ ins { text-decoration: none; }
 .wc-block-components-totals-item__value { font-weight: 700; white-space: nowrap; }
 .wc-block-components-totals-item__description { font-size: 0.875em; width: 100%; }
 .wc-block-components-product-metadata .wc-block-components-product-metadata__description > p { margin: 0.25em 0; }
+
+/* The colors of a section: data-colors="…" on its tag. */
+:root {
+  --site-base: var(--wp--preset--color--base); /* @hidden */
+  --site-contrast: var(--wp--preset--color--contrast); /* @hidden */
+  --site-primary: var(--wp--preset--color--primary); /* @hidden */
+  --site-tertiary: var(--wp--preset--color--tertiary); /* @hidden */
+}
+[data-colors=soft] {
+  --wp--preset--color--base: color-mix(in oklab, var(--site-base) 94%, var(--site-primary));
+  --wp--preset--color--contrast: var(--site-contrast);
+  --wp--preset--color--primary: var(--site-primary);
+  --wp--preset--color--tertiary: color-mix(in oklab, var(--site-tertiary) 85%, var(--site-primary));
+}
+[data-colors=dark] {
+  --wp--preset--color--base: var(--site-primary);
+  --wp--preset--color--contrast: color-mix(in oklab, var(--site-base) 82%, var(--site-primary));
+  --wp--preset--color--primary: var(--site-base);
+  --wp--preset--color--tertiary: var(--site-contrast);
+}
+[data-colors] { background-color: var(--wp--preset--color--base); color: var(--wp--preset--color--contrast); }
+/* A part as wide as the page: its color runs to both edges of the screen. */
+.alignwide[data-colors] { box-shadow: 0 0 0 100vmax var(--wp--preset--color--base); clip-path: inset(0 -100vmax); }

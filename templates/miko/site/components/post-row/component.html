@@ -1,5 +1,5 @@
-<template sb:props="title:text, date:date, excerpt:text?, text:text?, url:url, image:media?" sb:scoped>
-  <li>
+<template sb:props="title:text, date:date, excerpt:text?, text:text?, url:url, image:media?, picture-side:select(above|left)=above" sb:scoped>
+  <li sb:bind:data-picture-side="{picture-side}">
     <div class="post-row wp-block-group is-layout-constrained">
       <post-picture sb:if="image" sb:bind:image="{image}" sb:bind:alt="{title}" sb:bind:link="{url}"></post-picture>
       <div class="heading wp-block-group is-layout-flex is-stacked">

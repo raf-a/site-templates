@@ -1,4 +1,4 @@
-<template sb:props="filters:select(left|right)=left">
+<template sb:props="filters:select(left|right)=left" sb:scoped>
   <div sb:bind:data-filters="{filters}" class="prints-with-filters wp-block-columns alignwide is-layout-flex">
     <div class="wp-block-column"><slot name="filters"></slot></div>
     <div class="wp-block-column">

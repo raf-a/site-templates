@@ -1,0 +1,21 @@
+:host {
+  --portrait-width: 22rem; /* @label Width of the portrait @range 14 36 1 */
+  --portrait-shape: 4/5; /* @label Shape of the portrait @options Portrait=4/5 | Square=1 | Landscape=5/4 */
+}
+.relative > img {
+  aspect-ratio: var(--portrait-shape);
+}
+
+@media (min-width: 64rem) {
+  :host {
+    grid-template-columns: minmax(0, 1fr) var(--portrait-width);
+  }
+
+  :host[data-picture-side="left"] {
+    grid-template-columns: var(--portrait-width) minmax(0, 1fr);
+  }
+
+  :host[data-picture-side="left"] > :last-child {
+    order: -1;
+  }
+}

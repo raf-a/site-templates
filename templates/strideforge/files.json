@@ -7,8 +7,8 @@
     },
     {
       "path": "assets/css/main.css",
-      "bytes": 4330,
-      "sha256": "45aae12bcb619162811064fd712750be9a8f60cbf593e56098037f3d50973883"
+      "bytes": 7054,
+      "sha256": "28750c68bffce83727463a49bfb2be0a96900dd4f64422b25d2cf5a1d4727a12"
     },
     {
       "path": "assets/img/detail.webp",
@@ -42,8 +42,8 @@
     },
     {
       "path": "components/booking-card/component.css",
-      "bytes": 221,
-      "sha256": "efe13bc9084409aa2be24d57ca81596a95dd4f0b513bdbe6a381fb2acb4aed9d"
+      "bytes": 314,
+      "sha256": "34fd2019e8775fde294c142e6049e4824d266e0f0e35d927991c92aab9fbea41"
     },
     {
       "path": "components/booking-card/component.html",
@@ -137,8 +137,8 @@
     },
     {
       "path": "components/link-tile/component.css",
-      "bytes": 884,
-      "sha256": "10fc806864dadc713d2a8171c50fadc81eb921c70174c4c4748fd9a5435ba8d5"
+      "bytes": 1193,
+      "sha256": "4370b6d767097680d13bff5ae23459ea2568315eb6613b8ecca05d3b5108dca6"
     },
     {
       "path": "components/link-tile/component.html",
@@ -152,13 +152,13 @@
     },
     {
       "path": "components/page-columns/component.css",
-      "bytes": 708,
-      "sha256": "a1e6a20a8eccba78d530419c4a8a705bfd33a23626fd5a537cb26bd69a456252"
+      "bytes": 873,
+      "sha256": "e1def4a59cb08e0f0632a4b6791b7728cfd51ec2502146c5789adacfd4848211"
     },
     {
       "path": "components/page-columns/component.html",
-      "bytes": 189,
-      "sha256": "326d3d1011d009ae0226c4257b6734fe755fb75a6287c55a72462330d5e38f9e"
+      "bytes": 257,
+      "sha256": "ef3ca8640ffbf6acbc34e169fb4c6b66e7e75a0e4a08784bacc1d6ba3af322f2"
     },
     {
       "path": "components/page-intro/component.css",
@@ -182,8 +182,8 @@
     },
     {
       "path": "components/person-card/component.css",
-      "bytes": 336,
-      "sha256": "99a9d824778486db4de9de79f2673bac7d0840c32dd880bcd78ee2463858f2a0"
+      "bytes": 673,
+      "sha256": "fd35a4b85f13b8020b4d9b34a9e32556a5ab220674fc28acd891a09bc521c17a"
     },
     {
       "path": "components/person-card/component.html",
@@ -247,13 +247,13 @@
     },
     {
       "path": "components/questions-section/component.css",
-      "bytes": 140,
-      "sha256": "94a3f0ea110a33f1224d695b11b0756ef00029bdf20df8ae4b9003babb1815a2"
+      "bytes": 200,
+      "sha256": "48730c01c937d876f82393473473a895b2fd2eeb6ac731910761b4527ef63182"
     },
     {
       "path": "components/questions-section/component.html",
-      "bytes": 349,
-      "sha256": "88bf02334f12496fb5fb3eb55d52343425e29430be9ac93d693aa5c5782a228a"
+      "bytes": 425,
+      "sha256": "c0dc00e61baa96769fed24b967f9bea705103dacac2f53f453b24afd910d3b95"
     },
     {
       "path": "components/quick-contact-bar/component.css",

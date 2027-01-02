@@ -1,3 +1,9 @@
-:host { position: relative; }
+/* On the frame: a picture keeps the room that its own width and height reserve. */
+:host {
+  aspect-ratio: var(--post-picture-shape); border-radius: var(--post-picture-corners); min-height: 0; overflow: clip;
+  --post-picture-shape: auto; /* @label Shape @options As it is=auto | Wide=16/9 | Landscape=4/3 | Square=1 | Portrait=3/4 */
+  --post-picture-corners: 0px; /* @label Corners @range 0 60 2 */
+  position: relative;
+}
 a { display: block; height: 100%; }
-img { box-sizing: border-box; height: auto; max-width: 100%; object-fit: cover; vertical-align: bottom; width: 100%; }
+img { box-sizing: border-box; height: 100%; max-width: 100%; object-fit: cover; vertical-align: bottom; width: 100%; }

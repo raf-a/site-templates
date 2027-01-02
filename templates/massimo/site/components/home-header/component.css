@@ -7,3 +7,4 @@ h1 { line-height: 0.8; }
 .title a { color: inherit; }
 .intro { gap: var(--wp--preset--spacing--30); }
 .wp-block-column > p { margin: 0; }
+.top[data-logo=left] { flex-direction: row-reverse; gap: var(--wp--preset--spacing--40); }

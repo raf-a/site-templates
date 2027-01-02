@@ -9,3 +9,4 @@ h1 { margin-top: 0; text-align: start; }
 .wp-element-button { border-radius: var(--corners-buttons); font-size: inherit; padding: 16px 40px; width: 100%; }
 .is-outline { background: transparent none; border: 2px solid currentColor; color: currentColor; padding: 15px 40px; }
 .is-outline:hover { background-color: var(--wp--preset--color--foreground); border-color: var(--wp--preset--color--foreground); color: var(--wp--preset--color--background); }
+:host[data-text-side=right] .wp-block-column:last-child { order: -1; }

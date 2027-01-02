@@ -1,5 +1,5 @@
-<template sb:props="client:text, title:text, link:url, cover:media, tint:text?">
-  <aside class="shell mt-24 sm:mt-32" aria-labelledby="next-project">
+<template sb:props="client:text, title:text, link:url, cover:media, tint:text?, picture-side:select(right|left)=right" sb:scoped>
+  <aside sb:bind:data-picture-side="{picture-side}" class="shell mt-24 sm:mt-32" aria-labelledby="next-project">
     <div class="next-card relative grid overflow-hidden rounded-card border border-line bg-surface md:grid-cols-2">
       <div class="flex flex-col justify-between gap-10 p-7 sm:p-10">
         <p id="next-project" class="eyebrow">Next case study</p>

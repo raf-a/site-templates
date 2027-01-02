@@ -1,5 +1,5 @@
-<template sb:props="title:text" sb:scoped>
-  <section class="text-section wp-block-group has-global-padding is-layout-constrained">
+<template sb:props="title:text, heading:select(center|left)=center" sb:scoped>
+  <section sb:bind:data-heading="{heading}" class="text-section wp-block-group has-global-padding is-layout-constrained">
     <h2 class="has-text-align-center has-large-font-size" sb:html="{title}"></h2>
     <div class="wp-block-spacer" aria-hidden="true"></div>
     <slot></slot>

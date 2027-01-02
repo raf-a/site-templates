@@ -3,6 +3,7 @@
   display: block;
   margin-bottom: var(--gap);
   overflow: hidden;
+  border-radius: var(--photo-corners);
   background: var(--tile);
   aspect-ratio: var(--tile-ratio, var(--ratio));
   break-inside: avoid;

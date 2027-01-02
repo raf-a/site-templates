@@ -41,3 +41,7 @@
 .product-tile[data-layout=shop] .wc-block-components-product-image { margin-bottom: 12px; }
 .product-tile[data-layout=shop] .wc-block-components-product-button { margin-bottom: 0.75rem; }
 .product-tile[data-layout=related] .wc-block-components-product-price { margin-bottom: 1rem; }
+.product-tile .wc-block-components-product-image { border-radius: var(--print-corners); }
+/* On the link: a picture keeps the room that its own width and height reserve. */
+.product-tile .wc-block-components-product-image a { aspect-ratio: var(--print-shape); display: block; min-height: 0; }
+.product-tile .wc-block-components-product-image img { height: 100%; }
